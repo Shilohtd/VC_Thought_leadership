@@ -5,3 +5,7 @@ site/items.json.gz
 __pycache__/
 *.pyc
 adv_raw/
+research/data/raw/pages/
+research/data/raw/gnews/
+research/site/items.json
+research/site/items.json.gz

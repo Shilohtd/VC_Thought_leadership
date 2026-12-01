@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Innovation Policy Research</title>
+<style>
+/* VOICE: research desk tool, plain and exact, NVCA house style
+   IDEA: a clippings index: every statement filed by firm, issue and stance
+   PICTURE: the live results list with a month-by-month volume strip above it
+   COLOUR and TYPE: navy 1C5080 and gold BF9B07 on white, grey 595959 text, Arial
+   LAYOUT: navy band with search; filters column left; results right; stacks under 900px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1720);--ink:light-dark(#1d232a,#e6ebf0);--mut:light-dark(#595959,#a3adb8);
+--navy:#1C5080;--gold:#BF9B07;--line:light-dark(#D9D9D9,#2a3440);--card:light-dark(#ffffff,#141e29);--soft:light-dark(#f3f6f9,#18242f);
+--lb:#7FA7C9;--red:light-dark(#a3271f,#ff8a7f);--grn:light-dark(#2d6b3a,#7fd08f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif;overflow-x:clip}
+a{color:light-dark(var(--navy),#9cc3e6)}
+header{background:var(--navy);color:#fff;padding:24px max(4vw,16px) 20px}
+header h1{margin:0;font-size:clamp(26px,3.4vw,38px);line-height:1.08;text-wrap:balance}
+header p{margin:6px 0 16px;color:#d6e2ee;font-size:15px}
+.sbar{display:flex;gap:8px;flex-wrap:wrap}
+.sbar input{flex:1 1 320px;font:inherit;font-size:17px;padding:12px 14px;border:2px solid transparent;border-radius:6px;background:#fff;color:#1d232a}
+.sbar input:focus{outline:none;border-color:var(--gold)}
+.sbar select{font:inherit;padding:10px;border-radius:6px;border:0;background:#fff;color:#1d232a;min-height:48px}
+.hls{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hl{font:inherit;font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:#fff;cursor:pointer;min-height:40px}
+.hl b{color:var(--gold);margin-left:4px}
+.hl[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1d232a}.hl[aria-pressed=true] b{color:#1d232a}
+main{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;padding:22px max(4vw,16px) 60px;max-width:1400px;margin:0 auto}
+aside{font-size:14px}
+aside h3{font-size:13px;color:var(--mut);margin:18px 0 6px;font-weight:700}
+aside h3:first-child{margin-top:0}
+.fl{display:flex;flex-direction:column;gap:2px;max-height:230px;overflow:auto}
+.fl label{display:flex;gap:8px;align-items:center;padding:3px 2px;cursor:pointer}
+.fl label span.n{margin-left:auto;color:var(--mut);font-variant-numeric:tabular-nums}
+.fl input{accent-color:var(--navy)}
+aside input[type=search],aside input[type=date]{width:100%;font:inherit;font-size:15px;padding:8px;border:1px solid var(--line);border-radius:5px;background:var(--card);color:var(--ink)}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.reset{margin-top:16px;font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:5px;cursor:pointer}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.top h2{margin:0;font-size:22px}
+.top .sub{color:var(--mut);font-size:14px}
+.strip{display:flex;align-items:flex-end;gap:2px;height:74px;margin:14px 0 4px;border-bottom:1px solid var(--line)}
+.strip div{flex:1;background:var(--lb);min-height:1px;position:relative}
+.strip div.on{background:var(--navy)}
+.axis{display:flex;justify-content:space-between;color:var(--mut);font-size:12px;margin-bottom:12px}
+.res{list-style:none;margin:0;padding:0}
+.res li{border-bottom:1px solid var(--line);padding:14px 0}
+.meta{font-size:13px;color:var(--mut);display:flex;gap:6px 10px;flex-wrap:wrap}
+.meta .firm{color:var(--ink);font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.res h4{margin:4px 0 4px;font-size:17px;line-height:1.3}
+.res h4 a{text-decoration:none}.res h4 a:hover{text-decoration:underline}
+.key{margin:0 0 6px;color:var(--ink);font-size:15px}
+.call{margin:4px 0;padding:6px 10px;border-left:3px solid var(--gold);background:var(--soft);font-size:14px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--mut);white-space:nowrap}
+.tag.sup{background:light-dark(#e3f1e6,#173222);color:var(--grn);font-weight:700}
+.tag.brk{background:light-dark(#f8e1df,#3a1a18);color:var(--red);font-weight:700}
+.tag.gold{background:light-dark(#f6efd6,#2e2810);color:light-dark(#7a6305,#e3c75a)}
+.pager{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:18px}
+.pager button{font:inherit;padding:8px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:5px;cursor:pointer;min-height:40px}
+.empty{padding:40px 0;color:var(--mut)}
+.legend{font-size:13px;color:var(--mut);margin-top:10px}
+#load{padding:40px max(4vw,16px);color:var(--mut)}
+footer{color:var(--mut);font-size:12px;padding:0 max(4vw,16px) 30px;max-width:1400px;margin:0 auto}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}aside{order:2}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Innovation Policy Research</h1>
+  <p id="lede">Academic papers, government reports and think-tank work on venture capital, entrepreneurship, R&amp;D and innovation policy since January 2025.</p>
+  <div class="sbar">
+    <input id="q" type="search" placeholder='Search: QSBS, "tech hubs", Lerner, indirect costs…' aria-label="Search">
+    <select id="sort" aria-label="Sort">
+      <option value="rel">Best match, then newest</option>
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+      <option value="cited">Most cited (academic)</option>
+    </select>
+  </div>
+  <div class="hls" id="hls"></div>
+</header>
+<div id="load">Loading statements…</div>
+<main id="app" hidden>
+  <aside>
+    <h3>Source type</h3><div class="fl" id="f_kind"></div>
+    <h3>Institution or journal</h3>
+    <input id="fq" type="search" placeholder="Filter institutions" aria-label="Filter institutions">
+    <div class="fl" id="f_firm"></div>
+    <h3>Topic</h3><div class="fl" id="f_topic"></div>
+    <h3>NVCA policy issue</h3><div class="fl" id="f_issue"></div>
+    <h3>Date</h3>
+    <div class="dates"><input id="d0" type="date" aria-label="From"><input id="d1" type="date" aria-label="To"></div>
+    <button class="reset" id="reset">Clear all filters</button>
+  </aside>
+  <section>
+    <div class="top"><h2 id="count"></h2><span class="sub" id="span"></span></div>
+    <div class="strip" id="strip"></div>
+    <div class="axis" id="axis"></div>
+    <ul class="res" id="res"></ul>
+    <div class="pager" id="pager"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+</main>
+<footer id="foot"></footer>
+<script>
+{
+const HL=["Challenges NVCA position","Supports NVCA position","About venture capital","New data","Most cited"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const PER=40;
+const NEWS=new Set(["Portfolio announcement","Firm or portfolio news"]);
+let D=[],M={},S={q:"",voice:"all",sort:"rel",hl:new Set(),firm:new Set(),tier:new Set(),kind:new Set(),topic:new Set(),issue:new Set(),d0:"",d1:"",page:0};
+const fmtD=d=>{if(!d)return"";const [y,m,dd]=d.split("-");return new Date(+y,+m-1,+dd).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})};
+
+async function load(){
+  const r=await fetch("items.gz.b64.txt");if(!r.ok)throw new Error("HTTP "+r.status);
+  const reader=r.body.getReader();let got=0,chunks=[];
+  for(;;){const {done,value}=await reader.read();if(done)break;chunks.push(value);got+=value.length;$("load").textContent=`Loading statements… ${(got/1e6).toFixed(1)} MB`}
+  const b64=await new Blob(chunks).text();const bin=atob(b64.trim());const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  $("load").textContent="Unpacking…";
+  const txt=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  D=JSON.parse(txt);M=await (await fetch("meta.json")).json();
+  for(const x of D){x.f=[x.s];x.v="all";x.t="";x.pk=x.ct||0;x._h=(x.h+" "+x.y+" "+x.s+" "+x.a+" "+(x.af||[]).join(" ")+" "+x.o+" "+x.tp.join(" ")+" "+x.is.map(i=>M.issues[i]||i).join(" ")+" "+x.kw).toLowerCase();x._t=(x.h+" "+x.y).toLowerCase()}
+  try{const s=JSON.parse(localStorage.getItem("ipr")||"null");if(s){S.sort=s.sort||S.sort}}catch(e){}
+  $("sort").value=S.sort;
+  $("load").hidden=true;$("app").hidden=false;
+  $("foot").textContent=`${D.length.toLocaleString()} items since ${fmtD(M.since)}; last built ${fmtD(M.built)}. Sources: OpenAlex (leading economics, finance, management and policy journals), NBER working papers, Congressional Research Service, agency and think-tank sites and feeds, Google News site search. Citation counts from OpenAlex. Stance tags are judgments made by reading each item against NVCA's published positions.`;
+  run();
+}
+function parseQ(q){const ph=[],ws=[];q.toLowerCase().replace(/"([^"]+)"/g,(_,p)=>{ph.push(p.trim());return" "}).split(/\s+/).forEach(w=>{w=w.replace(/[^\w$'’.-]/g,"");if(w.length>1)ws.push(w)});return{ph,ws}}
+function base(x,skip){
+
+  if(skip!=="hl")for(const h of S.hl)if(!x.hl.includes(h))return false;
+  if(skip!=="firm"&&S.firm.size&&!x.f.some(f=>S.firm.has(f)))return false;
+  if(skip!=="tier"&&S.tier.size&&!S.tier.has(x.t))return false;
+  if(skip!=="kind"&&S.kind.size&&!S.kind.has(x.k))return false;
+  if(skip!=="topic"&&S.topic.size&&!x.tp.some(t=>S.topic.has(t)))return false;
+  if(skip!=="issue"&&S.issue.size&&!x.is.some(t=>S.issue.has(t)))return false;
+  if(S.d0&&x.d<S.d0)return false;if(S.d1&&x.d>S.d1)return false;
+  return true}
+function score(x,Q){if(!Q.ws.length&&!Q.ph.length)return 1;let s=0;
+  for(const p of Q.ph){if(!x._h.includes(p))return 0;s+=x._t.includes(p)?4:1}
+  for(const w of Q.ws){if(!x._h.includes(w))return 0;s+=x._t.includes(w)?3:1}return s}
+function facet(el,key,vals,get,label){
+  const cnt=new Map();for(const x of vals)for(const v of get(x))cnt.set(v,(cnt.get(v)||0)+1);
+  let arr=[...cnt.entries()].sort((a,b)=>b[1]-a[1]);
+  for(const v of S[key])if(!cnt.has(v))arr.unshift([v,0]);
+  if(key==="firm"){const fq=$("fq").value.toLowerCase();if(fq)arr=arr.filter(([v])=>v.toLowerCase().includes(fq));arr=arr.slice(0,150)}
+  el.innerHTML=arr.map(([v,n])=>`<label><input type="checkbox" data-k="${key}" value="${esc(v)}" ${S[key].has(v)?"checked":""}> <span>${esc(label?label(v):v)}</span><span class="n">${n.toLocaleString()}</span></label>`).join("")||'<span class="sub">None</span>'}
+function run(){
+  const Q=parseQ(S.q);
+  const scored=[];for(const x of D){if(!base(x))continue;const s=score(x,Q);if(s)scored.push([s,x])}
+  const by=S.sort;
+  scored.sort((a,b)=>by==="rel"?(b[0]-a[0])||(b[1].d>a[1].d?1:-1):by==="old"?(a[1].d>b[1].d?1:-1):by==="cited"?(b[1].pk-a[1].pk)||(b[1].d>a[1].d?1:-1):(b[1].d>a[1].d?1:-1));
+  const R=scored.map(s=>s[1]);
+  // facets: counts from items matching every other filter
+  const pool=k=>D.filter(x=>base(x,k)&&score(x,Q));
+  facet($("f_firm"),"firm",pool("firm"),x=>x.f);
+  facet($("f_kind"),"kind",pool("kind"),x=>[x.k]);
+  facet($("f_topic"),"topic",pool("topic"),x=>x.tp);
+  facet($("f_issue"),"issue",pool("issue"),x=>x.is,v=>M.issues[v]||v);
+  const hp=pool("hl");
+  $("hls").innerHTML=HL.map(h=>`<button class="hl" aria-pressed="${S.hl.has(h)}" data-h="${esc(h)}">${esc(h)}<b>${hp.filter(x=>x.hl.includes(h)).length.toLocaleString()}</b></button>`).join("");
+  $("count").textContent=`${R.length.toLocaleString()} ${R.length===1?"item":"items"}`;
+  const firms=new Set();R.forEach(x=>x.f.forEach(f=>firms.add(f)));
+  $("span").textContent=R.length?`from ${firms.size.toLocaleString()} ${firms.size===1?"source":"sources"}`:"";
+  // month strip
+  const months=[];let d=new Date(2025,0,1);const end=new Date(M.built);while(d<=end){months.push(d.toISOString().slice(0,7));d=new Date(d.getFullYear(),d.getMonth()+1,1)}
+  const mc=new Map();R.forEach(x=>mc.set(x.d.slice(0,7),(mc.get(x.d.slice(0,7))||0)+1));const mx=Math.max(1,...mc.values());
+  $("strip").innerHTML=months.map(m=>`<div title="${m}: ${mc.get(m)||0}" style="height:${(100*(mc.get(m)||0)/mx).toFixed(1)}%"></div>`).join("");
+  $("axis").innerHTML=`<span>${months[0]?fmtD(months[0]+"-01").replace(/ \d+,/,""):""}</span><span>Items per month</span><span>${months.length?fmtD(months.at(-1)+"-01").replace(/ \d+,/,""):""}</span>`;
+  const pages=Math.max(1,Math.ceil(R.length/PER));S.page=Math.min(S.page,pages-1);
+  const slice=R.slice(S.page*PER,S.page*PER+PER);
+  $("res").innerHTML=slice.length?slice.map(card).join(""):'<li class="empty">Nothing matches. Try fewer words or clear a filter.</li>';
+  $("pager").innerHTML=pages>1?`<button data-p="-1" ${S.page?"":"disabled"}>Previous</button><span>Page ${S.page+1} of ${pages}</span><button data-p="1" ${S.page<pages-1?"":"disabled"}>Next</button>`:"";
+  const iss=[...S.issue];$("legend").innerHTML=iss.map(i=>`<b>NVCA on ${esc(M.issues[i])}:</b> ${esc(M.positions[i])}`).join("<br>");
+  try{localStorage.setItem("ipr",JSON.stringify({sort:S.sort}))}catch(e){}
+}
+function card(x){
+  const st=Object.entries(x.st||{}).filter(([,v])=>v==="supports NVCA"||v==="breaks with NVCA"||v==="mixed").map(([i,v])=>`<span class="tag ${v==="supports NVCA"?"sup":v==="breaks with NVCA"?"brk":"gold"}">${v==="mixed"?"Mixed evidence on":v==="supports NVCA"?"Supports NVCA on":"Challenges NVCA on"} ${esc(M.issues[i]||i)}</span>`).join("");
+  const iss=x.is.filter(i=>!(x.st||{})[i]).map(i=>`<span class="tag gold">${esc(M.issues[i]||i)}</span>`).join("");
+  const hl=x.hl.filter(h=>h==="About venture capital"||h==="New data").map(h=>`<span class="tag gold">${esc(h)}</span>`).join("");
+  return `<li><div class="meta"><span>${fmtD(x.d)}</span><span class="firm" data-f="${esc(x.s)}">${esc(x.s)}</span><span>${esc(x.k)}</span>${x.o&&x.o!==x.s?`<span>${esc(x.o)}</span>`:""}${x.a?`<span>${esc(x.a)}</span>`:""}${x.ct?`<span>${x.ct} citations</span>`:""}</div>
+  <h4><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.h||"(untitled)")}</a></h4>${x.y&&x.y!==x.h?`<p class="key">${esc(x.y)}</p>`:""}
+  <div class="tags">${st}${hl}${iss}${x.tp.slice(0,4).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></li>`}
+let tm;
+$("q").addEventListener("input",e=>{clearTimeout(tm);tm=setTimeout(()=>{S.q=e.target.value;S.page=0;run()},180)});
+$("sort").addEventListener("change",e=>{S.sort=e.target.value;run()});
+$("fq").addEventListener("input",()=>run());
+$("d0").addEventListener("change",e=>{S.d0=e.target.value;S.page=0;run()});
+$("d1").addEventListener("change",e=>{S.d1=e.target.value;S.page=0;run()});
+document.addEventListener("change",e=>{const k=e.target.dataset?.k;if(!k)return;e.target.checked?S[k].add(e.target.value):S[k].delete(e.target.value);S.page=0;run()});
+document.addEventListener("click",e=>{
+  const h=e.target.closest(".hl");if(h){const v=h.dataset.h;S.hl.has(v)?S.hl.delete(v):S.hl.add(v);S.page=0;run();return}
+  const f=e.target.closest(".firm");if(f){S.firm=new Set([f.dataset.f]);S.page=0;run();window.scrollTo({top:0,behavior:"smooth"});return}
+  const p=e.target.closest("[data-p]");if(p){S.page+=+p.dataset.p;run();$("count").scrollIntoView({behavior:"smooth"})}
+});
+$("reset").addEventListener("click",()=>{for(const k of["hl","firm","kind","topic","issue"])S[k]=new Set();S.d0=S.d1="";$("d0").value=$("d1").value="";$("fq").value="";S.page=0;run()});
+load().catch(e=>{$("load").textContent="Could not load the data file: "+e.message});
+}
+</script>
+</body>
+</html>

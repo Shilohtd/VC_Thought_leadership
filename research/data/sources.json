@@ -1,0 +1,1219 @@
+{
+ "American Action Forum": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "American Action Forum",
+  "home": "https://www.americanactionforum.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "American Compass": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "American Compass",
+  "home": "https://americancompass.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "American Enterprise Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "American Enterprise Institute",
+  "home": "https://www.aei.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Atlantic Council": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.atlanticcouncil.org/feed/"
+  ],
+  "firm": "Atlantic Council",
+  "home": "https://www.atlanticcouncil.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.atlanticcouncil.org/sitemap_index.xml",
+   "https://onebillionresilient.org/sitemap_index.xml",
+   "https://dfrlab.org/sitemap_index.xml",
+   "https://china-pathfinder.org/sitemap_index.xml",
+   "https://heatactionplatform.onebillionresilient.org/sitemap_index.xml",
+   "https://n7initiative.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Belfer Center (Harvard Kennedy School)": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Belfer Center (Harvard Kennedy School)",
+  "home": "https://www.belfercenter.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.belfercenter.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/BelferCenter"
+  ]
+ },
+ "Bipartisan Policy Center": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://bipartisanpolicy.org/feed/"
+  ],
+  "firm": "Bipartisan Policy Center",
+  "home": "https://bipartisanpolicy.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://bipartisanpolicy.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://youtube.com/user/BipartisanPolicy"
+  ]
+ },
+ "Breakthrough Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "Breakthrough Institute",
+  "home": "https://thebreakthrough.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Brookings Institution": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.brookings.edu/feed/"
+  ],
+  "firm": "Brookings Institution",
+  "home": "https://www.brookings.edu/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.brookings.edu/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/BrookingsInstitution"
+  ]
+ },
+ "Bureau of Economic Analysis": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://apps.bea.gov/rss/rss.xml"
+  ],
+  "firm": "Bureau of Economic Analysis",
+  "home": "https://www.bea.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.bea.gov/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCCP9QD1x_z__duUivA6Yb5w"
+  ]
+ },
+ "Cato Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Cato Institute",
+  "home": "https://www.cato.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.cato.org/sitemap.xml",
+   "https://www.cato.org/default/sitemap.xml",
+   "https://www.cato.org/video/sitemap.xml",
+   "https://www.cato.org/google-news-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Center for American Progress": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.americanprogress.org/feed/"
+  ],
+  "firm": "Center for American Progress",
+  "home": "https://www.americanprogress.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.americanprogress.org/sitemap_index.xml",
+   "https://www.americanprogressaction.org/sitemap_index.xml",
+   "https://widemarginsmag.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/seeprogress"
+  ]
+ },
+ "Center for Strategic and International Studies": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.csis.org/rss.xml"
+  ],
+  "firm": "Center for Strategic and International Studies",
+  "home": "https://www.csis.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.csis.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/csisdc"
+  ]
+ },
+ "Center for a New American Security": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Center for a New American Security",
+  "home": "https://www.cnas.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.cnas.org/sitemaps-1-sitemap.xml",
+   "https://www.cnas.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/CNASdc"
+  ]
+ },
+ "Clean Air Task Force": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.catf.us/feed/",
+   "https://www.catf.us/resources/feed/"
+  ],
+  "firm": "Clean Air Task Force",
+  "home": "https://www.catf.us/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.catf.us/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCMH7KoGymgCC3QZh6obbc9g"
+  ]
+ },
+ "Committee for Economic Development": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
+  "feeds": [],
+  "firm": "Committee for Economic Development",
+  "home": "https://www.ced.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Congressional Budget Office": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "Congressional Budget Office",
+  "home": "https://www.cbo.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Council on Foreign Relations": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.cfr.org/feed"
+  ],
+  "firm": "Council on Foreign Relations",
+  "home": "https://www.cfr.org/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/the-presidents-inbox/id1172546141",
+   "https://open.spotify.com/show/65u6jcFyV5BnlVhhzSi7UJ",
+   "https://podcasts.apple.com/us/podcast/the-spillover/id1876886182",
+   "https://open.spotify.com/show/46ph5UiKNXaGxJCUPNCblG",
+   "https://podcasts.apple.com/us/podcast/why-it-matters/id1482132871",
+   "https://open.spotify.com/show/5M4KRTcLjPxj7QbM0DJTSA"
+  ],
+  "sitemaps": [
+   "https://www.cfr.org/sitemap.xml",
+   "https://www.cfr.org/news/sitemap.xml",
+   "https://www.cfr.org/education/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Economic Innovation Group": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://eig.org/feed/"
+  ],
+  "firm": "Economic Innovation Group",
+  "home": "https://eig.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://eig.org/sitemap_index.xml"
+  ],
+  "substack": [
+   "https://agglomerations.substack.com"
+  ],
+  "youtube": [
+   "https://www.youtube.com/channel/UCQ5D-zz5PetC4TFDOQtlArQ"
+  ]
+ },
+ "Economic Policy Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "Economic Policy Institute",
+  "home": "https://www.epi.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Federal Reserve Bank of Atlanta": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of Atlanta",
+  "home": "https://www.atlantafed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Federal Reserve Bank of Boston": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.bostonfed.org/feeds/rss_news.xml",
+   "https://www.bostonfed.org/feeds/rss_research.xml",
+   "https://www.bostonfed.org/feeds/rss_speeches.xml"
+  ],
+  "firm": "Federal Reserve Bank of Boston",
+  "home": "https://www.bostonfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.bostonfed.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/FederalReserveBoston"
+  ]
+ },
+ "Federal Reserve Bank of Chicago": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of Chicago",
+  "home": "https://www.chicagofed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@chicagofed"
+  ]
+ },
+ "Federal Reserve Bank of Cleveland": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of Cleveland",
+  "home": "https://www.clevelandfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.clevelandfed.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/ClevelandFed"
+  ]
+ },
+ "Federal Reserve Bank of Dallas": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of Dallas",
+  "home": "https://www.dallasfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/dallasfed"
+  ]
+ },
+ "Federal Reserve Bank of Kansas City": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "The read operation timed out",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of Kansas City",
+  "home": "https://www.kansascityfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Federal Reserve Bank of Minneapolis": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of Minneapolis",
+  "home": "https://www.minneapolisfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.minneapolisfed.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Federal Reserve Bank of New York": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of New York",
+  "home": "https://www.newyorkfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/TheNewYorkFed"
+  ]
+ },
+ "Federal Reserve Bank of Philadelphia": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of Philadelphia",
+  "home": "https://www.philadelphiafed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.philadelphiafed.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/PhillyFed"
+  ]
+ },
+ "Federal Reserve Bank of Richmond": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.richmondfed.org/?cc_view=rss"
+  ],
+  "firm": "Federal Reserve Bank of Richmond",
+  "home": "https://www.richmondfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.richmondfed.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Federal Reserve Bank of San Francisco": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.frbsf.org/feed/"
+  ],
+  "firm": "Federal Reserve Bank of San Francisco",
+  "home": "https://www.frbsf.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.frbsf.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@sffed",
+   "https://www.youtube.com/channel/UC3xpIrci6GZoInyYZbWlEKg"
+  ]
+ },
+ "Federal Reserve Bank of St. Louis": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "The read operation timed out",
+  "feeds": [],
+  "firm": "Federal Reserve Bank of St. Louis",
+  "home": "https://www.stlouisfed.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Federal Reserve Board": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Federal Reserve Board",
+  "home": "https://www.federalreserve.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Federation of American Scientists": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://fas.org/home/feed/",
+   "https://fas.org/feed/"
+  ],
+  "firm": "Federation of American Scientists",
+  "home": "https://fas.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://fas.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Foundation for American Innovation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.thefai.org/feed.xml"
+  ],
+  "firm": "Foundation for American Innovation",
+  "home": "https://www.thefai.org/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/the-frontier-podcast/id1880725084",
+   "https://open.spotify.com/show/7ovLNhXuh1h7VLUDdLcexk",
+   "https://podcasts.apple.com/us/podcast/the-right-of-way/id1830045223",
+   "https://open.spotify.com/show/6skBP7KK0pUzEoeWIAXKUu",
+   "https://podcasts.apple.com/us/podcast/nuclear-barbarians/id1590198129",
+   "https://open.spotify.com/show/6UGiicfEnm7Id0nrK2LaJY",
+   "https://podcasts.apple.com/us/podcast/politics-in-question/id1470607073",
+   "https://open.spotify.com/show/4PCxWtNTy96nvnaWdjVTMt",
+   "https://podcasts.apple.com/us/podcast/right-of-way/id1830045223"
+  ],
+  "sitemaps": [
+   "https://www.thefai.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@JoinFAI"
+  ]
+ },
+ "Georgetown CSET": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://cset.georgetown.edu/feed/",
+   "https://cset.georgetown.edu/feed",
+   "https://cset.georgetown.edu/rss"
+  ],
+  "firm": "Georgetown CSET",
+  "home": "https://cset.georgetown.edu/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://cset.georgetown.edu/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCC0d3h9rVlfBouk0WoKE1FQ"
+  ]
+ },
+ "Government Accountability Office": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "Government Accountability Office",
+  "home": "https://www.gao.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Hamilton Project": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "Hamilton Project",
+  "home": "https://www.hamiltonproject.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Heritage Foundation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "Heritage Foundation",
+  "home": "https://www.heritage.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Hoover Institution": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.hoover.org/feed"
+  ],
+  "firm": "Hoover Institution",
+  "home": "https://www.hoover.org/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/uatx-podcast/id1894298791"
+  ],
+  "sitemaps": [
+   "https://www.hoover.org/sitemap.xml"
+  ],
+  "substack": [
+   "https://davidrhenderson.substack.com",
+   "https://matthewekahn.substack.com"
+  ],
+  "youtube": [
+   "https://www.youtube.com/user/HooverInstitution"
+  ]
+ },
+ "Information Technology and Innovation Foundation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://itif.org/feed/rss.xml"
+  ],
+  "firm": "Information Technology and Innovation Foundation",
+  "home": "https://itif.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://itif.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@itif"
+  ]
+ },
+ "Institute for Progress": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ifp.org/feed/",
+   "https://ifp.org/blog/feed/",
+   "https://ifp.org/news/feed/",
+   "https://ifp.org/insights/feed/"
+  ],
+  "firm": "Institute for Progress",
+  "home": "https://ifp.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ifp.org/sitemap_index.xml"
+  ],
+  "substack": [
+   "https://instituteforprogress.substack.com"
+  ],
+  "youtube": []
+ },
+ "Joint Economic Committee": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Joint Economic Committee",
+  "home": "https://www.jec.senate.gov/public/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@JointEconomicCommittee"
+  ]
+ },
+ "Kauffman Foundation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.kauffman.org/feed/",
+   "https://www.kauffman.org/blog/feed/",
+   "https://www.kauffman.org/news/feed/",
+   "https://www.kauffman.org/insights/feed/"
+  ],
+  "firm": "Kauffman Foundation",
+  "home": "https://www.kauffman.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.kauffman.org/sitemap-1970.xml",
+   "https://www.kauffman.org/sitemap-2006.xml",
+   "https://www.kauffman.org/sitemap-2007.xml",
+   "https://www.kauffman.org/sitemap-2008.xml",
+   "https://www.kauffman.org/sitemap-2009.xml",
+   "https://www.kauffman.org/sitemap-2010.xml",
+   "https://www.kauffman.org/sitemap-2011.xml",
+   "https://www.kauffman.org/sitemap-2012.xml",
+   "https://www.kauffman.org/sitemap-2013.xml",
+   "https://www.kauffman.org/sitemap-2014.xml",
+   "https://www.kauffman.org/sitemap-2015.xml",
+   "https://www.kauffman.org/sitemap-2016.xml",
+   "https://www.kauffman.org/sitemap-2017.xml",
+   "https://www.kauffman.org/sitemap-2018.xml",
+   "https://www.kauffman.org/sitemap-2019.xml",
+   "https://www.kauffman.org/sitemap-2020.xml",
+   "https://www.kauffman.org/sitemap-2021.xml",
+   "https://www.kauffman.org/sitemap-2022.xml",
+   "https://www.kauffman.org/sitemap-2023.xml",
+   "https://www.kauffman.org/sitemap-2024.xml",
+   "https://www.kauffman.org/sitemap-2025.xml",
+   "https://www.kauffman.org/sitemap-2026.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/KauffmanFoundation"
+  ]
+ },
+ "MIT Industrial Performance Center": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ipc.mit.edu/feed/"
+  ],
+  "firm": "MIT Industrial Performance Center",
+  "home": "https://ipc.mit.edu/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ipc.mit.edu/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCp_HguO0QagR7Xc17RQEBOw"
+  ]
+ },
+ "Manhattan Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://manhattan.institute/rss.xml"
+  ],
+  "firm": "Manhattan Institute",
+  "home": "https://manhattan.institute/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://manhattan.institute/sitemap_index.xml",
+   "https://www.city-journal.org/sitemap_index.xml",
+   "https://www.adamsmithsociety.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Mercatus Center": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "Mercatus Center",
+  "home": "https://www.mercatus.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "NSF National Center for Science and Engineering Statistics": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ncses.nsf.gov/rss",
+   "https://ncses.nsf.gov/rss.xml"
+  ],
+  "firm": "NSF National Center for Science and Engineering Statistics",
+  "home": "https://ncses.nsf.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ncses.nsf.gov/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "New America": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.newamerica.org/feed/"
+  ],
+  "firm": "New America",
+  "home": "https://www.newamerica.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.newamerica.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://youtube.com/@NewamericaOrgideas"
+  ]
+ },
+ "Niskanen Center": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.niskanencenter.org/feed/"
+  ],
+  "firm": "Niskanen Center",
+  "home": "https://www.niskanencenter.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.niskanencenter.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Office of Financial Research": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.financialresearch.gov/feed.rss"
+  ],
+  "firm": "Office of Financial Research",
+  "home": "https://www.financialresearch.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.financialresearch.gov/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Penn Wharton Budget Model": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://budgetmodel.wharton.upenn.edu/rss.xml"
+  ],
+  "firm": "Penn Wharton Budget Model",
+  "home": "https://budgetmodel.wharton.upenn.edu/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://budgetmodel.wharton.upenn.edu/sitemap-index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Peterson Institute for International Economics": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Peterson Institute for International Economics",
+  "home": "https://www.piie.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.piie.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@PetersonInstitute"
+  ]
+ },
+ "Progressive Policy Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.progressivepolicy.org/feed/"
+  ],
+  "firm": "Progressive Policy Institute",
+  "home": "https://www.progressivepolicy.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.progressivepolicy.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "RAND": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "RAND",
+  "home": "https://www.rand.org/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/policy-minded/id1439635426",
+   "https://open.spotify.com/show/7I32UYDPH75w92TkaQNhbL"
+  ],
+  "sitemaps": [
+   "https://www.rand.org/sitemap.xml",
+   "https://www.rand.org/sitemap-index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/TheRANDCorporation"
+  ]
+ },
+ "Roosevelt Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://rooseveltinstitute.org/feed/"
+  ],
+  "firm": "Roosevelt Institute",
+  "home": "https://rooseveltinstitute.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://rooseveltinstitute.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCWFh-5T6vsQnwXCqCe75Ztg"
+  ]
+ },
+ "SBA Office of Advocacy": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://advocacy.sba.gov/feed/",
+   "https://advocacy.sba.gov/blog/feed/",
+   "https://advocacy.sba.gov/news/feed/",
+   "https://advocacy.sba.gov/insights/feed/"
+  ],
+  "firm": "SBA Office of Advocacy",
+  "home": "https://advocacy.sba.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://advocacy.sba.gov/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "SEC Division of Economic and Risk Analysis": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "HTTP Error 403: Forbidden",
+  "feeds": [],
+  "firm": "SEC Division of Economic and Risk Analysis",
+  "home": "https://www.sec.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Schmidt Futures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.schmidtsciences.org/feed/",
+   "https://www.schmidtsciences.org/news/feed/"
+  ],
+  "firm": "Schmidt Futures",
+  "home": "https://www.schmidtsciences.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.schmidtsciences.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@SchmidtSciences"
+  ]
+ },
+ "Special Competitive Studies Project": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.scsp.ai/feed/",
+   "https://www.scsp.ai/blog/feed/",
+   "https://www.scsp.ai/news/feed/"
+  ],
+  "firm": "Special Competitive Studies Project",
+  "home": "https://www.scsp.ai/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.scsp.ai/sitemap_index.xml"
+  ],
+  "substack": [
+   "https://scsp222.substack.com"
+  ],
+  "youtube": [
+   "https://www.youtube.com/@SCSPAI"
+  ]
+ },
+ "Stanford HAI": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Stanford HAI",
+  "home": "https://hai.stanford.edu/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://hai.stanford.edu/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UChugFTK0KyrES9terTid8vA"
+  ]
+ },
+ "Stanford Institute for Economic Policy Research": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Stanford Institute for Economic Policy Research",
+  "home": "https://siepr.stanford.edu/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://siepr.stanford.edu/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/SIEPRatStanford"
+  ]
+ },
+ "Tax Foundation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://taxfoundation.org/feed/",
+   "https://taxfoundation.org/blog/feed/"
+  ],
+  "firm": "Tax Foundation",
+  "home": "https://taxfoundation.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://taxfoundation.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "http://www.youtube.com/user/TaxFoundation"
+  ]
+ },
+ "Tax Policy Center": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Tax Policy Center",
+  "home": "https://taxpolicycenter.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://taxpolicycenter.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Third Way": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Third Way",
+  "home": "https://www.thirdway.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.thirdway.org/sitemap.xml"
+  ],
+  "substack": [
+   "https://thirdwaydatahub.substack.com"
+  ],
+  "youtube": [
+   "https://youtube.com/user/ThirdWayVideo"
+  ]
+ },
+ "Treasury Office of Tax Analysis": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://home.treasury.gov/index.xml"
+  ],
+  "firm": "Treasury Office of Tax Analysis",
+  "home": "https://home.treasury.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://home.treasury.gov/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "U.S. Census Bureau Center for Economic Studies": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "U.S. Census Bureau Center for Economic Studies",
+  "home": "https://www.census.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.census.gov/sitemap.xml",
+   "https://www.census.gov/sitemapindex/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/uscensusbureau"
+  ]
+ },
+ "USPTO Office of the Chief Economist": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.uspto.gov/rss.xml"
+  ],
+  "firm": "USPTO Office of the Chief Economist",
+  "home": "https://www.uspto.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.uspto.gov/sitemap.xml",
+   "https://foiadocuments.uspto.gov/foia_sitemap.xml",
+   "https://ipidentifier.uspto.gov/ipidentifier_sitemap.xml",
+   "https://www.uspto.gov/officialgazette/og_sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/USPTOvideo"
+  ]
+ },
+ "Urban Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Urban Institute",
+  "home": "https://www.urban.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.urban.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/c/theurbaninstitute"
+  ]
+ }
+}

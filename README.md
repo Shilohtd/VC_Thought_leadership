@@ -5,3 +5,5 @@ Public statements and thought leadership from NVCA member firms and their people
 - Search page: https://claude.ai/artifact/B4Dv9j4Q5SEfPDuTszfvWS (private to Shiloh until shared)
 - Monthly update: RUNBOOK.md
 - Posts on X: drop CSVs in x_intake/ (columns in collect/x_import.py)
+
+- Research tracker (academic, government, think tank): research/ (RUNBOOK in research/RUNBOOK.md), page https://claude.ai/artifact/Ng6uX6Yg35BiLhWcUFTW19
