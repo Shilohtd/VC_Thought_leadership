@@ -1,0 +1,180 @@
+What Seed Investors Look for in 2026: The Complete Guide for Founders
+Raising seed funding takes most founders three to six months. The founders who close faster have usually learned to read investor signals the others miss. These signals show up in the metrics you track and how you demonstrate your ability to execute. From backing companies like DoorDash, Mercury and Vercel at their earliest stages, we've seen these patterns hold across hundreds of seed rounds.
+This guide covers what seed investors evaluate when deciding to invest, how to avoid the mistakes that create skepticism and the red flags that trigger immediate passes.
+What Seed Investors Look For: The Four Core Pillars
+The seed stage looks different from what it did three years ago. If you're showing real progress, then the capital is available. If you're a first-time founder without traction, raising gets significantly harder. That reality should shape how you approach fundraising from the start.
+1. Execution Ability Over Pedigree
+Your ability to execute matters more than where you went to school or where you worked before. Investors evaluate execution ability through specific founder characteristics and early signals:
+- Resilience: You'll face rejection and setbacks constantly. Investors want evidence you'll persist when fundraising gets hard.
+- Learning velocity: The ability to acknowledge gaps and rapidly learn matters more than having all the answers upfront.
+- Coachability: Founders who can take feedback and adjust their approach while maintaining core conviction stand out.
+- Technical capability: Venture capitalists expect you to have core technical capability before seed funding. Founders who say they need to raise money to hire a technical co-founder get immediate rejections.
+If you already have measurable traction, your metrics can speak for you. When traction is limited, these execution signals become the primary way investors evaluate whether you can actually build what you're promising.
+2. TAM and Market Size Requirements
+Seed investors look for total addressable markets (TAM) in the billion-dollar range or higher. This is because venture-scale businesses need a credible path to $100 million in annual revenue, which creates the exit potential fund economics require. Even capturing a realistic market share only works when the addressable market is large enough to support that revenue scale.
+Market size is only the starting point. Investors also evaluate whether you understand the market deeply enough to capture meaningful share. Your TAM presentation should demonstrate this understanding through several elements:
+- Bottom-up sizing: Start with specific customer counts and unit economics rather than top-down market research numbers.
+- Realistic capture assumptions: Market-leading horizontal SaaS companies typically reach around 20 percent market share over time. Salesforce has demonstrated this with a 20 percent share in core CRM. Avoid claiming you'll own 50 percent of the market.
+- Expansion maps: Show how you'll grow beyond your initial product into adjacent markets or customer segments.
+- Empirical benchmarks: Reference comparable companies that achieved similar capture rates to support your projections.
+These elements help investors evaluate whether your TAM is credible and whether you have a realistic path to the scale they need to see.
+3. Problem-Solution Fit and “Why Now”
+Investors will want to see that you've identified a genuine problem worth solving and built something that addresses it in a differentiated way. They’ll also evaluate your timing insight as closely as your solution, so be clear about what's changed now to make this the right moment.
+For example, when Stripe pitched investors in 2010, their "why now" wasn't just "payments are broken." It was that developers were building on cloud infrastructure for the first time and needed payment APIs designed for that world, not clunky legacy gateways built for physical terminals. The technology shift (cloud) created the opening for a developer-first payments company.
+Your "why now" should be equally specific about the shift that makes your solution possible or necessary now rather than five years ago.
+4. Traction and Early Validation
+Seed rounds now look like what Series A used to be. If you're raising seed money today, investors expect real traction before writing checks.
+Pre-seed rounds fund validation: building the product, finding early users and testing whether the problem is worth solving. By seed stage, the validation question is settled. Now investors need proof that customers use your product, pay for it and stick around.
+For B2B (business-to-business) SaaS founders specifically, current investor expectations typically include meaningful annual recurring revenue (ARR), often in the range of $500,000 to $1 million or more for stronger seed rounds. Low annual gross churn and customer acquisition cost metrics have also become increasingly important for sustainable unit economics.
+Key Metrics and Key Performance Indicators (KPIs) Seed Investors Evaluate
+If you have traction, you need to know your metrics. Investors evaluate seed stage businesses through two categories: growth and product metrics that show momentum and unit economics that prove you can acquire and keep customers profitably.
+Early stage companies focus on the first category: proving people want what you're building. Once you have repeatable revenue, unit economics become critical.
+Growth and Product Metrics
+These metrics show whether you have momentum and whether your product works:
+ARR and MRR
+Annual recurring revenue (ARR) and monthly recurring revenue (MRR) measure your predictable revenue from subscriptions. Since MRR is your monthly recurring revenue, ARR is MRR multiplied by 12. For B2B SaaS companies, these become your primary growth metric once you have paying customers.
+Investors look at ARR and MRR to understand your current scale and revenue predictability. Early stage companies typically report MRR when revenue is under $1 million annually (easier to show month-to-month progress). Once you cross $1 million, most companies switch to ARR. Investors want to see this number growing consistently, not spiking from one-time deals or services revenue that won't recur.
+Month-over-Month Growth Rate
+Month-over-month (MoM) growth rate tracks how fast you're growing users, revenue or other core metrics. Investors look for consistent MoM growth, not one off spikes. Investors track MoM growth to see if you have momentum or if traction is stalling. Strong seed stage companies often show 15 percent to 20 percent MoM growth or higher in their key metric.
+Churn Rate
+Churn rate measures the percentage of customers who stop using your product each month. For B2B SaaS, monthly churn under 2.5 percent to five percent is solid at seed stage. Annual churn should be under 20 percent. High churn undermines growth: you can't scale if you're constantly replacing lost customers instead of compounding your base. Investors use churn to evaluate whether customers stick around long enough to justify acquisition costs.
+Active Users and Engagement
+Active users and engagement track how many users actively use your product and how frequently. For B2C products, daily active users (DAU) and weekly active users (WAU) matter more than total signups. For B2B, look at weekly active users and feature adoption rates. The pattern is more important than the absolute number: steady growth in engagement signals product-market fit (PMF). Investors look at these engagement metrics to determine if your product delivers real value or just initial curiosity.
+Sales Cycle Length (B2B)
+Sales cycle length measures the time from first contact to closed deal. Shorter sales cycles mean you can scale faster and spend less time and money on sales. If your sales cycle starts lengthening over time, either your product is getting harder to sell or your sales process isn't scaling. This is another important metric for investors to track: it helps them assess whether your sales process can scale efficiently.
+Unit Economics Metrics
+Once you have paying customers, these three metrics determine whether your business model works at scale:
+CAC Payback Period
+Customer acquisition cost (CAC) payback period measures how long it takes to earn back the money spent acquiring a new customer. At the seed stage, this metric matters more than customer lifetime value (LTV) because LTV is usually a projection rather than actual data.
+Companies should aim for a CAC payback period of under 12 months, with best-in-class companies achieving five to seven months. Companies that achieve low CAC payback typically demonstrate strong growth rates and healthy unit economics.
+NRR
+Net revenue retention (NRR) tracks how much revenue you keep and grow from existing customers over time. This metric validates PMF: when customers expand their usage and spend more with you over time, that's a stronger signal than just acquiring new customers.
+NRR above 100 percent indicates negative net churn, meaning expansion revenue exceeds lost revenue. Good performance typically starts around 100 percent or higher, with great performance at 105 percent or above.
+LTV:CAC Ratio
+The LTV:CAC ratio tells investors whether your unit economics work at scale. Most B2B SaaS companies target approximately 3:1 at maturity. A ratio below 2:1 signals that you’re currently becoming sustainable and 1:1 indicates that you’re breaking even.
+These metrics tell investors whether your business model works. Strong numbers get you the meeting, but what closes the round is how you pitch: the clarity of your vision, the depth of your market insight and your ability to answer hard questions.
+What Makes a Compelling Seed Stage Pitch
+A compelling seed stage pitch shows you understand your market, your customers and the constraints you're working within. Your deck gives the conversation structure and makes the facts easy to follow. What investors actually listen for is how you explain your insights, answer questions and reason through tradeoffs in real time.
+The 10 to 15 Slide Deck VCs Expect
+A 10 to 15 slide deck works consistently for seed-stage companies, with 10 to 12 slides being optimal for initial investor meetings. The following 10 elements represent what seed investors expect to evaluate when reviewing your deck:
+- Company purpose: One clear sentence explaining what you do.
+- Problem: The specific pain you're solving and who experiences it.
+- Solution: How your product addresses the problem differently.
+- Why now: The market or technology shift that makes this the right moment.
+- Market size: TAM with realistic assumptions.
+- Product: What you've built and how it works.
+- Competition: How you differentiate from alternatives.
+- Business model: How you make money and unit economics.
+- Team: Why you're uniquely positioned to solve this.
+- Financials/traction: Current metrics and projections.
+This outline provides the foundation, but how you present each element matters more than having all slides present.
+Storytelling and Founder Conviction
+Your seed stage pitch deck should show your conviction as a founder. You need to tell the investor why you're the right person to build this, what makes this approach work and what you see that others don't. Convince investors that backing you will result in significant returns.
+This conviction shows up in specific ways. Don't just describe the problem, explain why you're positioned to solve it better than anyone else. Reference the customers you've talked to by name and role, not abstractions like "small businesses need this." When you don't know something, say so, and explain how you'll figure it out.
+Your metrics at this stage are limited, so use what you have to show trajectory: how many customers you had three months ago versus now, what changed when you shipped a new feature and why your churn dropped after you revised onboarding.
+Common Red Flags Seed Investors Watch For
+Understanding what triggers automatic passes helps you avoid preventable mistakes during fundraising.
+Uncoachability and Defensiveness
+VCs look for coachability because they know you'll face multiple unknowns as a founder.
+How to demonstrate coachability:
+- Ask, "Can you elaborate a bit further about that concern?" instead of immediately defending your position.
+- Respond to critical feedback with, "that's a good point, let me think about that" not, "here's why you're wrong.”
+- Say, "we don't know yet, but here's how we'll figure it out" when asked about unknowns in pitch meetings.
+- Take notes when investors challenge your assumptions, revisit them later and respond in a timely manner.
+These responses signal that you can take feedback and adapt, which matters more than having perfect answers in every meeting.
+Overselling Inexperience as Expertise
+VCs don't reject first time founders, but they immediately pass on founders who oversell their inexperience as expertise.
+How to avoid this:
+- Say, "I'm a first time founder, but I spent five years at [company] doing [relevant experience]," not, "I'm basically an expert at this."
+- Frame gaps honestly by saying, "I haven't scaled a sales team before, but I'm working with [advisor] who has."
+- Talk about what you're learning rather than claiming knowledge you don't have.
+- Reference specific mentors or advisors helping you navigate unfamiliar territory.
+Honesty about what you don't know, paired with clear plans to learn, builds more credibility than fake expertise.
+Claiming Everyone Is Your Customer
+When you claim everyone is your customer, VCs hear that you don't truly understand your customers or the market.
+How to identify this:
+- Your pitch deck says "small and medium businesses" or "millennials who care about sustainability."
+- You can't name your ideal first 10 customers by specific title, company size and pain point.
+- Your targeting includes phrases like "anyone who needs…" or "all companies that…"
+How to fix this:
+- Pick one specific role: "Growth marketing managers," not "marketing teams.”
+- Define company stage: "Series A SaaS companies with $2 million to $10 million ARR."
+- Identify the specific pain: "Struggling with attribution across five or more channels."
+- Talk to at least 15 to 20 people in this exact segment before pitching investors
+The narrower your initial target, the more credible your go-to-market strategy looks to investors evaluating whether you can actually win customers.
+Copycat Positioning Without Differentiation
+You won't get funded as a copycat unless you have a clearly better GTM strategy or technology edge. Investors see dozens of pitches that sound like, "We're building Notion for sales teams" or "Stripe, but for crypto payments." If you're entering a space with established players, you need a specific reason why you'll win that goes beyond "we're going after a different vertical."
+For example, if you're building project management software, don't pitch, "Asana for creative agencies." Pitch the technical breakthrough that makes real time collaboration actually work for design files or the GTM insight that creative agencies buy differently than engineering teams. The vertical focus is only important if it unlocks something structural about how you build or sell.
+How to avoid this:
+- Don’t open with, "We're the Uber for X" or "We're like Airbnb, but for Y."
+- Lead with the specific problem: "Sales teams waste 10 hours a week on manual data entry."
+- Explain why your approach is different: "We built a native integration that eliminates manual work entirely."
+- Ground differentiation in technology, operations or GTM, not just vertical focus
+Your differentiation needs to explain why you'll win, not just describe what market you're in.
+Unrealistic Financial Projections
+Projections that look too good to be true destroy your credibility with investors.
+How to avoid this:
+- Build projections from unit economics up: CAC, conversion rates and retention, not market size down.
+- Avoid hockey stick curves that conveniently start when you plan to raise Series A.
+- Include sensitivity analysis: "If we grow 30 percent slower, here's what changes…"
+- Ground growth assumptions in comparable company benchmarks from your stage and vertical.
+Investors fund projections they believe you can actually hit, not fantasy numbers designed to impress.
+Overcrowded Cap Tables
+Experienced seed investors often won't invest in companies with more than 20 investors at the pre-seed or seed stages.
+How to fix this:
+- If you’re in the pre-seed stage: Raise from fewer investors with larger check sizes ($50,000 to $100,000 minimum).
+- If you’re already overcrowded: Create a special purpose vehicle (SPV) to roll multiple small investors into one entity.
+- For future rounds: Set a minimum check size and say no to small checks that clutter your cap table.
+A clean cap table with fewer, more substantial investors signals professionalism and makes future fundraising much easier.
+Insufficient Founder Ownership
+Founders should retain at least 70 percent collective ownership after the seed stage.
+How to fix this:
+- Raise one larger round ($1 million to $2 million) instead of three smaller rounds ($300,000 to $500,000 each).
+- Cap individual angel investments at two to three percent ownership to prevent excessive dilution.
+- Use standard market option pool sizes (10 to 15 percent) and grant conservatively to early employees.
+- Wait to hire executives until you have the revenue to justify smaller equity packages.
+Protecting founder ownership early gives you more flexibility in later rounds and keeps you motivated through the long journey of building your company.
+Extended Fundraising Timelines
+Raising for four months or longer signals issues because VCs practice signal investing.
+How to avoid this:
+- Set a hard deadline.
+- Block out an intensive two to four week sprint for 20 to 30 investor meetings.
+- If you don't get momentum in the first month, pause and diagnose the problem.
+- Fix what's broken (pitch, metrics, target investors, etc.) rather than grinding for months.
+A focused, time-bound process creates urgency and prevents the slow death of a fundraise that drags on until you run out of cash.
+How to Prepare Your Startup for Seed Fundraising
+Your preparation will determine whether you close in six weeks or six months.
+Early Traction
+Real progress toward PMF sets you apart from the hundreds of other startups investors see. Founders who document their traction before reaching out position themselves better. Your traction documentation should tell a clear story about momentum:
+- Current ARR or MRR with growth trajectory: Show the trend line, not just a static number.
+- Customer acquisition trends: Demonstrate improving conversion rates or shortening sales cycles.
+- Product milestones: Highlight key features shipped and their impact on user behavior.
+- Market validation evidence: Include early customer testimonials, design partner commitments or pilot program results.
+This documentation becomes your evidence that you're building something people actually want.
+Legal and Financial Foundation
+Properly maintained cap tables aren't optional. Investors will ask to see yours during diligence and a messy cap table looks sloppy. Your cap table must track several critical elements:
+- Shareholder names and share counts: Complete ownership record for all equity holders.
+- Ownership percentages: Current dilution levels for founders and early investors.
+- Vesting schedules: Time-based vesting details for founders and employees.
+- Employee stock option pool: Reserved shares and outstanding options with strike prices.
+Every time you issue new shares, offer stock options or raise funding, you need to update the table. You should also establish your corporate structure elements before you start seed fundraising. These elements include simple agreement for future equity (SAFE) creation, founder agreements and a Delaware corporation (Delaware C corporation).
+Fundraising Strategy
+Most seed deals now come through warm introductions and curated pipelines, with cold email response rates typically stuck in the low single digits. Founders must meet with 40 to 60 or more investors to land the 15 or fewer they'll need to seed their company.
+Successful founders build their investor list before initiating outreach, research each investor's thesis and portfolio and identify mutual connections for warm introductions. This preparation work pays off when you're in the intensive two to four week meeting sprint during active fundraising.
+Understanding what seed investors look for helps you prepare, but different investors weigh different factors.
+What We Look For at CRV
+Seed investors back founders who execute, spend money wisely and understand their market from lived experience. The best founders persist through setbacks, but learn quickly. They take feedback without losing conviction.
+At CRV, we look for execution ability over credentials, authentic problem insight over market trends and coachability over complete answers. We evaluate whether you can actually execute, whether you understand the problem from lived experience and whether you'll learn and adapt. When we see these signals, we move fast. We backed companies like DoorDash, Mercury and Vercel at their earliest stages.
+When we have conviction, we deliver term sheets within 24 hours. No extended diligence, no investment committee delays. We take board seats early and work directly with founders through the hardest decisions.
+If you're raising seed and need an investor who moves with conviction, reach out to our team to explore if CRV is the right fit.
+Frequently Asked Questions on What Seed Investors Look For
+What is seed funding?
+Seed funding is the first institutional capital round for startups, typically ranging from $500,000 to $3 million. It bridges the gap between pre-seed (friends, family, angels, etc.) and Series A (growth stage funding). Seed rounds fund building your product, finding product-market fit and proving customers will pay for what you're building.
+How much traction do you need to raise seed funding?
+For B2B SaaS, you'll want $500,000 to $1.5 million in ARR for a strong seed round. If you're pre-product or pre-revenue, you need to raise at pre-seed instead. At CRV, we look for real progress toward PMF, with revenue becoming the baseline by seed stage.
+What percentage of equity do seed investors typically take?
+Seed investors typically take 15 percent to 20 percent equity in seed rounds. After your seed round closes, founding teams usually retain a majority ownership stake, though the exact percentage varies based on your round size and valuation.
+Do seed investors expect revenue at the seed stage?
+Yes, increasingly so. You need to show real revenue and prove you can grow your customer base. The exception is founders with strong early traction signals or exceptional backgrounds. At CRV, we care about both numbers and founder quality.
+How long does it typically take to close a seed round?
+Most seed rounds take three to six months from first conversations to closed capital. American companies usually close in three to four months, international companies in four to six months. You should ideally start fundraising nine to 12 months before your runway runs out.

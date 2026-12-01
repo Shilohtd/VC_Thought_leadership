@@ -1,0 +1,86 @@
+By Robert Porter
+TDK Ventures CFO
+One of the most common mistakes I see founders make isn’t hiring too slowly, raising too little capital, or missing a sales forecast. It’s assuming the finance function can wait until the company is “bigger.”
+That works. Until it doesn’t. And ‘until it doesn’t’ has a remarkable tendency to arrive just before a board meeting, financing round, or audit.
+Eventually, spreadsheets become fragile. Investor questions get more sophisticated. Board meetings require better answers. Cash management becomes more complicated than checking the bank balance. And suddenly the finance infrastructure that was “good enough” six months ago is slowing the company down. It has been my experience that Excel is an amazing and invaluable tool, but it is much less amazing when one workbook quietly becomes the company’s ERP, forecasting system, cap table, and institutional memory.
+The answer isn’t to build a Fortune 500 finance organization on Day One. It’s to build the right financial capabilities at the right stage, with enough flexibility to support whatever comes next.
+The best finance stacks aren’t built all at once. They evolve with the company.
+Finance Tech Should Scale Alongside the Business
+A pre-seed startup is fundamentally different from a Series A or Series B company. The same should be true of its finance function.
+In the earliest stages, simplicity matters. Founders need accurate books, visibility into cash, basic controls, and a reliable understanding of where the money is going.
+When I asked Yoonsung Jung, CFO of LG Technology Ventures, what advice he would give every first-time founder about building a strong financial foundation, his answer reinforced a simple principle: start with something useful.
+“Start with something simple that management will actually use. A basic model covering revenue, headcount, major expenses, and runway is probably more valuable than a very detailed model that is only updated for fundraising or board meetings.”
+As the company grows, those requirements change.
+More employees mean more payroll and expense complexity. More customers mean more sophisticated invoicing, collections, and revenue reporting. New financing rounds introduce cap table complexity and investor reporting. Debt adds covenants and liquidity requirements. International expansion, inventory, manufacturing, government funding, and regulatory requirements can accelerate the need for more sophisticated financial infrastructure even further.
+This is why funding stage is a useful guide, but not a rule.
+A pre-revenue hardware company with international suppliers, inventory, equipment leases, and government grants can have significantly more financial complexity than a Series A software company.
+Finance infrastructure should ultimately be scaled with complexity, not simply with the name of the company’s latest funding round.
+Build for Where You’re Going, Not Just Where You Are
+Founders, especially those with technical backgrounds, naturally concentrate on developing technology, perfecting products, hiring engineers, and winning customers. Finance can easily become something to deal with later.
+Early on, that may be fine.
+A basic accounting system, bank account, payroll provider, and spreadsheet can take a company surprisingly far.
+The problem comes when temporary solutions quietly become permanent infrastructure.
+Companies eventually reach a choice: replace systems while the business is accelerating or continue bolting new processes onto tools that were never designed to support the company’s current complexity.
+Neither option is particularly attractive.
+The better approach is not to buy the most sophisticated system available. It’s to choose tools that solve today’s problems without unnecessarily creating tomorrow’s.
+Don’t buy the system you need today if you already know you’ll have to rip it out 18 months from now. I have learned the hard way that ERP systems are a lot like home renovations: replacing them always takes longer, costs more, and uncovers a few surprises hidden behind the walls.
+What is the Startup Finance Stack?
+The finance stack is the combination of software, data, processes, controls, and people a company uses to manage its financial operations and make decisions.
+At pre-seed, that stack can remain relatively simple.
+Founders should have reliable bookkeeping, banking, payroll, expense management, and basic billing capabilities. Financial visibility can also remain relatively straightforward: cash on hand, monthly spend, burn, runway, upcoming obligations, and basic revenue or customer collections.
+At this stage, three principles matter more than sophistication:
+Integration: Choose systems that work with your existing applications and can connect with more sophisticated tools later. APIs and reliable integrations become increasingly important as the company grows.
+Simplicity: Don’t pay for capabilities you don’t need. An early-stage startup rarely benefits from implementing an enterprise system designed for a company ten times its size.
+Data Hygiene: Establish consistent customer names, vendor IDs, account structures, invoice processes, and other basic financial data practices early. Clean data is much easier to maintain than it is to reconstruct.
+The objective isn’t complexity. It’s creating a foundation that won’t have to be rebuilt every time the company reaches another milestone.
+Seed to Series A: When Finance Becomes a Management Tool
+As companies move from Seed toward Series A, finance begins transitioning from recordkeeping to decision support.
+The general ledger should remain a core source of financial truth, but management increasingly needs tools and processes surrounding it.
+That usually means:
+- Rolling forecasts rather than relying exclusively on an annual budget
+- Better visibility into cash, spend, burn, and runway
+- Data supporting revenue, hiring, marketing, and capital allocation decisions
+- More granular spending controls
+- Automated payroll, invoicing, and payment processes with appropriate security and internal controls
+Institutional capital also raises expectations.
+Accounting: Cash-basis bookkeeping may work early on, but institutional capital usually brings greater expectations around accrual accounting, GAAP or IFRS reporting, audit readiness, and consistent financial controls.
+Cap Table Management: As equity becomes more complicated, dedicated systems can provide more reliable management of multiple share classes, SAFEs, convertible instruments, options, warrants, and employee equity pools.
+Spend Control: As the workforce grows, spending becomes decentralized. Expense and procurement systems can provide centralized visibility while enforcing approval limits, category restrictions, and budget controls.
+Invoicing and Revenue: Basic invoicing may be enough early on. As recurring revenue grows, companies need billing and reporting systems that capture the underlying data required to reliably calculate metrics such as ARR, MRR, churn, net revenue retention, and customer lifetime value.
+The important word is reliably.
+A dashboard doesn’t make a metric accurate. The systems and data underneath it do.
+Hire the Right Finance Leadership at the Right Time
+Technology is only part of the finance stack. People need to scale with it.
+But hiring finance leadership too early can be almost as inefficient as hiring it too late.
+Early-stage companies generally need someone who can keep accurate books, reconcile accounts, manage basic compliance, and produce dependable financial statements.
+That’s accounting.
+As complexity increases, the company begins needing someone who can build processes, establish controls, manage audits, improve reporting, and oversee the broader accounting function.
+That’s where a controller becomes valuable.
+There isn’t a magic revenue number that tells a startup when to hire one.
+Complexity is a better trigger than size.
+Multiple entities, audited financial statements, inventory, international operations, sophisticated revenue recognition, debt, increasingly demanding investors, or a growing accounting team can all accelerate the need.
+Eventually the questions change again.
+Management is no longer asking only, “What happened?”
+They’re asking:
+What happens if we hire 30 people?
+How does a six-month product delay affect runway?
+When should we raise the next round?
+How much debt can we support?
+What happens if revenue comes in 20% below plan?
+What should we show the board?
+Those are CFO questions, and if the answer to the last question is ‘maybe not that slide’, congratulations! Finance has officially become strategic!
+A fractional CFO can provide that strategic capability before the company needs, or can justify, a full-time executive. Eventually, however, the complexity and frequency of those decisions can warrant having a CFO embedded in the business.
+Again, the trigger isn’t a particular revenue number.
+It’s when financial strategy becomes a continuous management responsibility rather than an occasional project.
+Build Before You Need It
+The finance stack shouldn’t be built around today’s company alone.
+Every funding round, new market, major customer, financing arrangement, acquisition, or international expansion introduces new requirements.
+That doesn’t mean founders should overbuild.
+It means they should build intentionally.
+Choose systems that can scale. Keep the data clean. Establish basic controls early. Add people when complexity justifies them. And understand which parts of today’s finance organization are likely to become tomorrow’s bottlenecks.
+When finance infrastructure is working well, it’s almost invisible.
+It quietly enables better decisions, smoother fundraising, cleaner audits, stronger investor conversations, and faster responses when something doesn’t go according to plan.
+Founders spend enormous effort building products, engineering teams, and sales organizations. Rightly so.
+The finance function deserves the same intentional design.
+Build your finance stack before you need it, and “future you” and your investors will both sleep easier.
+The Startup Finance Stack: What Founders Should Build Before They Need It — Part 1 was originally published in TDK Ventures on Medium, where people are continuing the conversation by highlighting and responding to this story.

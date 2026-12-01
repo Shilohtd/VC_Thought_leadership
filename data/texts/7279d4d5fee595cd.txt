@@ -1,0 +1,92 @@
+What Is a Cap Table? Key Concepts and Best Practices
+Founders who model cap table scenarios before accepting term sheets often negotiate better deals. The math behind dilution, liquidation preferences and option pools determines your economic outcomes for the next decade. This guide covers what cap tables track, how they change during fundraising and how to manage them through multiple rounds without derailing your next raise.
+What Is a Cap Table?
+A cap (or capitalization) table is your company's ownership ledger. In its basic form, it's a spreadsheet listing equity owned by founders, investors, employees and advisors. As your company grows through funding rounds and option grants, that simple document evolves into a detailed record of share classes, vesting schedules and convertible instruments. Each equity event creates a new entry, and the document calculates ownership percentages by dividing each stakeholder's shares by total outstanding shares.
+The ownership percentages in your cap table depend on which calculation method you use. Basic ownership divides shares held by total outstanding shares, but this approach understates true dilution. Fully diluted ownership includes all potential shares: the complete option pool, outstanding warrants and convertible securities. Investors evaluate ownership on a fully diluted basis and you should calculate your ownership the same way.
+Why Cap Tables Matter
+Your cap table determines whether you can close funding rounds, hire key employees and understand what you'll actually own at exit. Investors scrutinize cap tables during every funding round to evaluate ownership structure, existing investor terms and dilution dynamics.
+Cap tables drive decisions across five areas:
+- Fundraising: Investors evaluate ownership structure and existing terms before writing checks. Missing documentation or unclear ownership kills deals during due diligence.
+- Hiring: Your available equity determines how competitively you can recruit senior talent without excessive dilution.
+- Strategic planning: Modeling scenarios before accepting term sheets prevents surprises about how liquidation preferences and option pool expansions affect your actual ownership.
+- Compliance: Option grants require 409A valuations. Non-compliance creates tax burdens for employees and legal liability for the company.
+- Exit outcomes: Liquidation preferences and conversion rights determine who gets paid what. Founders often discover at exit that their ownership percentage means far less after investor preferences get satisfied.
+Getting cap table management right from the start saves months of cleanup work when you need to move fast.
+Securities and Instruments Your Cap Table Tracks
+A complete cap table tracks multiple types of securities, each with distinct characteristics that affect how you calculate ownership and plan for future rounds.
+Common Stock and Preferred Stock
+Common stock is held by founders and employees. It provides voting rights and pro-rata ownership of remaining proceeds. This ownership comes after preferred stockholders receive their liquidation preferences.
+Preferred stock is what venture investors receive. It provides investors with the following key rights:
+- Liquidation preferences: Investors receive their investment back first before common stockholders get paid in an acquisition or liquidation event.
+- Conversion rights: Preferred shares can convert to common stock, allowing investors to participate in upside if conversion is more valuable than their liquidation preference.
+- Anti-dilution protection: Investors receive additional shares if the company raises money at a lower valuation in future rounds.
+- Board representation: Investors typically receive one or more seats on the company's board of directors.
+Each funding round typically creates a new series of preferred stock with its own terms that affect how future payouts work. CRV currently sits on the board of successful companies including Mercury and Vercel, working directly with founders through multiple rounds to help navigate these changing terms as their cap tables evolve.
+Stock Options and Equity Grants
+Stock options appear as options outstanding, promised options and options available. Early stage startups typically set aside 10 to 15 percent of fully diluted shares for their employee option pool. The industry standard is four year vesting with a one year cliff, ensuring founders stay committed through critical growth phases.
+Convertible Notes and Simple Agreements for Future Equity (SAFEs)
+SAFEs and convertible notes are recorded as separate, non-equity line items until they convert into preferred stock. A SAFE with a post-money valuation cap lets you calculate ownership immediately. Investment amount divided by post-money valuation cap equals ownership percentage.
+Convertible notes add complexity with interest rates and maturity dates that affect final conversion amounts. These conversion mechanics can significantly affect how much equity you're actually giving up.
+Warrants and Other Securities
+Warrants give holders the right to purchase shares at a predetermined price within a specific timeframe. You should track warrants separately, showing exercise price, expiration date and number of shares covered. This helps you understand the full dilution picture.
+How a Cap Table Changes During Fundraising
+Fundraising changes your cap table in ways that aren't always intuitive. Pre-money versus post-money valuations, compound dilution across rounds and investor preferences all affect your ownership. These mechanics surprise first time founders more than any other aspect of raising capital.
+Pre-Money vs. Post-Money Valuations
+If you're raising $5 million at a $15 million pre-money valuation, your post-money is $20 million. The investor gets 25 percent. Existing shareholders dilute from 100 percent to 75 percent.
+When investors say, "We're investing at a $10 million valuation," clarify whether they mean post-money or pre-money. The distinction can roughly double your dilution.
+Dilution Across Multiple Rounds
+Dilution compounds across multiple rounds in ways that catch founders off guard. Founders typically aim to minimize dilution at seed, often targeting under 20 percent, but this varies based on capital requirements and competitive dynamics.
+Series A investors typically require pool expansion before the round closes on a pre-money basis. This means existing shareholders bear that dilution rather than sharing it with the new investor.
+Liquidation Preferences and Exit Payouts
+A 1x non-participating liquidation preference is market standard. This means investors receive their investment back first in an exit scenario. Alternatively, they can convert to common stock and take their pro-rata share, whichever is higher. Participating preferences let investors collect both, significantly reducing founder payouts in modest exits.
+Anti-Dilution Provisions
+Anti-dilution provisions protect investors if you raise at a lower valuation later. Broad-based weighted average anti-dilution is standard and more founder friendly than full ratchet protection, which can result in significantly greater founder dilution in down rounds. Negotiate for a broad-based weighted average whenever possible.
+Managing Your Cap Table Through Growth
+Good cap table hygiene pays dividends when fundraising timelines shorten and investors want answers quickly. Founders who maintain systematic record-keeping from day one can respond to due diligence requests faster.
+Real-Time Updates Prevent Fundraising Delays
+Keeping your cap table current means you can respond to investor requests same-day instead of digging through incorporation documents and old emails to reconstruct your ownership history. Every equity transaction changes ownership percentages, and missing even a single grant or exercise throws off your entire cap table when investors ask for current ownership data during due diligence.
+You should update your cap table after these events:
+- Funding rounds: New funding rounds and SAFE conversions change your ownership structure.
+- Employee equity: Option grants and advisor equity grants create new stakeholder entries.
+- Vesting events: Founder vesting milestones and share transfers affect available shares.
+Real-time updates prevent gradual drift between your cap table and legal reality. When an investor asks for current ownership during due diligence, you need an answer that's accurate to the day, not the quarter.
+Vesting Schedules and Equity Tracking
+Your cap table must clearly distinguish between vested and unvested shares for every stakeholder. You should document vesting start dates, cliff periods and monthly vesting increments. Documenting vesting details matters for both compliance and strategic planning.
+Modeling Pro Forma Scenarios
+Before accepting any term sheet, model the exact dilution impact on your ownership. If you're raising $2 million at a $12 million pre-money valuation with a 15 percent option pool expansion, calculate your precise ownership after the round closes.
+Don't stop at one scenario, though. You should run the math at different valuation levels and pool sizes so you understand the range of outcomes before negotiations start. At CRV, we can move to term sheets in 24 hours when we see conviction, and founders who've already modeled their scenarios can move just as fast on their end.
+Tracking Changes After Each Funding Round
+After closing a round, reconcile your cap table against all executed legal documents. You should verify share counts, ownership percentages, vesting schedules and any special terms.
+Immediate reconciliation catches errors before they compound into serious problems. Discrepancies discovered six months later are harder to fix and create credibility issues.
+Sharing Information With Stakeholders
+Implement tiered access controls based on stakeholder needs:
+- Founders and finance leadership: These individuals need full visibility into all stakeholders and terms to manage the company effectively.
+- Board members: Directors see current ownership and pro forma scenarios for strategic planning purposes.
+- Individual employees: Team members should only view their own grants, vesting schedules and current value. They should not see company-wide ownership details that could create compensation disputes or morale problems.
+These access controls protect sensitive information while ensuring each stakeholder group has the data they need to make informed decisions.
+How to Avoid the Cap Table Errors That Derail Fundraising
+Cap table errors can kill fundraising deals. Missing documentation, misrepresented share classes and unconsolidated investor lists create red flags that surface during due diligence and derail rounds that seemed certain.
+Missing Legal Documentation for Equity Grants
+An Excel cap table claiming a key engineer owns five percent means nothing without executed legal documents backing it up. Every equity grant needs a board resolution, an option agreement and a signed acceptance from the recipient. Resolving these documentation gaps can take months if recipients have left the company or relationships have soured.
+Share Class Errors That Destroy Credibility
+Misrepresenting share classes creates confusion that upsets investors. Recording common shares as preferred, or failing to properly account for converted SAFEs, makes your cap table unreliable.
+Investors discovering these errors during due diligence start questioning what else you've gotten wrong. The fix for this requires recalculating ownership percentages from your company’s inception, which delays closes and damages credibility.
+Option Pool Errors That Surprise Founders at Series A
+Showing only granted options instead of the full reserved pool understates dilution and misleads investors about available equity. When Series A investors require a larger pool as a closing condition, founders who haven't accounted for that gap face will have to choose between renegotiating terms or accepting higher dilution.
+Too Many Investors in Your Cap Table
+Some VCs refuse to invest in companies with more than 20 investors in the cap table. Each signature on documents adds weeks to closing, and coordinating 20 parties on major decisions becomes untenable.
+Each additional investor adds complexity to future financing documents, board communications and exit negotiations. You can keep your investor count manageable by using Special Purpose Vehicles (SPVs) to consolidate angel investors into a single entity on your cap table.
+Accepting Term Sheets Without Modeling Dilution
+Many founders accept term sheets without projecting how subsequent rounds will compound their dilution. You need to model at least two rounds ahead to understand your ownership trajectory. This multi-round modeling prevents surprises when Series B investors require additional option pool expansion. It also helps you anticipate when early SAFE holders convert at unfavorable terms.
+Getting Cap Table Management Right From Day One
+Your cap table serves as the foundation for every equity decision you'll make, not administrative overhead. Clean structure, accurate records and careful dilution modeling protect your ownership through multiple funding rounds.
+Founders who get this right treat cap table management as strategic infrastructure rather than compliance busywork. They model scenarios before accepting terms. They maintain audit-ready documentation. They understand exactly how each transaction affects their ownership. If you're an early stage founder looking for partners who value operational rigor and move with conviction, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions About Cap Tables
+How often should I update my cap table?
+Update your cap table immediately after every equity event, including funding rounds, option grants, SAFE issuances and share transfers. Real-time updates prevent gradual drift between your cap table and legal reality, so you're always ready for investor conversations. At CRV, we enjoy working with founders who maintain current cap tables because it demonstrates the operational discipline that matters when scaling fast.
+What's a fully diluted cap table?
+A fully diluted cap table shows ownership percentages based on all potential shares that could be issued, including the complete option pool, outstanding warrants and all convertible securities. Investors evaluate ownership on a fully diluted basis because it shows their true ownership percentage after all dilution occurs.
+When do I need cap table software?
+Transition to dedicated software when your ownership structure becomes complex enough that spreadsheets create error risk. This typically happens after raising substantial seed funding, when you have multiple equity stakeholders or when issuing employee stock options. Professional software prevents calculation errors and provides the audit trails investors expect from well-managed startups.
+Who should have access to my cap table?
+Set up tiered access controls based on role and need. Founders and finance leadership need full visibility into all stakeholders and terms. Board members see current ownership and pro forma scenarios for strategic planning. Individual employees should only view their own grants, vesting schedules and current value, not company-wide ownership details.

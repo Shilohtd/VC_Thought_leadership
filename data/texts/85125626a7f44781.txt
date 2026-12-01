@@ -1,0 +1,52 @@
+April 22, 2025
+In the Zone | Our Investment in NaceAI
+by Graham Brooks and Kevin Wang
+“AI should work for enterprises, not the other way around. Our MetaModel shapes AI around your business—task-specific and policy-aligned.”
+– Dos Baha, Founder and CEO of NaceAI
+At .406 Ventures, we believe that while general AI models like ChatGPT and Claude have captured public imagination, the true enterprise value lies in process automation that is precisely tailored to specific business needs and eventually the complete reimagining of business processes that this technology enables.
+Our experience suggests that enterprise workflows demand structure, reliability, and traceability. These workflows consist of interconnected micro-decisions that require domain-specific expertise, adherence to regulatory frameworks, and alignment with internal policies. This is why we’ve maintained a measured perspective on the use of large, generalized models for end-to-end automation.
+Over the past year, we’ve seen many Fortune 500 companies struggle to move AI initiatives beyond proof-of-concept stages. The primary obstacles we’ve identified include lack of clear ROI, complexity of integration, and lack of explainability/auditability. These challenges stem from a fundamental mismatch: most current AI models weren’t designed for complex business process automation.
+The Opportunity We See
+We believe the future of enterprise AI lies not in adapting business processes to general-purpose models, but in creating many specialized, purpose-built models that can be combined to execute complex business workflows.
+In our search for companies addressing this need, we looked for teams building infrastructure that could enable small, highly-specialized AI models—models that are:
+- Designed specifically for the business processes they serve
+- More cost-effective
+- Faster to deploy
+- Inherently safer through their limited scope
+We envision forward-thinking companies managing large portfolios of fine-tuned, business-specific models/agents that can work together to deliver meaningful business outcomes and clear ROI.
+Why NaceAI?
+NaceAI is building the infrastructure that will power this vision of the future. Its breakthrough is the MetaModel—an architecture that generates custom small models in minutes, each tightly tuned to a narrow task and business context. Non-technical users can create specialized, highly performant agents in minutes by simply describing key tasks and connecting relevant data sources.
+This isn’t theoretical. NAVI, its first product, is already live with leading enterprises who use MetaModel to generate lightweight agents that support audit, compliance, and operational intelligence functions. Mountain America Credit Union, for example, is using NAVI to automatically review credit loan applications, cross-check them against policy and regulatory requirements, and deliver explainable decisions.
+What Distinguishes NaceAI
+Three factors particularly impressed us:
+- Technical Architecture: NaceAI leverages an ensemble of over thousands of specialized models and a proprietary meta-learning engine. This approach allows them to generate actual model weights—not just RAGs—that reflect the specifics of business tasks and knowledge bases.
+- Lifecycle Management: Generated models continuously evolve through continuous learning with MetaModels, feedback loops, and business telemetry. NaceAI provides ongoing management throughout the model lifecycle.
+- Team Expertise: We first met Dos Baha at NeurIPS years ago and were immediately struck by his clarity of vision for an agent-enabled future. Long before “agents” became a buzzword, Dos understood where the puck was going. He’s since pulled together an exceptional founding team: Sudha Valluru, a three-time founder and former enterprise operator from Google, Cisco and Apple; Zhanibek Datbayev, the former AI infra lead at Meta; and Amine Mohamed Aboussalah, a professor with deep research chops in meta-learning and generative models. Together, they bring both scientific depth and enterprise pragmatism.
+Our Investment
+We’re pleased to participate in NaceAI’s seed round. Their approach resonates with our thesis that the most valuable enterprise AI will not be a single, all-encompassing model but rather networks of highly specialized agents working together. NaceAI makes it feasible for every enterprise, not just the tech elite, to create small, intelligent models that custom fit their business use cases like audit and compliance.
+NaceAI is developing what we see as a crucial new layer in the AI stack—one that has the potential to democratize AI adoption across enterprises of all sizes and technical capabilities as companies look to build out many custom agents.
+We look forward to supporting the NaceAI team as they continue to develop this vision of purpose-built, enterprise-grade AI agents.
+In the Founder’s Words, from Dos Baha, NaceAI’s Co-Founder & CEO:
+What’s NaceAI
+AI product and research company building Enterprise AI.
+Best advice received
+Ask the right question.
+Biggest lesson learned so far
+Focus on the important things.
+Technological innovation
+Metamodel infuses any Enterprise Policy Documents and generates Task Specific Models without lengthy fine-tuning.
+Favorite Quote
+Meta Learning is all we need.
+Pain point addressed
+Generalist LLMs fall short in executing enterprise-specific tasks.
+Milestone moment
+First model, first product, first customer’s problem solved in audit & compliance.
+More Insights
+October 13, 2026
+In the Zone | Our Investment in Teal Health
+“We designed Teal for all women, whether they are behind on their screening or coming due. Screening is just too difficult today, whether that is finding an appointment, the time in your day to attend, or the physical discomfort. Women need an accurate, trusted alternative that makes it easy to screen.” -- Kara Egan, CEO and Co-Founder of Teal Health
+- Healthcare
+June 16, 2026
+Prior Authorization Is Having a Moment. Our Two Bets to Address a Broken Process.
+Prior authorization has long been one of the most broken parts of the US healthcare system. Providers spend hundreds of hours a week on it.
+- Healthcare

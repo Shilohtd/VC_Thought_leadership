@@ -1,0 +1,14 @@
+Introducing Paradigm Predictions
+Today we’re releasing a preview of our new tool for exploring prediction market data. Check it out at predictions.paradigm.xyz.
+Prediction markets are a powerful technology that allows for financializing any belief about the future. This has led to the emergence of many new market categories: you can now trade on the weather. You can trade on Spotify leaderboards. You can trade on scientific discoveries.
+But prediction markets are so vast and novel that it can still be hard to see the big picture. The goal of this new tool is twofold:
+- Create a tool that makes it easier to explore prediction market data
+- Make these markets intuitive and accessible to a much wider audience
+The core of this new tool is a browsable, zoomable, filterable map of the prediction market landscape. It has many features that make the data easy to explore:
+- You can zoom into market topics and subtopics like branches on a tree. The relative sizes show how active each of these different topics are.
+- Buttons at the top allow you to filter by different platforms and activity metrics. This allows you to do things like compare Kalshi to Polymarket.
+- The time slider at the bottom shows you how the markets evolve over time. You can do this over days, months, or the entire history of these platforms.
+We believe that 2026 will be a breakout year for prediction markets. There will be many high-profile events such as the World Cup, the Winter Olympics, and many elections around the world including Germany, Brazil, and the USA. Additionally, we are seeing prediction markets integrated directly into many large institutions such as CNN or the Dow Jones.
+These factors make it especially important to have powerful tools for understanding how these markets work.
+Today is the first iteration of the dashboard, but more features are on the way. Give us your feedback about things you love, hate, or would like to see (reach out to @notnotstorm on X).
+Paradigm is an investor in Kalshi, a prediction market platform.

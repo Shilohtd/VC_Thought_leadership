@@ -1,0 +1,16 @@
+Today Kindo announced a $30 million raise co-led by Crosspoint Capital and Forgepoint Capital, bringing our total funding to $57.6 million. TFX Capital and CircleRock Capital joined, alongside our existing investors. They will use it to grow their go-to-market team and accelerate the run anywhere AI agent management platform enterprises are already running in production.
+Revenue grew roughly 800% year over year in 2026. In AI forward companies the teams responsible for AI have stopped asking whether agents belong in the enterprise. They’re asking how to stay in control of thousands of them.
+2026 was the year AI started doing the work
+This wave is moving faster than any of the previous ones. Agent builders from the AI labs, the hyperscalers, and thousands of startups make it easy to put powerful agents to work. They investigate alerts, update customer records, approve requests, and change production systems, around the clock. Many are built by people who have never shipped software let alone software in the enterprise.
+The same permissions that let an agent get work done let it expose sensitive data, act outside policy, break a critical workflow, or run up a huge inference bill. Now that agents are running 24×7 and many organizations are now dealing with thousands of them.
+What’s missing is tooling that lets Security, IT, Compliance, and Finance centrally control how agents are built, what data they reach, where that data goes, and what they cost. Support teams also need a way to reach in and fix or optimize an agent at 3 a.m.. Without these capabilities, the people responsible for supporting and controlling AI are right to put the brakes on AI transformation.
+That’s the gap enterprise AI agent management fills.
+What enterprise AI agent management looks like in practice
+Kindo is the enterprise AI Control Center. It gives Security, IT, Compliance, and Finance one place to discover, observe, and control every AI agent running across the business, whether it was built in Kindo or somewhere else.
+- Discover. Connect the agents, data sources, and models you already use. Kindo maps where agents are in use, including the shadow AI nobody approved.
+- ‍Observe. Every agent’s activity, access, cost, and outcome lands in one view. Our gateways govern and audit each call an agent makes to data, tools, and approved models.
+- Control. Identity controls apply your existing permissions to people and agents alike, and let you tighten them centrally. You decide what employees can do with an agent, what an agent can touch, and what it can spend.
+- Operate. For mission-critical agents at scale, Kindo’s harness adds 24×7 monitoring, support, and direct intervention, including taking over an agent when something goes wrong.
+Put together, that’s an AI Operations Center: SOC- and NOC-style monitoring and intervention, built for AI. Implementation is turnkey and run by the IT operations staff you already have. No software engineers required.
+Kindo works with any model, any agent builder, and any data source. It runs on premises, in your cloud, in Kindo’s cloud, or air-gapped.‍
+Read the full press release and learn more about Kindo on their site!

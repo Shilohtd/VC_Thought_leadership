@@ -1,0 +1,1 @@
+Thread AI builds the “unsexy glue code” companies need to get AI into production but don’t want to build themselves. When there’s no room for failure, every data flow into AI needs to be traceable and explainable.

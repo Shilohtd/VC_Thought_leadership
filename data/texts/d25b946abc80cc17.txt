@@ -1,0 +1,85 @@
+How Investors Evaluate Your Scalability and Growth Potential
+Every founder reaches a moment when their growth story starts to come into focus, and the next challenge is showing investors why it will scale. The gap between what you track and what investors evaluate is one of the most common reasons for wasted time during a raise.
+Investors evaluate scalability through growth rate, revenue quality and founder-independent demand signals, not absolute size. The gap between what founders track and what investors actually evaluate is one of the most common causes of wasted time during a raise.
+Here's how that evaluation changes between seed and Series A, and how to present your story with conviction.
+How Investor Evaluation Changes From Seed to Series A
+The most fundamental shift between seed and Series A evaluation is the move from narrative and potential to demonstrated, repeatable performance. At seed, investors are betting on your team and your vision for the market; at Series A, they need evidence that your business can grow in a way that doesn't depend entirely on you.
+Seed Stage: Team, Vision and Early Signals
+Team quality is often the dominant evaluation factor at seed, while business metrics gain weight at later stages. Most seed investors weigh the management team above any other single factor; your founding story, domain expertise and personal conviction can carry more weight than any dashboard of numbers.
+At seed, investors tend to focus most on four core metrics:
+- Monthly recurring revenue (MRR) to track growth consistency
+- Customer acquisition cost (CAC) and lifetime value (LTV) to gauge early unit economics
+- Churn and cohort behavior to measure retention and product stickiness
+- Burn multiple and runway to assess capital efficiency
+Everything else is secondary, because these signals reveal whether users love the product enough to come back and whether the customer base is compounding on its own. A startup with 100 customers growing at 10 percent per week looks more compelling than one with 10,000 customers growing at 1 percent per month.
+The Series A Shift: Repeatable Evidence
+Series A evaluation centers on whether your growth can happen without you personally closing every deal. The core question is whether capital, not founder time, is the binding constraint on growth. A company where the CEO still closes every customer has a ceiling that additional funding can't lift.
+Series A investors often look for meaningful annual recurring revenue (ARR) and other signs of scalability, such as strong retention and efficient growth. Expectations around what it means to be Series A-ready continue to stretch, and the time between seed and Series A is increasing as investors become more patient about deployment.
+The Metrics That Shape Investor Decisions
+Investors evaluate scalability through a constellation of metrics that together tell a story about the trajectory, durability and efficiency of your growth. The specific metrics they prioritize depend on your stage, but a few frameworks have become nearly universal in how early stage investors think.
+Growth Rate Over Absolute Size
+Growth rate, not absolute size, is the defining metric for early stage startups. Exceptional companies post double-digit weekly growth, healthy ones grow in the mid-single digits and flat weeks are a warning signal. The ratio of new customers to existing ones reveals whether growth is compounding or plateauing.
+Early bets are often shaped by founder foresight rather than current traction. We led DoorDash's first financing round and backed the company again during its Series A and B. The team was delivering from roughly 50 restaurants in Palo Alto with no paid marketing.
+Word of mouth drove most of the growth. The company reported that it was growing by 20 percent weekly; that organic signal was the investment thesis.
+Revenue is the best metric to measure this rate. For startups not yet charging, active users are the next-best proxy. The shape of the growth curve communicates more than any single data point, because an accelerating curve at a small base is a stronger scalability signal than a flat curve at a large one.
+Quality of Revenue vs. Quantity of Revenue
+A distinction that has become central to post-2022 fundraising is the difference between quantity and quality of ARR. There's no set milestone of sales that will turn heads. Investors are looking for revenue that is durable, organic and coming from credible customers.
+Quality of ARR breaks down into three dimensions:
+- Whether early customers are recognized names that validate broader market demand
+- Whether revenue is recurring and contractual, rather than one-time
+- Whether product pull rather than expensive marketing spend drives growth.
+For artificial intelligence (AI) founders, high API usage volume is not the same as durable ARR, and experienced investors can spot the difference quickly.
+Efficient Growth and the Burn Multiple
+The days of growth at all costs are over. Topline traction paired with a low burn multiple, which measures net cash burned divided by net new ARR, has become a common evaluation framework for Series A enterprise startups. Strong revenue growth without capital efficiency no longer closes rounds.
+Showing that your unit economics improve as you grow is one of the clearest ways to demonstrate that your business compounds rather than scales linearly.
+Scalability Signals Investors Look For
+The metrics above tell investors what's happening in your business. Signals tell them why. Where metrics are quantitative and reported, signals are behavioral and observed: the patterns in how customers find you, how they use the product and how they expand.
+Investors weigh these qualitative signals because they reveal whether the numbers are likely to keep moving in the same direction once you add capital.
+These signals differ between seed and Series A, but they all answer the same underlying question: is growth happening because customers pull the product toward them, or because the founder pushes it?
+Organic Demand Without Paid Marketing
+One of the strongest early stage scalability signals is organic, founder-independent customer behavior. Customers arriving through referrals, community adoption or word of mouth demonstrate that growth can compound without proportional sales effort. This is the organic growth pattern we've seen across companies like DoorDash, Mercury and Vercel, where each company's earliest traction came from product pull.
+When Mercury launched, an early user moved a million dollars to the platform without contacting anyone on the team. That single action validated a founding thesis: a better financial product alone was sufficient to generate demand, including for large accounts. CRV led Mercury's Series A and participated in its Series B and C. Organic demand of this kind is the kind of initial signal that attracts conviction.
+Non-Founder-Dependent Sales Motion
+Founder-led sales are appropriate at seed. At Series A, investors need to see evidence that a sales motion can be handed off to non-founder hires. A founder who cannot articulate how and when they'll make sales repeatable will struggle to close a Series A, regardless of ARR.
+Repeatability means customer acquisition happens through a predictable process. Startups solving a real pain point in a large market where buyers feel a clear urgency tend to be well-positioned for this transition. The evidence doesn't need to be a full sales team, but it does need to show a credible path from founder-closed deals to a repeatable process.
+Expansion Revenue and Land-and-Expand Potential
+When the existing customer base expands on its own, investors see evidence of compounding economics rather than growth that depends entirely on new acquisitions. Across software as a service (SaaS), that kind of expansion is one of the clearest signals that a business can justify venture-scale investment.
+Showing even early signs of expansion at seed, such as customers upgrading plans or adding users, gives investors a forward signal they can model into their Series A thesis.
+Three Red Flags That Stall a Raise
+Investors are as attuned to warning signs as they are to positive signals. Certain patterns reliably stall fundraising conversations, and most of them involve confusing stage-appropriate behavior with long-term strategy. Knowing these red flags lets you address them before they come up in diligence:
+Confusing Activity With Product-Market Fit
+High engagement metrics that don't translate into retention or paying customers form the specific pattern investors look for. There's a meaningful difference between having traction and having the right traction. Usage spikes that don't convert into recurring behavior reveal curiosity, not product-market fit.
+This confusion is especially common with AI products, where trial usage can look impressive without any contractual recurrence behind it. Pilots without conversion to paid contracts do not constitute the traction story investors want to hear.
+Velocity Mismatches and Pilot Purgatory
+Time context changes how investors interpret every metric. The same ARR number can tell a very different story depending on how long it took to reach it. A velocity mismatch between time elapsed and traction achieved signals a growth ceiling.
+Customer concentration compounds this problem. Revenue concentrated in a very small number of customers materially raises risk, since the loss of a single concentrated customer can impair the business, and investors price that risk into their decisions.
+Technical Debt and the Wrapper Discount
+For AI founders specifically, two red flags now dominate investor evaluation. The first is technical debt that would require a full architectural rebuild before scaling. A significant share of IT budgets goes to maintaining technical debt, and investors probe whether a seed stage codebase can support 10 times to 100 times scale without a costly rewrite.
+The second is the "wrapper" discount. Investors actively discount thin layers on top of foundation models that lack proprietary data, fine-tuning or workflow integration. Investors now ask whether a company gets stronger or more threatened as underlying models improve, and your answer to that shapes how they value your entire business.
+How to Present Your Growth Narrative
+Strong metrics alone won't close a round. How you frame your scalability story determines whether investors develop conviction or move on, especially as the fundraising climate has shifted toward certainty over momentum.
+Lead With the Traction Arc
+Your numbers should tell a story, and that story should start with the most important metric. If you have revenue, lead with revenue. From there, show the shape of growth (is it accelerating?), then retention (does growth persist?), then efficiency (is customer acquisition improving?). This sequencing communicates scalability without requiring multi-year projections.
+You might start off growing 25 percent month over month off a base of $200,000, but sustaining that growth when you hit $1 million is what's genuinely impressive. Consistent trend data gives investors the pattern they need to model forward with confidence. A single strong month rarely does.
+Tie Your Capital Ask to Milestones
+Every investor conversation requires clarity on three things: why you're raising, how much you need and what specific milestones the round will reach. The capital ask is not "we need $2 million to build the next version."
+The ask is "this capital gets us to a specific named milestone that de-risks the next round." Vagueness about how you'll use the money signals a lack of preparation. Presenting multiple versions of a runway with a range for capital needed, showing different growth scenarios based on how much you raise, demonstrates that you've thought through the variables.
+Founders who can articulate exactly what changes at each funding level give investors the confidence to commit.
+Use Your Technical Edge as a Storytelling Tool
+Technical founders carry a structural advantage in pitches that most underutilize. You can speak credibly about why your architecture drives scalability in ways that non-technical founders cannot. If infrastructure costs improve as the product scales through shared compute, improved caching or model efficiency, that trajectory belongs in the pitch alongside your revenue charts.
+Showing improvements in gross margins and operational efficiency over time, not as a snapshot, is especially powerful for AI companies where inference costs create variable margins that traditional SaaS doesn't face.
+CRV led Vercel's Series A and backed the company through its B, C, D and E rounds. Guillermo Rauch's ability to articulate a technical vision for developer infrastructure that would grow more valuable as the web evolved toward AI-driven applications is the kind of storytelling that builds lasting conviction.
+The Market Context You're Raising Into
+Understanding the fundraising environment helps you calibrate expectations and position your raise appropriately. The headline numbers look favorable, but the distribution of capital tells a more nuanced story. Series A rounds typically range from $5 million to $15 million, and the median pre-money valuation climbed to $49.3 million in Q3 2025.
+A disproportionate share of seed and Series A capital in early 2026 has concentrated in very large rounds. Most founders raising $2 million to $15 million are competing for the remaining share, where selection is more rigorous than ever.
+The bar for closing a Series A has risen well above historical norms, which means the signals we've discussed aren't optional. They're prerequisites. Scalability evaluation ultimately comes down to a single question: Is this business growing because customers want the product, or because the founder is pushing it?
+The founders who answer it most clearly, with data and with conviction, are the ones who close rounds. If you're an early-stage founder looking for a partner who evaluates vision and organic growth signals alongside your metrics, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+What metrics do seed stage investors care about most?
+At seed, investors focus on four core metrics: monthly recurring revenue (MRR) to track growth consistency, customer acquisition cost (CAC) and lifetime value (LTV) to gauge early unit economics, churn and cohort behavior to measure retention and product stickiness and burn multiple and runway to assess capital efficiency. Other metrics, including net revenue retention (NRR), usually carry less weight this early because there typically isn't enough data to make those numbers meaningful.
+How is scalability evaluation different for AI startups vs. traditional SaaS?
+AI startups face different unit economics because every inference costs money through tokens, compute and API calls, compressing gross margins in ways traditional SaaS doesn't experience. Investors evaluate AI companies on their path from compressed margins to positive margins and apply a durability test: does the company get stronger or more threatened as foundation models improve?
+What ARR do I need to raise a Series A?
+Most investors target a meaningful ARR base with strong year-over-year growth. The quality of that ARR, whether it's recurring, coming from credible customers and driven by organic demand, now carries as much weight as the absolute number.
+How do I demonstrate scalability if I'm pre-revenue?
+Pre-revenue founders demonstrate scalability through organic demand signals, user growth rates and retention patterns. Good weekly active user growth is a strong signal, and your pitch should also show a credible path from current user behavior to future revenue.

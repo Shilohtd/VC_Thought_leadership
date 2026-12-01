@@ -1,0 +1,32 @@
+Happy New Year!
+As we head into 2026, we’re excited to share some of the themes we’re discussing around the Congruent office. We’re actively investing Fund III, are halfway deployed in our first growth fund, and are spending time supporting our 54 companies and founders. From fusion and geothermal, to climate risk software for real estate and finance, to the systems that run factories and move goods faster and cheaper—the portfolio is executing (check out some highlights at bottom!)
+While the list below is by no means an exhaustive one, if you’re building in or around these themes, we want to hear from you!
+Data Centers (for a change…)
+Observation: In 2025, data centers dominated the energy conversation. In 2026, the narrative will shift from headline gigawatts to execution: construction, commissioning, interconnection, and the hard realities of cost, timelines, and reliability. It won’t be pretty.
+Opportunity: We crossed the point where inference energy >> training energy last year. What’s next? Specialized inference silicon, new approaches to managing dynamic loads, and AI-native compute architectures that break from today’s memory and topology constraints? What are the next technologies that drive step-change improvements, not just incremental efficiency?
+Resilience
+Observation: Climate-change-exacerbated wildfire, storms, flooding, and heat are attacking critical infrastructure. Incremental fixes won’t deliver the cost or reliability the future grid needs.
+Opportunity: Beyond inspection and monitoring – with more limited spend on hardening – how do we bridge to the missing piece: resilience by design? What technologies can prevent overhead line ignition, harden water and sewage systems against megastorms, and manage saline intrusion into aquifers?
+Power Costs
+Observation: Electrification is cutting GHGs and local pollution, but power prices are rising (much) faster than inflation. Electrification needs to be the cheaper option or there will be no adoption.
+Opportunity: The marginal cost of generation isn’t the bottleneck—how do we focus more innovation into transmission, distribution, and new line capacity with technology innovation? What approaches can increase grid utilization without sacrificing reliability? How can grid operators improve load coordination, smarter siting and development while integrating modern grid ops? Will the increasing need to manage costs drive utility adoption of existing and new approaches?
+Insurance
+Observation: Climate risk is making large swaths of residential and commercial property effectively uninsurable. This is spilling into state (and taxpayer) budgets, insurer balance sheets, and property values. Regulations that force insurers to price off of historical data rather than forecast risk is amplifying the problem.
+Opportunity: We see two primary approaches to address this challenge. First, new insurance products: what parametric, risk-shaping, or other tools let carriers re-enter constrained markets sustainably? Second, what new technologies can reduce loss severity through property hardening or infrastructure improvements, lower total claims and make coverage viable (and affordable) again?
+A few 2026 lightning round predictions:
+- The first startup fusion reactor will demonstrate net gain by analysis (Q>1 if tritium is used in place of Deuterium).
+- Geothermal becomes a credible fourth zero carbon option alongside solar, nuclear, and wind.
+- AI robotics, humanoid and specialized, deploy at scale with immediate cost and energy benefits.
+- Data center power density keeps climbing; 1MW racks enter the conversation. That’s like a 10-story office building in a 72” rack.
+- Voluntary carbon markets professionalize further, with at least a quarter of durable CRUs trading on exchanges.
+- The EU and IMO hold firm on air and sea decarbonization but introduce new subsidies to ease implementation.
+ICYMI
+Some highlights from last year:
+- Both Pano and Muon Space were featured in TIME’s Best Inventions of 2025 and both Fervo Energy and Pano were named to TIME’s 100 Most Influential Companies of 2025
+- Parallel’s autonomous freight train was featured in the LA Times
+- Fervo Energy was the spotlight of this WSJ piece on the One Renewable Energy Source Loved by Both Parties
+- AMP Sortation was recognized for its >10 megaton contract to invest in SPSA’s next-generation single stream waste sortation facility.
+- Bonsai’s robots got featured in this Forbes piece on AI-First Autonomy For Agriculture
+- The Economist featured Avalanche in its How to build table-top fusion reactors piece, as well as its 2025 Fusion Fest. Avalanche also released their mini-documentary: The Sun in Our Hands.
+Thanks for staying close. Now back to work!
+—The Congruent Ventures Team

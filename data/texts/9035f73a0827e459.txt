@@ -1,0 +1,78 @@
+Every major paradigm shift creates the need for new, foundational infrastructure. The move to the cloud gave rise to companies like Snowflake and Datadog. The shift to microservices spawned Kubernetes for orchestration. Now, agentic AI is triggering the next rupture of foundational technology. These autonomous systems that can plan, reason and execute complex tasks on our behalf present a new infrastructure challenge: how do you make these systems actually work in production?
+Enter Temporal. Founded in 2019, Samar and the founding team saw early on that there would be a need for a durable, reliable execution layer as AI systems become more complex, autonomous and embedded in how businesses operate. Agentic AI’s rise happened what seems like overnight and is evolving fast, which means backend technology has to move even faster. Temporal is providing the backbone powering today’s AI agents, an area we see continuing to explode. That’s why we couldn’t be more excited to back Temporal’s $300M Series D.
+                            
+                        
+                                                            
+                            
+                        
+                                                            
+                                    
+                                
+                                    The Reliability Problem Holding Back AI Agents
+We believe the promise of agentic AI is enormous – as is the resulting reliability problem. BCG estimates the global AI agents market is roughly $12B today, projected to eclipse $50B by 2030. Every day, agents are becoming increasingly complex and longer-running. Instead of simply answering questions, AI agents are now able to plan multi-step workflows, call external tools and APIs, make decisions and take action without constant human supervision.
+The catch here is most agentic AI efforts stall at the prototype stage. Impressive demos crumble when they encounter the messy realities of production, such as network failures, cloud outages, API timeouts and long running processes that need to run for hours, days, or even weeks. A single failure at any step in an agent’s workflow can wipe out the entire execution chain, wasting time and compute resources, disrupting the customer’s experience and ultimately impacting the bottom line. The models themselves are increasingly capable, but what’s been missing is the infrastructure to make them reliable.
+                            
+                        
+                                                            
+                                    
+                                
+                                    The Durable Execution Layer for AI Agents
+Temporal is an open-source durable execution platform that was built to solve reliability head-on. At its core, Temporal lets developers write workflows in the programming language of their choice, and then guarantees that those workflows will run to completion, regardless of what goes wrong along the way and why. If a cloud instance goes down, an API call times out, or a process needs to pause and resume days later, Temporal picks up exactly where it left off. Every decision, step and result is durably recorded, so execution can resume precisely from the point of failure rather than starting over from scratch.
+We feel the results speak for themselves. Over the past year, Temporal has reported over 400% YoY revenue growth, a 350% increase in weekly active usage and a 500% increase in installations, which now exceeds 25 million installs per month and 9.1 trillion lifetime action executions on Temporal Cloud alone. 
+What’s more is the platform has also proven its mettle in real-world stress tests. During a major AWS outage in October 2025, customers running on Temporal’s high-availability architecture continued operating without data loss or manual intervention. In another instance, Temporal handled sudden traffic spikes exceeding 150,000 actions per second with no advance notice.
+                            
+                        
+                                                            
+                            
+                        
+                                                            
+                                    
+                                
+                                    Powering the Most Advanced AI Systems in the World
+What also stands out to us is who is building on Temporal. The platform powers some of the world’s most advanced agentic applications, spanning AI research labs, AI-native startups and global enterprises alike. 
+For example, OpenAI runs its agentic workflows (including complex, multi-step research and data retrieval pipelines) on Temporal. AI-native companies like Replit and Lovable rely on Temporal to build agents that are reliable in production at massive scale. And that adoption extends well beyond the AI-native world. Financial services companies like JPMC and Block use Temporal to accelerate developer productivity, Yum! Brands (Taco Bell, KFC) build on the platform across their restaurant tech stack, healthcare companies like Abridge use it to power ambient AI across over 200 health systems, and the Washington Post uses Temporal to run its AI-powered video pipeline. And these are only the highlights.
+In the new paradigm we now live in, Agentic AI doesn’t fail to subsist because the models aren’t good enough, but rather breaks because the systems around them can’t handle real-world execution. Temporal’s growing ecosystem of partnerships and integrations, including companies like OpenAI, Pydantic and Vercel, makes it increasingly easy for teams to move from experimentation to production without re-architecting their systems. The company is also investing in a forward-looking R&D roadmap spanning serverless execution, durable application communication (Temporal Nexus), and other features designed to reduce the operational burden of running AI at scale.
+                            
+                        
+                                                            
+                                    
+                                
+                                    
+A World-Class Founding Team
+                                    
+                                         
+                                        Samar Abbas ,
+                                        
+                                        Co-founder + CEO, 
+  Temporal 
+                                    
+                                        Behind Temporal is a founding team built for exactly this moment. Co-founders Samar Abbas (CEO) and Maxim Fateev (CTO) are world-class engineers whose careers have been defined by solving the hardest problems in distributed systems. Samar brings over 20 years of engineering experience from AWS, Microsoft and Uber, where he worked on Amazon Simple Workflow Service from its inception, led the development of the Durable Task Framework at Microsoft Azure and co-created Cadence, Uber’s open-source orchestration engine and the direct predecessor to Temporal. 
+                                
+                                
+                            
+                        
+                                                            
+                                    
+                                         
+                                        Maxim Fateev ,
+                                        
+                                        Co-founder + CTO, 
+  Temporal 
+                                    
+                                        Maxim’s track record is equally impressive. During his 8+ years at Amazon, he led the architecture of AWS Simple Workflow Service and the storage backend for Simple Queue Service, before joining Uber to build large-scale distributed systems and co-create Cadence alongside Samar. Both founders continue to write significant amounts of Temporal’s code today and remain deeply hands-on in shaping the product. The concept of durable execution isn’t new – Samar and Maxim have been working on this problem for over a decade, long before the current AI supercycle took hold of the technology landscape, and have been living this problem for over a decade. 
+                                
+                                
+                            
+                        
+                                                            
+                                    It was only after seeing the explosive pull from the broader market that they decided to fork Cadence and launch Temporal as a standalone company in 2019. We believe that depth of experience and conviction is rare, and it shows in the product, the community and the caliber of customers they’ve attracted.
+At Sapphire Ventures, we pride ourselves on partnering with Companies of Consequence – category-defining businesses building foundational infrastructure at the heart of major technology shifts. We’ve had the privilege of backing companies across the AI / infrastructure stack like LangChain, Glean, Weights & Biases and many others at pivotal moments in their growth. We’re thrilled to add Temporal to that list.
+If you’re interested in learning more about Temporal, you can find more information here. And if you’re interested in joining their growing team, check out openings here.
+                            
+                                            
+                    
+                                            
+                            
+                                Legal disclaimer
+                            
+                                Disclaimer: This article is for informational purposes only. Nothing presented within this article is intended to constitute investment advice, and under no circumstances should any information provided herein be used or considered as an offer to sell or a solicitation of an offer to buy an interest in any investment fund managed by Sapphire. Information provided reflects Sapphires’ views as of a time, whereby such views are subject to change at any point and Sapphire shall not be obligated to provide notice of any change. Companies mentioned in this article are a representative sample of portfolio companies in which Sapphire has invested in which the author believes such companies fit the objective criteria stated in commentary, which do not reflect all investments made by Sapphire. A complete alphabetical list of investments made by Sapphire’s Growth strategy is available here. No assumptions should be made that investments listed above were or will be profitable. Due to various risks and uncertainties, actual events, results or the actual experience may differ materially from those reflected or contemplated in these statements. Nothing contained in this article may be relied upon as a guarantee or assurance as to the future success of any particular company. Past performance is not indicative of future results.

@@ -1,0 +1,34 @@
+This issue is from Founder and General Partner Gordon Ritter. In Fortune this month, he laid out a framework for a question every company deploying AI will have to answer: who owns the judgment these systems learn from people? Here, he gets specific about what’s at stake.
+Who Gets Paid for Your Judgment?
+AI companies really want to buy your old work emails. They’re already shopping for files and threads from real jobs, putting a price on human judgment before anyone agrees on who owns it. Every week, AI systems learn from the judgement calls people make at work: the underwriter who spots the bad risk, the rep who saves the account. Then that person changes jobs. What the system learned from them stays behind, and they leave with nothing to show for it. In Fortune, I proposed a framework for how we might think about this:
+- Organizations can switch models without losing what they’ve built.
+- Companies keep the learning loops they create.
+- People keep a record of their own judgment, a cognitive passport that goes with them from job to job.
+Rules two and three pull against each other, and that tension is the point. A company owns what its systems learn about its customers, and proprietary work done by its employees. A person should be able to take a record of their contributions and adaptability with them when they leave. Drawing that line is the work ahead.
+This builds on the Coaching Networks thesis I wrote in 2017, and on the learning loop argument I made in Fortune in June. AI should make people better at their jobs, and the people contributing to the learning loop deserve a stake in how it learns. You can already see it being built. Adaption Labs, featured below, builds models a company owns and keeps improving after deployment, instead of renting intelligence from a provider.
+We gave the framework its first test earlier this month at an AI Advisory Council session at Google’s headquarters. Next, we’re convening founders, researchers, legal scholars, and labor voices. If you’re building a company where people teach the system, I want to hear where you’re drawing the line: gordon@emcap.com
+Until then, the test is simple: your judgment should be worth more when you leave than when you arrived.
+More from Gordon
+Read the full framework → | Why your people sit above the model →
+From the Bench: New Ideas & Insights
+Three founders on where AI’s next advantage comes from: models that keep learning, compute that stays close to home, and robots that can’t wait on the cloud.
+Scaling Is Running Out of Room. Adaption Labs Is Building What Comes Next.
+For a decade, the winning strategy was bigger models. That put power in the hands of a few providers. But Adaption Labs builds models that keep improving, even after deployment. Partner Yaz El-Baba sat down with the co-founders to talk about where scaling stops paying off and why the next wave of AI will be built one enterprise at a time.
+Where scaling breaks and what replaces it →
+Europe Wants Its Own AI Cloud
+As open models move into production, more European companies want the compute behind them on European soil, run by European operators. Verda builds that full stack in the Nordics, from data centers up to the developer tools, on 100% renewable power agreements. General Partner Joe Floyd talked with Ruben Bryon, Founder and CEO of Verda, about building a company meant to last decades and keeping top talent in Europe.
+Watch the conversation on sovereign compute →
+Robots Can’t Wait on the Cloud
+Picture a robot that answers in 30 milliseconds most of the time, but takes 300 milliseconds on one call in a hundred. At ten decisions a second, it acts on a stale picture of the world roughly every ten seconds. Emergence investor Rishub Nahar argues that speed now matters as much as intelligence in deciding which robots leave the lab. He maps a three-tier stack and the two openings he sees: fast decision models and chips built for robot workloads. It’s the next chapter of our Assembly Required thesis.
+Read the case for a faster robotics stack →
+Emergence in the Wild
+Traction or Leverage?
+Growth and retention can look great while headcount quietly scales right alongside revenue. General Partner Lotti Siniscalco took that problem to Slush in Helsinki, hosting an Investor Day roundtable on mirage product market fit in AINS. Later in the week, she joined William Ross, co-founder and CEO of Federato, for “Build the Business, Forget the Trends,” a conversation about lessons from past AI cycles and what makes a company durable.
+Follow Lotti on LinkedIn for more →
+Jake Saper on the Services Opportunity
+Professional services are a $3 trillion market, and AINS companies are starting to change how that work gets delivered and priced. General Partner Jake Saper made that case to Grace Gong on the Venture with Grace podcast, covering how investors spot opportunities across agentic software and physical-world AI. In Stanford GSB’s “Leading with AI” feature, he traced it back to our 2023 investment in Mechanical Orchard, which moves companies off decades-old mainframes, when he realized the opportunity was much bigger than one company.
+Listen to the episode → | Read the Stanford GSB feature →
+Several Portfolio Companies Named to the AI 100
+Several Emergence portfolio companies made the inaugural AI 100 from Newcomer and Bessemer Venture Partners, including Mercor, Together AI, Physical Intelligence, and Bedrock Robotics. Together, they span AI’s training data, infrastructure, robot foundation models, and autonomous construction equipment. Congratulations to all on the list.
+Thanks for reading Surfacing. Want more insights like these in your inbox?
+See you next month with more ideas, stories, and moments from across the Emergence ecosystem

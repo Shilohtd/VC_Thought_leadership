@@ -1,0 +1,81 @@
+How TDK Ventures built a privacy-first website that measures usefulness without tracking visitors
+A venture firm’s website is often its first handshake with an entrepreneur. Before a deck is shared, before a meeting is scheduled, before trust is earned in conversation, a founder may already have formed an impression of who we are and how we operate.
+At TDK Ventures, one of our core values is Entrepreneurs First. That should not only describe how we invest or how we support our portfolio companies. It should also describe how we design the first digital interaction someone has with us.
+That is why, when we rebuilt tdk-ventures.com, we made a decision that was simple in principle and near-impossible in execution: we would improve the website without using tracking cookies or visitor-level profiling.
+This article is both a reflection and a practical guide. It explains why we made privacy a design principle, and how we built a site that could still deliver performance, searchability, video engagement, analytics, and SEO without relying on tracking cookies. In a follow-up article, I will share more about some of the special features we built to make the site more useful for entrepreneurs, investing partners, and the broader innovation ecosystem.
+The Challenge: Insight Without Identity
+The tension was clear. We wanted to understand what content was useful, which pages were working, how quickly the site loaded, which videos created engagement, and where the user experience could improve. Practical signals such as content popularity, page-load performance, security strength, and device type can help make a website better. They do not require turning visitors into trackable profiles.
+But we did not need to know who a visitor was, where they came from in any personally identifying way, where they went afterward, or anything that would turn curiosity into a surveillance trail.
+The goal became simple to state and hard to implement: measure usefulness, not identity.
+That became our operating principle: insight without identity.
+Privacy as a Design Principle
+Privacy is often treated as a compliance requirement. For us, it became a product-design principle.
+The question was not, “What are we allowed to collect?” The better question was, “What should we collect to improve the experience while still respecting the visitor?”
+Defaults are not neutral. The easiest analytics tools, embedded media players, and marketing platforms often come with assumptions about tracking. If we wanted a different outcome, we needed to design a different system.
+That framing mattered because our digital presence should reflect how we aspire to operate as a venture firm. We do not want to extract value before we create value. That applies to how we invest, how we support entrepreneurs, and how we design our digital infrastructure.
+Our Five Design Constraints
+We partnered with Compelify, a creative agency focused on translating strategy into high-conversion brands and user experiences for venture firms and technology startups, to rebuild our website around five constraints:
+- Visitor privacy without compromise
+- Sustainable page performance
+- World-class user experience
+- Actionable, non-identifying analytics
+- Search engine optimization.
+Those goals created the operating standard for the redesign. We were not trying to make a privacy statement and then bolt technology around it. We were trying to make privacy part of the architecture.
+The Practical Playbook
+Step 1: Define what you will not track
+The first practical step was to define the boundary.
+What we would not permit were tracking cookies or technologies that create user-specific profiles, follow visitors across the web, or collect personal data that was not necessary to improve the site experience. That is important. Without it, privacy language becomes either too vague to be useful or too absolute to be technically credible.
+Note: for the purpose of this article, ‘cookieless’ refers specifically to the absence of tracking cookies or similar technologies used to identify visitors, build user-specific profiles, follow people across the web, or track individual-level behavior. The site may still use functional cookies or similar technologies required for security, performance, or basic site operation.
+Step 2: Replace default analytics with privacy-preserving measurement
+Tracking cookies are not permitted on our website, including in the tools we use to measure engagement. Compelify had to research and test a wide range of tools before we could separate what was genuinely privacy-preserving from what was merely marketed that way.
+That ruled out many common analytics platforms. Google Analytics was one of the first tools we crossed off the list. The question was not whether it was powerful. The question was whether it matched the standard we had set for visitor anonymity.
+Matomo Analytics emerged as a stronger fit because it could be configured in a fully cookieless way, allowing us to understand page-level behavior without building user-specific profiles.
+Step 3: Build a privacy-first reporting architecture
+The breakthrough was realizing that we were initially asking the wrong question. We did not need one perfect replacement for Google Analytics. We needed a privacy-first reporting architecture.
+That architecture became a custom digital dashboard fueled by multiple tools. While this added complexity and maintenance, it allowed us to preserve the principle that mattered most: insight without individual tracking.
+Some of the tools included:
+- Matomo Analytics: A Google Analytics alternative that could be configured fully cookieless.
+- Looker Studio: A reporting and dashboard creation tool that can connect to numerous sources.
+- Catchr: An integration tool interconnecting Matomo to Looker Studio.
+- ListenLayer: An advanced event tracking and multi-platform data collection and automation tool.
+- Reporting Ninja: A reporting tool that connects to Looker Studio for capturing LinkedIn data.
+Together, these tools enabled us to understand visitor behavior and site performance without relying on tracking cookies. The result was not less discipline. It was insight without identity, and a more intentional form of measurement.
+Step 4: Choose privacy-conscious video and content tools
+Video was another important test. YouTube is convenient, familiar, and powerful, but even its privacy-enhanced mode did not meet the standard we wanted.
+We chose Wistia as a high-performance video hosting platform and robust viewer with cookieless analytics. This allowed us to provide a strong video experience, including searchable transcripts, while preserving our commitment to visitor anonymity.
+This mattered because content should be helpful without becoming extractive. Searchable transcripts, timestamped video navigation, and improved content discovery can make a site more useful without requiring a visitor to surrender identity-level data.
+Step 5: Optimize performance as a form of respect
+Performance is also a form of respect. A slow website asks visitors to pay with their time.
+We therefore treated page speed, image handling, responsive design, and global accessibility as part of the privacy-first experience, not as a separate technical workstream. Key choices included:
+- Cloudflare: a global content distribution network to improve performance and reliability
+- Rigorous image compression to maintain load speed and visual quality
+- Use of SVG vector files where appropriate to improve cross-device rendering and performance
+- Global performance optimization to maximize load speed regardless of geography
+The objective was not only to make the website faster. It was to make the experience feel lighter, more intentional, and more respectful of the visitor.
+Step 6: Make content discoverable without forcing capture
+We wanted visitors to find what they needed without forcing them into a funnel.
+That led to several user-experience decisions, including advanced sitewide search across titles, text, and tags, searchable video transcripts that hyperlink every word to its timestamp, and content structures designed for efficient discovery.
+To support this, we used Search & Filter, a WordPress plugin, as the foundation for a more robust search experience across titles, text, and tags.
+We also chose to defy certain marketing best practices when third-party tools introduced privacy concerns outside our control. For example, our Introduction Deck and our library of earned media coverage open in separate browser tabs instead of being embedded directly on our site (Canva does not yet allow cookieless options).
+This is a subtle but important point. A visitor should be able to learn from our content without being trapped into a tracking flow.
+Step 7: Express the brand without losing the parent-company context
+The redesign also required a careful balance between venture-specific identity and the broader TDK brand. We wanted the site to reflect TDK Ventures’ role as a forward-looking investment arm while still honoring the credibility, history, and design framework of TDK Corporation.
+That balance showed up in the selection of colors, typography, iconography, and graphical elements. The goal was not to separate ourselves from TDK, but to clarify our role within the TDK ecosystem.
+The Tradeoffs We Accepted
+None of this was the easiest path. The privacy-first stack required more testing, more integration work, more maintenance, and more judgment calls. Some tools were less mature than mainstream alternatives. Some reporting required custom connections. Some marketing practices had to be reconsidered.
+But this was the point. If values never create tradeoffs, they are probably not operating principles yet.
+For us, the tradeoff was worth it. The website now gives us useful, actionable, site-level insight while avoiding the collection of personal data from visitors. It also gives entrepreneurs, partners, journalists, and other stakeholders a more intentional first experience with TDK Ventures.
+Lessons for Other Venture Firms, Startups, and Corporate Innovators
+A privacy-first website is not only a technical project. It is a strategy, governance, and brand project. For firms considering a similar approach, these are the lessons I would emphasize:
+· Start by defining what you refuse to collect. The most important design choice is the boundary.
+· Separate useful site-level insight from user-level tracking. Analytics can improve the experience without identifying the visitor.
+· Treat analytics as an architecture problem, not only a software-selection problem. The answer may be a system, not a single tool.
+· Expect integration complexity if you reject default platforms. Privacy-first design often requires more work, not less.
+· Make privacy, performance, user experience, and SEO work together. These should not be competing priorities.
+· Use the website as a proof point for your values. Visitors will experience your operating philosophy before they read your positioning.
+What Comes Next
+This article focused on the privacy architecture behind the redesign. In a follow-up piece, I plan to share more about the features we built to make the website especially useful for entrepreneurs and investing partners, including content no other VCs or CVCs ever share on their website, and how content discovery, searchable media, and structured information can help people find the right insights faster.
+The broader lesson is simple. The next generation of digital presence should not be judged only by conversion rates, traffic growth, or search performance. It should also be judged by what it asks visitors to give up in order to engage.
+For venture firms, especially those that claim to be founder-first, the standard should be higher.
+Trust is not a message on a homepage. It is a design choice. And in a privacy-first digital world, the standard should be clear: insight without identity.
+Insight Without Identity was originally published in TDK Ventures on Medium, where people are continuing the conversation by highlighting and responding to this story.

@@ -1,0 +1,22 @@
+Let me put a stake in the ground before it becomes consensus: Claude is like the new browser for work.
+On stage at Startup Grind with Derek Andersen, I made this exact call to founders: “Claude is the new browser for work. When Netscape happened, it was a gateway to the internet. Now the world is moving from using software apps to getting work done, and Claude is becoming the gateway for work.”
+You can watch the full conversation on Startup Grind’s YouTube channel.
+Netscape organized the Internet by becoming the gateway to every website. The App Store organized mobile. Claude is becoming the gateway to how work gets done, and it’s happening faster than either of those shifts did.
+We are moving from systems of record and intelligence to systems of work. I am calling this layer Work as a Service, or WaaS. The applications stay where they are. The orchestration moves up to the agent. The interface becomes intent.
+Anthropic’s release pace this year is one signal. What started as partnerships with companies like Figma is increasingly looking like a replacement. Claude Code reset coding workflows in months. Claude for Everything stretched into security, sales, marketing, finance, and legal. Claude Cowork is positioning itself as the embedded teammate inside Slack, email, and the rest of how work actually gets done.
+Where others see disruption, I see a redrawing of the next decade of software value. If you take the analogy seriously, it tells you which layer to build at, which layer to bypass, and what kind of company is going to compound from here.
+Before the browser, every desktop app had its own UI, and its own quirks. The browser unified access to information, abstracted away the protocols underneath, and over time became the default starting point for almost everything you did online.
+Claude is doing the same thing for work, only faster.
+You stop thinking about which app to open and start thinking about what outcome you want. The agent determines which CRM to pull from, which doc to draft against, which calendar to clear, and which dashboard to interpret. The interface becomes intent. Execution happens in the background.
+The analogy holds in three important ways:
+- Both Claude and the browser are horizontal layers that sit above existing applications and reduce context switching across them.
+- Both become the primary entry point, and whoever owns the entry point owns user attention, intent, and orchestration.
+- Both shift power away from individual apps. Underneath the browser, websites competed to be the best information source. Underneath Claude, applications will compete to be the best data source and execution endpoint.
+Where the analogy breaks is the most important part. Browsers were passive. You navigated them. Claude is active. It suggests, decides, and executes on your behalf. That is a far bigger shift than what the browser delivered.
+Bottom line: If the browser was the front door to the internet, Claude is becoming the front door for work.
+I covered the deeper version of the pizza software model shift in my newsletter on the Rise of Personalized and Headless Software. Software is becoming headless across the enterprise stack, with agents doing the work and the interface fading into the background. That raises an obvious question. When software goes headless, who becomes the head? My answer is Claude.
+The cleanest mental model I can offer: in the SaaS era, you won by getting users into your product. In the Claude era, you win by being the thing the AI agent calls.
+Here is what that means in practice.
+Apps do not go away in this world. They get hollowed out at the interface layer and recompose around the agent. We are entering what I call the Collaborative Intelligence era, where humans and agents work together to ship more product, more innovation, and more wealth than humans could ever create alone.
+The most valuable company of the next decade may not be the best app. It may be whatever sits between you and all of your apps and decides what gets done. That kind of company wins by becoming the system the agent reaches for first.
+Browsers unbundled websites. Claude is going to unbundle applications.

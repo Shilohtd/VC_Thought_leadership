@@ -1,0 +1,6766 @@
+{
+ ".406 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.406ventures.com/feed/"
+  ],
+  "firm": ".406 Ventures",
+  "home": "https://www.406ventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.406ventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "1414 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.1414ventures.com/blog-feed.xml"
+  ],
+  "firm": "1414 Ventures",
+  "home": "https://www.1414ventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.1414ventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "1834 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "1834 Ventures",
+  "home": "https://1834.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://1834.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "1st Course Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "1st Course Capital",
+  "home": "https://www.1cc.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.1cc.vc/sitemap.xml"
+  ],
+  "substack": [
+   "https://foodsystem.substack.com"
+  ],
+  "youtube": []
+ },
+ "2045 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "2045 Ventures",
+  "home": "https://www.2045vc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.2045vc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "500 Global": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "500 Global",
+  "home": "https://500.co/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://strapi.500.co/api/sitemap/index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "5AM Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://5amventures.com/feed/",
+   "https://5amventures.com/blog/feed/",
+   "https://5amventures.com/news/feed/",
+   "https://5amventures.com/insights/feed/"
+  ],
+  "firm": "5AM Ventures",
+  "home": "https://5amventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://5amventures.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "645 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "645 Ventures",
+  "home": "https://645ventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://645ventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "7wire Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.7wireventures.com/feed/"
+  ],
+  "firm": "7wire Ventures",
+  "home": "https://www.7wireventures.com/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/top-of-the-ladder-by-7wire-ventures/id6785393756",
+   "https://open.spotify.com/show/033GCEOF4TkNtTMBmd84sL"
+  ],
+  "sitemaps": [
+   "https://www.7wireventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "82VS": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://82vs.com/feed/"
+  ],
+  "firm": "82VS",
+  "home": "https://82vs.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://82vs.com/sitemap_index.xml",
+   "https://alloytx.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "AI Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "AI Capital",
+  "home": "https://www.ai.vc",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ai.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "AI Triangle Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "AI Triangle Ventures",
+  "home": "https://www.aitrianglevc.com",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.aitrianglevc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "ARCH Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.archventure.com/feed/",
+   "https://www.archventure.com/news/feed/"
+  ],
+  "firm": "ARCH Venture Partners",
+  "home": "https://www.archventure.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.archventure.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "ATEL Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://atel.com/feed"
+  ],
+  "firm": "ATEL Ventures",
+  "home": "https://atel.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://atel.com/wp-sitemap.xml",
+   "https://atel.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Acario Innovation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://acarioinnovation.com/feed/"
+  ],
+  "firm": "Acario Innovation",
+  "home": "https://acarioinnovation.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://acarioinnovation.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Accel": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Accel",
+  "home": "https://www.accel.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.accel.com/sitemap.xml",
+   "https://accel.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@AccelVC"
+  ]
+ },
+ "Accomplice": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Accomplice",
+  "home": "https://accomplice.co/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://accomplice.co/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Activate Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)> | render: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://activatecp.com/\nCa",
+  "feeds": [],
+  "firm": "Activate Capital",
+  "home": "https://activatecp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Activate Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://activatevp.com/feed/",
+   "https://activatevp.com/blog/feed/",
+   "https://activatevp.com/news/feed/",
+   "https://activatevp.com/insights/feed/"
+  ],
+  "firm": "Activate Venture Partners",
+  "home": "https://activatevp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://activatevp.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Adams Capital Management": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Adams Capital Management",
+  "home": "https://www.acm.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Adams Street Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.adamsstreetpartners.com/feed/",
+   "https://www.adamsstreetpartners.com/home-2-2/feed/",
+   "https://www.adamsstreetpartners.com/news/feed/",
+   "https://www.adamsstreetpartners.com/insights/feed/"
+  ],
+  "firm": "Adams Street Partners",
+  "home": "https://www.adamsstreetpartners.com//",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.adamsstreetpartners.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Aditum Bio": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Aditum Bio",
+  "home": "https://www.aditumbio.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.aditumbio.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Advaita Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Advaita Capital",
+  "home": "https://www.advaitacap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Advantage Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.advantagecap.com/feed/",
+   "https://www.advantagecap.com/news/feed/"
+  ],
+  "firm": "Advantage Capital Partners",
+  "home": "https://www.advantagecap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.advantagecap.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@advantagecapital9627"
+  ]
+ },
+ "Airbus Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Airbus Ventures",
+  "home": "https://www.airbusventures.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Ajim Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Ajim Capital",
+  "home": "https://ajimcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ajimcapital.com/sitemap.xml"
+  ],
+  "substack": [
+   "https://ajimcapital.substack.com"
+  ],
+  "youtube": [
+   "https://youtube.com/@ajimcapital",
+   "https://youtube.com/@euniceajim"
+  ]
+ },
+ "Akkadian Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Akkadian Ventures",
+  "home": "https://akkadian.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://akkadian.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "All Seasons Capital Management": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.ascm.com/feed/",
+   "https://www.ascm.com/blog/feed/",
+   "https://www.ascm.com/news/feed/"
+  ],
+  "firm": "All Seasons Capital Management",
+  "home": "https://www.ascm.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ascm.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "AlleyCorp": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://alleycorp.com/feed/",
+   "https://alleycorp.com/blog/feed/",
+   "https://alleycorp.com/news/feed/",
+   "https://alleycorp.com/insights/feed/"
+  ],
+  "firm": "AlleyCorp",
+  "home": "https://alleycorp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://alleycorp.com/wp-sitemap.xml"
+  ],
+  "substack": [
+   "https://alleycorp.substack.com"
+  ],
+  "youtube": []
+ },
+ "Alpha Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://alphapartners.com/feed/",
+   "https://alphapartners.com/news/feed/"
+  ],
+  "firm": "Alpha Partners",
+  "home": "https://alphapartners.com/",
+  "medium": [],
+  "podcasts": [
+   "https://open.spotify.com/show/0ekpNfWwZH1tR4WFqajbkU",
+   "https://podcasts.apple.com/us/podcast/driving-alpha/id1739450552"
+  ],
+  "sitemaps": [
+   "https://alphapartners.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@AlphaPartners"
+  ]
+ },
+ "Alphaket Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Alphaket Capital",
+  "home": "https://alphaket.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://alphaket.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Alsop Louie Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Alsop Louie Partners",
+  "home": "https://www.alsop-louie.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Altira Group LLC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.altiragroup.com/feed/",
+   "https://www.altiragroup.com/news/feed/"
+  ],
+  "firm": "Altira Group LLC",
+  "home": "https://www.altiragroup.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.altiragroup.com/sitemap_index.xml",
+   "http://www.altiragroup.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Altos Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Altos Ventures",
+  "home": "https://altos.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://altos.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Amazon": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.aboutamazon.com/rss/feed.rss"
+  ],
+  "firm": "Amazon",
+  "home": "https://www.aboutamazon.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.aboutamazon.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Amity Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Amity Ventures",
+  "home": "https://amity.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Amplify Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Amplify Partners",
+  "home": "https://www.amplifypartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Andreessen Horowitz": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Andreessen Horowitz",
+  "home": "https://a16z.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://a16z.com/sitemap_index.xml"
+  ],
+  "substack": [
+   "https://a16z.substack.com"
+  ],
+  "youtube": [
+   "https://www.youtube.com/@a16z"
+  ]
+ },
+ "Applied Research Institute": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.theari.us/feed.xml"
+  ],
+  "firm": "Applied Research Institute",
+  "home": "https://www.theari.us/en/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [
+   "https://www.theari.us/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Arboretum Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.arboretumvc.com/feed/"
+  ],
+  "firm": "Arboretum Ventures",
+  "home": "https://www.arboretumvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.arboretumvc.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Ascension Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Ascension Ventures",
+  "home": "https://ascensionventures.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ascensionventures.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Asset Management Company": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://assetman.com/feed/",
+   "https://assetman.com/blog/feed/",
+   "https://assetman.com/news/feed/",
+   "https://assetman.com/insights/feed/"
+  ],
+  "firm": "Asset Management Company",
+  "home": "https://assetman.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://assetman.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "At One Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "At One Ventures",
+  "home": "https://www.atoneventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.atoneventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Atlas Venture": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://atlasventure.com/feed/",
+   "https://atlasventure.com/news/feed/"
+  ],
+  "firm": "Atlas Venture",
+  "home": "https://atlasventure.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://atlasventure.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Averin Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Averin Capital",
+  "home": "https://www.averincapital.com/",
+  "medium": [],
+  "podcasts": [
+   "https://open.spotify.com/show/4973xWYmBUeQDgZ7wwCeAp"
+  ],
+  "sitemaps": [
+   "https://www.averincapital.com/sitemaps-1-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@averin-capital"
+  ]
+ },
+ "B Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://b.capital/feed/",
+   "https://b.capital/news/feed/"
+  ],
+  "firm": "B Capital",
+  "home": "https://b.capital/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://b.capital/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Bain Capital Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://baincapitalventures.com/feed.xml",
+   "https://baincapitalventures.com/feed/insights.xml",
+   "https://baincapitalventures.com/feed/news.xml",
+   "https://baincapitalventures.com/feed/portfolio.xml"
+  ],
+  "firm": "Bain Capital Ventures",
+  "home": "https://baincapitalventures.com",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://baincapitalventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@BainCapitalVentures"
+  ]
+ },
+ "Ballistic Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ballisticventures.com/feed/"
+  ],
+  "firm": "Ballistic Ventures",
+  "home": "https://ballisticventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ballisticventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Battery Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.battery.com/feed/",
+   "https://www.battery.com/blog/feed/",
+   "https://www.battery.com/news/feed/"
+  ],
+  "firm": "Battery Ventures",
+  "home": "https://www.battery.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.battery.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/batteryventures"
+  ]
+ },
+ "BayMed Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "BayMed Venture Partners",
+  "home": "https://www.baymedvp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.baymedvp.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Ben Franklin Technology Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://benfranklin.org/feed/",
+   "https://benfranklin.org/blog/feed/",
+   "https://benfranklin.org/news/feed/",
+   "https://benfranklin.org/insights/feed/"
+  ],
+  "firm": "Ben Franklin Technology Partners",
+  "home": "https://benfranklin.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://benfranklin.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Benchmark": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Benchmark",
+  "home": "https://www.benchmark.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Bessemer Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Bessemer Venture Partners",
+  "home": "https://www.bvp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.bvp.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@BessemerVenturePartners"
+  ]
+ },
+ "BioGenerator Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "BioGenerator Ventures",
+  "home": "https://www.biogeneratorventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.biogeneratorventures.com/sitemap/sitemap"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Black Opal Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.blackopalventures.com/blog-feed.xml"
+  ],
+  "firm": "Black Opal Ventures",
+  "home": "https://www.blackopalventures.com/",
+  "medium": [
+   "https://medium.com/@tarabishopmd"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.blackopalventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Blank Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Blank Ventures",
+  "home": "https://www.blank.com/portfolio",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [
+   "https://blank.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "BlueYard Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "BlueYard Capital",
+  "home": "https://blueyard.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://blueyard.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Bold Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://boldcapitalpartners.com/sitemap.rss",
+   "https://boldcapitalpartners.com/news/feed"
+  ],
+  "firm": "Bold Capital Partners",
+  "home": "https://boldcapitalpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Bond Capital Management": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Bond Capital Management",
+  "home": "https://www.bondcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.bondcap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Boot64 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://boot64.com/feed/",
+   "https://boot64.com/news/feed/"
+  ],
+  "firm": "Boot64 Ventures",
+  "home": "https://boot64.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://boot64.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Borealis Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Borealis Ventures",
+  "home": "https://www.borealis.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.borealis.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Breakthrough Energy Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Breakthrough Energy Ventures",
+  "home": "https://www.breakthroughenergy.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.breakthroughenergy.org/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@breakthrough-energy"
+  ]
+ },
+ "Bridgex Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Bridgex Ventures",
+  "home": "https://bridgex.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://bridgex.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Bright Minds Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Bright Minds Capital",
+  "home": "https://brightmindscp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://brightmindscp.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "CIVC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "CIVC",
+  "home": "https://ci.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ci.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "CRV": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "CRV",
+  "home": "https://www.crv.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.crv.com/sitemap.xml",
+   "https://crv.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCRibw5FGtD3nnkIq787Znhw"
+  ]
+ },
+ "CVS Health Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "CVS Health Ventures",
+  "home": "https://www.cvshealthventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.cvshealthventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Caduceus Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://caduceus.vc/feed/",
+   "https://caduceus.vc/insights/feed/"
+  ],
+  "firm": "Caduceus Capital Partners",
+  "home": "https://caduceus.vc",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://caduceus.vc/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Canaan Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Canaan Partners",
+  "home": "https://www.canaan.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Cancer Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://cancerfund.com/feed/"
+  ],
+  "firm": "Cancer Fund",
+  "home": "https://cancerfund.com",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://cancerfund.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Canvas Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Canvas Ventures",
+  "home": "https://canvas.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://canvas.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCP7jQ-Axi1bHvIHL7PTlPmA"
+  ]
+ },
+ "Capital Eleven": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://capitaleleven.com/feed/",
+   "https://capitaleleven.com/blog/feed/",
+   "https://capitaleleven.com/news/feed/",
+   "https://capitaleleven.com/insights/feed/"
+  ],
+  "firm": "Capital Eleven",
+  "home": "https://capitaleleven.com",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://capitaleleven.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Capital Factory": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Capital Factory",
+  "home": "https://capitalfactory.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://capitalfactory.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "CapitalG": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "CapitalG",
+  "home": "https://capitalg.com/",
+  "medium": [
+   "https://medium.com/capitalg"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://capitalg.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Cardinal Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Cardinal Partners",
+  "home": "https://www.cardinalpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "CareQuest Innovation Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://carequestinnovation.com/feed/",
+   "https://carequestinnovation.com/sitemap.rss",
+   "https://carequestinnovation.com/news/feed/",
+   "https://carequestinnovation.com/insights/feed/"
+  ],
+  "firm": "CareQuest Innovation Partners",
+  "home": "https://carequestinnovation.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://carequestinnovation.com/sitemap.xml",
+   "https://carequestinnovation.com/sitemap.rss"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@carequestinnovationpartner9550"
+  ]
+ },
+ "Catalyst Health Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://chv.vc/feed/"
+  ],
+  "firm": "Catalyst Health Ventures",
+  "home": "https://chv.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://chv.vc/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Catalyst Investors": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://catalyst.com/sample-page/feed/",
+   "https://catalyst.com/feed/",
+   "https://catalyst.com/library/feed"
+  ],
+  "firm": "Catalyst Investors",
+  "home": "https://catalyst.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://catalyst.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "CatchLight Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "CatchLight Capital Partners",
+  "home": "https://www.catchlightcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.catchlightcap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Centana Growth Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.centana.com/feed/"
+  ],
+  "firm": "Centana Growth Partners",
+  "home": "https://www.centana.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.centana.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Chevron Technology Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Chevron Technology Ventures",
+  "home": "https://www.chevron.com/what-we-do/technology-and-innovation",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/the-energy-tailgate/id1896867884",
+   "https://open.spotify.com/show/7uyOGT7smRLdcmo5xqFTJq"
+  ],
+  "sitemaps": [
+   "https://www.chevron.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/chevron"
+  ]
+ },
+ "Chingona Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Chingona Ventures",
+  "home": "https://www.chingona.ventures/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.chingona.ventures/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "CincyTech": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "CincyTech",
+  "home": "https://www.cincytechusa.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.cincytechusa.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@cincytech"
+  ]
+ },
+ "Cistern Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Cistern Capital",
+  "home": "https://cistern-capital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Citi Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Citi Ventures",
+  "home": "http://www.citi.com/ventures",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.citi.com/credit-cards/cards-sitemap.xml",
+   "https://www.citi.com/credit-cards/ckc-sitemap.xml",
+   "https://www.citi.com/small-business/small-business-sitemap.xml",
+   "https://www.citi.com/small-business/small-business-hosted-sitemap.xml",
+   "https://www.citi.com/banking/small-business-guide-sitemap.xml",
+   "https://www.citi.com/banking/banking-sitemap.xml",
+   "https://www.citi.com/banking/pbg-sitemap.xml",
+   "https://www.citi.com/mortgage/mortgage-sitemap.xml",
+   "https://www.citi.com/mortgage/mortgage-hosted-sitemap.xml",
+   "https://www.citi.com/travel/travel-sitemap.xml",
+   "https://www.citi.com/travel/travel-guide-hosted-sitemap.xml",
+   "https://www.citi.com/personal-loans/personal-loans-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Clarevia Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.clarevia.com/feed/",
+   "https://www.clarevia.com/blog/feed/",
+   "https://www.clarevia.com/news/feed/",
+   "https://www.clarevia.com/insights/feed/"
+  ],
+  "firm": "Clarevia Ventures",
+  "home": "https://www.clarevia.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.clarevia.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Columbia Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://colcap.com/feed/"
+  ],
+  "firm": "Columbia Capital",
+  "home": "https://colcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://colcap.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Comcast Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://comcastventures.com/feed/",
+   "https://comcastventures.com/blog/feed/",
+   "https://comcastventures.com/news/feed/",
+   "https://comcastventures.com/insights/feed/"
+  ],
+  "firm": "Comcast Ventures",
+  "home": "https://comcastventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://comcastventures.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Congruent Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Congruent Ventures",
+  "home": "https://www.congruentvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [
+   "https://congruent.substack.com"
+  ],
+  "youtube": []
+ },
+ "Connecticut Innovations": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ctinnovations.com/feed/",
+   "https://ctinnovations.com/feed/atom/",
+   "https://ctinnovations.com/sample-page/feed/"
+  ],
+  "firm": "Connecticut Innovations",
+  "home": "https://ctinnovations.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ctinnovations.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Context Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.contextvc.com/home-impact?format=rss"
+  ],
+  "firm": "Context Ventures",
+  "home": "https://www.contextvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.contextvc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Copper Sky Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Copper Sky Capital",
+  "home": "https://copperskycapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://copperskycapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Correlation Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://correlationvc.com/feed/"
+  ],
+  "firm": "Correlation Ventures",
+  "home": "https://correlationvc.com/",
+  "medium": [
+   "https://medium.com/correlation-ventures"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://correlationvc.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Cortado Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://cortado.ventures/feed/",
+   "https://cortado.ventures/news/feed/",
+   "https://cortado.ventures/insights/feed/"
+  ],
+  "firm": "Cortado Ventures",
+  "home": "https://cortado.ventures/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://cortado.ventures/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Costanoa Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Costanoa Ventures",
+  "home": "https://www.costanoa.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.costanoa.vc/sitemap.xml",
+   "https://costanoa.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Cottonwood Technology": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.cottonwood.vc/feed/"
+  ],
+  "firm": "Cottonwood Technology",
+  "home": "https://www.cottonwood.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.cottonwood.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/c/CottonwoodTechnologyFund"
+  ]
+ },
+ "Craft Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Craft Ventures",
+  "home": "https://www.craftventures.com//",
+  "medium": [
+   "https://medium.com/craft-ventures"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.craftventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@craft_ventures"
+  ]
+ },
+ "Creative Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Creative Ventures",
+  "home": "https://www.creativeventures.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.creativeventures.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Cross Creek Advisors": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Cross Creek Advisors",
+  "home": "https://www.crosscreek.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.crosscreek.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Crosslink Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.crosslinkcapital.com/feed/",
+   "https://www.crosslinkcapital.com/news/feed"
+  ],
+  "firm": "Crosslink Capital",
+  "home": "https://www.crosslinkcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.crosslinkcapital.com/sitemap_index.xml",
+   "https://www.crosslinkcapital.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Crossroads Health Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://crossroadshealthventures.com/feed/"
+  ],
+  "firm": "Crossroads Health Ventures",
+  "home": "https://crossroadshealthventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://crossroadshealthventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "CureDuchenne": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://cureduchenne.org/feed/",
+   "https://cureduchenne.org/blog/feed/",
+   "https://cureduchenne.org/news/feed/"
+  ],
+  "firm": "CureDuchenne",
+  "home": "https://cureduchenne.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://cureduchenne.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/CureDuchenneMD",
+   "http://www.youtube.com/user/CureDuchenneMD"
+  ]
+ },
+ "DBL\u00a0Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.dbl.vc/feed/"
+  ],
+  "firm": "DBL\u00a0Partners",
+  "home": "https://www.dbl.vc/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "DCM\u00a0Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "DCM\u00a0Ventures",
+  "home": "https://www.dcm.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.dcm.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "DCVC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "DCVC",
+  "home": "https://www.dcvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.dcvc.com/sitemaps-1-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Deciens": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Deciens",
+  "home": "https://deciens.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://deciens.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Deerfield Management Company": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Deerfield Management Company",
+  "home": "https://deerfield.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://deerfield.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Dell Technologies Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Dell Technologies Capital",
+  "home": "https://www.delltechnologiescapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Detroit Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Detroit Venture Partners",
+  "home": "https://www.detroit.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.detroit.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Differential Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.differential.vc/news?format=rss"
+  ],
+  "firm": "Differential Ventures",
+  "home": "https://www.differential.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.differential.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "DigitalDx Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "DigitalDx Ventures",
+  "home": "https://www.digitaldxventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.digitaldxventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Drive Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Drive Capital",
+  "home": "https://drivecapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://drivecapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/c/DriveCapital"
+  ]
+ },
+ "ECMC Foundation \u2013 Education Innovation Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "ECMC Foundation \u2013 Education Innovation Ventures",
+  "home": "https://www.ecmcfoundation.org/what-we-do/education-innovation-ventures",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [
+   "https://www.ecmcfoundation.org/sitemap.xml",
+   "https://www.ecmcfoundation.org/sitemapxml/"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCkua8ql9yMPKBq8XeMhjorA"
+  ]
+ },
+ "Echo Health Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.echohealthventures.com/feed/",
+   "https://www.echohealthventures.com/home/feed/",
+   "https://www.echohealthventures.com/news/feed/"
+  ],
+  "firm": "Echo Health Ventures",
+  "home": "https://www.echohealthventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.echohealthventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Elm Street Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.elmvc.com/feed/",
+   "https://www.elmvc.com/blog/feed/",
+   "https://www.elmvc.com/news/feed/",
+   "https://www.elmvc.com/insights/feed/"
+  ],
+  "firm": "Elm Street Ventures",
+  "home": "https://www.elmvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.elmvc.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Emergence Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Emergence Capital Partners",
+  "home": "https://www.emcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.emcap.com/sitemap.xml"
+  ],
+  "substack": [
+   "https://emcap.substack.com"
+  ],
+  "youtube": [
+   "https://youtube.com/@emergencecap"
+  ]
+ },
+ "Empire State Development \u2013 New York Ventures": {
+  "beehiiv": [],
+  "blocked": true,
+  "error": "",
+  "feeds": [],
+  "firm": "Empire State Development \u2013 New York Ventures",
+  "home": "https://esd.ny.gov/doing-business-ny/venture-capital",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Epidarex Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://epidarex.com/feed/",
+   "https://epidarex.com/blog/feed/",
+   "https://epidarex.com/news/feed/",
+   "https://epidarex.com/insights/feed/"
+  ],
+  "firm": "Epidarex Capital",
+  "home": "https://epidarex.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://epidarex.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Eudemian Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Eudemian Ventures",
+  "home": "https://www.eudemian.vc/",
+  "medium": [
+   "https://medium.com/@raoul_45741"
+  ],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Evans Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://evanscapital.com/feed/",
+   "https://evanscapital.com/news/feed/"
+  ],
+  "firm": "Evans Capital",
+  "home": "https://evanscapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://evanscapital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Everest Group": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Everest Group",
+  "home": "https://www.everestusa.net/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.everestusa.net/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "F-Prime Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.fprimecapital.com/feed/",
+   "https://www.fprimecapital.com/blog/feed/"
+  ],
+  "firm": "F-Prime Capital Partners",
+  "home": "https://www.fprimecapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.fprimecapital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "F.A. Muhsen Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "F.A. Muhsen Capital",
+  "home": "https://famuhsen.vc/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "FOVC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "FOVC",
+  "home": "https://www.fo.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.fo.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Felicis Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Felicis Ventures",
+  "home": "https://www.felicis.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.felicis.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@felicis_ventures"
+  ]
+ },
+ "Ferocity Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Ferocity Capital",
+  "home": "https://www.ferocitycap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ferocitycap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Fidelity Investments": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Fidelity Investments",
+  "home": "https://www.fidelity.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.fidelity.com/sitemap.xml",
+   "https://www.fidelity.com/videositemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/fidelityinvestments"
+  ]
+ },
+ "Fin Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Fin Capital",
+  "home": "https://www.fin.capital/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "First Round Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "First Round Capital",
+  "home": "https://www.firstround.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.firstround.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@FirstRoundCapital"
+  ]
+ },
+ "FirstMile Ventures": {
+  "beehiiv": [
+   "https://embeds.beehiiv.com"
+  ],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.firstmilevc.com/blog/feed"
+  ],
+  "firm": "FirstMile Ventures",
+  "home": "https://www.firstmilevc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.firstmilevc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Flare Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.flarecapital.com/feed/",
+   "https://www.flarecapital.com/insights/feed/"
+  ],
+  "firm": "Flare Capital Partners",
+  "home": "https://www.flarecapital.com/",
+  "medium": [],
+  "podcasts": [
+   "https://open.spotify.com/show/4fX8X2gaa6qIsrU5Za82D4"
+  ],
+  "sitemaps": [
+   "https://www.flarecapital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@flarecapitalpartners"
+  ]
+ },
+ "Floodgate": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.floodgate.com/insights/rss.xml"
+  ],
+  "firm": "Floodgate",
+  "home": "https://www.floodgate.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Flourish Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://flourishventures.com/feed/",
+   "https://flourishventures.com/news/feed/"
+  ],
+  "firm": "Flourish Ventures",
+  "home": "https://flourishventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://flourishventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@flourishventures2082"
+  ]
+ },
+ "Forerunner Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Forerunner Ventures",
+  "home": "https://www.forerunnerventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.forerunnerventures.com/sitemap.xml",
+   "https://forerunnerventures.com/sitemap.xml"
+  ],
+  "substack": [
+   "https://kirstengreen.substack.com",
+   "https://artofventuring.substack.com",
+   "https://samanthaod.substack.com",
+   "https://forerunnerventures.substack.com"
+  ],
+  "youtube": []
+ },
+ "ForgePoint Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://forgepointcap.com/feed/",
+   "https://forgepointcap.com/blog/feed/",
+   "https://forgepointcap.com/news/feed/",
+   "https://forgepointcap.com/insights/feed/"
+  ],
+  "firm": "ForgePoint Capital",
+  "home": "https://forgepointcap.com/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/proactive-network-threat-detection-with-ricardo/id1700991734"
+  ],
+  "sitemaps": [
+   "https://forgepointcap.com/sitemap.xml"
+  ],
+  "substack": [
+   "https://mofsafety.substack.com"
+  ],
+  "youtube": []
+ },
+ "Forte Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://forteventures.com/feed/",
+   "https://forteventures.com/blog/feed/",
+   "https://forteventures.com/news/feed/",
+   "https://forteventures.com/insights/feed/"
+  ],
+  "firm": "Forte Ventures",
+  "home": "https://forteventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://forteventures.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "FortySix Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "FortySix Venture Capital",
+  "home": "https://www.46.capital/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.46.capital/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Foundation Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Foundation Capital",
+  "home": "https://foundationcapital.com/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/joanne-chen-foundation-capital-on-the-great-reorg/id1785419533"
+  ],
+  "sitemaps": [
+   "https://foundationcapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@foundation-capital"
+  ]
+ },
+ "Founders Circle Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.founderscircle.com/feed/"
+  ],
+  "firm": "Founders Circle Capital",
+  "home": "https://www.founderscircle.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.founderscircle.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Foundry": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://foundry.vc/index.xml"
+  ],
+  "firm": "Foundry",
+  "home": "https://foundry.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://foundry.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Frist Cressey Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://fcventures.com/feed/"
+  ],
+  "firm": "Frist Cressey Ventures",
+  "home": "https://fcventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://fcventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Front Porch Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Front Porch Venture Partners",
+  "home": "https://www.frontporchvp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.frontporchvp.com/sitemap-index.xml",
+   "https://www.frontporchvp.com/sitemap.xml"
+  ],
+  "substack": [
+   "https://threerockers.substack.com"
+  ],
+  "youtube": []
+ },
+ "Fulcrum Equity Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.fulcrumep.com/feed/",
+   "https://www.fulcrumep.com/blog/feed/",
+   "https://www.fulcrumep.com/news/feed/"
+  ],
+  "firm": "Fulcrum Equity Partners",
+  "home": "https://www.fulcrumep.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.fulcrumep.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCW-b0DK5b1I7wQaXZRZEeBQ"
+  ]
+ },
+ "Funders Club Management": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Funders Club Management",
+  "home": "https://fundersclub.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://fundersclub.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "G Squared": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "G Squared",
+  "home": "https://gsquared.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://gsquared.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "GSR Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "GSR Ventures",
+  "home": "https://gsrventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "GV": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "GV",
+  "home": "https://www.gv.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.gv.com/sitemap.xml",
+   "https://www.gv.com/sitemap-news.xml",
+   "https://www.gv.com/sitemap-video.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Gaingels": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://gaingels.com/feed/"
+  ],
+  "firm": "Gaingels",
+  "home": "https://gaingels.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://gaingels.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Geekdom": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://geekdomfund.com/feed/",
+   "https://geekdomfund.com/blog/feed/",
+   "https://geekdomfund.com/news/feed/",
+   "https://geekdomfund.com/insights/feed/"
+  ],
+  "firm": "Geekdom",
+  "home": "https://geekdomfund.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://geekdomfund.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Gener8tor": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.gener8tor.com/news?format=rss"
+  ],
+  "firm": "Gener8tor",
+  "home": "https://www.gener8tor.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.gener8tor.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "General Catalyst": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "General Catalyst",
+  "home": "https://www.generalcatalyst.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.generalcatalyst.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "General Purpose Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "General Purpose Venture Capital",
+  "home": "https://www.generalpurpose.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.generalpurpose.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Genoa Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.genoavc.com/landing?format=rss",
+   "https://www.genoavc.com/news?format=rss"
+  ],
+  "firm": "Genoa Ventures",
+  "home": "https://www.genoavc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.genoavc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Glasswing Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://glasswing.vc/feed/",
+   "https://glasswing.vc/news/feed/",
+   "https://glasswing.vc/resources/feed/"
+  ],
+  "firm": "Glasswing Ventures",
+  "home": "https://glasswing.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://glasswing.vc/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Global Health Investment Corporation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ghicfunds.org/feed.xml"
+  ],
+  "firm": "Global Health Investment Corporation",
+  "home": "https://ghicfunds.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Glynn Capital Management": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.glynncapital.com/home-ii?format=rss",
+   "https://www.glynncapital.com/news?format=rss"
+  ],
+  "firm": "Glynn Capital Management",
+  "home": "https://www.glynncapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.glynncapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Golden Seeds": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Golden Seeds",
+  "home": "https://www.goldenseeds.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.goldenseeds.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Golub Growth": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://golubgrowth.com/feed/",
+   "https://golubgrowth.com/blog/feed/",
+   "https://golubgrowth.com/news/feed",
+   "https://golubgrowth.com/insights/feed"
+  ],
+  "firm": "Golub Growth",
+  "home": "https://golubgrowth.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://golubgrowth.com/index.php?sitemap=1",
+   "https://golubgrowth.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Graphene Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Graphene Ventures",
+  "home": "https://graphenevc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://graphenevc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Greycroft": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.greycroft.com/feed/",
+   "https://www.greycroft.com/blog/feed/"
+  ],
+  "firm": "Greycroft",
+  "home": "https://www.greycroft.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.greycroft.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "GroveStreet": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "GroveStreet",
+  "home": "https://www.grovestreet.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.grovestreet.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Harbert Growth Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Harbert Growth Partners",
+  "home": "https://www.harbert.net/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.harbert.net/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Harlem Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://harlem.capital/feed/",
+   "https://harlem.capital/sitemap.rss",
+   "https://harlem.capital/blog/feed/",
+   "https://harlem.capital/resources/feed/"
+  ],
+  "firm": "Harlem Capital Partners",
+  "home": "https://harlem.capital/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://harlem.capital/sitemap.xml",
+   "https://harlem.capital/sitemap.rss",
+   "https://harlem.capital/sitemap_index.xml"
+  ],
+  "substack": [
+   "https://harlemcapital.substack.com"
+  ],
+  "youtube": []
+ },
+ "Hatzimemos/Libby": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Hatzimemos/Libby",
+  "home": "https://h-l.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@HL_Ventures"
+  ]
+ },
+ "Headline": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Headline",
+  "home": "https://headline.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://headline.com/sitemap-0.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@headlinevc"
+  ]
+ },
+ "Health Velocity Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Health Velocity Capital",
+  "home": "https://www.healthvelocitycapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Health Wildcatters": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.healthwildcatters.com/news?format=rss"
+  ],
+  "firm": "Health Wildcatters",
+  "home": "https://www.healthwildcatters.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.healthwildcatters.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Heinz Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Heinz Ventures",
+  "home": "https://www.heinzventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.heinzventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "High Alpha": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "High Alpha",
+  "home": "https://www.highalpha.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.highalpha.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Honda Innovations Silicon Valley": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://xcelerator.hondainnovations.com/feed/",
+   "https://xcelerator.hondainnovations.com/sitemap.rss",
+   "https://xcelerator.hondainnovations.com/blog/feed/",
+   "https://xcelerator.hondainnovations.com/news/feed/"
+  ],
+  "firm": "Honda Innovations Silicon Valley",
+  "home": "https://xcelerator.hondainnovations.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://xcelerator.hondainnovations.com/sitemap.xml",
+   "https://xcelerator.hondainnovations.com/sitemap.rss"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "How Women Invest": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.howwomeninvest.com/blog-feed.xml"
+  ],
+  "firm": "How Women Invest",
+  "home": "https://www.howwomeninvest.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.howwomeninvest.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "IBM Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "IBM Ventures",
+  "home": "https://www.ibm.com/ventures",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ibm.com/content/sitemap/href-sitemap-index.xml",
+   "https://www.ibm.com/content/dam/adobe-cms/IBM_Adobe_Sitemap.xml",
+   "https://www.ibm.com/mysupport/s/sitemap.xml",
+   "https://www.ibm.com/us-en.sitemap.news-sitemap.xml",
+   "https://www.ibm.com/docs/en/sitemap.xml",
+   "https://www.ibm.com/quantum/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@IBM"
+  ]
+ },
+ "ICON Quantum Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1035)> | render: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://iconqventures.com/",
+  "feeds": [],
+  "firm": "ICON Quantum Ventures",
+  "home": "https://iconqventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "ICONIQ": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "ICONIQ",
+  "home": "https://www.iconiq.com/",
+  "medium": [],
+  "podcasts": [
+   "https://open.spotify.com/show/0341vmT19V74Jj9fzTdRHr",
+   "https://podcasts.apple.com/us/podcast/the-new-hiring-filter/id6798864256"
+  ],
+  "sitemaps": [
+   "https://www.iconiq.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@ICONIQCapital"
+  ]
+ },
+ "IVP": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "IVP",
+  "home": "https://www.ivp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ivp.com/sitemap.xml"
+  ],
+  "substack": [
+   "https://shravannarayen.substack.com"
+  ],
+  "youtube": []
+ },
+ "Icon Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://iconventures.com/feed/",
+   "https://iconventures.com/news/feed/"
+  ],
+  "firm": "Icon Ventures",
+  "home": "https://iconventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://iconventures.com/sitemap_index.xml",
+   "http://iconventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Illumina Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.illuminaventures.com/feed/"
+  ],
+  "firm": "Illumina Ventures",
+  "home": "https://www.illuminaventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.illuminaventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Illuminate Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://illuminate.com/feed/",
+   "https://illuminate.com/blog/feed/",
+   "https://illuminate.com/news/feed/",
+   "https://illuminate.com/insights/feed/"
+  ],
+  "firm": "Illuminate Ventures",
+  "home": "https://illuminate.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://illuminate.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/IlluminateVC"
+  ]
+ },
+ "Impact Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Impact Venture Capital",
+  "home": "https://ci.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ci.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "In-Q-Tel Inc.": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "In-Q-Tel Inc.",
+  "home": "https://www.iqt.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.iqt.org/sitemap.xml"
+  ],
+  "substack": [
+   "https://iqtupdates.substack.com"
+  ],
+  "youtube": [
+   "https://www.youtube.com/c/IQT-INC"
+  ]
+ },
+ "Indicator Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Indicator Ventures",
+  "home": "https://www.indicatorventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Initialized Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Initialized Capital",
+  "home": "https://initialized.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://initialized.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Inner Loop Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://innerloopcap.com/feed/",
+   "https://innerloopcap.com/news/feed/"
+  ],
+  "firm": "Inner Loop Capital",
+  "home": "https://innerloopcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://innerloopcap.com/sitemap_index.xml",
+   "http://innerloopcap.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "InnoCom Bio Equities": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.innocombio.com/news?format=rss"
+  ],
+  "firm": "InnoCom Bio Equities",
+  "home": "https://www.innocombio.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.innocombio.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Innovation Partnerships at the University of Michigan": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Innovation Partnerships at the University of Michigan",
+  "home": "https://innovationpartnerships.umich.edu/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [
+   "https://innovationpartnerships.umich.edu/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Insight Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.insightpartners.com/feed/"
+  ],
+  "firm": "Insight Partners",
+  "home": "https://www.insightpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.insightpartners.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Intel Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Intel Capital",
+  "home": "https://www.intelcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "InterWest Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "InterWest Partners",
+  "home": "https://www.interwest.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Intersouth Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Intersouth Partners",
+  "home": "https://www.intersouth.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.intersouth.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "JAZZ Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://jazzvp.com/sample-page/feed/",
+   "https://jazzvp.com/feed/"
+  ],
+  "firm": "JAZZ Venture Partners",
+  "home": "https://jazzvp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://jazzvp.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "JMI Equity": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "JMI Equity",
+  "home": "https://www.jmi.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.jmi.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Jeffries Family Office": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "timed out | render: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"http://www.the",
+  "feeds": [],
+  "firm": "Jeffries Family Office",
+  "home": "http://www.thejeffriesfamilyoffice.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "JobsOhio Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.jobsohioventures.com/feed/"
+  ],
+  "firm": "JobsOhio Ventures",
+  "home": "https://www.jobsohioventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.jobsohioventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Johnson & Johnson Innovation \u2013 JJDC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Johnson & Johnson Innovation \u2013 JJDC",
+  "home": "https://jnjinnovation.com/venture-investing-jjdc",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://jnjinnovation.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Juvo Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://juvovc.org/feed/"
+  ],
+  "firm": "Juvo Ventures",
+  "home": "https://juvovc.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://juvovc.org/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Keiretsu Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://keiretsucapital.com/feed/"
+  ],
+  "firm": "Keiretsu Capital",
+  "home": "https://www.keiretsucapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Keyhorse Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Keyhorse Capital",
+  "home": "https://www.keyhorse.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.keyhorse.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Kickstart": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Kickstart",
+  "home": "https://kickstart.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://kickstart.com/sitemap.xml",
+   "https://www.kickstart.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@kickstartfund"
+  ]
+ },
+ "Kirenaga Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://kirenaga.com/feed/"
+  ],
+  "firm": "Kirenaga Partners",
+  "home": "https://kirenaga.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://kirenaga.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Kleiner Perkins": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.kleinerperkins.com/feed/"
+  ],
+  "firm": "Kleiner Perkins",
+  "home": "https://www.kleinerperkins.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.kleinerperkins.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@KleinerPerkinsVideos"
+  ]
+ },
+ "Kline Hill Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://klinehill.com/feed/",
+   "https://klinehill.com/sitemap.rss"
+  ],
+  "firm": "Kline Hill Partners",
+  "home": "https://klinehill.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://klinehill.com/sitemap.xml",
+   "https://klinehill.com/sitemap.rss"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Lauder Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Lauder Partners",
+  "home": "https://www.lauderpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.lauderpartners.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Lavrock Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Lavrock Ventures",
+  "home": "https://www.lavrockvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.lavrockvc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Lerer Hippeau Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Lerer Hippeau Ventures",
+  "home": "https://www.lererhippeau.com/",
+  "medium": [
+   "https://medium.com/@lererhippeau",
+   "https://medium.com/lerer-hippeau-ventures"
+  ],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Life Sciences Greenhouse Investments": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Life Sciences Greenhouse Investments",
+  "home": "https://www.lsgpa.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.lsgpa.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Lightspeed Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Lightspeed Venture Partners",
+  "home": "https://www.lsvp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.lsvp.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@lightspeedvp"
+  ]
+ },
+ "Lightstone Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.lightstonevc.com/feed/",
+   "https://www.lightstonevc.com/blog/feed/",
+   "https://www.lightstonevc.com/insights/feed/",
+   "https://www.lightstonevc.com/perspectives/feed/"
+  ],
+  "firm": "Lightstone Ventures",
+  "home": "https://www.lightstonevc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.lightstonevc.com/sitemap.xml",
+   "https://www.lightstonevc.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Little Bristol Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://littlebristolpartners.com/feed/",
+   "https://littlebristolpartners.com/blog/feed/",
+   "https://littlebristolpartners.com/news/feed/",
+   "https://littlebristolpartners.com/insights/feed/"
+  ],
+  "firm": "Little Bristol Partners",
+  "home": "https://littlebristolpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://littlebristolpartners.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Lobby Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://lobby.vc/feed/",
+   "https://lobby.vc/blog/feed/",
+   "https://lobby.vc/insights/feed/",
+   "https://lobby.vc/perspectives/feed/"
+  ],
+  "firm": "Lobby Capital",
+  "home": "https://lobby.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://lobby.vc/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Lockheed Martin Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Lockheed Martin Ventures",
+  "home": "https://www.lockheedmartin.com/en-us/who-we-are/lockheed-martin-ventures.html",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.lockheedmartin.com/sitemap.xml",
+   "https://www.lockheedmartin.com/sitemap-en-us.xml",
+   "https://www.lockheedmartin.com/sitemap-en-au.xml",
+   "https://www.lockheedmartin.com/sitemap-en-gb.xml",
+   "https://www.lockheedmartin.com/sitemap-en-il.xml",
+   "https://www.lockheedmartin.com/sitemap-he-il.xml",
+   "https://www.lockheedmartin.com/sitemap-en-kr.xml",
+   "https://www.lockheedmartin.com/sitemap-ko-kr.xml",
+   "https://www.lockheedmartin.com/sitemap-en-ca.xml",
+   "https://www.lockheedmartin.com/sitemap-fr-ca.xml",
+   "https://www.lockheedmartin.com/sitemap-en-jp.xml",
+   "https://www.lockheedmartin.com/sitemap-ja-jp.xml",
+   "https://www.lockheedmartin.com/sitemap-en-de.xml",
+   "https://www.lockheedmartin.com/sitemap-de-de.xml",
+   "https://www.lockheedmartin.com/sitemap-en-sa.xml",
+   "https://www.lockheedmartin.com/sitemap-en-ae.xml",
+   "https://www.lockheedmartin.com/sitemap-en-mde.xml",
+   "https://www.lockheedmartin.com/sitemap-ar-sa.xml",
+   "https://www.lockheedmartin.com/sitemap-ar-ae.xml",
+   "https://www.lockheedmartin.com/sitemap-ar-mde.xml",
+   "https://www.lockheedmartin.com/sitemap-en-pl.xml",
+   "https://www.lockheedmartin.com/sitemap-pl-pl.xml",
+   "https://www.lockheedmartin.com/sitemap-en-gr.xml",
+   "https://www.lockheedmartin.com/sitemap-gr-gr.xml",
+   "https://www.lockheedmartin.com/sitemap-en-dk.xml",
+   "https://www.lockheedmartin.com/sitemap-da-dk.xml",
+   "https://www.lockheedmartin.com/sitemap-en-ro.xml",
+   "https://www.lockheedmartin.com/sitemap-ro-ro.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "http://www.youtube.com/user/LockheedMartinVideos"
+  ]
+ },
+ "Lombardstreet Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://lombardstreet.vc/feed/",
+   "https://lombardstreet.vc/blog/feed/",
+   "https://lombardstreet.vc/news/feed/",
+   "https://lombardstreet.vc/insights/feed/"
+  ],
+  "firm": "Lombardstreet Ventures",
+  "home": "https://lombardstreet.vc/",
+  "medium": [
+   "https://medium.com/lombardstreet-io"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://lombardstreet.vc/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Longitude Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.longitudecapital.com/feed/",
+   "https://www.longitudecapital.com/blog/feed/"
+  ],
+  "firm": "Longitude Capital",
+  "home": "https://www.longitudecapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.longitudecapital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Lontra Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Lontra Ventures",
+  "home": "https://lontraventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Louisiana Innovation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://la.io/feed/"
+  ],
+  "firm": "Louisiana Innovation",
+  "home": "https://la.io/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://la.io/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@LouisianaInnovation"
+  ]
+ },
+ "Lux Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Lux Capital",
+  "home": "https://www.luxcapital.com/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/securities/id1615629580",
+   "https://open.spotify.com/show/5sf0vsf3BMRhHDhHpdpyoi"
+  ],
+  "sitemaps": [
+   "https://www.luxcapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "MFV Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.mfvpartners.com/feed/",
+   "https://www.mfvpartners.com/blog/feed/",
+   "https://www.mfvpartners.com/news/feed/",
+   "https://www.mfvpartners.com/insights/feed/"
+  ],
+  "firm": "MFV Partners",
+  "home": "https://www.mfvpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.mfvpartners.com/wp-sitemap.xml"
+  ],
+  "substack": [
+   "https://mfvpartners.substack.com"
+  ],
+  "youtube": []
+ },
+ "MGV.VC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "MGV.VC",
+  "home": "https://www.mgv.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "MPM BioImpact": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://mpmbioimpact.com/feed/",
+   "https://mpmbioimpact.com/news/feed/"
+  ],
+  "firm": "MPM BioImpact",
+  "home": "https://mpmbioimpact.com//",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://mpmbioimpact.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Mairs & Power VC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Mairs & Power VC",
+  "home": "https://mairsandpower.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Manhattan Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Manhattan Venture Partners",
+  "home": "https://www.mvp.vc",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Martinson Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.martinsonventures.com/feed/",
+   "https://www.martinsonventures.com/news/feed/"
+  ],
+  "firm": "Martinson Ventures",
+  "home": "https://www.martinsonventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.martinsonventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Maryland TEDCO": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Maryland TEDCO",
+  "home": "https://www.tedcomd.com/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Material Impact": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.materialimpact.com/feed/",
+   "https://www.materialimpact.com/blog/feed/"
+  ],
+  "firm": "Material Impact",
+  "home": "https://www.materialimpact.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.materialimpact.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Matrix": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Matrix",
+  "home": "https://matrix.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://matrix.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Mayfield Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.mayfield.com/feed/"
+  ],
+  "firm": "Mayfield Fund",
+  "home": "https://www.mayfield.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.mayfield.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "McKinney Innovation Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://mckinneyedc.com/feed/",
+   "https://uniquemckinney.com/feed/",
+   "https://uniquemckinney.com/blog/feed/"
+  ],
+  "firm": "McKinney Innovation Fund",
+  "home": "https://uniquemckinney.com/innovation-fund/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://uniquemckinney.com/sitemap.xml",
+   "https://mckinneyedc.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "MedMountain Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "MedMountain Ventures",
+  "home": "https://mmv.vc",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Medical Excellence Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://medexcelcap.com/feed/",
+   "https://medexcelcap.com/sample-page/feed/",
+   "https://medexcelcap.com/blog/feed/"
+  ],
+  "firm": "Medical Excellence Capital",
+  "home": "https://medexcelcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://medexcelcap.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Menlo Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://menlovc.com/feed/"
+  ],
+  "firm": "Menlo Ventures",
+  "home": "https://menlovc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://menlovc.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Mercury Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Mercury Fund",
+  "home": "https://www.mercuryfund.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.mercuryfund.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Meritech Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Meritech Capital Partners",
+  "home": "https://www.meritechcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.meritechcapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Metallum Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://metallumvc.com/feed/",
+   "https://metallumvc.com/blog/feed/",
+   "https://metallumvc.com/news/feed/",
+   "https://metallumvc.com/insights/feed/"
+  ],
+  "firm": "Metallum Ventures",
+  "home": "https://metallumvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://metallumvc.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Mighty Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://mighty.capital/feed/"
+  ],
+  "firm": "Mighty Capital",
+  "home": "https://mighty.capital/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Mission Biocapital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.missionbiocapital.com/feed/",
+   "https://www.missionbiocapital.com/news/feed/"
+  ],
+  "firm": "Mission Biocapital",
+  "home": "https://www.missionbiocapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.missionbiocapital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Moderne Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Moderne Ventures",
+  "home": "https://www.moderneventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.moderneventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UC-2-swwt3iynlzMLk3YMjOw"
+  ]
+ },
+ "Moneta Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://moneta.vc/feed/",
+   "https://moneta.vc/news/feed/"
+  ],
+  "firm": "Moneta Ventures",
+  "home": "https://moneta.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://moneta.vc/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Moore Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Moore Venture Partners",
+  "home": "https://www.moorevp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Morgenthaler Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.morgenthaler.com/feed/",
+   "https://www.morgenthaler.com/blog/feed/",
+   "https://www.morgenthaler.com/news/feed/",
+   "https://www.morgenthaler.com/insights/feed/"
+  ],
+  "firm": "Morgenthaler Ventures",
+  "home": "https://www.morgenthaler.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.morgenthaler.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "NGP Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "NGP Capital",
+  "home": "https://www.ngpcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ngpcap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCwqCHnifQ7HBF7Y3-d72qIQ"
+  ]
+ },
+ "NVIDIA": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "NVIDIA",
+  "home": "https://www.nvidia.com/en-us/startups/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.nvidia.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "http://www.youtube.com/user/nvidia",
+   "https://www.youtube.com/user/nvidia"
+  ]
+ },
+ "NVNG Investment Advisors": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://nvngia.com/feed/"
+  ],
+  "firm": "NVNG Investment Advisors",
+  "home": "https://nvngia.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://nvngia.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Needham Funds": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.needhamfunds.com/feed/"
+  ],
+  "firm": "Needham Funds",
+  "home": "https://www.needhamfunds.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.needhamfunds.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "New Enterprise Associates": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.nea.com/feed"
+  ],
+  "firm": "New Enterprise Associates",
+  "home": "https://www.nea.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.nea.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCTU3mQDqk3QyB4WeDQwZ1YQ"
+  ]
+ },
+ "New York City Economic Development Corporation": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "New York City Economic Development Corporation",
+  "home": "https://edc.nyc/7f7c01e221604f25/?ssa=6d874429-1241-41da-8f4b-663e6e841d51&ssb=75314208349&ssc=https%3A%2F%2Fedc.nyc%2F&ssi=195f0935-ee12-459d-aac9-b261310239d3&ssk=botmanager_support@radware.com&ssm=07344786508402289100581735100092&ssn=f39ea9d7daaacea9a3c104f54ba54bbf14873abe668e-b418-407c-a62984&sso=22ffa669-91992e9ce6266c9db0cd3a1c41cf7c7b49bc7648cfb10bba&ssp=21505789471796195074179618638285766&ssq=61240774470774607228944707601537118917085&ssr=MTYwLjc5LjEwNi4xMzQ=&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzYWJlNjY4ZS1iNDE4LTQwN2MtYTY2OS05MTk5MmU5Y2U2MjYxLTE3OTYxNDQ3MDczNjIwLTAwMDQ5MDBhNDM5OTVlODBhOTQxMCIsInJkIjoiZWRjLm55YyIsInV6bXgiOiI3ZmMwMDAxYjQ0Zjk5Yi01NjVkLTRiNzMtYTg3ZC01NmY5Zjg1ZmZjNjgxLTE3OTYxNDQ3MDczNjIwLTAxMGQxMTFmYzNkN2NjMGY0MjExMCIsImNkb20iOiJodHRwczovL2VkYy5ueWMifQ==",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://edc.nyc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "NewBuild.VC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "NewBuild.VC",
+  "home": "https://www.newbuildvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.newbuildvc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "NewView Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "NewView Capital",
+  "home": "https://www.nvc.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.nvc.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Next Frontier Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Next Frontier Capital",
+  "home": "https://nextfrontiercapital.com/",
+  "medium": [],
+  "podcasts": [
+   "https://open.spotify.com/show/3QmRDvPwUDGLjlxtDxffet"
+  ],
+  "sitemaps": [
+   "https://nextfrontiercapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Next Legacy Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Next Legacy Partners",
+  "home": "https://www.nextlegacy.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.nextlegacy.com/sitemaps-1-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "NextFab Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://nextfabventures.com/feed/"
+  ],
+  "firm": "NextFab Ventures",
+  "home": "https://nextfabventures.com",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://nextfabventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Non Sibi Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Non Sibi Ventures",
+  "home": "https://www.nonsibi.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.nonsibi.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "North Carolina Biotechnology Center": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.ncbiotech.org/news/feed"
+  ],
+  "firm": "North Carolina Biotechnology Center",
+  "home": "https://www.ncbiotech.org/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Northpond Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.npv.vc/feed/",
+   "https://www.npv.vc/sample-page/feed/",
+   "https://www.npv.vc/news/feed/"
+  ],
+  "firm": "Northpond Ventures",
+  "home": "https://www.npv.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.npv.vc/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Norwest Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Norwest Venture Partners",
+  "home": "https://www.norwest.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.norwest.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@NorwestVP"
+  ]
+ },
+ "Notable Capital": {
+  "beehiiv": [
+   "https://subscribe-forms.beehiiv.com"
+  ],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Notable Capital",
+  "home": "https://www.notablecap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.notablecap.com/sitemap.xml",
+   "https://notablecap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@NotableCapital"
+  ]
+ },
+ "Novartis Venture Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.nvfund.com/rss.xml"
+  ],
+  "firm": "Novartis Venture Fund",
+  "home": "https://www.nvfund.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.nvfund.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Novo Holdings": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Novo Holdings",
+  "home": "https://novoholdings.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://novoholdings.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "OCA Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "OCA Ventures",
+  "home": "https://www.ocaventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ocaventures.com/sitemap-index.xml",
+   "https://www.ocaventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "OVNI Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "OVNI Capital",
+  "home": "https://www.ovni.capital/",
+  "medium": [],
+  "podcasts": [
+   "https://open.spotify.com/show/6OzMPfb2caZU3ks0Isaw9O"
+  ],
+  "sitemaps": [
+   "https://www.ovni.capital/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@OVNIcapital"
+  ]
+ },
+ "Oak HC/FT": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Oak HC/FT",
+  "home": "https://www.oakhcft.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.oakhcft.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Oak Investment Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.oakvc.com/feed/"
+  ],
+  "firm": "Oak Investment Partners",
+  "home": "https://www.oakvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.oakvc.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Ohio Innovation Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Ohio Innovation Fund",
+  "home": "https://ohioinnovationfund.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ohioinnovationfund.com/sitemap.xml",
+   "https://oif-canvas-start.lovable.app/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Olympus Innovation Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://olympusamerica.com/rss.xml"
+  ],
+  "firm": "Olympus Innovation Ventures",
+  "home": "https://olympusamerica.com/olympus-venture-capital",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCVNs486f1499waYRbP8WdFA",
+   "https://www.youtube.com/@OlympusCorporation"
+  ]
+ },
+ "Omega Funds": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)> | render: Page.goto: net::ERR_CERT_DATE_INVALID at https://omegafunds.net/\nCall log:\n  - n",
+  "feeds": [],
+  "firm": "Omega Funds",
+  "home": "https://omegafunds.net/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "One Way Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "One Way Ventures",
+  "home": "https://www.onewayvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Origin Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.originventures.com/blog?format=rss"
+  ],
+  "firm": "Origin Ventures",
+  "home": "https://www.originventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.originventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Ossian Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Ossian Capital",
+  "home": "https://www.ossiancap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Owl Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Owl Ventures",
+  "home": "https://www.owlvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "PROOF": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "PROOF",
+  "home": "https://www.proof.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@PROOFVC"
+  ]
+ },
+ "Pachamama Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Pachamama Ventures",
+  "home": "https://www.pachamamavc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.pachamamavc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Pappas Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.pappas-capital.com/feed/"
+  ],
+  "firm": "Pappas Capital",
+  "home": "https://www.pappas-capital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.pappas-capital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Paradigm": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Paradigm",
+  "home": "https://www.paradigm.xyz/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.paradigm.xyz/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Parallel 18": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://parallel18.com/feed/",
+   "https://parallel18.com/blog/feed/"
+  ],
+  "firm": "Parallel 18",
+  "home": "https://parallel18.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://parallel18.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UC7DhsLie2qLz3rFe4FqUGrQ"
+  ]
+ },
+ "Parkway Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Parkway Venture Capital",
+  "home": "https://www.parkway.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Pathway to Cures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.pathwaytocures.org/feed/",
+   "https://www.pathwaytocures.org/news/feed/"
+  ],
+  "firm": "Pathway to Cures",
+  "home": "https://www.pathwaytocures.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.pathwaytocures.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Pavey Family Investments": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error no host given> | render: Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall l",
+  "feeds": [],
+  "firm": "Pavey Family Investments",
+  "home": "https://",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Pelion Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Pelion Venture Partners",
+  "home": "https://pelionvp.com/",
+  "medium": [
+   "https://medium.com/@kristymuir"
+  ],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/the-io-podcast-investor-operator/id1678642609",
+   "https://open.spotify.com/show/0J92LTLgpHe8C0CzEaCBDG",
+   "https://podcasts.apple.com/us/podcast/id1678642609",
+   "https://podcasts.apple.com/us/podcast/the-investor-operator-io-podcast/id1678642609"
+  ],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCayuY0VO95kQTUXJvh9T0oQ",
+   "https://www.youtube.com/@IO-Podcast"
+  ]
+ },
+ "Physical Fund": {
+  "beehiiv": [
+   "https://subscribe-forms.beehiiv.com"
+  ],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Physical Fund",
+  "home": "https://physical.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://physical.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Playground Global": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Playground Global",
+  "home": "https://www.playground.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Plum Alley Investments": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Plum Alley Investments",
+  "home": "https://plumalley.co/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://plumalley.co/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Polaris Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://polarispartners.com/feed/",
+   "https://polarispartners.com/blog/feed/",
+   "https://polarispartners.com/news/feed/",
+   "https://polarispartners.com/insights/feed/"
+  ],
+  "firm": "Polaris Partners",
+  "home": "https://polarispartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://polarispartners.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Practical Venture Capital": {
+  "beehiiv": [
+   "https://subscribe-forms.beehiiv.com"
+  ],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Practical Venture Capital",
+  "home": "https://practicalvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://practicalvc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Precursor Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Precursor Ventures",
+  "home": "https://precursorvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://precursorvc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Prelude Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Prelude Ventures",
+  "home": "https://www.preludeventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.preludeventures.com/sitemaps-1-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Presidio Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://presidio-ventures.com/feed/",
+   "https://presidio-ventures.com/news/feed/"
+  ],
+  "firm": "Presidio Ventures",
+  "home": "https://presidio-ventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://presidio-ventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Pritzker Group Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Pritzker Group Venture Capital",
+  "home": "https://www.pritzkergroup.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.pritzkergroup.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Progressive Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Progressive Ventures",
+  "home": "https://progressive.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Quadri Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Quadri Ventures",
+  "home": "https://quadri.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://quadri.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Qualcomm Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.qualcommventures.com/feed/",
+   "https://www.qualcommventures.com/insights/feed/"
+  ],
+  "firm": "Qualcomm Ventures",
+  "home": "https://www.qualcommventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.qualcommventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UC4vkqVrgPzq_4YzyBf1E_ww"
+  ]
+ },
+ "Questa Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Questa Capital",
+  "home": "https://www.questacapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.questacapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "RET Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "RET Ventures",
+  "home": "https://www.ret.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.ret.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Reach Capital": {
+  "beehiiv": [
+   "https://embeds.beehiiv.com",
+   "https://subscribe-forms.beehiiv.com"
+  ],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.reachcapital.com/feed/"
+  ],
+  "firm": "Reach Capital",
+  "home": "https://www.reachcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.reachcapital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@reach.capital"
+  ]
+ },
+ "Recast Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://recastcapital.com/feed/",
+   "https://recastcapital.com/blog/feed/",
+   "https://recastcapital.com/news/feed/",
+   "https://recastcapital.com/insights/feed/"
+  ],
+  "firm": "Recast Capital",
+  "home": "https://recastcapital.com/",
+  "medium": [],
+  "podcasts": [
+   "https://podcasts.apple.com/us/podcast/what-great-questions-to-lp-questions-sound-like-courtney/id1717377179",
+   "https://podcasts.apple.com/us/podcast/supporting-emerging-managers-underrepresented-founders/id1515756053"
+  ],
+  "sitemaps": [
+   "https://recastcapital.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Redpoint Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Redpoint Ventures",
+  "home": "https://www.redpoint.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.redpoint.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@redpoint_ventures"
+  ]
+ },
+ "Redwood Collective": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.redwoodcollective.net/blog-feed.xml"
+  ],
+  "firm": "Redwood Collective",
+  "home": "https://www.redwoodcollective.net/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.redwoodcollective.net/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Relevance Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.relevanceventures.com/news?format=rss"
+  ],
+  "firm": "Relevance Ventures",
+  "home": "https://www.relevanceventures.com",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.relevanceventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Renaissance Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://renvcf.com/feed/"
+  ],
+  "firm": "Renaissance Venture Capital",
+  "home": "https://renvcf.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://renvcf.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Render Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Render Capital",
+  "home": "https://www.render.capital/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.render.capital/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Renegade Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.renegadepartners.com/news/rss.xml"
+  ],
+  "firm": "Renegade Partners",
+  "home": "https://www.renegadepartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.renegadepartners.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Research Corporation Technologies": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://rctech.com/feed/"
+  ],
+  "firm": "Research Corporation Technologies",
+  "home": "https://rctech.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://rctech.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Rethink Impact": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Rethink Impact",
+  "home": "https://www.rethinkimpact.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.rethinkimpact.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Rev1 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.rev1ventures.com/feed/",
+   "https://www.rev1ventures.com/blog/feed/"
+  ],
+  "firm": "Rev1 Ventures",
+  "home": "https://www.rev1ventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.rev1ventures.com/sitemap_index.xml",
+   "https://www.rev1ventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Revolution": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Revolution",
+  "home": "https://www.revolution.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Ridge Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ridge.vc/feed/"
+  ],
+  "firm": "Ridge Ventures",
+  "home": "https://ridge.vc/",
+  "medium": [
+   "https://medium.com/ridgevc"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ridge.vc/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "RiverVest Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://rivervest.com/feed/",
+   "https://rivervest.com/sitemap.rss",
+   "https://rivervest.com/blog/feed/",
+   "https://rivervest.com/news/feed/"
+  ],
+  "firm": "RiverVest Venture Partners",
+  "home": "https://rivervest.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://rivervest.com/sitemap.xml",
+   "https://rivervest.com/sitemap.rss"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Runway Growth Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://runwaygrowth.com/feed/",
+   "https://runwaygrowth.com/news/feed/",
+   "https://runwaygrowth.com/resources/feed/"
+  ],
+  "firm": "Runway Growth Capital",
+  "home": "https://runwaygrowth.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://runwaygrowth.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "S3 Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "S3 Ventures",
+  "home": "https://www.s3vc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.s3vc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "S32": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "S32",
+  "home": "https://www.s32.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.s32.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "SKY VC": {
+  "beehiiv": [
+   "https://subscribe-forms.beehiiv.com"
+  ],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "SKY VC",
+  "home": "https://www.sky-vc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.sky-vc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "SOSV": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://sosv.com/sosv/feed/",
+   "https://sosv.com/feed/",
+   "https://sosv.com/news/feed/"
+  ],
+  "firm": "SOSV",
+  "home": "https://sosv.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://sosv.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCr3_edKFdOwK6I5L081Zy5Q"
+  ]
+ },
+ "SR One Capital Management": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "SR One Capital Management",
+  "home": "https://www.srone.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.srone.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "SV Angel": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f | render: Page.goto: net::ERR_ABORTED at https://www.svangel.com/\nCall log:\n  - navigating",
+  "feeds": [],
+  "firm": "SV Angel",
+  "home": "https://www.svangel.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Salesforce Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.salesforce.com/blog/feed/?bc=OTH",
+   "https://www.salesforce.com/news/feed/?bc=OTH"
+  ],
+  "firm": "Salesforce Ventures",
+  "home": "https://www.salesforce.com/resources/?bc=OTH",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.salesforce.com/sitemap.xml",
+   "https://www.salesforce.com/ap/sitemap.xml",
+   "https://www.salesforce.com/au/sitemap.xml",
+   "https://www.salesforce.com/br/sitemap.xml",
+   "https://www.salesforce.com/ca/sitemap.xml",
+   "https://www.salesforce.com/cn/sitemap.xml",
+   "https://www.salesforce.com/de/sitemap.xml",
+   "https://www.salesforce.com/dk/sitemap.xml",
+   "https://www.salesforce.com/es/sitemap.xml",
+   "https://www.salesforce.com/fi/sitemap.xml",
+   "https://www.salesforce.com/fr/sitemap.xml",
+   "https://www.salesforce.com/fr-ca/sitemap.xml",
+   "https://www.salesforce.com/in/sitemap.xml",
+   "https://www.salesforce.com/it/sitemap.xml",
+   "https://www.salesforce.com/jp/sitemap.xml",
+   "https://www.salesforce.com/kr/sitemap.xml",
+   "https://www.salesforce.com/mx/sitemap.xml",
+   "https://www.salesforce.com/nl/sitemap.xml",
+   "https://www.salesforce.com/no/sitemap.xml",
+   "https://www.salesforce.com/se/sitemap.xml",
+   "https://www.salesforce.com/th/sitemap.xml",
+   "https://www.salesforce.com/tw/sitemap.xml",
+   "https://www.salesforce.com/uk/sitemap.xml",
+   "https://www.salesforce.com/eu/sitemap.xml",
+   "https://www.salesforce.com/sa/sitemap.xml",
+   "https://www.salesforce.com/blog/sitemap_index.xml",
+   "https://www.salesforce.com/au/blog/sitemap_index.xml",
+   "https://www.salesforce.com/br/blog/post-sitemap.xml",
+   "https://www.salesforce.com/ca/blog/post-sitemap.xml",
+   "https://www.salesforce.com/de/blog/post-sitemap.xml",
+   "https://www.salesforce.com/es/blog/post-sitemap.xml",
+   "https://www.salesforce.com/fi/blog/sitemap.xml",
+   "https://www.salesforce.com/fr/blog/post-sitemap.xml",
+   "https://www.salesforce.com/it/blog/post-sitemap.xml",
+   "https://www.salesforce.com/jp/blog/post-sitemap.xml",
+   "https://www.salesforce.com/mx/blog/post-sitemap.xml",
+   "https://www.salesforce.com/nl/blog/post-sitemap.xml",
+   "https://www.salesforce.com/eu/blog/post-sitemap.xml",
+   "https://www.salesforce.com/sitemap-forms.xml",
+   "https://www.salesforce.com/plus-sitemap.xml",
+   "https://www.salesforce.com/plus/api/sitemap.xml",
+   "https://www.salesforce.com/nl/blog/sitemap_index.xml",
+   "https://www.salesforce.com/sitemap-events.xml",
+   "https://www.salesforce.com/au/blog/sf_topic-sitemap.xml",
+   "https://www.salesforce.com/au/blog/page-sitemap.xml",
+   "https://www.salesforce.com/au/blog/post-sitemap.xml",
+   "https://www.salesforce.com/uk/news/sitemap_index.xml",
+   "https://www.salesforce.com/news/page-sitemap.xml",
+   "https://www.salesforce.com/news/post-sitemap.xml",
+   "https://www.salesforce.com/news/sitemap_index.xml",
+   "https://www.salesforce.com/in/blog/post-sitemap.xml",
+   "https://www.salesforce.com/ap/blog/post-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Samsung Catalyst Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://samsungcatalyst.com/feed/",
+   "https://samsungcatalyst.com/news/feed/"
+  ],
+  "firm": "Samsung Catalyst Fund",
+  "home": "https://samsungcatalyst.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://samsungcatalyst.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Sandbox Industries": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Sandbox Industries",
+  "home": "https://www.sandboxindustries.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.sandboxindustries.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Sanderling Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Sanderling Ventures",
+  "home": "https://www.sanderling.com/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Sapphire Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://sapphireventures.com/feed/",
+   "https://sapphireventures.com/perspectives/feed/"
+  ],
+  "firm": "Sapphire Partners",
+  "home": "https://sapphireventures.com/fund-investing/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://sapphireventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCU15ELvJ1AcdL-c_-n_JCjQ"
+  ]
+ },
+ "Sazze Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.sazze.vc/blog-feed.xml"
+  ],
+  "firm": "Sazze Partners",
+  "home": "https://www.sazze.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.sazze.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Scale Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Scale Venture Partners",
+  "home": "https://www.scalevp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.scalevp.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@scalevp"
+  ]
+ },
+ "Scout Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Scout Ventures",
+  "home": "https://www.scout.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Seae Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Seae Ventures",
+  "home": "https://seaeventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://seaeventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Sequoia Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://framerusercontent.com/assets/GpmrTzNsLmJsIrEg6agPVhBW6w.xml"
+  ],
+  "firm": "Sequoia Capital",
+  "home": "https://sequoiacap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://sequoiacap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/sequoiacapital"
+  ]
+ },
+ "Shadow Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Shadow Ventures",
+  "home": "https://shadow.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://shadow.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Shield Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Shield Capital",
+  "home": "https://shieldcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://shieldcap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Sierra Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.sierraventures.com/blog/rss.xml"
+  ],
+  "firm": "Sierra Ventures",
+  "home": "https://www.sierraventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.sierraventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@sierraventures"
+  ]
+ },
+ "Silverton Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.silvertonpartners.com/feed/"
+  ],
+  "firm": "Silverton Partners",
+  "home": "https://www.silvertonpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.silvertonpartners.com/sitemaps.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Slater Technology Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://slaterfund.com/feed/",
+   "https://slaterfund.com/blog/feed/",
+   "https://slaterfund.com/news/feed/",
+   "https://slaterfund.com/insights/feed/"
+  ],
+  "firm": "Slater Technology Fund",
+  "home": "https://slaterfund.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://slaterfund.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Slauson & Co.": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Slauson & Co.",
+  "home": "https://www.slauson.co/",
+  "medium": [
+   "https://medium.com/slausonandco",
+   "https://medium.com/alpaca-vc",
+   "https://medium.com/@austinlac"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.slauson.co/sitemap.xml"
+  ],
+  "substack": [
+   "https://slausonandco.substack.com"
+  ],
+  "youtube": [
+   "https://www.youtube.com/channel/UCil3you9RhttXVLVyKY_5fw"
+  ]
+ },
+ "Snatched Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Snatched Ventures",
+  "home": "https://snatchedventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Sofinnova Investments": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.sofinnova.com/home/feed/",
+   "https://www.sofinnova.com/feed/"
+  ],
+  "firm": "Sofinnova Investments",
+  "home": "https://www.sofinnova.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.sofinnova.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Spectrum Equity": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Spectrum Equity",
+  "home": "https://www.spectrumequity.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.spectrumequity.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Starship Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Starship Ventures",
+  "home": "https://www.starship.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Stepstone Group": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.stepstonegroup.com/feed/"
+  ],
+  "firm": "Stepstone Group",
+  "home": "https://www.stepstonegroup.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.stepstonegroup.com/sitemaps.xml",
+   "https://www.stepstonegroup.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Sugati Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://sugativentures.com/f.atom",
+   "https://sugativentures.com/f.rss"
+  ],
+  "firm": "Sugati Ventures",
+  "home": "https://sugativentures.com/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Summit Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Summit Partners",
+  "home": "https://www.summitpartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.summitpartners.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Susquehanna Growth Equity": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Susquehanna Growth Equity",
+  "home": "https://www.sgep.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.sgep.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Sutter Hill Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Sutter Hill Ventures",
+  "home": "https://shv.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Switch Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Switch Ventures",
+  "home": "https://www.switch.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.switch.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Synchrony Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Synchrony Ventures",
+  "home": "https://www.synchrony.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.synchrony.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "S\u00edol Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "S\u00edol Venture Capital",
+  "home": "https://www.siol.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.siol.vc/sitemap.xml"
+  ],
+  "substack": [
+   "https://siolvc.substack.com"
+  ],
+  "youtube": []
+ },
+ "TCV": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "TCV",
+  "home": "https://www.tcv.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.tcv.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "TDF Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "TDF Ventures",
+  "home": "https://www.tdfventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.tdfventures.com/sitemap-index.xml",
+   "https://www.tdfventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "TDK Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://tdk-ventures.com/feed/"
+  ],
+  "firm": "TDK Ventures",
+  "home": "https://tdk-ventures.com/",
+  "medium": [
+   "https://medium.com/tdk-ventures",
+   "https://medium.com/@TDKVentures"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://tdk-ventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "TFX Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://tfxcap.com/feed/",
+   "https://tfxcap.com/news/feed/"
+  ],
+  "firm": "TFX Capital",
+  "home": "https://tfxcap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://tfxcap.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Tech Council Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Tech Council Ventures",
+  "home": "https://techcouncilventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://techcouncilventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@techcouncilventures2119"
+  ]
+ },
+ "Tech Square Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://techsquareventures.com/feed/",
+   "https://techsquareventures.com/news/feed/"
+  ],
+  "firm": "Tech Square Ventures",
+  "home": "https://techsquareventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://techsquareventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "TechStars": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "TechStars",
+  "home": "https://www.techstars.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.techstars.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/techstarstv"
+  ]
+ },
+ "Temper Venture Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Temper Venture Capital",
+  "home": "https://temper.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://temper.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Ten Eleven": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.1011vc.com/news/rss.xml"
+  ],
+  "firm": "Ten Eleven",
+  "home": "https://www.1011vc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.1011vc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "The Innovation Space": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://innovationspace.org/blog/feed/"
+  ],
+  "firm": "The Innovation Space",
+  "home": "https://innovationspace.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://innovationspace.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "The Lambda Funds": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "The Lambda Funds",
+  "home": "https://www.lambdafund.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "The Venture Reality Fund": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "The Venture Reality Fund",
+  "home": "https://www.thevrfund.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.thevrfund.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "The Vertical Group": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.vertical-group.com/news/feed"
+  ],
+  "firm": "The Vertical Group",
+  "home": "https://www.vertical-group.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.vertical-group.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Third Point Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Third Point Ventures",
+  "home": "https://www.thirdpointventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Third Rock Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Third Rock Ventures",
+  "home": "https://www.thirdrockventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.thirdrockventures.com/sitemaps-1-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/channel/UCN__nHDMJUkYFjpsXru9F1g"
+  ]
+ },
+ "Thomson Reuters Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Thomson Reuters Ventures",
+  "home": "https://www.trventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Threshold Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Threshold Ventures",
+  "home": "https://threshold.vc",
+  "medium": [
+   "https://medium.com/threshold-ventures"
+  ],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Top Tier Capital Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error [Errno 104] Connection reset by peer> | render: Page.goto: net::ERR_CONNECTION_RESET at https://www.toptiercp.com/\nCall log:\n  -",
+  "feeds": [],
+  "firm": "Top Tier Capital Partners",
+  "home": "https://www.toptiercp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Toyota Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Toyota Ventures",
+  "home": "https://toyota.ventures/",
+  "medium": [
+   "https://medium.com/toyota-ventures",
+   "https://medium.com/@Toyota_Ventures"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://toyota.ventures/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "TransLink Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "TransLink Capital",
+  "home": "https://www.translinkcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Transform Capital Management": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Transform Capital Management",
+  "home": "https://transform.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://transform.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@transformvc"
+  ]
+ },
+ "Treeo VC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://treeo.vc/feed/",
+   "https://treeo.vc/insights/feed/"
+  ],
+  "firm": "Treeo VC",
+  "home": "https://treeo.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://treeo.vc/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Trinity Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Trinity Ventures",
+  "home": "https://www.trinityventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "True Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "True Ventures",
+  "home": "https://www.trueventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.trueventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Tusk Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Tusk Venture Partners",
+  "home": "https://www.tuskventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.tuskventures.com/sitemap.xml"
+  ],
+  "substack": [
+   "https://tuskventures.substack.com"
+  ],
+  "youtube": []
+ },
+ "Two Bear Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Two Bear Capital",
+  "home": "https://www.twobearcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.twobearcapital.com/sitemap-index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Two Meter Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Two Meter Capital",
+  "home": "https://www.twometercapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.twometercapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Type One Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Type One Ventures",
+  "home": "https://type1ventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "U.S. Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.usvp.com/feed/",
+   "https://www.usvp.com/sample-page/feed/",
+   "https://www.usvp.com/news/feed/"
+  ],
+  "firm": "U.S. Venture Partners",
+  "home": "https://www.usvp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.usvp.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "UVA Licensing & Ventures Group": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "UVA Licensing & Ventures Group",
+  "home": "https://lvg.virginia.edu/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/user/uvainnovation"
+  ]
+ },
+ "Ulu Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://uluventures.com/feed/",
+   "https://uluventures.com/blog/feed/",
+   "https://uluventures.com/news/feed/",
+   "https://uluventures.com/insights/feed/"
+  ],
+  "firm": "Ulu Ventures",
+  "home": "https://uluventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://uluventures.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Uncork Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Uncork Capital",
+  "home": "https://uncorkcapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://uncorkcapital.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Upfront Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Upfront Ventures",
+  "home": "https://upfront.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Valia Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.valia.vc/news?format=rss"
+  ],
+  "firm": "Valia Ventures",
+  "home": "https://www.valia.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.valia.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Vanedge Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.vanedgecapital.com/feed/",
+   "https://www.vanedgecapital.com/blog/feed/",
+   "https://www.vanedgecapital.com/news/feed/",
+   "https://www.vanedgecapital.com/insights/feed/"
+  ],
+  "firm": "Vanedge Capital",
+  "home": "https://www.vanedgecapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.vanedgecapital.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Vantage Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.vantagepartners.com/insights/rss.xml"
+  ],
+  "firm": "Vantage Partners",
+  "home": "https://www.vantagepartners.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.vantagepartners.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Venrock": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.venrock.com/home/feed/",
+   "https://www.venrock.com/feed",
+   "https://www.venrock.com/rss",
+   "https://www.venrock.com/blog/feed"
+  ],
+  "firm": "Venrock",
+  "home": "https://www.venrock.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.venrock.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Vensana Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.vensanacap.com/feed/"
+  ],
+  "firm": "Vensana Capital",
+  "home": "https://www.vensanacap.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.vensanacap.com/sitemap_index.xml",
+   "http://www.vensanacap.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Versant Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Versant Ventures",
+  "home": "https://www.versantventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.versantventures.com/sitemap.xml",
+   "http://www.versantventures.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Veteran Ventures Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Veteran Ventures Capital",
+  "home": "https://veteranventures.us/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://veteranventures.us/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Vibranium.VC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://vibranium.vc/feed/",
+   "https://vibranium.vc/news/feed/"
+  ],
+  "firm": "Vibranium.VC",
+  "home": "https://vibranium.vc/",
+  "medium": [
+   "https://medium.com/@Vibranium.VC"
+  ],
+  "podcasts": [],
+  "sitemaps": [
+   "https://vibranium.vc/wp-sitemap.xml",
+   "https://vibranium.vc/sitemap.xml",
+   "https://vibranium.vc/sitemap.xml.gz"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Vida Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://vidaventures.com/feed/",
+   "https://vidaventures.com/blog/feed/",
+   "https://vidaventures.com/news/feed/",
+   "https://vidaventures.com/insights/feed/"
+  ],
+  "firm": "Vida Ventures",
+  "home": "https://vidaventures.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://vidaventures.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Virginia Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Virginia Venture Partners",
+  "home": "https://vipc.org/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://vipc.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Volition Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.volitioncapital.com/feed/",
+   "https://www.volitioncapital.com/blog/feed/",
+   "https://www.volitioncapital.com/insights/feed/",
+   "https://www.volitioncapital.com/perspectives/feed/"
+  ],
+  "firm": "Volition Capital",
+  "home": "https://www.volitioncapital.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.volitioncapital.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "WARF": {
+  "beehiiv": [],
+  "blocked": true,
+  "error": "",
+  "feeds": [],
+  "firm": "WARF",
+  "home": "http://www.warf.org",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "WYVC": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://wyomingbusiness.org/feed/",
+   "https://wyomingbusiness.org/news/feed/"
+  ],
+  "firm": "WYVC",
+  "home": "https://wyomingbusiness.org/business/financing/equity/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://wyomingbusiness.org/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Warburg Pincus": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Warburg Pincus",
+  "home": "https://www.warburgpincus.com/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [
+   "https://warburgpincus.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Wells Fargo Strategic Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Wells Fargo Strategic Capital",
+  "home": "https://www.wellsfargo.com/com/financing/strategic-capital/",
+  "medium": [],
+  "podcasts": [],
+  "rendered": true,
+  "sitemaps": [
+   "https://www.wellsfargo.com/seo-sitemap/wellsfargositemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "West Virginia Jobs Investment Trust": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://wvjit.wv.gov/feed/"
+  ],
+  "firm": "West Virginia Jobs Investment Trust",
+  "home": "https://wvjit.wv.gov/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://wvjit.wv.gov/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Westlake Village BioPartners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://westlakebio.com/feed/",
+   "https://westlakebio.com/news/feed/"
+  ],
+  "firm": "Westlake Village BioPartners",
+  "home": "https://westlakebio.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://westlakebio.com/sitemap_index.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Weston Presidio": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "<urlopen error Tunnel connection failed: 502 Bad Gateway> | render: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.westonpresidio.com/\n",
+  "feeds": [],
+  "firm": "Weston Presidio",
+  "home": "https://www.westonpresidio.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "Wing": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Wing",
+  "home": "https://www.wing.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@wing-venture-capital"
+  ]
+ },
+ "Woven Capital": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Woven Capital",
+  "home": "https://woven.toyota/en/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://woven.toyota/sitemap.xml",
+   "https://www.woven.toyota/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": [
+   "https://www.youtube.com/@WovenbyToyota",
+   "https://www.youtube.com/channel/UCiYH_bPYYKf-sR0KsvtceQQ"
+  ]
+ },
+ "Yellow Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Yellow Ventures",
+  "home": "https://yellowventures.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://yellowventures.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Yu Galaxy": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Yu Galaxy",
+  "home": "https://www.yugalaxy.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "ZEA": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://www.zeainc.com/feed/",
+   "https://www.zeainc.com/blog/feed/",
+   "https://www.zeainc.com/news/feed/",
+   "https://www.zeainc.com/insights/feed/"
+  ],
+  "firm": "ZEA",
+  "home": "https://www.zeainc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.zeainc.com/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "Zetta Venture Partners": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "Zetta Venture Partners",
+  "home": "https://www.zettavp.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [],
+  "substack": [],
+  "youtube": []
+ },
+ "aVenture": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "aVenture",
+  "home": "https://aventure.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://aventure.vc/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "eLab Ventures": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [],
+  "firm": "eLab Ventures",
+  "home": "https://www.elabvc.com/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://www.elabvc.com/sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ },
+ "igniteXL Venture": {
+  "beehiiv": [],
+  "blocked": false,
+  "error": "",
+  "feeds": [
+   "https://ignitexl.vc/feed/",
+   "https://ignitexl.vc/blog/feed/",
+   "https://ignitexl.vc/news/feed/",
+   "https://ignitexl.vc/insights/feed/"
+  ],
+  "firm": "igniteXL Venture",
+  "home": "https://ignitexl.vc/",
+  "medium": [],
+  "podcasts": [],
+  "sitemaps": [
+   "https://ignitexl.vc/wp-sitemap.xml"
+  ],
+  "substack": [],
+  "youtube": []
+ }
+}

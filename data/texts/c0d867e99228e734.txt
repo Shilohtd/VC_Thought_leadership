@@ -1,0 +1,78 @@
+Executive Compensation: What Competitive Series A Packages Look Like
+Series A executive compensation sits deliberately below corporate market rates, with equity, variable pay and benefits filling the gap to keep total packages competitive. Founders who get the structure right hire stronger teams and clear investor diligence more cleanly. This guide covers base salary benchmarks, equity grant sizing and vesting structures.
+Base Salary Benchmarks at Series A
+Base salary at Series A sits deliberately below corporate market rates, and that's by design. Understanding where the benchmarks actually fall helps you build offers that are competitive without burning through runway. Market compensation data from venture-backed startups helps frame the ranges below:
+Founder-CEO vs. Hired Executive Pay
+A founder chief executive officer (CEO) who raised between $5 million and $10 million earns about $159,000 in base salary. Founder-CEO base salary generally increases as startups raise more capital. Series A founder-CEO pay generally lands above seed-stage medians.
+The CTO Premium
+The blended average chief technology officer (CTO) salary at Series A is $223,000. That number hides a structural gap that catches many founders off guard. A founding CTO typically earns less than a hired, non-founding CTO, and the gap can be substantial in base salary alone. This premium reflects the reality of recruiting experienced technical leaders away from established companies.
+At Series A, CTO compensation can exceed CEO compensation on average, a dynamic driven by the intense demand for senior technical talent during the product-building phase.
+VP of Sales and Other Leadership Roles
+VP of Sales compensation generally includes a lower base than senior technical leadership and a more meaningful variable component, with commissions making up a substantial share of total on-target earnings. Post-Series A engineering salaries range from $100,000 to $220,000, with the upper band representing senior engineering leadership.
+As an early stage venture capital firm, we see these trade-offs regularly as companies scale from 15 to 50 employees.
+Equity Grants and Option Pool Sizing
+Equity compensates Series A executives for accepting below-market base salaries, and it's the primary mechanism that makes the math work, but only if the upside is meaningful. Getting the grant structure right determines whether your offer competes. Three decisions shape how equity works at Series A: pool size, grant ranges by role and grant timing.
+How Big the Option Pool Should Be
+The standard employee option pool at Series A typically falls between 15 and 20 percent of fully diluted shares, with 20 percent being the most commonly cited benchmark. Investors typically require the pool to be established before the round closes, meaning dilution falls on existing shareholders rather than incoming Series A investors.
+Founders who don't plan for this can be surprised by ownership erosion: after a seed round, the median founding team collectively owns about 56.2 percent of their startup, with ownership typically declining further by Series A.
+Grant Ranges by Role
+Equity grants for senior hires at Series A should be meaningful relative to role scope, strategic weight and the company's current stage. True C-suite hires generally receive larger grants than VP-level hires, and grant sizes compress with each subsequent funding round.
+The rough hierarchy below helps frame how grants usually differ by role, and these differences only make sense when they match the scope and timing of each hire:
+- VP of Engineering: Typically sits at the high end of VP grants because technical leadership is scarce and strategically important during the product-building phase.
+- VP of Product: Usually carries a grant in the same general band as other senior VP roles, reflecting the importance of product leadership at this stage.
+- VP of Sales: Often receives a smaller equity grant than engineering or product leadership because commissions deliver a larger share of total compensation.
+- Director-level roles: Receive smaller grants than VP and C-suite hires, but the awards are still meaningful relative to an early stage company's valuation.
+That hierarchy gives you a practical starting point for grant design across senior roles. It also reinforces a simple pattern: grant size should track both role scope and the degree of company risk the hire is taking on. The exact grant still needs to reflect when the person joins and how much company risk they are taking on.
+Why Timing Affects Grant Size
+Equity grants compress significantly with each funding round. The first VP of Engineering you hire at Series A will usually cost more equity than an equivalent hire later, because the role carries more business risk earlier.
+Hiring senior executives too early is one of the most common mistakes founders make with equity. A chief revenue officer (CRO) hired at Series A, when founder-led sales would be more appropriate, consumes equity that may deliver more value when deployed later against a higher absolute valuation.
+Vesting Structures and Acceleration Clauses
+Vesting is the mechanism that aligns an executive's financial incentives with long-term company building. A competitive Series A package needs a vesting structure that protects the company, rewards commitment and holds up under the scrutiny of future investors. The two structural decisions that shape every offer are the vesting timeline and the acceleration provisions tied to an acquisition.
+The Standard Four-Year Schedule
+A competitive Series A package typically uses a four-year vesting schedule with a one-year cliff, followed by monthly vesting for the remaining 36 months. Nothing vests during the first 12 months. At month 12, 25 percent vests in a single lump sum. From month 13 through month 48, one forty-eighth of the total grant vests each month.
+Deviations from this structure invite questions from both candidates and future investors, so stick with the standard unless you have a principled design reason to change it.
+Single-Trigger vs. Double-Trigger Acceleration
+Acceleration clauses determine what happens to unvested equity when the company is acquired. Single-trigger acceleration vests some or all of an executive's unvested options in one event, typically the sale of the company, but it's not the norm even for founders and key executives.
+Double-trigger acceleration, the investor-preferred standard, requires a sale of the company followed by involuntary termination after closing. Investors prefer double-trigger because single-trigger provisions make the company more expensive to acquire.
+In practice, many senior executives negotiate hybrid provisions. A common structure pairs partial acceleration on acquisition with full vesting of the remainder if the acquirer terminates the executive without cause after closing. Without these protections, executives may have less incentive to support an acquisition opportunity when one arises.
+Performance Bonuses and Variable Compensation
+Variable compensation at Series A works best when organized around a single principle: the time horizon of the role determines the weight of variable cash compensation. A sales leader focused on quarterly targets should have variable pay weighted more heavily toward cash bonuses and commissions. A product executive thinking two to three years out should have compensation weighted more toward base salary and equity.
+Matching Variable Pay to Role Time Horizons
+A CRO or VP of Sales will usually have variable compensation tied more directly to near-term commercial targets, while finance-oriented leadership may be tied more closely to broader company milestones. A VP of Product or CTO should generally carry a lighter variable load, with the bulk of upside coming through equity rather than short-cycle cash bonuses.
+Product milestones are especially vulnerable to pivots because when a product roadmap changes, activity-based milestones like features shipped become obsolete overnight. More durable milestone design usually ties compensation to business outcomes that still count even if the roadmap changes.
+The Springing Salary Mechanism
+For cash-constrained founders, a springing salary is one of the most practical structures available. The executive accepts a base salary below market rate with a built-in adjustment that automatically moves compensation closer to market upon hitting a defined milestone, typically closing the next funding round. Paired with this, a large milestone bonus tied to a company-wide achievement like closing a Series B can make the below-market base more palatable to experienced executives.
+Common Founder Mistakes
+Compensation decisions made at Series A create the foundation for every future hire, board conversation and investor diligence process. Getting them wrong creates problems that compound quickly. Three patterns show up most often in the companies we work with.
+Outdated 409A Valuations
+Granting options against an outdated 409A valuation is the most common equity compensation mistake founders make before a funding round. Founders must update their 409A valuation regularly and whenever there is a material change in business value, with closing a new funding round being the most common trigger.
+When founders continue granting options using a prior valuation, affected employees face taxation of their entire deferred compensation balance as ordinary income at vesting, plus a federal additional tax penalty.
+The 409A valuation (fair market value of common stock) will almost always be lower than the fundraising valuation, because investors purchase preferred stock with liquidation preferences and other rights that common stock doesn't carry. When presenting equity to a candidate, always use the 409A fair market value and explain clearly how it differs from the headline fundraising valuation.
+Misaligning Cash and Equity
+Getting the cash-to-equity ratio wrong in either direction costs founders talent or runway. Paying cash too close to what larger companies offer consumes runway too quickly to reach product-market fit.
+Setting executive salaries significantly below market to conserve cash leads to candidate loss and executive departures immediately before fundraising, a scenario that raises immediate questions about team stability during investor diligence.
+The right approach is calibrating cash compensation to your actual burn rate and runway while using equity, benefits and variable pay to close the gap with corporate total compensation packages.
+Skipping a Documented Compensation Philosophy
+Founders who hire executives one at a time without a documented compensation framework create inconsistencies that become visible when a formal board is constituted at Series A. Without a framework, identical roles can end up with wildly different packages depending on who negotiated harder.
+Incoming board members will ask why executives are paid what they're paid, and the inability to reference market data and a clear philosophy signals organizational immaturity. A documented compensation philosophy serves double duty: it answers board and investor diligence questions and it works as a recruiting differentiator because executives choosing between two Series A offers will have more confidence in a founder who can explain their compensation logic than one who can't.
+Benefits That Influence Decisions
+Candidates who might have overlooked perks and coverage during a hiring boom now weigh these details carefully, especially when comparing a startup offer against an established employer. Two areas stand out at Series A: health insurance and zero-cost perks that offset lower base pay.
+Health Insurance as a Recruiting Lever
+Health insurance is one of the most influential benefits in offer decisions. Candidates comparing a startup offer against a public company package often rank health coverage as a deciding factor. For a Series A company trying to recruit a VP of Engineering away from a company with strong benefits, strong health coverage can help close the gap without touching the cash budget.
+Zero-Cost Perks That Offset Lower Base Pay
+Unlimited paid time off (PTO) and flexible work arrangements are zero-cost policy levers that can offset a candidate's desire for a higher base salary. Flexible companies offering high flexibility for working hours are 20 percent more likely to report improved performance.
+Retirement benefits also rank among the benefits many candidates look for, and employer matching can be an efficient way to make an offer feel more complete. Taken together, health insurance, flexible PTO and retirement benefits form the baseline benefits package that makes a Series A offer credible alongside later stage competitors.
+Putting It All Together
+A competitive Series A executive compensation package is about building a structure where base salary conserves cash, equity creates meaningful upside, variable pay aligns incentives with company milestones and benefits close the gap on the softer elements candidates care about.
+The founders who get this right hire stronger teams, pass investor due diligence more cleanly and spend less time renegotiating terms down the road. Every element reinforces the others, and weakness in any single component gives a candidate a reason to choose the corporate alternative.
+The decisions you make about compensation now set the terms for every future round. We've worked with founders at companies like Mercury and Vercel through these decisions across Series A and beyond. CRV led Mercury's Series A and participated in its Series B and C. The firm led Vercel’s Series A and backed Vercel during its B, C, D and E rounds.
+Across those partnerships, we've seen how getting compensation structure right early creates the foundation for everything that follows. If you're an early stage founder looking for a partner who understands executive compensation design from Series A onward, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+What base salary should a founder-CEO pay themselves after a Series A?
+A founder-CEO who raised between $5 million and $10 million typically lands around $159,000 in base salary. The right number depends on your specific raise size and burn rate. This figure gives you a defensible starting point for board conversations.
+How much equity should a VP of Engineering get at Series A?
+VP of Engineering grants should sit toward the high end of senior VP equity ranges at this stage. Technical roles command the high end because of talent scarcity and the outsized impact engineering leadership has during the product-building phase.
+What is the standard vesting schedule for Series A executive hires?
+A common market structure is a four-year vesting schedule with a one-year cliff, followed by monthly vesting for the remaining 36 months. Deviating from this structure without a clear rationale will raise questions from both candidates and future investors.
+How do Series A startups compete with corporate compensation packages?
+Equity bridges the gap between startup base salary and corporate total compensation. Pairing equity with a springing salary, milestone bonuses and a strong benefits package creates a total compensation narrative that resonates with executives who believe in what you're building.

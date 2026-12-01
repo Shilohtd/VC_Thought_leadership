@@ -1,0 +1,36 @@
+This issue is from General Partner Jake Saper. He shares why Emergence is leading Bedrock's Series C.
+I recently ran at a moving excavator on a job site. The robot driving it stopped before it hit me. That stop is the safety pitch. But a contractor doesn’t buy autonomy for the demo. They buy a site that runs safely, moves more dirt, and keeps the schedule intact. The industry could use a lot more of that.
+Associated Builders and Contractors estimates that construction has to bring in about 349,000 net new workers this year just to keep labor supply and demand in balance, while housing, factories, data centers, and infrastructure keep adding to demand. Bedrock Robotics, founded by engineers who came up through Waymo and Caterpillar, brings autonomy to the machines contractors already own.
+When we first met Boris Sofman and Kevin Peterson, they’d already solved the technical problem most people assumed would take the longest, which left the commercial one wide open. Boris had spent years at Anki and Waymo learning what it takes to make a robot people trust; now he needed to learn what a contractor would pay for one.
+We had seen a version of that problem before. We led DroneDeploy’s Series A in 2015, when no one knew how to sell a drone to a general contractor. (I destroyed one of their drones days after we invested, so Kevin Spain took the board seat. Probably the safer arrangement for everyone.) Years of customer-by-customer education followed. We carried what we’d learned into a series of pricing sessions with the Bedrock team: equipment utilization, throughput, safety, and schedule certainty.
+What came out was a pricing model built around the economics of the job site, and a platform that works across existing fleets. Kevin’s read, as the board member in the trenches with the DroneDeploy team: “The company that wins fits into how a customer already works and owns the data that deployment produces.”
+Bedrock ran its first fully autonomous operation earlier this year and signed its first commercial contract on that model. It just announced a $600 million Series C, co-led by Emergence and CapitalG.
+I still think about that single excavator stopping. Contractors across the country now pay for an entire fleet to do the same thing, every day, on every site.
+If you’re pricing autonomy for the built world, I’d like to compare notes: jsaper@emcap.com.
+More from Jake and Kevin
+Why Bedrock, and why now → | Kevin on why assemblers win in robotics →
+From the Bench: New Ideas & Insights
+Radical Numerics Takes AI-Designed Biology to a Patient
+Radical Numerics’ new model, Omnii-1, learns across 28 types of biological data. Researchers recently used it to design phages for a patient with a persistent, drug-resistant infection. The usual search for a match takes months and often fails; this one became a patient-ready therapy in weeks, the first AI-designed phage given to a human. When we led the $50 million seed round, Gordon Ritter wrote that biology had entered its read-write era. This is what writing looks like in practice.
+Gordon on a design step that now takes weeks →
+Why Arcee Thinks Open Weights Are a National Bet
+Arcee stopped customizing other people’s open models and started pre-training its own from scratch, a capital-intensive move most people around the company thought was a mistake. Joe Floyd sat down with Arcee’s CEO and CTO on why they did it anyway, what U.S. leadership in open weights would mean, and how a team of about thirty that calls itself blue-collar AI plans to reach the frontier.
+The full conversation with Arcee’s CEO and CTO →
+Gainsight Is Selling the Renewal Itself
+Gainsight is running a live test of AI-native services, the category Jake Saper named in 2024. It built an agent that runs a customer renewal end to end, tried to sell it as a product, and watched the pitch stall. So it started selling the renewal itself. At our New York AINS summit, Jake and CEO Chuck Ganapathi talked through the pushback, the long tail of small accounts where the economics finally work, and what has changed since launch.
+Gainsight’s shift to selling outcomes →
+Emergence in the Wild
+Who Pays When an AI Agent Buys the Wrong Thing?
+Lotti Siniscalco on the Smart Money Stage at TechCrunch Disrupt: what has to change before people hand their finances to an AI agent. Her answer: consumer trust, and a clear chargeback protocol for when agents get it wrong.
+The AINS Summit Takes Los Angeles
+The third AI-Native Services Summit in Los Angeles, with Fika Ventures. Jake and Lotti spent the day in conversation about all the pieces of AINS that are still in motion: pricing, margins, team structure, and where human and AI work fit together.
+Read the AINS playbook →
+From Milan to Silicon Valley, on Fault Lines
+Lotti joined Augustin Sayer of OVNI Capital on Fault Lines: leaving Milan as a teenager, finding her footing in the US, and how having no Plan B shaped the way she works.
+VCFamilia Names Santi Subotovsky Its 2026 Legacy Award Winner
+Santi grew up in Argentina planning to be a mechanic like his father, built a company when there were no jobs, and later backed Zoom. He is among the first three Latin American-born investors on the Forbes Midas List, and today he helps Latin American founders build generational companies.
+Our Portfolio, Honored This Month
+Pace joined the Disruptors 60 Class of 2026. Its agents have completed more than 250,000 insurance workflows since launching last year, for customers including Prudential, Newfront, and WTW. Genspark, now inside more than 5,000 enterprises, made Fast Company’s 2026 Next Big Things in Tech for applied AI.
+Pace on the Disruptors 60 list → | Genspark on Fast Company’s list →
+Thanks for reading Surfacing. Want more insights like these in your inbox?
+See you next month with more ideas, stories, and moments from across the Emergence ecosystem

@@ -1,0 +1,90 @@
+What is ARR (Annual Recurring Revenue)? Definition, Formula and How to Calculate It
+An investor asks about your ARR during a Series A pitch and you say $3 million in revenue, but how much of that is actually recurring? You do the math: $800,000 came from implementation fees and professional services. Subtract that, and your actual ARR is $2.2 million.
+This scenario plays out in countless fundraising conversations. Investors, board members and leadership teams evaluate business health through ARR because it shows the predictable revenue you can count on year after year. This guide shows you how to calculate ARR accurately, track its components and use these insights to make better decisions about growth.
+What is ARR?
+Annual recurring revenue (ARR) is a metric that measures the predictable subscription revenue a software as a service (SaaS) business is on track to generate over a year. ARR converts all your active customer contracts to a one-year period, letting you compare different contract lengths and billing cycles on equal footing.
+For example, if you have five customers on your highest subscription tier paying $2,000 per month, and three customers on your lowest subscription tier paying $500 per month, your ARR is $138,000.
+That said, your non-subscription revenue, a $10,000 one-time fee for a custom project, for example, doesn’t count towards your ARR since the payment doesn’t recur. The keyword here is "recurring." ARR captures only the predictable subscription revenue that renews automatically, not one-time payments, implementation fees or consulting services.
+Difference Between ARR and Similar Terms
+Founders often confuse ARR with similar-sounding metrics. Each measures something different:
+- ARR vs. Total Revenue: Total revenue includes everything your company brings in (such as subscriptions, one-time fees, professional services and hardware sales). ARR captures only the annualized recurring subscription revenue. A company with $2 million in total revenue might have only $1.2 million ARR if $800,000 came from implementation fees and professional services.
+- ARR vs. Monthly Recurring Revenue (MRR): MRR measures your monthly recurring revenue, while ARR provides the annualized view. Track MRR if you have mostly monthly customers, or are early stage, and ARR if you have annual contracts or communicate with investors.
+- ARR vs. Annual Profit: Annual profit subtracts all expenses from revenue and measures what you keep. ARR measures only recurring revenue before any costs. You can have strong ARR growth while still operating at a loss.
+- ARR vs. Annualized Run Rate: Run rate projects future annual revenue based on current monthly performance (current MRR × 12). ARR measures the actual contracted recurring revenue you've already closed.
+Understanding these distinctions keeps your metrics clean and prevents confusion during investor conversations.
+Which Businesses Should Track ARR?
+Subscription-based businesses with predictable recurring revenue should track ARR. Business-to-business (B2B) SaaS companies with annual or multi-year contracts use ARR as their primary performance measure. Consumer subscription businesses with monthly billing typically focus on MRR instead.
+If your customers sign annual contracts, commit to ongoing subscriptions or you're raising capital from investors, ARR becomes essential for evaluating your business.
+Why ARR Matters for Startups
+ARR is more than just a metric. It's the common language that everyone in the SaaS world uses to evaluate your business. At CRV, we use ARR as the foundation for evaluating SaaS investments at seed and Series A stages.
+ARR matters to your business in four key ways:
+- Growth tracking: ARR shows whether your business is actually growing. Unlike total revenue that spikes from one-time fees, ARR focuses only on recurring subscriptions, which reflects real expansion of your customer base.
+- Revenue forecasting: ARR creates a baseline for planning ahead. You can expect most of your current ARR to continue next period, adjusted for churn and expansion.
+- Investor valuation: VCs calculate your valuation using ARR. Investors now expect to see $5 million to $10 million in ARR at Series A, compared to $1 million in the past.
+- Goal setting: ARR gives your team a concrete number to rally around. Breaking ARR into its parts helps you identify which levers to pull for growth.
+These four aspects of ARR work together to give you both a performance scorecard and a planning tool.
+Types of Revenue to Include and Exclude in Your ARR Calculations
+Knowing what type of revenue belongs in ARR prevents inflated figures that create problems during investor due diligence. Include these revenue types:
+- Recurring subscription revenue: The core subscription fees your customers pay regularly.
+- Recurring add-ons: Monthly fees for premium features or per-seat charges.
+- Multi-year contracts (annualized): Divide total contract value by number of years (a $36,000 three-year contract contributes $12,000 to ARR).
+- Contracted recurring overage: Usage charges, but only if they're contractually committed to recur.
+All these revenue types share one thing in common: predictability. Each one continues without requiring new sales activity, which is exactly what investors look at when assessing your business.
+Just as important as knowing what to include is knowing what to leave out. Excluding non-recurring revenue keeps your ARR metric clean and builds investor trust. Keep these revenue types separate:
+- One-time fees: Setup charges, implementation fees and migration services.
+- Professional services: Consulting, training and custom development work.
+- Non-contracted overage: Variable usage charges not contractually committed to recur.
+Track these separately in your books. This ensures your ARR figure accurately reflects the predictable foundation of your business.
+How to Calculate ARR
+Your calculation approach depends on how complex your subscription model is. Companies with straightforward subscription models can use the basic formula, while those with diverse contract terms need the comprehensive approach.
+The Basic ARR Formula
+For companies with purely monthly subscriptions, the basic formula works:
+ARR = MRR × 12
+Or alternatively:
+ARR = Number of subscribers × Annual subscription price
+This formula applies when you have stable monthly subscriptions with no annual contracts.
+The Five Components of ARR
+ARR can be broken down into five components that show you where your growth comes from and where you're losing ground. Each component tells you something different about your business health:
+- New Customer ARR: The annualized recurring revenue from newly acquired customers during the period. A customer signing a $3,000 monthly plan adds $36,000 to New Customer ARR.
+- Renewal ARR: The recurring revenue from existing customers who renew at the same rate. This maintains your ARR baseline when customers continue without upgrading or downgrading.
+- Expansion ARR: Revenue from existing customers through upsells to higher tiers, add-ons or additional seats. If a customer goes from $399 to $599 monthly, the $200 increase adds $2,400 annually to expansion ARR.
+- Contraction ARR: Revenue lost when existing customers downgrade to lower tiers or reduce their seat count. The customer stays active but pays less.
+- Churned ARR: Revenue completely lost from customer cancellations.
+These five components appear in the comprehensive ARR formula below and show you exactly where your business gains and loses momentum.
+The Comprehensive ARR Formula
+Established businesses have customers joining, leaving, upgrading and downgrading all the time. This detailed formula captures all the movement:
+ARR = New ARR + Renewal ARR + Expansion ARR − Churned ARR − Contraction ARR
+This approach shows exactly which activities drive your ARR growth or decline.
+What is a Good ARR Growth Rate?
+Growth expectations change based on your company stage. Here's what to expect at different ARR levels:
+- Early stage startups ($1 million to $10 million ARR): Good performance is 100 percent year-over-year. AI-native startups often grow twice as fast as traditional SaaS.
+- Mid stage companies ($10 million to $50 million ARR): Good performance is 50 percent to 80 percent year-over-year growth.
+- Mature businesses ($50+ million ARR): Good performance is 10 to 20 percent year-over-year growth.
+These benchmarks give you realistic targets based on where you are in your growth journey.
+How to Improve Your ARR
+Four interconnected levers drive ARR improvement. Each lever strengthens the others when you work on them together:
+- Reduce customer churn: Churn reduction creates the foundation for sustainable growth. Data shows companies with a net retention rate of 100 percent or higher grow significantly faster than those below 100 percent, as retention compounds year over year.
+- Increase expansion revenue: Upselling amplifies growth without requiring new customer acquisition. With net revenue retention over 100 percent, your business can grow without new customers through upgrades and upsells from your existing base.
+- Acquire new customers efficiently: Keep costs under control while growing. According to Stripe, a good CAC payback period for high-performing SaaS companies is 12 months.
+- Improve pricing strategy: Price based on value instead of costs or competitors' pricing. Quantify the specific business outcomes your product delivers, then price against a percentage of the value created.
+Focus on these four levers together rather than isolating any single one. Working on multiple areas at once drives the strongest ARR growth.
+Common ARR Calculation Mistakes to Avoid
+Three calculation errors create the most problems during investor due diligence. Each one comes from treating non-recurring revenue like predictable subscription income:
+- Including one-time fees: Setup charges, implementation costs and training sessions should never appear in ARR calculations. Keep one-time revenue tracked separately.
+- Mixing annual and monthly contracts: Companies with diverse subscription terms must convert all contract types the same way. The traditional calculation of ARR = MRR × 12 often doesn't work for complex SaaS business models. Annualize monthly contracts by multiplying by 12, use actual annual contract values directly and multiply quarterly contracts by four.
+- Failing to annualize multi-year contracts: A three-year contract worth $300,000 equals $100,000 in ARR, not $300,000. Divide the total contract value by the number of years to get the accurate annual figure.
+Avoiding these mistakes keeps your ARR metric clean and prevents problems when investors review your financials.
+Getting ARR Calculation Right From Day One
+Many founders start tracking ARR when they're ready to raise their first institutional round. By then, they've already made calculation mistakes that take months to unwind. The founders who get it right from the start separate recurring revenue cleanly from one-time fees, annualize multi-year contracts correctly and track all five components separately from their first paid customer.
+At CRV, we've spent 55 years backing founders at the earliest stages. If you're building a SaaS business and getting ready to raise a seed or Series A round, reach out to us today: we move fast when we see strong founders solving real problems.
+Frequently Asked Questions on Annual Recurring Revenue
+What is the difference between ARR and revenue?
+ARR measures only recurring subscription revenue, while total revenue includes everything (one-time fees, implementation costs, professional services and subscriptions). Investors prioritize ARR because it shows the predictable, repeatable part of your business that they use for valuation.
+How do you calculate ARR from MRR?
+The basic calculation is ARR = MRR × 12, which works when you have purely monthly subscriptions. For mixed contract terms, annualize each subscription individually. Use the comprehensive formula above that accounts for new customers, renewals, expansions, contractions and churn for better tracking.
+Should I track ARR or MRR for my SaaS business?
+Track MRR if you have mostly monthly customers or are at an early stage. Track ARR if you have annual contracts, focus on B2B enterprise customers or need to communicate with investors.
+Does ARR exclude one-time setup fees?
+Yes, ARR excludes all one-time fees including setup charges, implementation fees, professional services and training. Only recurring subscription revenue belongs in your ARR calculation.
+What ARR do investors look for at Series A?
+Most Series A investors look for $1 million to $5 million in ARR, though expectations vary based on growth rate and market dynamics. Strong unit economics and 100 plus percent year-over-year growth often matter as much as absolute ARR numbers. Firms like CRV that focus on seed and Series A sometimes invest earlier when they see exceptional founders with rapid product-market fit (PMF).

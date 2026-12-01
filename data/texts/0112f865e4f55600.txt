@@ -1,0 +1,13 @@
+Nominal’s cofounders (Cameron McCord, Jason Hoch and Bryce Strauss) realized that the new age of reindustrialization requires a new approach to hardware engineering and testing that’s closer to how software is developed.  They founded Nominal with the insight that while SpaceX, Tesla, and Anduril built proprietary internal platforms for hardware testing, the thousands of new hardware entrants can't afford to replicate that work. 
+
+
+
+Nominal serves as the system of record for hardware testing, helping companies move from PDF-based workflows to modern data infrastructure that catalogs telemetry from sensors producing millions of data points per second. 
+
+
+
+The platform enables engineers to author validation logic that follows hardware systems from initial testing through manufacturing and field deployment. We discuss their belief that all hardware companies will become physical AI companies, and why they think Nominal's role as the verification layer will be critical - because unlike a video game, physical products require rigorous validation before they enter the real world.
+
+
+
+Hosted by: Alfred Lin and Sonya Huang, Sequoia Capital

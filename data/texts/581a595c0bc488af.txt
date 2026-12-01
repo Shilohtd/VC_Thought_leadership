@@ -1,0 +1,90 @@
+How to Size the Market for Vertical AI
+“Small market” may be the two most dangerous words in venture capital.
+Sundeep Peechu
+“Small market” may be the two most dangerous words in venture capital.
+It’s not that market size doesn’t matter per se, it’s that sizing markets is really hard to get right in a startup’s early years. Sizing markets based on the past, which is standard practice in the investment industry, is an especially bad idea.
+As Aaron Levie said a decade ago (opens in new tab): Sizing the market for a disruptor based on an incumbent’s market is like sizing the car industry off how many horses there were in 1910.
+A simplistic way to view market sizing is through three variables: TAM = # of potential customers * penetration rate of software * average contract value.
+Historically, investors have missed great companies because they underestimate a startup’s ability to expand the number of potential customers, the penetration rate of an industry, or increase contract sizes via product expansion.
+Take Felicis’ early Shopify investment as an example: the company IPO’d for $1.3B in 2015, now worth $200B! It did so by expanding all three of those variables: the number of potential customers, how many small businesses were using software, and releasing new products.
+The most common reason for missing great companies in vertical markets is because of “small market size”. Since the number of customers is fixed, it’s easy to call a market small and move on.
+But like previous technology waves, AI has created a new set of markets where generational businesses can be built. We believe these businesses will have the ability to expand both penetration rates and ACVs, creating opportunities in vertical markets that didn’t exist before.
+Why Vertical Markets Were Left Behind
+A few months ago, we ran an analysis that showed approximately 19% of $5B+ SaaS companies (opens in new tab) were in vertical markets. A respectable amount, but likely to be higher in the AI era.
+The truth is, horizontal software did so well because the last wave of technology was built on the database, and databases are excellent at capturing structured and semi-structured information.
+In a world where large, horizontal functions in enterprises could organize and analyze the massive amounts of data they have, the ROI was good, and the scale of the problem was large.
+But many vertical markets tend to be:
+- Fragmented: smaller businesses without the scale of data of large enterprises.
+- Nuanced with their data: large vertical markets like legal and healthcare have complex data that couldn't be effectively captured by databases; especially compared to the clean sales, HR, and IT datasets that created opportunities for Salesforce, Workday, and ServiceNow.
+As a result, there was limited software penetration and smaller contract values relative to the overall size of industries like healthcare and legal.
+While the last wave of technology rode in on the structured database, this wave of technology rides in on the unstructured workflow. And small businesses and vertical markets are full of them.
+Our question then turns to finding the markets where AI solves the highest pain points at the largest scale.
+A Starting Point for Market Sizing
+To start to answer that question, a simplistic approach is to measure:
+- The software value creation in existing markets to gauge which markets have historically been large enough to support a $5B+ software company
+- How voice-and-text heavy the industry’s workflows are (as a proxy for “AI readiness”)
+So we pulled every $5B+ vertical B2B software company (data is too unreliable beneath that threshold), and had Claude help gauge the “AI-readiness” of the industry:
+Based on this framework, healthcare and legal markets are the two clearest markets for value creation; however, these markets already have multi-billion-dollar companies, like Abridge, Harvey, and OpenEvidence, so it seems clear they’re very large.
+But what's more interesting are five markets that are less discussed in AI circles, despite having high AI-readiness and $10B+ in existing software market cap:
+- Life Sciences
+  - Historic $5B+ companies: Veeva ($46B)
+  - AI readiness: Regulatory document processing, clinical trial documentation, compliance reporting, and vendor communication are all text-heavy administrative workflows perfect for AI automation
+  - AI-native examples: Bluenote (opens in new tab), Collate (opens in new tab)
+- Real Estate
+  - Historic $5B+ companies: RealPage ($10B acquisition), CoStar ($35B), Zillow ($17B)
+  - AI readiness: Contracts, disclosures, tenant communication, property management documentation, and lease processing are document and communication-heavy workflows
+  - AI-native examples: EliseAI (opens in new tab), HouseWhisper (opens in new tab)
+- Automotive
+  - Historic $5B+ companies: CDK Global ($7B), Cox Automotive ($9B+ revenue), Reynolds and Reynolds (private)
+  - AI readiness: Service scheduling, parts ordering, customer communication, and dealership operations involve heavy voice and text workflows
+  - AI-native examples: Mia (opens in new tab), Toma (opens in new tab)
+- Insurance
+  - Historic $5B+ companies: Guidewire ($21B market cap), CCC Information Services ($6B market cap)
+  - AI readiness: Claims processing, underwriting documents, customer service calls are perfect for AI automation
+  - AI-native examples: Pace (opens in new tab), Strala (opens in new tab), Reserv (opens in new tab)
+- Home Services
+  - Historic $5B+ companies: ServiceTitan ($9B)
+  - AI readiness: Scheduling, customer communication, service documentation, and field operations are voice and workflow-heavy
+  - AI-native examples: Avoca (opens in new tab), Netic (opens in new tab), ProBook (opens in new tab)
+The point of this article is not to say here are 10 industries and here’s how big they will be with AI, it’s to point out the large categories with clear fits for AI that are likely to sustain $5B+ vertical AI companies. And all of these industries above fit that description.
+The Dual ROI of Vertical AI apps
+Saying "these are big categories good for AI" isn't enough, it’s important to share the biggest reason why both penetration rates and ACVs are increasing in these categories during the AI era.
+The key observation from the most successful AI application companies: they both decrease operating costs AND increase revenue. This leads to an ROI of anywhere from 1-10x in the first year of adopting these vertical AI applications. So when there are stories of startups growing 10x year-over-year, it's not an out-of-left-field number; customers are getting multiples of economic value creation on that spend.
+Take a company like Assort Health as an example:
+- Assort sells AI voice agents to healthcare providers and clinics
+- The missed call rate for the healthcare industry ranges from 20 to 40% for the average clinic. Assort can drop that number to close to 0%.
+- For every missed call, the clinic misses out on a potential new customer (revenue) that may call another clinic.
+- On top of that, large practices are spending hundreds of thousands or millions on contact center spend.
+- So Assort can increase inbound leads by up to 20% and decrease spend by hundreds of thousands of dollars.
+A tool like this then introduces positive feedback loops within an industry. If one company suddenly increases their inbound leads by 20%, everyone in the category will be forced to adopt the technology as well (or continue falling behind). This is why comparing AI-native health admin companies to public comps of healthcare scheduling or contact center software doesn’t make any sense!
+Because the ROI is so strong for healthcare clinics, we expect to see 50-90+% penetration of this technology in healthcare clinics over the next decade.
+We’re seeing this dual-ROI dynamic with voice AI startups in voice-heavy industries like community banks, insurance carriers, home services, and auto dealers. When accounting for the economic value creation of these startups * the number of potential customers, the market opportunity is much larger than it seems on the surface, measured in the multi-billions in revenue.
+Bill Gurley had a similar debate with Aswath Damodaran (opens in new tab) on the market sizing of Uber a decade ago. Damodaran incorrectly assumed both the wrong market size and the wrong penetration rate. Gurley has been proven to be correct on both accounts over the last decade. Disruptive technologies like mobile before and AI now have the power to expand markets exponentially.
+Automating Services for Market Expansion
+The other variable to factor in on vertical AI market sizing is the opportunity to capture services or labor revenue (opens in new tab).
+If we look at where AI's been most successful, it's in automating text and voice-based workflows, which many of these outsourced services are. They tend to be lower-value, routine labor, and a good fit for AI automation.
+Let’s take two examples of almost unfathomably large spending in vertical markets on services that AI could capture over the next decade:
+- Insurance Third-Party Admin (TPA) Spend: $400B+ in annual spend
+- Life Sciences BPO/CRO spend: Estimated from $100B to $400B+ in annual spend
+What's particularly interesting is the divide between the services spend and the software spend. Veeva is the largest life sciences software vendor and does roughly $3B in revenue. Guidewire and CCC, two of the largest insurance software vendors, do roughly $2.2B in annual revenue combined.
+These are great businesses, but are smaller by a factor of 100x than the outsourced labor opportunity. Simply googling "public comps for insurance software vendors" doesn't cut it today.
+Will AI capture a meaningful percentage of the outsourced services revenue? We can’t say for sure, but the beauty of this market sizing is that if AI captures ANY meaningful piece of this revenue, there will be huge value creation.
+The Best Companies Expand Through Their Platforms
+Finally, the best companies will expand their contract sizes via platforms. Take one of the most famous examples of vertical software in Toast. They:
+- Owned the most important data to restaurant owners (the order) by owning the point of sale system
+- Then they expanded to automate the most critical workflows around the newly automated data (order management systems, online ordering)
+- Later, they expanded again to become the system of record for restaurants (now over 140k locations!)
+For the best vertical AI companies, they’ll do the same:
+- Automate a workflow and get access to the most important data for a given customer set
+- Use that data to automate critical workflows around that data
+- Expand functionality over the next decade to eventually compete as the system of record for their customers
+In summary, there are three paths to expand contract sizes and penetration rates, despite a fixed set of customers:
+- Offer dual-ROI of cutting expenses and increasing revenue, which creates an opportunity too good to pass up
+- After the initial wedge, expand platforms with newly automated data to increase spend
+- Encroach on the services market spend, measured in the hundreds of billions in industries like insurance, life sciences, healthcare, and law
+Because of these expansion paths, we’ll see new markets with $5B+ companies AND existing markets with more AI companies valued at $5B+.
+Vertical AI has its challenges. Realistic valuation still matters, for both investors and founders. Protecting the marginal value of this ROI is not easy, especially with no shortage of competition. In many of these markets, there’s a land grab moment for whoever can “acquire the switching costs” of the most customers in the shortest amount of time.
+But the value of a company is a derivative of the value they can provide to their customers. And we’ve never seen value creation like this.
+So if you’re building a company in one of these seemingly “small markets”, shoot us a message, we see the opportunity others miss.
+Authors
+- Sundeep Peechu Managing Partner

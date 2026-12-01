@@ -1,0 +1,33 @@
+Most African founders pitch in two currencies without saying so. They earn revenue in naira, shillings, cedis or pounds, but many of the investors they pitch measure returns in dollars.
+That gap is easy to ignore when the exchange rate is calm. Over the last three years in Nigeria, it has been anything but calm.
+At the end of 2023 the official rate was about ₦907 to the dollar. By the end of 2024 it was ₦1,535, a 40.9% depreciation over the year, according to Punch’s analysis of Central Bank of Nigeria data. On the parallel market the naira ended 2024 at ₦1,660/$.
+This year the direction has reversed. The naira is up nearly 8% against the dollar in 2026, which puts it among the 10 best-performing of the 144 currencies Bloomberg tracks, as reported by Guardian Nigeria. Last week Deutsche Bank added Nigeria to its frontier FX monitor and called the naira undervalued.
+For founders, the lesson isn’t a forecast about where the naira goes next. It’s that the exchange rate can make your growth look better or worse than the business really is.
+What a 41% devaluation does to a growth chart
+Run the arithmetic on the official rates. ₦1,535 ÷ ₦907 is about 1.69.
+So a company that earned the naira equivalent of $1 million in 2023 needed roughly 69% more naira revenue in 2024 just to earn the same $1 million. A founder who grew naira revenue 50% that year, a strong result in local terms, would still have seen dollar revenue fall.
+That is not a hypothetical problem for investors. A fund reporting in dollars marks your company in dollars. If your deck says “+50% YoY” and their spreadsheet says “down in USD”, the conversation stops being about your product and starts being about whether you understood your own numbers.
+The strong-naira year has the opposite trap
+In 2026 the effect runs the other way. With the naira up nearly 8%, flat naira revenue now converts to more dollars than it did in January. Part of any dollar growth this year comes from the exchange rate, not from customers.
+Investors will strip that out too. Founders who present it as momentum risk the same credibility problem, just in reverse.
+**What to put on the traction slide**
+Show both. A simple layout works:
+- Revenue in local currency, with growth rate
+- Revenue in USD, with the exchange rate used for each period
+- One line explaining the gap, in plain words
+Then say which rate you used. The official and parallel rates diverged meaningfully in 2024 (₦1,535 vs ₦1,660 at year end, per Punch). Picking whichever flatters you is the fastest way to lose a diligence call.
+Questions to answer before an investor asks
+- How much of your cost base is in dollars: cloud, hardware, imported inventory, foreign salaries?
+- Can you reprice in local currency when the rate moves, and how fast?
+- If you raise in dollars, where does that money sit, and how will you convert it?
+- What does your runway look like if the currency moves 20% against you?
+You don’t need perfect answers. You need to show that you’ve thought about them.
+Why this matters more for infrastructure
+Infrastructure businesses (energy, logistics, payments rails, connectivity) often buy equipment priced in dollars and sell services priced in local currency. That mismatch sits at the centre of the business model. It’s the first thing a serious investor will test, and it shapes what kind of capital fits: equity, local-currency debt, or dollar debt you may struggle to service after a devaluation.
+And the risk side
+A good year for the naira is not a guarantee. Deutsche Bank itself named “the fiscal side” as the main risk to its outlook, pointing to elevated bond issuance in the fourth quarter and higher government spending expected before Nigeria’s January elections (Guardian Nigeria, citing Bloomberg).
+Build the deck for both scenarios. The founders who earn trust are the ones whose numbers survive in either currency.
+Sources and notes
+- Punch: Naira defies CBN’s forex reforms, tumbled 41% in 2024
+- Nairametrics: Exchange rate ends 2024 at N1,535/$1, marking a 40.9% depreciation
+Exchange rates are official CBN closing rates unless stated otherwise. The 69% figure is our own calculation from those rates; the $1 million and 50% examples are illustrations, not data on any real company. This article is editorial analysis, not investment advice.

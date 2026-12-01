@@ -1,0 +1,12 @@
+RAD Lab → AMPLab → RISELab → Sky Lab → Star Lab
+It was a privilege to host Ion Stoica for an intimate dinner with friends to discuss #StarLab – Berkeley’s next ambitious chapter in computing research.
+The impact of these labs on modern computing and open source is difficult to overstate. The Sky Computing Lab alone has produced some of today’s most influential open-source AI projects, including ChatbotArena, vLLM, SGLang, SkyPilot, BFCL and DSPy.
+Ion shared the vision for Star Lab, centered on continual learning and a powerful feedback loop: AI building systems ↔ systems building AI
+LLM agents, evolutionary search, and reinforcement learning can help design better kernels, schedulers, and runtimes. Better infrastructure, in turn, allows researchers to build larger systems, iterate faster, and develop the next generation of models.
+Ion outlined five shifts making this work increasingly important:
+- Heterogeneity: Systems are becoming increasingly heterogenous and distributed across Compute architectures (CPU, GPU, XPU), Networking, Scaleup/Scaleout, Distributed Training/Inference etc
+- Scale and reliability: Serving capacity is exploding (1000X in 5yrs according to Google), while hardware faults and silent failures are becoming unavoidable at scale.
+- Parallelism and complexity: Training and inference increasingly combine model architectures (MoE, sparse attention, and speculative decoding) with multiple forms of parallelism (data, pipeline, tensor, expert, and token) across thousands of nodes.
+- Velocity: New chips, models, and workloads are emerging faster than infrastructure can adapt demanding 10–100× improvements in performance and efficiency.
+- Performance: As agents generate exponentially more inference work, abstractions that sacrifice performance are no longer acceptable at massive scale.
+Thanks to everyone who joined the conversation.

@@ -1,0 +1,334 @@
+{
+ "_source": "nvca.org issue pages, read 2026-12-01: /taxes/ /capital-markets-regulation/ /artificial-intelligence/ /foreign-investment/ /immigration/ /technology/ /healthcare-innovation/ /intellectual-property/. Update when NVCA's agenda changes. Each issue: NVCA's direction, and keyword patterns (regex, case-insensitive) that mark a statement as touching the issue.",
+ "issues": [
+  {
+   "id": "qsbs",
+   "label": "QSBS (Section 1202)",
+   "topic": "Tax",
+   "nvca": "Preserve QSBS.",
+   "patterns": [
+    "\\bQSBS\\b",
+    "section 1202",
+    "qualified small business stock"
+   ]
+  },
+  {
+   "id": "carry",
+   "label": "Carried interest",
+   "topic": "Tax",
+   "nvca": "Maintain current treatment of carried interest.",
+   "patterns": [
+    "carried interest (loophole|tax|treatment|provision|reform|rules?)",
+    "tax(ing|ation of|es on) carried interest",
+    "carry loophole",
+    "section 1061"
+   ]
+  },
+  {
+   "id": "capgains",
+   "label": "Capital gains rates",
+   "topic": "Tax",
+   "nvca": "Preserve competitive capital gains rates.",
+   "patterns": [
+    "capital gains (tax )?(hike|increase|rate (hike|increase|change|cut))",
+    "raise (the )?capital gains"
+   ]
+  },
+  {
+   "id": "rd174",
+   "label": "R&D expensing (Section 174)",
+   "topic": "Tax",
+   "nvca": "Preserve immediate R&D expensing.",
+   "patterns": [
+    "section 174",
+    "R&D (expensing|amortization)",
+    "research and development expensing"
+   ]
+  },
+  {
+   "id": "unrealized",
+   "label": "Unrealized gains taxes",
+   "topic": "Tax",
+   "nvca": "Oppose taxing unrealized gains.",
+   "patterns": [
+    "(tax(es|ing)?|taxation) (on|of) unrealized",
+    "unrealized (capital )?gains tax",
+    "billionaire (minimum )?(income )?tax",
+    "wealth tax",
+    "mark-to-market tax"
+   ]
+  },
+  {
+   "id": "equitycomp",
+   "label": "Startup equity compensation",
+   "topic": "Tax",
+   "nvca": "Protect stock options and RSUs.",
+   "patterns": [
+    "(tax|taxation) of (stock options|RSUs|employee equity)",
+    "stock option (tax|rules?) (change|reform|proposal)"
+   ]
+  },
+  {
+   "id": "ican",
+   "label": "Fund size and investor caps (ICAN Act)",
+   "topic": "Capital markets",
+   "nvca": "Support the ICAN Act: raise Investment Company Act thresholds for qualifying venture funds.",
+   "patterns": [
+    "(?-i:ICAN Act)",
+    "qualifying venture capital fund",
+    "(99|250)[- ]investor (limit|cap|rule)"
+   ]
+  },
+  {
+   "id": "deal",
+   "label": "VC adviser exemption (DEAL Act)",
+   "topic": "Capital markets",
+   "nvca": "Support the DEAL Act: let VC funds do secondaries and fund-of-funds without registering.",
+   "patterns": [
+    "(?-i:DEAL Act)",
+    "venture capital (fund )?adviser exemption",
+    "exempt reporting adviser (rule|status|exemption)"
+   ]
+  },
+  {
+   "id": "halos",
+   "label": "Demo days (HALOS Act)",
+   "topic": "Capital markets",
+   "nvca": "Support the HALOS Act safe harbor for demo days.",
+   "patterns": [
+    "(?-i:HALOS Act)",
+    "demo day.{0,40}(rule|general solicitation|safe harbor)"
+   ]
+  },
+  {
+   "id": "accredited",
+   "label": "Accredited investor definition",
+   "topic": "Capital markets",
+   "nvca": "No position stated on nvca.org issue page; NVCA generally favors widening access to capital.",
+   "patterns": [
+    "accredited investor (definition|rule|test|reform|standard)",
+    "(?-i:Equal Opportunity for All Investors Act)"
+   ]
+  },
+  {
+   "id": "ipo",
+   "label": "IPO market and public-company rules",
+   "topic": "Capital markets",
+   "nvca": "Reduce the cost and complexity of going public; modernize public-company rules.",
+   "patterns": [
+    "public company (rules|reporting|burden|costs)",
+    "quarterly reporting (requirement|rule)",
+    "(semi-?annual|semiannual) reporting",
+    "IPO (reform|on-ramp)",
+    "(?-i:JOBS Act)",
+    "SEC.{0,40}(rule|reform|proposal|rulemaking)",
+    "going public (is|has become) (too )?(costly|expensive|hard|burdensome)"
+   ]
+  },
+  {
+   "id": "privatefunds",
+   "label": "SEC private fund rules",
+   "topic": "Capital markets",
+   "nvca": "Opposed the 2023 SEC private fund adviser rule (NVCA sued; vacated 2024).",
+   "patterns": [
+    "private fund (adviser )?rule",
+    "(?-i:Form PF)",
+    "private (markets|equity|assets) in (401\\(?k\\)?|retirement)",
+    "retail access to private"
+   ]
+  },
+  {
+   "id": "ai_preempt",
+   "label": "AI regulation and preemption",
+   "topic": "AI",
+   "nvca": "Targeted federal preemption of state AI laws; a national framework covering frontier safety, sandboxes and consumer protection.",
+   "patterns": [
+    "(AI|artificial intelligence) (regulation|legislation|bills?|laws?|policy|moratorium|preemption|executive order)",
+    "(?-i:SB ?1047|SB ?53|RAISE Act)",
+    "Colorado AI Act",
+    "state AI (laws?|bills?|regulation)",
+    "(?-i:AI Action Plan)",
+    "federal preemption",
+    "preempt state"
+   ]
+  },
+  {
+   "id": "ai_infra",
+   "label": "AI research and compute infrastructure",
+   "topic": "AI",
+   "nvca": "Support federal AI research infrastructure (NAIRR), government data access, workforce programs.",
+   "patterns": [
+    "(?-i:NAIRR)",
+    "national AI research resource"
+   ]
+  },
+  {
+   "id": "energy_permit",
+   "label": "Energy permitting and grid",
+   "topic": "Energy",
+   "nvca": "Streamline federal permitting, modernize NEPA, expand grid capacity.",
+   "patterns": [
+    "permitting (reform|delays?|process|bottleneck)",
+    "(?-i:NEPA)",
+    "(?-i:FERC) (order|rule|reform)",
+    "transmission (permitting|reform)",
+    "interconnection (queue )?reform"
+   ]
+  },
+  {
+   "id": "energy_credits",
+   "label": "Clean energy tax credits",
+   "topic": "Energy",
+   "nvca": "Support policies for energy technology and startups (no credit-by-credit position on nvca.org).",
+   "patterns": [
+    "(?-i:Inflation Reduction Act)",
+    "(?-i:IRA) (credits?|repeal|tax credits?)",
+    "(clean|energy) tax credits?",
+    "(?-i:45[VXYQ])\\b",
+    "credit transferability",
+    "(?-i:Loan Programs Office|LPO)\\b"
+   ]
+  },
+  {
+   "id": "cfius",
+   "label": "CFIUS and foreign investment",
+   "topic": "National security",
+   "nvca": "Risk-based, transparent, narrowly tailored CFIUS; protect passive foreign LP investment.",
+   "patterns": [
+    "(?-i:CFIUS)",
+    "foreign (LP|limited partner|investment) (rule|screen|review)"
+   ]
+  },
+  {
+   "id": "outbound",
+   "label": "Outbound investment (China)",
+   "topic": "National security",
+   "nvca": "Target genuine security risks without restricting capital formation.",
+   "patterns": [
+    "outbound investment",
+    "(?-i:COINS Act|FIGHT China Act)",
+    "Treasury.{0,30}outbound"
+   ]
+  },
+  {
+   "id": "defense",
+   "label": "Defense procurement and dual-use",
+   "topic": "National security",
+   "nvca": "No issue page; NVCA policy work supports startup access to defense markets.",
+   "patterns": [
+    "(defense|DoD|Pentagon) (procurement|acquisition reform|budget)",
+    "(?-i:Office of Strategic Capital)",
+    "(?-i:SBIR|OTAs?)\\b",
+    "valley of death"
+   ]
+  },
+  {
+   "id": "immigration",
+   "label": "High-skilled immigration",
+   "topic": "Immigration",
+   "nvca": "Create a Startup Visa; expand high-skilled pathways; let STEM graduates stay.",
+   "patterns": [
+    "startup visa",
+    "(?-i:H-?1B)",
+    "(?-i:O-?1) visa",
+    "green cards?",
+    "international entrepreneur rule",
+    "(high|highly)[- ]skilled immigra",
+    "immigration (reform|policy)"
+   ]
+  },
+  {
+   "id": "patents",
+   "label": "Patent policy",
+   "topic": "IP",
+   "nvca": "End abusive patent litigation, but past reform bills had faults that would hurt patent-reliant startups.",
+   "patterns": [
+    "patent (reform|troll|litigation|eligibility)",
+    "(?-i:PTAB|PREVAIL Act|RESTORE Act|PERA)\\b"
+   ]
+  },
+  {
+   "id": "research",
+   "label": "Federal research funding and tech transfer",
+   "topic": "Research",
+   "nvca": "Support federal basic research funding, tech transfer, I-Corps, CHIPS and Science.",
+   "patterns": [
+    "(NIH|NSF|federal research|basic research|science) (funding|budget|cuts?|grants?)",
+    "indirect cost (rate|cap)",
+    "(?-i:CHIPS) (Act|and Science)",
+    "tech(nology)? transfer (policy|office)",
+    "(?-i:I-Corps)"
+   ]
+  },
+  {
+   "id": "drugs",
+   "label": "Drug pricing and exclusivity",
+   "topic": "Healthcare",
+   "nvca": "Restore 13-year small-molecule exclusivity (fix the IRA 'pill penalty').",
+   "patterns": [
+    "pill penalty",
+    "(?-i:EPIC Act|ORPHAN Cures)",
+    "drug pric(e|ing) (negotiation|reform|control)",
+    "(?-i:IRA).{0,40}(drug|negotiat)",
+    "most[- ]favou?red[- ]nation (drug|pricing|price)",
+    "small[- ]molecule.{0,60}(exclusivity|penalty|negotiat)"
+   ]
+  },
+  {
+   "id": "fda_cms",
+   "label": "FDA and reimbursement",
+   "topic": "Healthcare",
+   "nvca": "Streamline FDA and reimbursement pathways; RAPID coverage pathway; breakthrough device coverage.",
+   "patterns": [
+    "(?-i:FDA) (reform|layoffs|cuts|staffing|commissioner|leadership|policy|user fee)",
+    "(?-i:CMS).{0,30}(coverage|reimbursement) (pathway|policy|rule)",
+    "breakthrough device coverage",
+    "(?-i:RAPID) (Act|coverage)"
+   ]
+  },
+  {
+   "id": "antitrust",
+   "label": "Antitrust and M&A exits",
+   "topic": "Competition",
+   "nvca": "No issue page; NVCA defends acquisitions as a startup exit path.",
+   "patterns": [
+    "antitrust",
+    "(?-i:FTC) (chair|merger|lawsuit|rule|scrutiny|enforcement)",
+    "merger (guidelines|review|enforcement)",
+    "(?-i:HSR) (form|rule|filing)",
+    "Lina Khan",
+    "Big Tech (acquisitions|M&A)"
+   ]
+  },
+  {
+   "id": "tariffs",
+   "label": "Tariffs and trade",
+   "topic": "Macro and trade",
+   "nvca": "No issue page.",
+   "patterns": [
+    "tariffs?",
+    "trade war"
+   ]
+  },
+  {
+   "id": "crypto",
+   "label": "Crypto and digital assets policy",
+   "topic": "Crypto",
+   "nvca": "No position on nvca.org.",
+   "patterns": [
+    "(?-i:GENIUS Act|CLARITY Act)",
+    "stablecoin (bill|legislation|law|regulation)",
+    "market structure bill",
+    "crypto (regulation|policy|legislation)"
+   ]
+  }
+ ],
+ "market_call_patterns": [
+  "\\b(I|we) (expect|predict|think|believe|bet)\\b.{0,80}\\b(20(2[6-9]|3\\d)|next (year|decade|12 months|cycle))",
+  "\\bwill (be|see|become|happen)\\b.{0,60}\\b(by|in) 20(2[6-9]|3\\d)",
+  "\\b(predictions?|forecast|outlook) (for )?20(2[6-9])",
+  "\\b(bubble|correction|downturn|recovery|rebound) (is|will)\\b",
+  "IPO window (is|will)",
+  "(valuations|exits|fundraising|LP appetite) (will|are going to)"
+ ]
+}

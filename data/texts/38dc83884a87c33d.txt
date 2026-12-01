@@ -1,0 +1,73 @@
+Acquihire: When Acquisition Makes More Sense Than Scaling
+You've built a team you'd bet your career on, and the market has other ideas about your product. When the talent you've assembled is stronger than the trajectory of what you're building, an acquihire can be the right next move rather than a last resort.
+The structure looks nothing like a standard acquisition, and the reasons founders pursue one have shifted as artificial intelligence (AI) has reshaped early stage deal activity. This guide covers what an acqui-hire is, how it works, why these deals are surging in AI and when to explore one.
+What is an Acquihire?
+An acqui-hire is a transaction in which the buyer is primarily interested in acquiring people, not the product or customer base. It sits at the intersection of recruitment and mergers and acquisitions (M&A). A startup's most valuable asset is often its people, and the acquihire is the deal structure built around that reality. When buyers target the startup talent instead of the product, the mechanics look markedly different from a standard M&A deal.
+How Acquihire is Different from Traditional M&A
+Traditional acquisitions value companies on financial metrics like revenue multiples and earnings. Acquihires flip that model, valuing targets based on the anticipated productivity of the founding team. Acquirers often express this as a dollar per employee figure.
+Standard engineers typically fall in a broad per-head range, while elite AI researchers can command much higher figures. Despite often being smaller in dollar terms than traditional M&A, acquihires require simultaneous expertise in employment law, intellectual property (IP), compensation structures and regulatory compliance, which makes them some of the most structurally intricate deals in tech.
+Common Deal Structures
+Acquihires generally take one of three forms, each with different liability and payout implications:
+- Asset sale: The buyer purchases specific assets such as intellectual property and employment contracts, while leaving the legal entity behind.
+- License-plus-release structure: The buyer gets IP access and the ability to hire key employees without taking over the whole company.
+- Stock sale or merger: The buyer acquires full company equity, which existing shareholders often prefer because liabilities move with the company.
+These three structures cover most traditional acquihires, though the market has evolved.
+A newer variant has become especially prominent in AI deals since 2024. Large technology companies structure transactions as non-exclusive licensing agreements, paying substantial fees while simultaneously hiring most or all key personnel. The startup technically remains intact, but the acquirer walks away with access to talent and IP. The Microsoft arrangement with Inflection AI in March 2024 was an early high-profile example of this approach.
+Why Acquihires Are Surging Right Now
+The acquihire is not an edge case or a consolation prize. As venture-backed exit paths have narrowed, M&A has become the dominant route to liquidity for most founders. Several converging forces have made the acquihire a particularly important option.
+The AI Talent War
+Competition for AI talent has pushed acquihire deal values into territory that would have been unimaginable five years ago. Google paid approximately $2.7 billion for a non-exclusive licensing arrangement with Character.AI in August 2024, largely because Google wanted to bring back co-founders Noam Shazeer and Daniel De Freitas, who had previously worked on Google's LaMDA (Language Model for Dialogue Applications) conversational AI models.
+Meta paid a $14.3 billion stake for 49 percent of Scale AI and brought founder Alexandr Wang in to lead a new division. These deals reflect a market where hyperscalers will pay billions for teams they can't recruit through conventional hiring.
+We've watched this dynamic reshape the AI market from our vantage point. Competition for elite AI researchers has intensified sharply across the industry, and that reality creates both opportunity and pressure for founders with strong technical teams.
+Macroeconomic Conditions Creating Supply
+Three data points explain why more startups are available for acquihire today. AI funding surged in 2024, while overall startup funding declined. Non-AI startups face increasing capital scarcity, which makes acquihire exits more appealing than another fundraising cycle. Startup winddowns also increased from 2023 to 2024, expanding the pool of available teams.
+Large corporations are also increasingly targeting early stage startups for talent and technology. Some small startup teams are drawing acquisition interest, particularly in AI and cybersecurity. For early stage founders, this trend means the acquihire conversation could come earlier than you'd expect.
+Five Signals It's Time to Consider an Acquihire
+An acquihire is not a binary choice between success and failure. It's one of several paths available when your current trajectory isn't working. The relevant comparison is not acquihire versus a healthy independent outcome, it's acquihire versus slow decline. Recognizing these signals early gives you the time to run a competitive process instead of negotiating from desperation:
+Team Quality Exceeds Product Traction
+When your team's market value exceeds the value of what you've built, the acquihire math starts to make sense. Acquirers are purchasing the team's ability to ship together, not individual headcount. Buyers value intact startup teams because keeping them together is often the only way to preserve the productivity that made the team attractive in the first place.
+Pre-Product-Market Fit with Runway Pressure
+Lack of capital to sustain operations combined with no clear path to product-market fit is a straightforward acquihire suitability condition. Acquihire processes often take months, so founders who wait until runway is nearly gone may not have enough time to run a competitive process. Negotiating from a position of visible distress rarely produces good outcomes for anyone involved.
+Competitive Pressure Has Foreclosed Independent Scaling
+When the market is too competitive to scale independently, and you can't obtain the capital or distribution advantages you'd need, the acquihire path deserves serious consideration. This dynamic has been especially acute in AI, where many pre-ChatGPT era startups built products that latest LLMs reproduced. The product may have lost its differentiation, but the machine learning (ML) and AI talent behind it remains highly valuable.
+Founder Conviction Has Deteriorated
+This is the most time-sensitive signal. After you've lost conviction in the current direction, the clock starts ticking on team retention. The window between "founders losing conviction" and "engineers voluntarily leaving" is the actionable acquihire window. When founders leave the acquirer's organization, other team members tend to follow them out in a retention pattern documented in recent research. That dynamic gives you negotiating power, but only while the team is still together.
+Inbound Acquirer Interest Exists
+Active acquirers tend to move quickly, often responding to initial outreach within days rather than weeks. Inbound interest both signals acquirer motivation and validates your team's market value. If potential buyers are reaching out before you've started a formal process, that's worth paying attention to.
+How Acquihires Affect Your Cap Table
+Much of the value in an acquihire flows through employment compensation, not through the corporate equity waterfall, which determines the order in which investors and shareholders get paid out based on their liquidation preferences. Signing bonuses, salary increases and equity grants in the acquiring company do not pass through the cap table. This means the headline deal value can overstate what investors and common shareholders actually receive.
+Where the Money Actually Goes
+An acquihire is fundamentally an individual compensation event structured as a corporate transaction. The corporate purchase price component, which includes liquidation preferences and the full waterfall claim first, is often only part of the aggregate value transferred. Most value accrues to retained founders and key engineers through their employment arrangements, not to investors or common shareholders.
+Early employees who aren't selected for retention by the acquiring company face the worst position: no employment compensation and no equity value if common stock is underwater after the company pays preferences.
+What Investors Receive
+The outcome for investors depends heavily on the nature of the acquirer's consideration. Cash from a slow-growth public company at typical acquihire valuations yields a poor result, with preferences partially covered and no meaningful upside. Stock consideration from a high-growth private company heading toward an exit can change the economics entirely.
+For founders at the seed and Series A stages, understanding your investors' liquidation preferences before any deal conversation is essential. One thing that sets strong founders apart is their willingness to model the full waterfall before signing anything.
+How to Run the Process as a Founder
+Founders rarely plan exits and often only take the conversation seriously when they desperately need to sell or receive inbound interest. That pattern is predictable, and it produces worse outcomes. Proactive founders who understand the mechanics before they're in a live negotiation retain far more negotiating power.
+Negotiating at the Letter of Intent Stage
+The letter of intent (LOI) phase sets the high-level terms of the deal. Once you sign an LOI and enter the exclusivity period, your negotiating position on most terms drops significantly. The definitive agreement phase that follows usually documents what both sides already decided rather than resetting the deal from scratch.
+Founders need to lock in team protection, compensation structure, vesting terms and role definitions at the LOI stage, not in post-close conversations with the acquiring company's human resources (HR) team.
+Modeling the Cap Table Before Signing
+Founders with outstanding convertible notes frequently negotiate basic deal terms without first modeling what noteholders are actually entitled to receive. This can force you to go back to noteholders for amendments and waivers inside an exclusivity period, with less negotiating power and limited time.
+A complete flow-of-funds spreadsheet that models what each class of shareholder and noteholder receives should be built before agreeing to any LOI.
+Putting Team and Role Protections in Writing
+In acquihire deals, employee outcomes depend on which people the buyer actually chooses to hire and what terms they receive. The LOI and definitive agreement negotiation shape that outcome, not a post-close HR courtesy decision. Founders who don't explicitly negotiate which team members receive offers, at what compensation levels and under what vesting terms have no contractual basis to enforce team protection after the close.
+Written terms should cover the core protections:
+- Vesting schedule and cliff: The vesting timeline you'll be on and how it treats any equity that hasn't vested yet at your current company.
+- Post-termination equity: What happens to unvested equity if the acquirer terminates you before vesting is complete.
+- Role definition: A sufficiently specific description of your scope and reporting line that can't be unilaterally changed after close.
+These items set the floor for what founder retention actually looks like in practice. Acquirers know that founder retention is the linchpin of the deal's value, which gives you more negotiating power on these terms than you might expect.
+The Regulatory Environment Is Shifting
+The historically light regulatory footprint of acquihires is changing. The UK Competition and Markets Authority formally designated the Microsoft/Inflection deal a merger despite its licensing structure, while EU regulators declined to scrutinize the same arrangement. That divergent transatlantic posture creates real uncertainty. For any founder considering a license-plus-hire structure, engaging M&A counsel familiar with the current regulatory environment early in the process is essential.
+Making the Acquihire a Deliberate Choice
+At CRV, we've backed founders through every kind of exit over 55 years of investing. We led DoorDash's first financing round, Mercury's Series A and Vercel's Series A, then stayed with each company through multiple follow-on rounds. The acquihire can be a strong outcome when it's approached with clear eyes, good timing and the right terms. The founders who do it well are the ones who treat it as a strategic decision, not a last resort.
+If you're an early stage founder looking for a partner who will help you think through every possible path for your company, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+What is the difference between an acquihire and a traditional acquisition?
+A traditional acquisition values a company based on its financial performance, customer base and assets. An acquihire values the target primarily based on its team, with the purchase price reflecting the anticipated productivity of key employees. Deal structures also differ, with acquihires frequently using license-plus-release arrangements instead of full stock sales.
+How much are acquihire deals typically worth per employee?
+Standard engineers are often valued on a broad per-head basis, while elite AI researchers command much higher figures. These numbers vary based on acquirer urgency, talent scarcity and whether a competitive process exists.
+Do startup investors make money in an acquihire?
+In many acquihire deals, investors may recoup less than their original investment. Much of the value flows through employment compensation to founders and key engineers, not through the corporate equity waterfall. The outcome depends on the corporate purchase price relative to the liquidation preference stack and whether the acquirer pays in cash or in stock of a high-growth company.
+How long does the acquihire process take from start to finish?
+The full process often takes months. The LOI phase can move in as few as three weeks, but due diligence, negotiation of definitive agreements and employee offer processes add significant time. Founders who start within runway may not have enough time to run a competitive process.

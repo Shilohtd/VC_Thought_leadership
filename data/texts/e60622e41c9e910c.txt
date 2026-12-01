@@ -1,0 +1,38 @@
+By Joe Floyd, General Partner
+Five frontier models launched in ten days this month. Every announcement showed their best performance run atop a cherry-picked leaderboard. OpenAI said GPT-6 Astra saturated ARC-AGI-3 at 99.9%. The benchmark’s own operators ran it and got 62.7%.
+Same model, same test... a 37-point spread.
+The benchmark gap boils down to compute. ARC Prize’s headline run cost about $26,000. That was a single optimized pass at the benchmark. OpenAI’s run burned over $220,000 across attempts to produce more solutions. The difference is everything that happens between the prompt and the answer: reasoning effort, retry loops, tool calls, context reload. In a research setting, you can throw compute at a problem until it cracks. In a business, every one of those cycles shows up on the bill, but the cost doesn’t show up on the leaderboard.
+Frontier models are impressive. I use Astra and Opus 5.5 daily, alongside a mix of open models. But no company runs on unlimited compute, and most tasks don’t need the highest-effort, highest-intelligence model. The number that decides whether AI works inside a business is cost per completed task.
+Genspark was built to solve this. Its multi-model harness orchestrates hundreds of closed and open models, continually testing which one completes each task for the least.
+Cost per completed task comes down to three inputs: how efficient the model is, how fast it runs, and what the compute costs. We’ve invested at every layer.
+The model: Arcee’s open-weight models are intentionally sparse so they are highly efficient to pretrain, RL, and run inference. Their North Star has been intelligence per parameter.
+The inference: Together AI’s research team has built the highest throughput inference platform so each GPU produces more tokens per watt than any competitor.
+The infrastructure: We just led a $189M Series B in Verda, a Helsinki-based AI cloud that hit a $165 million run rate in July while cash-flow positive.
+My advice to operators is ignore the AI leaderboards and build your own evaluations. Test your models, inference stack, and infrastructure on your actual agents, at the reasoning efforts that complete your tasks, with the retries and tool calls they need. Then, evaluate your stack constantly against the metrics that you care about.
+By the time you read this, at least one of the models mentioned above will have a newer version. The leaderboard will have moved. That’s fine. We’re not tracking the leaderboard.
+Capability is the headline, but efficiency is the business.
+More from Joe
+Arcee’s bet on American AI leadership → | Why we led Verda's $189M Series B →
+From the Bench: New Ideas & Insights
+Adaptive Raises $30M to Build the AI Workforce for Construction Finance
+A contractor can look profitable on paper while a project is losing money, simply because the books haven’t caught up with the jobsite. Adaptive is fixing that with AI agents that handle job costing, billing, accounts payable, and compliance across a contractor’s work. The company’s $30M Series B is our second bet on the team.
+Why construction finance is ripe for an AI workforce →
+Sela Closes Series A to Bring Voice AI to Mortgage Lending
+Buying a home is one of the biggest decisions a person makes. Securing the financing shouldn’t be the hardest part. Sela builds voice AI agents trained on tens of millions of mortgage calls that help lenders engage, qualify, and convert borrowers, and know when to bring in a licensed loan officer. Six of the ten largest independent mortgage banks are already on the platform. Emergence led the seed and joined the Series A, bringing total funding to $21 million.
+How voice AI changes the experience and the economics of mortgage →
+Ando Rethinks Team Communication for the Age of Agents
+Every company is adding AI agents to their workflows. Yet almost none of their communication tools were built with agents in mind. Ando is fixing that with a workspace designed from the ground up for teams where humans and agents work side by side. The $20M seed is the first move.
+Why Ando reminds us of Zoom in 2014 →
+Let Them Eat Tech
+Joe Floyd’s lesser-known title: cartoonist. His comic strip, AI Caramba, skewers the AI industry one issue at a time: the hype, the pitch meetings, the VCs, the founders, all of it. Issue #4 just dropped, featuring a Demo Day where things go predictably sideways.
+Follow Joe on LinkedIn for more →
+Emergence in the Wild
+Jake Saper on the UnChurned Podcast
+Fast-growing revenue and happy customers can mask a fundamental problem: if humans are still delivering most of the service, you don’t have an AINS company; you have a services firm with good branding. General Partner Jake Saper joined Josh Schachter on the UnChurned podcast to talk through mirage product market fit, the silent killer of AI-native services companies, and why the distinction between how work gets done matters before your next fundraise.
+Who Owns Intelligence?
+General Partner Gordon Ritter joined Teresa Hutson, Vice President of Corporate, External, and Legal Affairs at Microsoft to discuss whether AI is making us dumber over time, who actually owns the traces that agentic systems generate, and why “human first” isn’t a soft idea but a strategic one.
+Follow Gordon on LinkedIn for more →
+Lotti Siniscalco at TechCrunch Disrupt
+General Partner Lotti Siniscalco heads to TechCrunch Disrupt October 13-15, where she’ll take the Smart Money Stage for a conversation on building the financial infrastructure of tomorrow, discussing stablecoins, embedded finance, real-time payments, and everything that comes next. She’ll also serve as a judge for Startup Battlefield. If you’re attending, come say hello.
+Thanks for reading Surfacing. Want more insights like these in your inbox?
+See you next month with more ideas, stories, and moments from across the Emergence ecosystem

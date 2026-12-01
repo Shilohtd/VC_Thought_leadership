@@ -1,0 +1,17 @@
+Neural Defend Ranks #1 in Global Audio Deepfake Detection Benchmark
+November 17, 2026
+Neural Defend (Techstars 2025) took the top spot in Podonos' independent Audio Deepfake Detection Benchmark, leading a global field of 28 systems with 99.93% detection accuracy.
+With just a few seconds of audio, fraudsters can now create a convincing replica of someone's voice. They use those replicas to impersonate people, authorize fraudulent transactions, get past identity verification, and run sophisticated scams at scale. As AI-generated voices get more realistic, voice cloning and AI-powered impersonation are quickly becoming major threats to digital trust and security.
+Neural Defend (Techstars 2025) is building the defense. The team just secured the #1 position in Podonos' independent Audio Deepfake Detection Benchmark, leading a global field of 28 evaluated systems, including solutions from established players like Pindrop, Hive, Resemble AI, and Reality Defender.
+The Results
+Neural Defend's proprietary AI-generated voice detection technology, Arcas, delivered standout results.
+- Neural Defend's two Arcas variants took both the #1 and #2 positions.
+- Both variants achieved 99.93% detection accuracy.
+- Each variant made only 3 errors across 4,524 English studio-audio clips.
+Why It Matters Now
+Generative AI is making synthetic voices cheaper, more realistic, and easier to produce at scale. That leaves traditional voice-based identity verification increasingly vulnerable. Financial institutions, enterprises, and digital platforms need reliable, scalable defenses against AI-powered voice fraud, and they need them now.
+Neural Defend's performance against established competitors shows how emerging AI security innovators can push deepfake detection forward.
+Restoring Trust in Digital Interactions
+Neural Defend was founded with a mission to restore trust in digital interactions. The team is building multimodal AI detection technology across audio, video, images, and digital identity verification, helping organizations fight synthetic identity fraud, impersonation, and AI-driven deception.
+Congratulations to the Neural Defend team on this milestone. We're proud to see breakthrough cybersecurity innovation like this coming out of the Techstars ecosystem.
+Read the full benchmark on Podonos.

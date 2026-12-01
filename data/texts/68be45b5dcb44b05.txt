@@ -1,0 +1,7 @@
+Palo Alto Networks’s CEO Nikesh Arora dispels DeepSeek hype by detailing all of the guardrails enterprises need to have in place to give AI agents “arms and legs.” No matter the model, deploying applications for precision-use cases means superimposing better controls. Arora emphasizes that the real challenge isn’t just blocking threats but matching the accelerated pace of AI-powered attacks, requiring a fundamental shift from prevention-focused to real-time detection and response systems. CISOs are risk managers, but legacy companies competing with more risk-tolerant startups need to move quickly and embrace change. 
+
+Hosted by: Sonya Huang and Pat Grady, Sequoia Capital 
+
+Mentioned in this episode:
+
+Cortex XSIAM: Security operations and incident remediation platform from Palo Alto Networks

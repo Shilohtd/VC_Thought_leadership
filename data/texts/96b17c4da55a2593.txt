@@ -1,0 +1,32 @@
+| America | Tech | Opinion | Culture | Charts |
+The Almighty Consumer 🫱🏻‍🫲🏼 AI Capex 
+- In the first half of 2025, AI Capex and consumer spending contributed roughly the same amount to net-new GDP.
+- To keep things in perspective, though, consumer spending accounts for ~70% of total GDP, so it’s still a much bigger part of the picture than Capex (and it’s not really close).
+- When it comes to growth, however, AI is the pro-cycle now, comprising an historically large share of total private investment.
+The chart speaks for itself. There is some debate about how to precisely account for the AI Capex contribution to GDP, but pretty much everyone seems to agree that it’s a very big deal, driving growth in the technology sector, but also in utilities and industrials. Other than healthcare, which is generally considered acyclical, AI Capex appears to be the main event.1
+It’s the power of . . . love?
+- According to Consumer Edge transaction data published by The New Consumer and Coefficient Capital, US consumers spend more on OnlyFans than OpenAI and the New York Times, combined.
+- Since May, however, spending on OnlyFans has declined ever so slightly (which probably has nothing to do with the GPTs loosening the reins on NSFW prompting, no sir…).
+- Incidentally, among AI subreddits, grok stands atop the leaderboard for NSFW mention frequency, if that’s any indication of where the action lies.
+Well, we can’t really say that consumers are buying OnlyFans for the articles. But, as Jonathan Coopersmith most famously laid out, there is a long tradition of vice driving the leading edge of tech, especially video, including editing, distribution, and compression. From VHS to cable to online video, porn has been an early monetizer, paving the way for broader adoption.2
+App Store, Engage!
+- “Agentic coding” (aka “vibe coding”) has unleashed a torrent of new iOS apps in the app store.
+- After basically zero growth for the past three years, new app releases surged 60% yoy in December (and 24% on a trailing twelve month basis).
+It’s starting to feel like 2008, when Apple first released the iPhone SDK (now called the iOS SDK). While it initially debuted with approximately 500 third-party apps, app downloads surpassed 1M in the first weekend (and reached ~1B by early 2009). More apps drew more eyeballs which drew more apps, all of which eventually unlocked hundreds of billions of dollars in revenue for app developers (and a multi-trillion dollar ecosystem that no one had ever heard of a decade prior).
+AI is similarly opening up an entirely new surface area for value creation, and mobile is emerging as an early winner on the frontier.
+The future is here, it’s just not evenly distributed
+- Microsoft released an “AI Diffusion” map, demonstrating the share of the working age population using a generative AI application during the second half of 2025. While adoption is increasingly widespread, there is a clear regional divergence such that “adoption in the Global North grew nearly twice as fast as in the Global South.”
+- Somewhat surprisingly, the UAE sits atop the leaderboard (followed closely by Singapore), with ~64% of the working age population adopting AI (at least once, during the measured period).
+- The US, for its part, increased adoption by ~2 percentage points since the first half of the year, but actually slipped a spot in the rankings from 23rd to 24th (following a big jump by South Korea).
+Microsoft points out that AI adoption is hard to measure, so this is really just one way of looking at the picture, but it’s striking nonetheless.
+Adoption is increasing pretty much everywhere, with roughly the entirety of the OECD demonstrating at least 20% adoption. If the adoption gap continues to widen, though, one can only imagine that the second- and third-order effects of being an “AI have v. AI have-not” will be amplified.3
+Laying off the sauce
+- Five of the biggest listed alcohol producers are sitting on a combined ~$22B of inventory, the highest level in more than a decade (and an increasingly large share of total sales).
+- Remy Cointreau really breaks the scale with ~€1.8B in aging sprits that’s nearly double its annual revenues, and more than 80% of the company’s total market cap
+No one knows precisely why alcohol sales have disappointed quite so much (and there probably isn’t one reason). Likewise, some part of the inventory build is the result of over-producing in response to a pandemic bump in sales (that turned out to be temporary).
+That all being said, whether it’s GLP-1s, shifting consumer preferences (especially among younger folks), Chinese tariffs, and/or something else entirely, drinking as a global pastime has surely fallen off the wagon (at least for now).4
+https://www.kkr.com/content/dam/kkr/insights/pdf/2026-outlook-high-grading.pdf
+https://newconsumer.com/trends/consumer-trends-2026/ and
+https://residualthoughts.substack.com/p/what-are-people-actually-using-llms
+https://www.microsoft.com/en-us/corporate-responsibility/topics/ai-economy-institute/reports/global-ai-adoption-2025/
+https://www.ft.com/content/9e6f024c-63b5-493f-bb35-6c1c05e90e55

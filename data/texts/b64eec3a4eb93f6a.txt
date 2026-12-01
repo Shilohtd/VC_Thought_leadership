@@ -1,0 +1,73 @@
+Insights
+The Cost of Disconnection
+October 8, 2026
+Health information shouldn’t stop at the dentist's door. That’s where interoperability comes in. Interoperability is the right information reaching the right person, at the right time, securely and electronically. "Interoperability is just data flowing in and out," noted Theresa Bell, president and co-founder of Kno2, at CareQuest's Demo Day 2026. "It's fascinating that in medical and dental, we have a conversation about that happening, but in every other part of our lives, we expect it."
+The medical side of health care has spent over a decade building the infrastructure to make this a reality. Dentistry is beginning to connect to it.
+In the dental context, interoperability would allow dental practices to access information across medical and dental settings such as recent health encounters, medication lists, and diagnoses. It would also enable practices to send and receive referrals from medical providers and specialty dental.
+Impacts for Patients With Chronic Conditions
+The disconnected dental and medical systems carry measurable costs across the health care system, especially for the underserved and the 194 million Americans living with at least one chronic condition like diabetes, which has a direct link to oral health.
+Our analysis of claims data found that 76% of diabetics and 60% of Medicaid-enrolled children don't receive two dental cleanings a year.
+Scenario 1: The Same Patient. Two Different Outcomes.
+Let’s take this scenario. Maria is scheduled for a routine dental cleaning she scheduled six months ago. She has cardiovascular disease and recently received a heart valve replacement.
+WITHOUT INTEROPERABILITY
+The information exists, but it does not reach the dental team in time.
+- Relevant medical history is unavailable prior to the appointment.
+- Dentist is unaware of Maria’s surgery prior to visit.
+- Maria arrives expecting treatment, but the visit is postponed due to Maria’s risk factors.
+WITH INTEROPERABILITY
+The right information reaches the team before, during, and after the visit.
+- Heart valve history is available to the dental practice.
+- Staff can contact Maria to reschedule the visit before she arrives.
+- Maria’s PCP and cardiologist can review Maria’s dental history in their EHR.
+A Safer Dental Visit Via Updated Medical History
+When medical and dental information moves with the patient, the care team can assess risk, provide safe treatment, and coordinate care across the health system.
+Scenario 2: The Same Patient. Two Different Outcomes.
+David is a diabetic who recently moved. During a visit with his PCP, the provider noted David’s uncontrolled diabetes and when asked about his oral health, David said he didn’t have a dental home but noted that he experiences gum bleeding and pain.
+WITHOUT INTEROPERABILITY
+The immediate pain is addressed, but not the path to needed dental treatment and care.
+- Relevant dental history and information is unavailable to the PCP.
+- The PCP does not have list of dental providers for David to follow up with.
+- David must find a dentist and navigate scheduling on his own.
+- The dental practice and David must coordinate dental and medical information manually (i.e. sharing via phone, email, survey etc.)
+- Dental treatment is delayed, increasing risk of an ED/urgent care visit and David requiring more invasive dental care.
+WITH INTEROPERABILITY
+Patients are connected to dental care after an acute medical encounter.
+- The PCP has David’s medical and dental history.
+- PCP can send an electronic dental referral imbedded in their practice management system (PMS) workflow.
+- David can schedule a dental appointment directly, or the dental practice can contact David.
+- David’s dental and medical history including information a which includes David’s PCP encounter is automatically pulled into the PMS before the visit.
+- David’s PCP has a record of David following through on his dental referral.
+From a PCP Visit to a Dental Home Via Closed-Loop Referral
+When medical and dental information moves with the patient, providers and practices can connect patients to care, coordinate across the health system.
+The Infrastructure Already Exists
+A nationwide network for securely exchanging health information already exists. Dental practices and PMS systems just need to connect to it. The Trusted Exchange Framework and Common Agreement is the nationwide framework for sharing health information electronically among providers, payers, and public health agencies. Qualified Health Information Networks operate the exchange itself, a “network of networks.” Connect to one, and dental practices are connected to all of them.
+Now is the Time for Dental Interoperability Innovation
+Several forces are converging to make this the moment for dental to catch up.
+1. Reimbursement is evolving: Medicare now covers dental services “inextricably linked” to medical treatment but capturing that reimbursement depends on data flowing in both directions.
+2. Clinicians are asking for it. The clinical workforce is ready and waiting on the infrastructure to catch up. For example, 79% of dentists and 61% of physicians want combined record access.
+3. Consumers expect it. Patients are increasingly accessing their health information online and using technology to manage their health. Fragmentation is the number one pain point consumers have with the healthcare system.
+4. AI raises the stakes. AI is only as good as the data it can access. Dental data trapped in a silo means AI doesn’t have a patient’s full health history.
+The Case for Innovation
+As margins tighten and competition grows, interoperability must deliver measurable clinical, operational, and financial value.
+THE CASE FOR PMS
+1. Revenue Diversification
+Monetize novel functionality particularly for large DSOs looking to improve operational efficiency.
+2. AI-Enabled Treatment Planning
+Leverage complete medical and dental history to enhance treatment plan recommendations and enhance clinical intelligence functionality and offerings.
+3. Competitive Differentiation
+Patients are increasingly accessing their health information online and using technology to manage their health. Fragmentation is the number one pain point consumers have with the health care system.
+THE CASE FOR PROVIDERS
+1. Operational Efficiency
+Replace calls and manual record requests with automated medical history and referrals workflows that are integrated into the PMS.
+2. Revenue Capture
+Facilitate referrals between medical and dental providers enabling an underutilized patient acquisition channel.
+3. Risk Mitigation and Care Coordination
+Access to current medical information (e.g., diagnoses, medication lists, and labs at the point of care) mitigates treatment risk particularly for medically complex patients.
+What Innovators Can Do
+The infrastructure for nationwide health data exchange is live. The organizations that innovate now will define how dental interoperability works and be the first to unlock the value it enables.
+1. Design for dental users. Build for real dental workflows across practice types (i.e., solo, group, and DSO), and don’t adapt medical models for dental.
+2. Tie value to provider profitability. Practices need a clear economic case, not just new capability. Translate interoperability into revenue and access to information. Design low-cost models that align cost with realized value and avoid heavy upfront capital requirements.
+3. Enable PMS revenue, not just integration. Design solutions that create revenue opportunities for PMS partners through revenue-share models, co-developed features, or premium interoperability tiers.
+4. Work with the right partners. Winners will weave the right tapestry of capabilities: No single company will solve dental interoperability alone. Strategic partnerships accelerate adoption, build credibility, and create network effects.
+The mouth is not separate from the body, and it is time our technology systems reflected that. Let’s build the future of connected health together. Listen to Bringing Oral Health Into the Connected Care Ecosystem podcast with Kno2.
+Connect with CareQuest Innovation Partners.

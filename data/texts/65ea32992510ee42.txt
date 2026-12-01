@@ -1,0 +1,118 @@
+What Is a Term Sheet? Understanding Key Terms and How to Negotiate
+Getting your first term sheet feels like validation. Someone with capital believes in what you're building enough to put money behind it, but the moment you open that document, fundraising shifts from pitching your vision to negotiating the structure that will govern your relationship with investors for years.
+Terms like liquidation preference, anti-dilution and board composition suddenly matter as much as your product roadmap. While investors often describe these provisions as "standard," small differences in how terms are structured can significantly affect founder outcomes at exit.
+At CRV, we've negotiated term sheets from both sides hundreds of times over 55 years, backing founders from their earliest stages (seed and Series A rounds are our bread and butter) through multiple rounds of growth. We've seen how clearly understood terms align incentives for the long term and how misunderstood provisions create friction when companies need to move fast. This guide explains what the key terms actually mean, why they exist and how to evaluate them when you're building a company that will raise multiple rounds of capital.
+What Is a Term Sheet?
+A term sheet is a non-binding document that sets up the framework for a venture capital investment before anyone commits to extensive legal documentation, like a contract. Think of it as a summary of the proposed investment's key terms (valuation, ownership percentage, liquidation preferences and governance structure) that lets both sides align before you spend weeks on due diligence and tens of thousands on definitive legal agreements.
+A term sheet also includes binding process terms that lock in the moment you sign, including confidentiality requirements and no-shop clauses preventing conversations with other investors for a defined period.
+Key Components of a Term Sheet
+Term sheets have three core component categories that shape both the financial outcome and who controls company decisions:
+- Economic terms: Valuation, investment amount, liquidation preferences and anti-dilution provisions define the financial structure.
+- Control terms: Board composition, protective provisions and voting rights determine decision-making authority over company direction.
+- Process terms: Exclusivity periods, confidentiality requirements and conditions to closing govern the timeline for completing the transaction.
+These elements become the foundation of your term sheet negotiation and carry forward into every funding round that follows.
+How Term Sheets Differ from SAFEs and Convertible Notes
+Term sheets come with priced equity rounds where you establish a specific company valuation upfront. SAFEs and convertible notes defer valuation discussions entirely, converting to equity at the next priced round based on caps and discounts you negotiate today.
+Deferring valuation makes SAFEs and notes faster to close (typically one to two weeks versus four to eight weeks for priced rounds), but you also defer hard conversations about control and economics until your Series A.
+When Do Startups Use Term Sheets?
+Term sheets become standard at Series A and beyond, where institutional investors require formal documentation including board representation and defined governance structures. Most seed rounds skip traditional term sheets entirely because convertible instruments close faster (typically one to two weeks versus four to eight weeks for priced rounds) and cost less in legal fees.
+Some seed investors require priced rounds with full term sheets even at the seed stage. At CRV, we back companies from seed through growth stages and often lead priced rounds where formal term sheets establish clear governance structures from day one.
+Key Terms in a Term Sheet
+The terms below appear in virtually every Series A term sheet, but the specific provisions within each category vary widely in how they split risk and control between you and investors.
+Valuation
+Valuation determines what percentage of your company you're selling to investors and establishes the baseline for every economic term that follows. Every term sheet includes either a pre-money or post-money valuation, and understanding the difference prevents surprises when you see the final cap table.
+Post-money valuation equals pre-money valuation plus investment amount, and investor ownership percentage equals their investment divided by post-money valuation. Where this can get confusing is not in the calculation itself, but in how investors describe the deal.
+For example, a $5 million investment at a $20 million pre-money valuation gives the investor 20 percent ownership ($5M divided by $25M post-money). If that $20 million is post-money, then the investor owns 25 percent ($5M divided by $20M).
+That five percent difference represents dilution you'll feel at every subsequent round, and the option pool size creates another layer of dilution that can catch first-time founders by surprise.
+Option Pool Size
+Investors typically require option pools reserved for future employee hiring. The size varies based on the startup's hiring needs and stage, with no universal standard across the industry. The question that matters is whether that pool gets carved out before calculating investor ownership or after. Pre-money pools dilute you disproportionately because you bear the entire cost while the investor percentage stays protected.
+For example, a 15 percent pre-money option pool on a $20 million pre-money valuation with a $5 million raise means you get diluted by both the investment and the pool. A 15 percent post-money pool means that dilution gets shared. This single point can shift your ownership by several percentage points at exit.
+The investment amount and pre-money valuation together determine what percentage of the company investors will own. If you raise $5 million at a $20 million pre-money valuation, investors receive 20 percent ($5M divided by $25M post-money). This math is important when you're reviewing the final cap table and modeling how much you'll own after future rounds.
+Liquidation Preferences
+Beyond ownership percentage, liquidation preferences determine who gets paid first when the company exits. The vast majority of venture deals include liquidation preferences, with most being non-participating. "Non-participating preferred" means investors choose between getting their original investment back (the 1x preference) or converting to common stock and taking their pro rata share, but not both.
+"Participating preferred" means investors receive their preference amount back, plus their pro rata share, which directly takes money from founder and employee proceeds.
+This difference becomes apparent in moderate exit scenarios. Consider a company that raises $5 million at Series A and sells for $30 million. With non-participating 1x preference, investors take their pro rata share of the full $30 million. With participating preferred, investors take $5 million off the top, then their pro rata share of the remaining $25 million.
+The participating structure cuts your proceeds in exactly the exit scenarios where every dollar matters most.
+Anti-Dilution Provisions
+While liquidation preferences govern downside protection in exits, anti-dilution provisions protect investors if you raise a future round at a lower valuation. The two main mechanisms split this downside risk very differently:
+- Broad-based weighted average (founder-friendly): Moderately adjusts investor conversion prices based on the size and price of the down round, looking at total capital raised and the price decrease when calculating the adjustment.
+- Full ratchet (investor-friendly): Reprices all existing preferred shares to match the new round, ignoring the size of the down round entirely. In a significant down round, full ratchet can transfer substantial ownership from you to existing investors who did nothing to earn that additional equity.
+Full ratchet provisions are rare precisely because they can dilute founders dramatically in challenging market conditions. Most term sheets use a broad-based weighted average as the market standard.
+Pro Rata Rights
+Pro rata rights guarantee investors the opportunity to maintain their ownership percentage in future rounds. Major investors expect these as standard, and they're generally founder-neutral since the provision just allows investors who performed well in early rounds to continue supporting the company's growth.
+The red flag version is "super pro rata" rights, which let investors purchase more than their proportional share. These provisions can crowd out new investors by eating up allocation you might prefer to offer elsewhere.
+Control and Governance Terms
+While economic terms like valuation and preferences determine the financial structure, control terms like board composition establish who makes daily operational decisions.
+A typical Series A board has three seats:
+- One founder seat
+- One investor seat
+- One independent seat
+The danger zone is a two-two-one structure with two founders, two investors and one independent director. This structure means you can be fired from your own company, regardless of equity ownership, if investors effectively control that independent seat.
+Beyond board composition, several governance provisions shape the founder-investor relationship:
+- Protective provisions: Give investors veto power over major corporate changes like selling the company, raising new capital or changing the charter. Standard protections cover these big decisions without creeping into operational territory.
+- Drag-along rights: Allow majority shareholders, typically 66 percent to 85 percent of preferred, to compel minority shareholders to participate in a company sale. Standard terms apply only to complete sales with identical per-share consideration.
+- Tag-along rights: Protect minority shareholders by allowing them to join when majority shareholders sell their stakes. This prevents founders from selling personal shares at favorable terms while leaving investors behind.
+- Right of first refusal (ROFR): Gives the company or existing investors the option to purchase shares before they're sold to outside parties, helping control who becomes a shareholder.
+Understanding these core terms helps you evaluate whether a specific term sheet supports your goals or creates unnecessary constraints.
+How to Negotiate a Term Sheet
+Term sheets contain both standard provisions and negotiable terms. Knowing the difference determines where you spend your negotiating energy and political capital.
+What's Negotiable vs. Standard
+You should accept 1x non-participating liquidation preferences, standard protective provisions and pro rata rights without extensive negotiation. These provisions have become universal market expectations, and fighting them wastes capital better spent on terms that genuinely matter.
+Focus your energy on these key areas:
+- Board composition: Determines who controls the company for the next several years.
+- Option pool timing: Affects your immediate dilution and how that cost gets shared.
+- Anti-dilution mechanism: Splits risk between you and investors in down scenarios.
+- No-shop period duration: Determines how long you remain locked into a single investor without competitive alternatives.
+Experienced founders and counsel distinguish between these categories quickly and focus negotiating time accordingly.
+Common Founder Mistakes
+The most common negotiating mistake is entering conversations without understanding nuanced terminology. Founders who don't know the difference between participating and non-participating preferences are negotiating blind. Another critical mistake is negotiating with only one investor at a time. Meeting multiple investors simultaneously creates competitive tension that helps you secure better terms.
+The most damaging mistake, perhaps, is accepting unlimited no-shop clauses that trap you with a single investor indefinitely. Standard exclusivity periods run 30 days, and anything beyond 60 days should raise questions about why the investor needs that much time.
+Working with Legal Counsel
+Experienced startup counsel can identify non-standard terms quickly and benchmark proposals against current market practice. Engage counsel with specific venture experience rather than generalists. A corporate lawyer who typically represents public companies may not know that participating liquidation preferences are unusual at Series A or that full ratchet anti-dilution rarely appears in founder-friendly deals.
+Taking time to understand each provision with experienced counsel prevents issues down the road and helps you negotiate from a position of strength.
+Reading Your First Term Sheet
+When that first term sheet arrives, resist the urge to sign it immediately. Take the time to understand what each provision means for you and your company.
+Red Flags to Watch For
+We've evaluated thousands of term sheets over 55 years. The following patterns consistently signal aggressive investor positioning:
+- Participating liquidation preferences: Let investors take both preference and pro rata share, directly cutting your proceeds in moderate exits.
+- Full ratchet anti-dilution: Transfers all downside risk to you in future down rounds while investors get protected.
+- Super pro rata rights: Can block strategic investors by eating up allocation in future rounds.
+- Excessive protective provisions: Require investor consent for operational decisions, limiting your autonomy.
+- Unlimited no-shop periods: Trap you in exclusive negotiations without competitive pressure beyond the standard 30 to 60 days.
+- Investor board majority at Series A: Signals loss of founder control before the company has built negotiating leverage.
+These red flags deserve careful review with experienced legal counsel before you proceed. Any one can significantly impact founder outcomes, and multiple red flags in a single term sheet suggest the investor expects you to accept unfavorable terms without negotiation.
+Investor-Friendly vs. Founder-Friendly Terms
+Term sheets exist on a spectrum. Founder-friendly terms include 1x non-participating liquidation preferences, broad-based weighted average anti-dilution and founder board control through a two-one structure with two founder seats, one investor seat and one independent. Investor-friendly terms tilt toward participating preferences, full ratchet anti-dilution and investor board majority.
+In our experience, the best deals land closer to founder-friendly while still providing reasonable investor protections. Investors get downside protection through standard liquidation preferences while you maintain control and upside through clean governance structures. This balance creates aligned incentives where both sides win when the company succeeds.
+Understanding the Long-Term Implications
+The terms you accept at Series A set precedents for every round that follows. Accept participating preferences now and your Series B lead will ask why they should take non-participating when the Series A investor got participating. Accept full ratchet anti-dilution and future investors will expect the same protection. Founders who negotiate clean early-stage terms face easier negotiations in subsequent rounds because they haven't set aggressive precedents.
+Series A terms also multiply across your entire capital stack. A provision that seems acceptable when you're raising $5 million at Series A becomes more problematic when applied across $50 million raised through Series C. This is why Series A negotiation matters more than founders realize. Get the terms right early and future rounds become easier. Accept aggressive terms now and you'll fight the same battles at every subsequent financing.
+Questions to Ask Your Investor
+Beyond reviewing the terms themselves, test investors' intentions through specific questions:
+- Exit scenario modeling: Ask investors to walk through dollar amounts you would receive at $20 million, $50 million and $100 million exits. This concrete modeling shows how terms actually work in practice rather than theory.
+- Founder references from difficult situations: Request references from founders whose companies didn't succeed. References from successful portfolio companies reveal little, since everyone behaves well when things work. References from founders who pivoted, struggled or shut down show how investors respond when outcomes disappoint.
+These questions help you distinguish between partners who show up during tough times and those who ghost when companies miss targets.
+What to Look for in Standard Term Sheets
+Knowing which provisions to examine closely matters more than having a template. You should pay careful attention to the following areas regardless of what template you use.
+Economics Section Review
+Start with the economics section, which determines what you'll own and what you'll receive at exit. The valuation should specify pre-money or post-money upfront, since ambiguity here creates problems when you're trying to calculate actual ownership percentages.
+Look for 1x non-participating liquidation preferences as the standard, and broad-based weighted average anti-dilution rather than full ratchet. If you see participating preferences or full ratchet anti-dilution, those provisions deserve scrutiny (and likely pushback).
+Governance Section Review
+The governance section determines who controls the company. Count the board seats carefully because this tells you who makes major decisions for the next several years. A typical Series A board has three seats: one founder, one investor, one independent. Understand who controls that independent seat, since board control matters more than equity ownership when decisions need to be made.
+Protective provisions should cover only major corporate changes like selling the company or raising new capital, not decisions like hiring executives or setting pricing.
+Process Terms Review
+Process terms determine how the deal closes and what obligations you're accepting during that period. Exclusivity periods beyond 60 days should raise questions about why the investor needs that much time. Standard no-shop periods run 30 days, with 60 days being reasonable for complex deals that require more extensive diligence.
+Confidentiality provisions should be mutual rather than one-sided, and closing conditions should be achievable without giving investors unlimited discretion to walk away after due diligence reveals something they should have discovered earlier.
+Getting Term Sheets Right From the Start
+Term sheets establish the economic and governance foundation of investor relationships for years to come. Understanding the difference between negotiable terms and market standards, identifying red flags and asking the right questions helps you close deals that support rather than constrain company growth.
+CRV's philosophy, that "back-channel references are even cleaner than our term sheets," reflects a broader principle worth applying to any investor evaluation. The terms you sign matter, but so does how investors behave when things get difficult. The best term sheet in the world doesn't compensate for an investor who doesn't show up when you need support.
+At CRV, when we’re board members we collaborate directly with founders from day one because we believe the partnership matters as much as the paperwork. If you're raising seed or Series A funding and want an investor who moves with conviction in 24 hours and shows up when it matters, reach out to our team so we can explore working together.
+Frequently Asked Questions About Term Sheets
+Is a term sheet legally binding?
+Term sheets are mostly non-binding, with critical binding exceptions. Confidentiality provisions and no-shop clauses create immediate legal obligations. Once you sign a term sheet with a 30- to 60-day exclusivity period, you can't negotiate with other investors during that window.
+How long does term sheet negotiation take?
+Negotiation typically requires one to two weeks for straightforward deals. The full process from signed term sheet to money in the bank account spans four to eight weeks. Total fundraising cycles from first meeting to close can take six to 18 months, depending on stage and company traction.
+What happens after signing a term sheet?
+Investors conduct thorough due diligence, examining financial records, legal compliance and operations. Legal teams draft binding investment agreements based on the term sheet framework. Companies like Mercury, which signed their term sheet with CRV six weeks after launch, demonstrate how founder-investor alignment accelerates the closing process.
+Can you negotiate a term sheet?
+Yes. Focus on terms that genuinely matter like board composition, option pool timing, anti-dilution provisions and no-shop periods. Accept market-standard terms like 1x non-participating liquidation preferences without extended negotiation. CRV-backed companies like DoorDash and Vercel negotiated terms that supported their growth through multiple funding rounds and eventual IPOs.

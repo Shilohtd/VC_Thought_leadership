@@ -1,0 +1,72 @@
+In this issue:
+- Jensen Huang resigns, and the first phase of the boom ends with him
+- Anthropic’s distillation defenses and the open weight squeeze
+01 — THE SIGNAL
+The Spy Who Loved Me
+“I wasn’t lookin’ but somehow you found me
+I tried to hide from your love light
+But like heaven above me
+The spy who loved me
+Is keepin’ all my secrets safe tonight
+And nobody does it better
+Though sometimes I wish someone could
+Nobody does it quite the way you do
+Why’d you have to be so good?”
+From “Nobody Does It Better”, written by Marvin Hamlisch and Carole Bayer Sager, performed by Carly Simon.
+When it came to being the face of the AI industry, nobody did it better than Nvidia CEO Jensen Huang. Nvidia’s press release on Thursday the 12th says Jensen Huang “has resigned as President, Chief Executive Officer, and a member of the Board, effective immediately.” He resigned under pressure in one of the most dramatic turns of fate in the whole AI era.
+How It Happened
+- 2024. The Commerce Department opens an investigation into Megaspeed, a Singapore-based cloud company and Nvidia customer that the New York Times reported in October 2025 had bought more than $4.8 billion of Nvidia chips over two years.
+- 2024 to 2025. Alice Huang, Megaspeed’s chief executive, no relation, a Chinese citizen and former state media reporter, is photographed with Jensen Huang at events in Taiwan.
+- May 2025. Huang calls US AI chip export controls a “failure” at Computex, arguing they cost American companies billions and push Chinese buyers toward Huawei. The New York Times reported in July 2025 that he was making the same case in Washington, that restricting Nvidia’s access to China strengthens its Chinese competitors.
+- Late 2025. President Trump is briefed that a woman close to Huang is suspected of passing intelligence to Beijing. He declines to act. The government never gives Huang a defensive briefing.
+- March 2026. Huang and Kimberly Powell, Nvidia’s vice president of health care and a direct report, are seen being affectionate at a San Jose hotel during the company’s developer conference.
+- November 8, 2026. The board announces an independent investigation “in light of recent reporting” that Huang “has been the target of a foreign intelligence effort.” It says it has no reason to believe national security or Nvidia secrets were compromised, and that it “has confidence in Jensen.” Huang emails the company the same day: “I was unfaithful to my wife.”
+- November 9. The Justice Department has taken the Megaspeed case from Commerce and is pursuing it criminally.
+- November 10. The independent directors at Nvidia retain Joon Kim, the former acting US Attorney in Manhattan, and Wachtell Lipton.
+- November 11. The Wall Street Journal reports the board is likely to remove him within days and that US intelligence has concluded Alice Huang is a spy. The Times reports the Powell relationship. The stock closes at $173.73.
+- November 12. He resigns. Colette Kress, the chief financial officer, becomes interim chief executive while keeping her old job. Harvey Jones becomes the company’s first chairman. The stock opens at $151.00. Third quarter earnings remain scheduled for November 17.
+Note the phrase in the board’s statement: “in light of recent reporting”. The directors learned what mattered about their chief executive from the newspaper.
+The Governance Lessons
+Four straightforward governance lessons:
+- Have a succession plan. The interim chief executive is the sitting CFO, holding both jobs while the board searches outside the company. A four trillion-dollar enterprise had no bench.
+- Avoid the “imperial CEO” management structure. Huang had roughly sixty direct reports and no one-on-one meetings. It was admired for a decade as a management innovation; it is also a recipe for making sure only one person has power.
+- The rule that requires no explanation: do not have romantic relationships with vendors or subordinates.
+- Bring bad news to the board early. Bad news does not get better with time; do not let your board read about bad news in the paper.
+What It Means for AI
+Huang was three things to the AI ecosystem.
+He was the main supplier. We wrote in Issue #5 that CUDA, not the silicon, was the moat.
+He was also the financing backstop. Issue #7 covered the $500 billion of compute financing platforms and Nvidia’s residual value support on up to 25 percent of a project. He created the structure that invited institutional capital to treat GPUs as financeable assets rather than equipment depreciating toward zero. When the credit market seized on CoreWeave in October, he went on television in Stockholm to say no backstop was needed, which we described in Issue #11 as a statement about willingness rather than capacity. It rested on one man’s credibility.
+And he was the ecosystem’s largest investor, with positions across OpenAI, Anthropic, xAI, CoreWeave, Nebius, IREN, Intel, Marvell, Lumentum, Coherent, Corning, Nokia, Poolside and Naver, alongside the pending acquisition of Hugging Face.
+Kress inherits all three roles and can exercise only the first. An interim chief executive who is also the chief financial officer, reporting to a brand-new chairman while a former federal prosecutor investigates her predecessor, does not go on television to vouch for a customer’s credit.
+The Catalyst Take: the end of the beginning
+Issue #12 argued that the rolling bull was handing leadership from the semiconductor names to the model layer, with the Anthropic IPO as the test of whether the handoff would hold. This event accelerates that handoff. Two days before Huang resigned, Nvidia, Alphabet and Micron agreed to buy roughly $26 billion of Anthropic stock at the IPO price, $10 billion each from Nvidia and Alphabet. The supplier’s last significant act was to buy a piece of its customer.
+The first phase of this boom ran on one man’s chips, one man’s balance sheet and one man’s word, and it ended in four days over his personal conduct. We have said before that we are nearing the end of the Adoption Phase of the AI Era. Are we due for a Shakeout, or is the Application Phase ready to take the baton?
+Note: For those not familiar, “Nobody Does It Better” is the theme song to the 1977 James Bond film The Spy Who Loved Me. For a little old-school, borderline safe for work fun, here is its intro and opening title sequence, which includes one of the best movie stunts of all time.
+02 — STRATEGY CORNER
+The Distillation Defenses and the Open Weight Squeeze
+The Signal above is a story about Chinese access to American AI capability through hardware. There is a second channel, through APIs, called distillation. In October the company most exposed to distillation announced it had closed the back door.
+On October 12 Anthropic published the results of a year spent defending against distillation, the practice of extracting a frontier model’s capabilities by harvesting its outputs and its reasoning to train a cheaper follower. The adversaries it names are Chinese. DeepSeek, MiniMax and Moonshot were named in February. Zhipu was added in October, with Anthropic alleging that the development of GLM-5.3 distilled the cyber capabilities of leading US models. One Moonshot case involved requests quietly forwarded to Claude from a user Anthropic believes was affiliated with the People’s Liberation Army. Export controls govern the chips. Nothing governs the API, so Anthropic built its own controls.
+Distillation has been both a national security issue and an economic issue.
+What Anthropic Built
+Anthropic built three mechanisms for preventing distillation.
+- Preserved thinking stops API accounts created after August 31 from editing Claude’s prior context, and limits reasoning transcripts to the organization whose request produced them.
+- A two-stage classifier, which Anthropic describes as roughly as robust as the safeguards that keep Claude from helping build bioweapons, runs across Sonnet 5.5, Opus 5 and 5.5, and Fable 5 and 5.1.
+- Accounts that persist face tighter usage limits and then bans, and since September 24 blocked requests get billed.
+Anthropic estimates that the volume of reasoning tokens extracted from its platform is now ten to one hundred times lower than before, and says it has turned away trillions of tokens of paying traffic.
+Why the Reasoning Traces Are the Asset
+By Anthropic’s own measurement, a model trained on summarized Claude transcripts scored 71.8 percent on SWE-bench Verified. Trained on the full transcripts, it scored 80.4. Those 8.6 points are the new discount for the open weight, fast follower. Distillation is a meaningful part of how open weight models have stayed within months of the frontier at a small fraction of the training cost. Lengthen that lag and the competitive geometry of the whole stack changes.
+The Routing Argument
+In Issue #4 we argued that fast following, open weight models would keep the closed model labs from building a Microsoft Windows-style monopoly, leaving them something closer to Windows NT Server, a very good business, but not an OS monopoly. The mechanism of that squeeze is routing, performed by products like OpenRouter. An application company sends the cheap, high volume, undifferentiated majority of its calls to an open weight model and reserves the closed frontier model for the work that genuinely requires it. The open weight tier was the price anchor, and it was the reason no lab could raise prices at the commodity end of its own curve.
+Throttle distillation and the anchor drags. If the followers fall two or three model generations behind rather than two or three months, then the cheapest adequate model for routine work stops being a Chinese open weight release and starts being last year’s Claude or last year’s GPT, priced by the lab that owns it. The labs would hold both ends of the curve, the frontier and the commodity floor. The duopoly, if it arrives, forms at the bottom of the price ladder rather than the top of the capability one.
+The Catalyst Take
+We think this is a real step toward loosening the squeeze, and we would not yet call it more than a step.
+Anthropic’s own caveat is the right one. It has, in its words, yet to see a highly sophisticated and persistent attempt to circumvent these defenses. The 90 to 99 percent figure is platform telemetry with no control group and no outside verification. Output only distillation, the cruder and more expensive path, is not addressed at all. And a defense that works for one lab does little for the economics of the category unless every frontier lab (especially OpenAI) holds the same line.
+For diligence at the application layer, the question we have started asking is what share of a company’s inference could move down a tier without changing vendors. Under the open weight squeeze that was a cost lever the company controlled. If the squeeze loosens, it becomes a price the lab controls, and it hits gross margins first and foremost.
+Sources: NVIDIA newsroom (November 8, 10 and 12, 2026), San Francisco Standard (November 9, 11 and 12, 2026) relaying Wall Street Journal and New York Times reporting, New York Times (October 9, 2025, July 17, 2025, October 29, 2026 and November 9, 2026), Business Insider via Yahoo Finance (November 9, 2026), Ynetnews (November 12, 2026), Motley Fool and Globe and Mail (November 10 and 11, 2026) on the Anthropic IPO purchases. The espionage and second relationship allegations are reported, not confirmed by Nvidia. Nvidia’s release states a resignation and gives no reason. The equity stake list runs to published disclosures through November 6, 2026 and is not exhaustive.
+Anthropic, “Strengthening our defenses against distillation attacks” (October 12, 2026) and “Detecting and preventing distillation attacks” (February 23, 2026); Unite.AI and BankInfoSecurity (October 13, 2026). The extraction reduction figure is Anthropic’s own platform estimate and has not been independently verified. Claims about named Chinese labs are Anthropic’s allegations.
+This newsletter is for informational purposes only and does not constitute investment advice or an offer to sell or a solicitation to buy any security.
+Disclosure: Claude, an AI model made by Anthropic, assisted with research and editing. Anthropic is a subject of this issue.
+ir@catalyst.com
+261 5th Ave
+Suite 1102
+New York NY 10016

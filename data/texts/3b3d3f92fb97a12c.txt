@@ -1,0 +1,43 @@
+Anthropic's S-1 puts frontier AI economics on the public record, Oracle adds TPUs and Cerebras to a compute stack that was mostly NVIDIA, and hyperscaler earnings show cloud growth is exceeding free cash flow. Together they make capital structure, more than demand, the constraint on who can scale. Patrick Moorhead and Daniel Newman work through what the filings, the earnings, and a neocloud financing debate say about who can afford the build-out.
+ The handpicked topics for this week are:
+ 🔹 Anthropic's S-1 Puts Frontier AI Economics Under Public Scrutiny: Patrick Moorhead reads most of the roughly $80 billion first-half loss as accounting, with revenue doubling sequentially, but still found a $2 trillion valuation hard to support. Daniel Newman places it at about 20x run-rate revenue, half of Palantir's multiple, and said ETR data suggests enterprises are adding open-weight models alongside frontier ones, not replacing them. (The Decode)
+ 🔹 Oracle Puts OpenAI Inside Its Application Stack and Goes Heterogeneous on Compute: Daniel says Oracle is embedding OpenAI models in its database and applications and adding TPUs and Cerebras to a stack that was mostly NVIDIA. Pat notes Oracle capped new capital at $20 billion through 2030 and cut upfront capital on a one-gigawatt deal from $37 billion to $6 billion using customer-supplied hardware. (The Decode)
+ 🔹 Google's Gemini 4 Carbon Leads on Capability While Access and Cost Decide the Model Race: Patrick says Carbon leads on capability but remains hard to access. Signal65's new Pinnacle coding test shows the top four models overlapping within confidence intervals, so cost per pass is the spread that matters, and Daniel adds that no single best model exists anymore. (The Decode)
+ 🔹 Intel's Classiq Agreement Targets a Full-Stack Quantum Business: Newman defines Classiq as an EDA layer for quantum that gives Intel a neutral software position before any qubit technology wins, with the deal expected to close early next year. Moorhead says it turns Intel's spin qubits, cryo-control chips, and SDK into a business, and flagged its Nervana and Habana history as the execution risk. (The Decode)
+ 🔹 The Flip: Neocloud Consolidation Would Be a Financing Reset, Not Proof That AI Demand Has Collapsed: In a simulated debate with assigned sides, Daniel Newman argues consolidation is a financing reset, citing Azure up 48%, Google Cloud up 103%, and AWS up 39%. Patrick Moorhead argues the squeeze is real because demand pays off only when assets stay fully utilized and Neocloud utilization data is not public. Both ultimately agreed demand persists. (The Flip)
+ 🔹 Microsoft's Azure Growth Strengthens the Case for AI Monetization: Moorhead calls Microsoft the best of the week's earnings, with Azure accelerating and engineering freeing capacity from underused CPUs. Flat commercial RPO was the soft spot, and the stock re-rated about 7% before the broader market pulled it down. (Bulls and Bears)
+ 🔹 Google Cloud Surges, but Alphabet's Cash Demands Complicate the Earnings Story: Google Cloud grew 103% to $30.7 billion while ads grew 12%, raising the question of whether cloud can fund its capex without a faster-growing ads business. (Bulls and Bears)
+ 🔹 ServiceNow's Selloff Tests Whether the Outlook Is Weaker or Merely Mistimed: ServiceNow beat on revenue but was hit on current RPO after management said the prior quarter pulled in revenue, and AI contract value slipped slightly. The sharp stock drop came with a re-rating of only about 2%. (Bulls and Bears)
+ 🔹 Amazon's AWS Growth Accelerates While the Infrastructure Buildout Consumes Cash: AWS grew 39%, its fastest in five years, while roughly $220 billion of expected capex pushed Amazon's trailing free cash flow to negative $42 billion. Daniel comments that this week's cracks were in commerce, search, and PCs, not AI. (Bulls and Bears)
+ 🔹 Intel's Stronger Quarter Gives Way to a Weaker PC-Driven Outlook: Moorhead calls it a great quarter with a weak guide driven by a PC slowdown and substrate constraints, with the stock down 27% as of this recording. Newman says the story ran ahead of execution, and the turnaround is a multi-quarter effort. (Bulls and Bears)
+ Watch the full video at sixfivemedia.com, and subscribe to our YouTube channel so you never miss an episode.
+ The Decode
+ Anthropic's S-1:
+ https://www.anthropic.com/news/s1-sec
+ https://x.com/danielnewmanUV/status/2114722565013078153
+ Oracle AI World:
+  https://www.oracle.com/sg/news/announcement/ai-world-oracle-reinvents-enterprise-computing-for-the-ai-era-with-openai-2026-10-27/
+ https://x.com/danielnewmanUV/status/2115474769047167034
+ Gemini 4 Carbon and Signal65 Pinnacle:
+  https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/
+ https://pinnacle.signal65.com/articles/introducing-the-signal65-pinnacle-coding-agent-test/
+ Intel and Classiq:
+  https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html
+ The Flip
+ Neocloud consolidation would be a financing reset, not proof that AI demand has collapsed:
+  https://www.cnbc.com/2026/10/26/neocloud-stocks-today-coreweave-nebius-iren-elon-musk.html
+ Bulls and Bears
+ Microsoft:
+  https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast
+  
+Alphabet:
+  https://www.cnbc.com/2026/10/29/alphabet-google-search-ai-earnings.html
+  
+ServiceNow:  https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx
+  
+Amazon:
+  https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report
+  
+Intel:  https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results
+ https://x.com/danielnewmanUV/status/2116131017027137788
+  

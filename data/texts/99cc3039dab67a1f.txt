@@ -1,0 +1,3184 @@
+Join Josh Belicki and Jack Crawford on ImpacTV as they explore Josh's transition to Nationwide Ventures. Discover how Nationwide collaborates with its business units and the role of AI in insurance. They discuss macroeconomic factors, investment strategies, and how to add value beyond capital for startups. Josh evaluates the success of commercial deals and compares traditional VC and corporate venture capital approaches. The episode also covers Nationwide's venture and M&A structure, LP commitments, and trends in corporate venture capital. Industry relevance in defense tech, robotics, and humanoids is highlighted, ending with rapid-fire questions.
+
+
+00:00:00,560 --> 00:00:04,879
+Welcome to Impact TV, a corporate venture video
+series in collaboration with the Kaufman
+
+
+00:00:04,879 --> 00:00:05,279
+Fellows.
+
+
+00:00:05,279 --> 00:00:08,960
+I'm Jack Crawford, a founding managing partner
+at CERECAP Impact Venture Capital.
+
+
+00:00:08,960 --> 00:00:14,719
+And alongside my colleague, Pat Bumpus, and my
+Kaufman Fellow co chair, Alessandro Santo,
+
+
+00:00:14,719 --> 00:00:18,315
+we're thrilled to welcome to the show Josh
+Valiquia, principal at Nationwide Ventures.
+
+
+00:00:18,315 --> 00:00:19,434
+Josh, how are doing today?
+
+
+00:00:19,755 --> 00:00:20,394
+Doing well.
+
+
+00:00:20,394 --> 00:00:21,434
+Thank you so much for the time.
+
+
+00:00:21,594 --> 00:00:25,755
+Pleasure to be a part of this and, you know,
+share a little bit about the CBC world.
+
+
+00:00:25,755 --> 00:00:29,274
+And it sounds like, you know, we've got a
+growing universe of these, episodes for all
+
+
+00:00:29,274 --> 00:00:29,994
+folks to learn.
+
+
+00:00:30,635 --> 00:00:32,130
+So, alright, be honest with this.
+
+
+00:00:32,130 --> 00:00:33,170
+Are you a little sleep deprived?
+
+
+00:00:33,170 --> 00:00:37,090
+I understand you have a new baby in the family,
+and I remember, I've got three kids my myself.
+
+
+00:00:37,090 --> 00:00:39,490
+Those early days were were pretty tough.
+
+
+00:00:39,490 --> 00:00:39,969
+Uh-huh.
+
+
+00:00:39,969 --> 00:00:42,690
+Trying to figure out how to balance work and
+and sleep and all that stuff.
+
+
+00:00:42,690 --> 00:00:43,090
+How are you doing?
+
+
+00:00:43,090 --> 00:00:43,649
+You hanging in there?
+
+
+00:00:44,104 --> 00:00:44,825
+Hanging in there.
+
+
+00:00:44,825 --> 00:00:47,384
+You know, it feels like I'm getting a bit more
+founder empathy.
+
+
+00:00:47,384 --> 00:00:50,104
+It's it's one of those things we're kind of,
+you know, building the plane as as we're flying
+
+
+00:00:50,104 --> 00:00:54,104
+it, learning as we're going, making a lot of
+mistakes, but keeping everyone alive.
+
+
+00:00:54,104 --> 00:00:55,625
+So, so far, so good.
+
+
+00:00:55,625 --> 00:00:57,864
+We're having fun, and, a lot of credit to my
+wife.
+
+
+00:00:57,864 --> 00:00:58,984
+She was really keeping everything together.
+
+
+00:00:59,300 --> 00:00:59,620
+Yeah.
+
+
+00:00:59,620 --> 00:01:01,219
+That's that's the same thing at at our house.
+
+
+00:01:01,219 --> 00:01:01,859
+She did everything.
+
+
+00:01:01,859 --> 00:01:02,179
+You know?
+
+
+00:01:02,179 --> 00:01:04,180
+It's just I just felt like a support system.
+
+
+00:01:04,180 --> 00:01:07,219
+And for a while, the kids just felt like a
+third arm on her body.
+
+
+00:01:07,219 --> 00:01:07,700
+I was like, hey.
+
+
+00:01:07,700 --> 00:01:09,060
+When do I get to be a dad?
+
+
+00:01:09,219 --> 00:01:10,900
+But we figured that out over time.
+
+
+00:01:11,864 --> 00:01:14,104
+So let's talk about your professional journey.
+
+
+00:01:14,104 --> 00:01:18,185
+We've done about 50 of these episodes on Impact
+TV.
+
+
+00:01:18,344 --> 00:01:22,024
+A number of different people have gone from
+kind of investment banking into venture.
+
+
+00:01:22,024 --> 00:01:25,040
+And you went from investment banking into
+corporate venture.
+
+
+00:01:25,040 --> 00:01:28,079
+Can you just talk a little bit about the
+investment banking experience and maybe how it
+
+
+00:01:28,079 --> 00:01:32,959
+influenced investment decisions or process or
+portfolio management?
+
+
+00:01:33,759 --> 00:01:34,319
+Yeah.
+
+
+00:01:34,319 --> 00:01:34,640
+Yeah.
+
+
+00:01:34,640 --> 00:01:37,840
+I think it has influenced in a couple of
+different ways.
+
+
+00:01:38,465 --> 00:01:41,905
+You know, some of which I think are quite
+beneficial and others, I think, are kind of,
+
+
+00:01:41,905 --> 00:01:45,185
+you know, exercises in unlearning some of the
+things that you've learned in banking.
+
+
+00:01:45,185 --> 00:01:49,504
+But, you know, ultimately, I think, you know,
+where benefit where the benefits come from are
+
+
+00:01:49,504 --> 00:01:53,025
+you see all these different business models
+across the various life cycles, whether it's,
+
+
+00:01:53,170 --> 00:01:56,770
+you know, kind of mid to late stage capital
+raising, obviously, exiting through m and a or
+
+
+00:01:56,770 --> 00:01:57,569
+IPOs.
+
+
+00:01:57,569 --> 00:02:01,650
+But at the end of the day, I think what's most
+beneficial is, you know, you live and breathe
+
+
+00:02:01,650 --> 00:02:03,730
+financial modeling for years on end.
+
+
+00:02:03,810 --> 00:02:07,305
+And at the end of the day, you know, that's
+kind of the language of how, you know, the
+
+
+00:02:07,305 --> 00:02:08,584
+business kind of is the output.
+
+
+00:02:08,584 --> 00:02:08,824
+Right?
+
+
+00:02:08,824 --> 00:02:12,025
+So you understand what the assumptions are,
+which drive the business, which drive the
+
+
+00:02:12,025 --> 00:02:14,664
+revenue, and then therefore the output and the,
+you know, EBITDA.
+
+
+00:02:14,664 --> 00:02:17,385
+So in this case, you know, kind of retracting
+it slightly.
+
+
+00:02:17,465 --> 00:02:19,864
+You know, when you're looking at the models of
+the founders, I mean, look.
+
+
+00:02:19,864 --> 00:02:23,740
+You know, all these models are gonna take you
+left, right, up, down, not necessarily, you
+
+
+00:02:23,740 --> 00:02:27,500
+know, going to be correct, but it helps you
+understand how they think and where they're
+
+
+00:02:27,500 --> 00:02:29,419
+going and and how they think they're gonna get
+there.
+
+
+00:02:29,500 --> 00:02:33,819
+And to me, on you know, kind of unpacking how
+they think is really important is is a part of
+
+
+00:02:33,819 --> 00:02:37,580
+kind of the DNA of the business and where it's
+gonna go and and how you can kinda partner with
+
+
+00:02:37,125 --> 00:02:39,045
+that founder and kind of help them get to that
+place.
+
+
+00:02:39,284 --> 00:02:43,205
+So I think, you know, the investment banking
+background is really helpful kind of
+
+
+00:02:43,205 --> 00:02:44,245
+influencing that.
+
+
+00:02:44,805 --> 00:02:50,324
+But I do think, some of the unlearnings are you
+know, these are very immature businesses, and
+
+
+00:02:50,324 --> 00:02:51,604
+you have to treat them as such.
+
+
+00:02:51,819 --> 00:02:55,500
+And, you know, you can't necessarily hold them
+to the fire if they're gonna miss, you know,
+
+
+00:02:55,500 --> 00:02:56,780
+quarterly growth.
+
+
+00:02:56,780 --> 00:02:58,860
+You know, that's it's it's just not how it
+works in this world.
+
+
+00:02:58,860 --> 00:03:02,139
+But, but it's been an interesting thing that it
+certainly has influenced how I've I've looked
+
+
+00:03:02,139 --> 00:03:03,900
+at businesses and interact with founders.
+
+
+00:03:04,219 --> 00:03:04,460
+Yeah.
+
+
+00:03:04,460 --> 00:03:05,419
+I appreciate your perspective.
+
+
+00:03:05,419 --> 00:03:09,955
+That's interesting because it's more than just
+being a spreadsheet jockey applied to startups,
+
+
+00:03:09,955 --> 00:03:11,314
+you're really talking about the team elements.
+
+
+00:03:11,314 --> 00:03:13,394
+So, yeah, that's valuable.
+
+
+00:03:13,394 --> 00:03:13,794
+Okay.
+
+
+00:03:13,794 --> 00:03:17,634
+So Nationwide Ventures, most people are
+familiar with Nationwide.
+
+
+00:03:17,634 --> 00:03:19,875
+But why don't you just sort of at the 40,000
+foot level?
+
+
+00:03:19,875 --> 00:03:21,074
+You know, who is Nationwide?
+
+
+00:03:21,629 --> 00:03:25,469
+Let's just start at the sort of the corporate
+level, the the mothership level.
+
+
+00:03:25,469 --> 00:03:29,629
+And and then and then maybe tell us a little
+bit about how Nationwide Ventures is sort of,
+
+
+00:03:29,629 --> 00:03:31,629
+you know, partnering and investing with
+startups.
+
+
+00:03:31,949 --> 00:03:32,669
+Absolutely.
+
+
+00:03:32,669 --> 00:03:36,189
+So Nationwide is, you know, top 10 insurance
+carrier in The US.
+
+
+00:03:36,844 --> 00:03:40,125
+We're slightly different than some of the other
+large names that you're probably familiar with.
+
+
+00:03:40,125 --> 00:03:43,324
+You've seen commercials for in the fact that
+we're kind of a diversified platform.
+
+
+00:03:43,324 --> 00:03:47,084
+And, you know, what that means is, you know, we
+have the the P and C side of the house, which
+
+
+00:03:47,084 --> 00:03:51,260
+is, you know, what you're seeing commercials
+for, home, auto, commercial, all things like
+
+
+00:03:51,260 --> 00:03:51,580
+that.
+
+
+00:03:51,580 --> 00:03:54,379
+But in addition to that, and you'll probably
+have seen some of the patent meaning
+
+
+00:03:54,379 --> 00:03:58,060
+commercials about Nationwide Financial, they
+don't necessarily reveal what products that we
+
+
+00:03:58,060 --> 00:04:03,094
+have on that side of the house, but that side
+includes life insurance, annuities, retirement
+
+
+00:04:03,094 --> 00:04:07,175
+solutions, all the type of kind of wealth
+preservation elements that kind of come with,
+
+
+00:04:07,175 --> 00:04:09,574
+you know, you're you're protecting your home
+and auto with insurance.
+
+
+00:04:09,574 --> 00:04:12,854
+And on the other side, you're protecting and
+preserving kind of your life and wealth over
+
+
+00:04:12,854 --> 00:04:13,335
+time.
+
+
+00:04:13,735 --> 00:04:17,339
+So we have kind of both sides of the equation,
+which can be somewhat rare in the world of
+
+
+00:04:17,339 --> 00:04:20,300
+insurance where folks have kind of specialized
+on one side of the house or the other.
+
+
+00:04:20,379 --> 00:04:23,979
+But that is who Nationwide is and how it kind
+of informs how we think about the world and the
+
+
+00:04:23,979 --> 00:04:25,420
+types of investments we wanna make.
+
+
+00:04:26,379 --> 00:04:29,660
+But, you know, I'll kind of pause there on, you
+know, kind of who Nationwide is.
+
+
+00:04:29,660 --> 00:04:32,664
+We're we're headquartered in Columbus, Ohio
+with, you know, offices in New York, Des
+
+
+00:04:32,664 --> 00:04:35,144
+Moines, Scottsdale, and a couple of locations.
+
+
+00:04:35,144 --> 00:04:37,625
+But that's kind of, you know, who Nationwide is
+at at core.
+
+
+00:04:37,785 --> 00:04:43,625
+And then and then sort of let's let's,
+piggyback comments, around how is Nationwide
+
+
+00:04:43,625 --> 00:04:49,069
+Ventures sort of partnering and investing in
+startups to sort of support what is a very
+
+
+00:04:49,069 --> 00:04:53,629
+large large organization, large company working
+on a lot of different sort of industry sectors
+
+
+00:04:53,629 --> 00:04:54,990
+and initiatives for sure.
+
+
+00:04:55,229 --> 00:04:55,629
+Yeah.
+
+
+00:04:55,629 --> 00:04:55,870
+Yeah.
+
+
+00:04:55,870 --> 00:04:56,430
+Absolutely.
+
+
+00:04:56,430 --> 00:04:59,595
+So, you know, I would say that we're a, you
+know, medium sized team.
+
+
+00:04:59,595 --> 00:05:04,394
+So there's eight of us on the team, and the
+breakdown is about split half of the folks
+
+
+00:05:04,394 --> 00:05:08,314
+focusing on PNC, which is kinda where I live,
+and then the other four focusing a little bit
+
+
+00:05:08,314 --> 00:05:09,995
+more on NF or Nationwide Financial.
+
+
+00:05:09,995 --> 00:05:15,389
+So that kind of helps us at least narrow the,
+you know, the breadth of what we're focusing on
+
+
+00:05:15,389 --> 00:05:19,470
+and helps us get a little bit deeper on the
+various kind of topic areas we're focused on.
+
+
+00:05:19,550 --> 00:05:24,189
+So, you know, how we end up serving Nationwide
+across the the two kind of larger organizations
+
+
+00:05:24,349 --> 00:05:28,375
+is, you know, it's a combination of mutual
+relationships, particularly those folks that,
+
+
+00:05:28,375 --> 00:05:32,935
+you know, have worked in CBC understand that,
+you know, this is extracurricular work for the,
+
+
+00:05:32,935 --> 00:05:36,375
+you know, business employees to look at
+startups, to consider new technologies, to keep
+
+
+00:05:36,375 --> 00:05:41,129
+up with trends, to run POCs, to run, you know,
+a process with, you know, a number of different
+
+
+00:05:41,129 --> 00:05:42,810
+vendors that maybe we're bringing to the
+forefront.
+
+
+00:05:42,810 --> 00:05:46,090
+So, you know, a, it's it's about finding the
+right champions who are interested in this type
+
+
+00:05:46,090 --> 00:05:49,530
+of work, and we're always extraordinarily happy
+when we find them.
+
+
+00:05:49,770 --> 00:05:54,895
+But b, you know, there's also kind of more
+organized quarterly type updates that we'll
+
+
+00:05:54,895 --> 00:05:59,134
+have with, you know, business leaders across
+particular verticals, whether it's mobility as
+
+
+00:05:59,134 --> 00:06:01,134
+we're thinking about, you know, PLCL auto.
+
+
+00:06:01,375 --> 00:06:03,455
+It certainly could be on the life annuity side.
+
+
+00:06:03,455 --> 00:06:06,110
+It can be on the cyber side, actuarial.
+
+
+00:06:06,430 --> 00:06:09,949
+So, you know, ultimately, we like to have some
+type of structured I wouldn't call it
+
+
+00:06:09,949 --> 00:06:15,149
+reporting, but let let's say, you know, lifting
+up, you know, information or bubbling up, you
+
+
+00:06:15,149 --> 00:06:19,014
+know, trends that we're seeing, companies that
+are interesting, founders that we'll bring in
+
+
+00:06:19,014 --> 00:06:22,375
+and have them speak directly to these leaders
+so they can just see and hear what we're seeing
+
+
+00:06:22,375 --> 00:06:23,014
+and hearing.
+
+
+00:06:23,014 --> 00:06:25,654
+And, ultimately, they can flag what's important
+or interesting to them and, you know, how
+
+
+00:06:25,654 --> 00:06:28,615
+they're thinking about the next, you know,
+twelve, twenty four, thirty six months and
+
+
+00:06:28,615 --> 00:06:32,615
+allow us to marry what we're seeing in the
+market with maybe what they're thinking about
+
+
+00:06:32,615 --> 00:06:35,120
+into the future and trying to bring those two
+things together.
+
+
+00:06:35,360 --> 00:06:41,120
+And this is Nationwide Ventures interacting
+with the various business units to understand
+
+
+00:06:41,360 --> 00:06:46,719
+kind of the areas of interest as it relates to
+mobility or cybersecurity or, you know, some of
+
+
+00:06:46,719 --> 00:06:50,355
+the other areas that you're focused on,
+enterprise infrastructure and property tech and
+
+
+00:06:50,355 --> 00:06:51,314
+the future of work.
+
+
+00:06:51,314 --> 00:06:51,875
+Is that right?
+
+
+00:06:51,875 --> 00:06:54,754
+You're sort of that's the way in which you
+collaborate with the business units?
+
+
+00:06:54,835 --> 00:06:55,235
+Yes.
+
+
+00:06:55,475 --> 00:06:57,395
+That's that's one of the key ways that we do
+it.
+
+
+00:06:57,955 --> 00:07:03,709
+It's super helpful because, you may know our
+strategy is creating, from a from a venture
+
+
+00:07:03,709 --> 00:07:09,149
+perspective, looking at, building a corporate
+intelligence platform by doing interviews like
+
+
+00:07:09,149 --> 00:07:12,829
+the one you and I are doing now and
+understanding sort of what are your areas of
+
+
+00:07:12,829 --> 00:07:17,894
+interest by industry sector, by stage, so that
+we end up elevating our investing IQ as a seed
+
+
+00:07:17,894 --> 00:07:19,175
+and early stage investor.
+
+
+00:07:19,175 --> 00:07:22,134
+And then bringing you more industry relevant
+deal flow.
+
+
+00:07:22,134 --> 00:07:24,454
+So at the end of the day, that's how we're
+thinking about things.
+
+
+00:07:24,454 --> 00:07:31,629
+We're obviously spending a lot of time talking
+about how AI effectively is applied to security
+
+
+00:07:31,629 --> 00:07:34,670
+or finance or digital health or some of these
+other areas.
+
+
+00:07:34,670 --> 00:07:39,470
+How are you finding that AI is shaping your
+view on the investment themes that you
+
+
+00:07:39,470 --> 00:07:39,709
+mentioned?
+
+
+00:07:40,985 --> 00:07:41,305
+Yeah.
+
+
+00:07:41,305 --> 00:07:41,625
+No.
+
+
+00:07:41,625 --> 00:07:43,144
+It's it's a great question.
+
+
+00:07:43,144 --> 00:07:47,545
+And, you know, I would say, you know, one of
+the kind of retorts people have about insurance
+
+
+00:07:47,545 --> 00:07:49,704
+is well, I guess, broadly speaking, FIs.
+
+
+00:07:49,704 --> 00:07:53,625
+If, you know, banking is, you know, ten years
+behind the curve in technology, insurance is
+
+
+00:07:53,625 --> 00:07:54,425
+ten years behind banking.
+
+
+00:07:54,910 --> 00:07:59,790
+So we we tend to be laggards as it pertains to
+technology adoption.
+
+
+00:07:59,870 --> 00:08:02,910
+But, you know, I think that's for a couple good
+reasons.
+
+
+00:08:02,910 --> 00:08:06,430
+I mean, one, it's, you know, a highly highly
+regulated market.
+
+
+00:08:06,670 --> 00:08:13,264
+So, you know, AI, at least historically, as you
+kinda think about the the black boxes of, you
+
+
+00:08:13,264 --> 00:08:16,544
+know, neural networking and machine learning,
+it was something that, you know, really
+
+
+00:08:16,544 --> 00:08:20,625
+couldn't even be applicable in some
+circumstances where you're applying to the DOI
+
+
+00:08:20,625 --> 00:08:24,680
+for a new insurance product and you have to, in
+clear terms, explain how it works.
+
+
+00:08:24,759 --> 00:08:29,480
+And if it's AI is deriving x y z price, it's,
+you know, simply not gonna be allowable within
+
+
+00:08:29,480 --> 00:08:31,879
+within the Department of Insurance for Admitted
+Solutions.
+
+
+00:08:32,200 --> 00:08:37,705
+So on one hand, you know, we're going to be a
+little bit behind from our user perspective one
+
+
+00:08:37,705 --> 00:08:40,184
+way or the other just as we kind of get up the
+curve there.
+
+
+00:08:40,345 --> 00:08:45,065
+But I do think there's a tremendous excitement
+and energy around it as well.
+
+
+00:08:45,065 --> 00:08:48,985
+You know, Nationwide had a a press release
+within the last couple of months talking about,
+
+
+00:08:48,985 --> 00:08:52,860
+you know, a billion plus dollar budget that
+will be applied to AI projects, you know,
+
+
+00:08:52,860 --> 00:08:57,179
+across the organization, whether it's, you
+know, individual workflows, automations across
+
+
+00:08:57,179 --> 00:09:02,700
+various lines of business, contemplations and
+POCs of, you know, workbenches across
+
+
+00:09:02,700 --> 00:09:08,534
+underwriting, claims, first notice of loss, all
+these different ways that insurance can be sped
+
+
+00:09:08,534 --> 00:09:11,894
+up and and ultimately can be more beneficial
+for the policyholders themselves.
+
+
+00:09:11,894 --> 00:09:15,495
+Because at the end of the day, unfortunately,
+you know, insurance is also kind of infamous
+
+
+00:09:15,495 --> 00:09:19,654
+for low NPS because the only time you're ever
+interacting with your insurer is when something
+
+
+00:09:19,654 --> 00:09:19,975
+goes wrong.
+
+
+00:09:20,519 --> 00:09:23,240
+So you're you're already a little upset before
+you get on the phone.
+
+
+00:09:23,399 --> 00:09:29,320
+But, we think that AI potentially could help
+bridge the gap by improving customer service,
+
+
+00:09:29,399 --> 00:09:33,320
+improving how we're able to underwrite in the
+first place, and, you know, deliver a better
+
+
+00:09:33,320 --> 00:09:36,654
+experience for everyone, whether it's a
+personal line, a commercial line, or, you know,
+
+
+00:09:36,654 --> 00:09:38,495
+a wealth product on the other side of the
+fence.
+
+
+00:09:38,575 --> 00:09:42,335
+So it's certainly something that we're spending
+a lot of time on, like I said, with that press
+
+
+00:09:42,335 --> 00:09:43,134
+release in particular.
+
+
+00:09:43,134 --> 00:09:47,535
+But, you know, as you think about the venture
+team as well, we're certainly looking at point
+
+
+00:09:47,535 --> 00:09:53,440
+solutions, you know, as as small as AI assisted
+filing for new insurance products, you know, to
+
+
+00:09:53,440 --> 00:09:54,480
+to things that are more broad.
+
+
+00:09:54,480 --> 00:09:58,480
+Like I was saying with underwriting workbench,
+how do we think about automating and expediting
+
+
+00:09:58,480 --> 00:10:01,679
+underwriting so we can get, you know,
+essentially more policies, you know, bound and
+
+
+00:10:01,679 --> 00:10:02,080
+and shipped?
+
+
+00:10:03,274 --> 00:10:09,835
+So it's it's definitely an enterprise wide
+mindset that we're working on.
+
+
+00:10:09,835 --> 00:10:14,235
+And, you know, every day, it's it's kind of a a
+new journey as to what are the new tools, how
+
+
+00:10:14,235 --> 00:10:16,475
+are we using them, how are we going kind of top
+down.
+
+
+00:10:16,475 --> 00:10:20,129
+And I I'd like to think that Nationwide
+Ventures is part of the spearhead as we're
+
+
+00:10:20,129 --> 00:10:23,090
+thinking about the tools that are out there and
+how we're using them and how we're helping
+
+
+00:10:23,090 --> 00:10:24,850
+stand up POCs across the organization.
+
+
+00:10:24,850 --> 00:10:26,210
+So it's it's certainly exciting.
+
+
+00:10:26,210 --> 00:10:27,570
+It's it's exciting for Nationwide.
+
+
+00:10:27,809 --> 00:10:31,169
+Extremely helpful feedback and and market
+insight.
+
+
+00:10:31,169 --> 00:10:33,809
+I think, you know, we have some portfolio
+companies that may be relevant to you.
+
+
+00:10:33,809 --> 00:10:38,414
+So I'll have a sidebar with you at some point
+and talk about some of those portfolio But
+
+
+00:10:38,814 --> 00:10:39,855
+thanks for that market insight.
+
+
+00:10:39,855 --> 00:10:40,975
+That's really helpful.
+
+
+00:10:41,375 --> 00:10:45,615
+As people sort of learn more about what's
+happening in the insurance industry and look at
+
+
+00:10:45,615 --> 00:10:52,160
+the sort of the macro elements that might
+impact your industry sector focus, I'm curious,
+
+
+00:10:52,879 --> 00:10:54,160
+is weather an issue?
+
+
+00:10:54,160 --> 00:10:58,000
+Is natural disasters across the country around
+the world an issue?
+
+
+00:10:58,000 --> 00:10:59,840
+Is it or is wartime an issue?
+
+
+00:10:59,840 --> 00:11:05,334
+Are there some macro factors that sort of
+directly influence sort of your thinking about
+
+
+00:11:05,334 --> 00:11:10,934
+where where to invest and how best to support,
+you know, the the the, you know, the corporate
+
+
+00:11:10,934 --> 00:11:11,975
+that you work for?
+
+
+00:11:12,375 --> 00:11:12,855
+Sure.
+
+
+00:11:12,855 --> 00:11:13,174
+No.
+
+
+00:11:13,174 --> 00:11:13,654
+Absolutely.
+
+
+00:11:13,654 --> 00:11:20,110
+And, you know, I I think weather is certainly a
+a macro that is something we're thinking about
+
+
+00:11:20,110 --> 00:11:20,830
+all the time.
+
+
+00:11:21,470 --> 00:11:25,149
+You know, even on a personal level, you know,
+Indiana, which is, of course, you know, South
+
+
+00:11:25,149 --> 00:11:26,350
+Of Ohio is having tornadoes.
+
+
+00:11:26,350 --> 00:11:27,070
+That wind came up.
+
+
+00:11:27,070 --> 00:11:31,785
+It literally ripped a window off of my house,
+and the scroll got into our house almost
+
+
+00:11:31,785 --> 00:11:32,825
+Christmas vacation style.
+
+
+00:11:32,825 --> 00:11:34,345
+This happened a couple of days ago.
+
+
+00:11:34,585 --> 00:11:36,105
+But, you know, then the first thing is, okay.
+
+
+00:11:36,105 --> 00:11:36,985
+Do I call my insurer?
+
+
+00:11:36,985 --> 00:11:37,945
+How do I handle this?
+
+
+00:11:38,264 --> 00:11:41,544
+What is this weather doing that's impacting,
+you know, kind of my day to day life?
+
+
+00:11:41,870 --> 00:11:47,070
+And so, you know, one of the theses that I
+spent time on with some of my colleagues was
+
+
+00:11:47,070 --> 00:11:51,309
+understanding and thinking more deeply about
+the impact of wildfire on the ability to
+
+
+00:11:51,309 --> 00:11:55,149
+insure, whether that's, you know, on the West
+Coast or as it's kind of moving more inland as
+
+
+00:11:55,149 --> 00:11:59,365
+we've all seen how those trade or essentially
+how these trends are moving.
+
+
+00:11:59,365 --> 00:12:03,445
+So, you know, for for Nationwide where, you
+know, it's top of mind to protect kind of
+
+
+00:12:03,445 --> 00:12:07,365
+assets, lives, and livelihoods, you know, how
+do we best do that?
+
+
+00:12:07,365 --> 00:12:12,110
+And in the case of a wildfire or just, you
+know, extreme weather kind of writ large, you
+
+
+00:12:12,110 --> 00:12:14,909
+know, we like to think of it almost kind of as
+a mosaic of things.
+
+
+00:12:14,909 --> 00:12:17,709
+It's it's not going to be better underwriting
+individually.
+
+
+00:12:17,709 --> 00:12:22,190
+It's not going to be better, you know,
+geographic positioning or, you know, risk
+
+
+00:12:22,190 --> 00:12:23,230
+dispersion over an area.
+
+
+00:12:23,230 --> 00:12:26,750
+It's it's a combination of new technologies
+that are gonna help you better underwrite.
+
+
+00:12:26,750 --> 00:12:31,544
+It's probably a manifestation of, you know,
+physical reinforcements, things that can help
+
+
+00:12:31,544 --> 00:12:35,225
+potentially reduce premium with know, in in
+partnership with your insurance.
+
+
+00:12:35,944 --> 00:12:39,704
+And, you know, other, you know, crazier
+technologies like, you know, a company that we
+
+
+00:12:39,704 --> 00:12:42,504
+haven't invested in, but I I I do think is
+really wild and interesting.
+
+
+00:12:42,929 --> 00:12:47,409
+BurnBot, which is based out of California,
+which essentially is is helping, you know,
+
+
+00:12:47,409 --> 00:12:52,450
+reinforce the health of forests around, you
+know, communities and, you know, minimizing
+
+
+00:12:52,450 --> 00:12:55,889
+available fuel for wildfires to not only
+ignite, but to grow and spread.
+
+
+00:12:56,355 --> 00:13:01,714
+So there's all types of things, both physical
+and on the technology layer, that are helping
+
+
+00:13:01,714 --> 00:13:05,794
+mitigate some of these things and helping
+insurers better serve policyholders and, you
+
+
+00:13:05,794 --> 00:13:08,674
+know, increase their security on, you know,
+their livelihood and their assets.
+
+
+00:13:08,674 --> 00:13:13,129
+So it's it's a very important topic, and it's
+very top of mind within Nationwide.
+
+
+00:13:13,129 --> 00:13:13,929
+No doubt about it.
+
+
+00:13:14,169 --> 00:13:16,409
+So we've talked a little bit about industry
+sectors.
+
+
+00:13:16,569 --> 00:13:20,409
+Maybe you could just talk about stage and
+typical check size that you're targeting.
+
+
+00:13:21,225 --> 00:13:21,784
+Yeah.
+
+
+00:13:21,784 --> 00:13:24,664
+So, you know, we've got about 40 portfolio
+companies today.
+
+
+00:13:24,664 --> 00:13:28,424
+We were founded back in 2016, so it's been been
+about a decade.
+
+
+00:13:28,664 --> 00:13:32,184
+And so, you know, averaging about four
+investments a year or so.
+
+
+00:13:32,664 --> 00:13:36,440
+And I would say if you look at the the
+histogram of our 40 investments, a would
+
+
+00:13:36,440 --> 00:13:39,080
+historically be where we primarily have gotten
+involved.
+
+
+00:13:39,639 --> 00:13:43,399
+But I would say we've started to do more on the
+seed level as well.
+
+
+00:13:43,639 --> 00:13:47,480
+You know, it's just, I think, the maturity of
+of the market, what a seed is today, you know,
+
+
+00:13:47,480 --> 00:13:49,000
+an a might have been five years ago.
+
+
+00:13:49,205 --> 00:13:49,845
+Right?
+
+
+00:13:49,845 --> 00:13:53,524
+So as you kinda think about where we we were
+where we're positioned, I'd say c through b is
+
+
+00:13:53,524 --> 00:13:54,884
+kinda where our sweet spot is.
+
+
+00:13:55,524 --> 00:13:57,365
+I will I will say we don't issue terms.
+
+
+00:13:57,365 --> 00:14:00,085
+We we don't lead, and we don't take board
+seats.
+
+
+00:14:00,085 --> 00:14:02,164
+So think of us as your co investor of choice.
+
+
+00:14:02,809 --> 00:14:06,730
+You know, we're not here to be a sharp elbow
+that's gonna take a deal from you or or take
+
+
+00:14:06,730 --> 00:14:08,409
+the cap the the cap table space.
+
+
+00:14:08,409 --> 00:14:13,209
+I would say think of us when you're looking for
+a strategic partner within insurance or within
+
+
+00:14:13,209 --> 00:14:17,425
+financial services that you think can be
+beneficial to the business or we can be you
+
+
+00:14:17,425 --> 00:14:20,945
+know, or the flip side of business or the the
+business can be beneficial to Nationwide.
+
+
+00:14:20,945 --> 00:14:24,225
+And so from a check perspective, on the seed
+level, think of us as half 1,000,000 to a
+
+
+00:14:24,225 --> 00:14:25,105
+million and a half.
+
+
+00:14:25,345 --> 00:14:26,945
+At the a, two to three.
+
+
+00:14:26,945 --> 00:14:29,825
+And at the b and beyond, we can go to five to
+20.
+
+
+00:14:30,110 --> 00:14:33,950
+So we can be flexible in being, you know, a
+meaningful capital partner throughout the life
+
+
+00:14:33,950 --> 00:14:35,070
+cycle of businesses.
+
+
+00:14:35,230 --> 00:14:39,230
+But I would say, you know, a to b is definitely
+where we like to spend our time.
+
+
+00:14:39,389 --> 00:14:42,830
+It it would be an outlier for us to do a CED
+pre IPO type round.
+
+
+00:14:43,245 --> 00:14:48,044
+And then how do you communicate value to the
+syndicate that you're participating in or to
+
+
+00:14:48,044 --> 00:14:51,964
+the founder as it relates to your ability to
+add value beyond capital?
+
+
+00:14:51,964 --> 00:14:57,485
+What we're seeing is a lot of corporates are
+embracing pilot projects with startups.
+
+
+00:14:57,970 --> 00:14:59,809
+Some of them are launching accelerators.
+
+
+00:14:59,809 --> 00:15:05,410
+Some are making curated introductions or
+working on co development efforts, providing
+
+
+00:15:05,410 --> 00:15:07,809
+channel support access to customers.
+
+
+00:15:07,809 --> 00:15:14,394
+Is there any I mean, there's a little bit of a
+industry validation if Nationwide gets involved
+
+
+00:15:14,394 --> 00:15:19,434
+in a in a company that that certainly supports
+the credibility of that start up, but as as a
+
+
+00:15:19,434 --> 00:15:21,434
+brand because you got such a credible brand.
+
+
+00:15:21,595 --> 00:15:25,355
+Other things that you're sort of typically
+focused on when you when you think about adding
+
+
+00:15:25,355 --> 00:15:26,235
+value beyond capital?
+
+
+00:15:27,089 --> 00:15:27,730
+Yeah.
+
+
+00:15:27,809 --> 00:15:30,210
+So I'll answer it in in two ways.
+
+
+00:15:31,089 --> 00:15:36,129
+So I guess I'll first answer the kind of
+flavors of of how we can be helpful, and then
+
+
+00:15:36,129 --> 00:15:40,654
+I'll kind of move on to how do we typically see
+ourselves being helpful as it pertains to, you
+
+
+00:15:40,654 --> 00:15:42,894
+know, investment rounds, before or after.
+
+
+00:15:43,294 --> 00:15:48,975
+So, you know, many times, I typically like to
+ask ask the founder, you know, how would you
+
+
+00:15:48,975 --> 00:15:50,174
+like to work with Nationwide?
+
+
+00:15:50,174 --> 00:15:55,289
+And, you know, from there, then it's my job to
+shepherd them, you know, through the tens of
+
+
+00:15:55,289 --> 00:15:58,809
+thousands of employees that is nationwide
+because it's a it can be a very, you know,
+
+
+00:15:58,809 --> 00:16:02,730
+complex and large organization, and knowing the
+right person, you know, it can can make all the
+
+
+00:16:02,730 --> 00:16:03,210
+difference.
+
+
+00:16:03,370 --> 00:16:07,769
+But, you know, inevitably, that looks like is
+maybe it's distribution through through our
+
+
+00:16:07,769 --> 00:16:08,250
+networks.
+
+
+00:16:08,250 --> 00:16:09,450
+It could be coproduct creation.
+
+
+00:16:10,384 --> 00:16:15,105
+If you are an insurance oriented, you know, MGA
+or full stack carrier, it could look like a
+
+
+00:16:15,105 --> 00:16:16,144
+capacity relationship.
+
+
+00:16:16,144 --> 00:16:18,384
+We could stand up upfront or a captive.
+
+
+00:16:19,024 --> 00:16:22,544
+You know, anything kind of within the technical
+insurance world, have the capabilities to help
+
+
+00:16:22,544 --> 00:16:23,264
+startups do.
+
+
+00:16:24,100 --> 00:16:28,019
+But, you know, in addition to that, it's, of
+course, access to our kind of broad networks
+
+
+00:16:28,019 --> 00:16:30,899
+across the other large carriers, which can have
+certainly, you know, turn into customer
+
+
+00:16:30,899 --> 00:16:34,899
+relationships as well as access to the, you the
+SMEs that are, you know, across all the
+
+
+00:16:34,899 --> 00:16:38,179
+different lines of business because we cover
+essentially every single type of insurance
+
+
+00:16:38,179 --> 00:16:39,139
+outside of health insurance.
+
+
+00:16:39,514 --> 00:16:43,914
+So whatever they're looking for, we probably
+have an expert, if not if not many.
+
+
+00:16:44,075 --> 00:16:47,115
+And then lastly, of course, you know, the
+customer relationship, which, you know, for
+
+
+00:16:47,115 --> 00:16:51,434
+most start ups is is maybe what they're always
+seeking or the ideal outcome.
+
+
+00:16:51,514 --> 00:16:55,409
+And that's something that we absolutely try to
+angle for every single time whenever we're
+
+
+00:16:55,409 --> 00:16:56,370
+making an investment.
+
+
+00:16:56,610 --> 00:17:01,169
+And, you know, as as it pertains to kind of how
+we're adding that value, I think, you know, you
+
+
+00:17:01,169 --> 00:17:06,849
+asked a great question because a lot of CVCs,
+you know, can sometimes or I think CVC at large
+
+
+00:17:06,849 --> 00:17:10,144
+can have a negative connotation and and
+reputation, which is unfortunate because I
+
+
+00:17:10,144 --> 00:17:14,785
+think when done right, CVC is one of the most
+powerful forms of capital.
+
+
+00:17:15,984 --> 00:17:20,785
+And, you know, how we try to add value is, you
+know, candidly, in my opinion, it's best when
+
+
+00:17:20,785 --> 00:17:25,509
+we get to know a company at least a year ahead
+of their next capital raise because it gives me
+
+
+00:17:25,509 --> 00:17:29,669
+time to, a, get to know the business, get to
+know the founder, understand, you know, how
+
+
+00:17:29,669 --> 00:17:31,190
+could we potentially work with this person.
+
+
+00:17:31,190 --> 00:17:32,309
+Do we wanna work with this person?
+
+
+00:17:32,309 --> 00:17:35,669
+You know, after having several interactions,
+not just one dot, but, you know, several dots
+
+
+00:17:35,669 --> 00:17:36,309
+that become a line.
+
+
+00:17:36,784 --> 00:17:40,304
+And, you know, ultimately, that gives me an
+opportunity to socialize them across a a
+
+
+00:17:40,304 --> 00:17:45,024
+variety of individuals in the business,
+different lines of business, see where real
+
+
+00:17:45,024 --> 00:17:46,624
+opportunity is starting to emerge.
+
+
+00:17:46,865 --> 00:17:50,464
+Because at the end of the day, as I'm sure you
+know from all of these, you know, CVC
+
+
+00:17:50,464 --> 00:17:53,839
+interviews that you've done, mean, I the sales
+cycle of large enterprises tends to be long.
+
+
+00:17:53,839 --> 00:17:58,079
+The the sales cycle within FIs in particular is
+extraordinarily long.
+
+
+00:17:58,720 --> 00:18:03,359
+And I I tried to be very candid and forthright
+saying, you know, post investment, we're
+
+
+00:18:03,359 --> 00:18:06,625
+looking at twelve to thirty six months for
+something to, like, truly occur.
+
+
+00:18:06,625 --> 00:18:10,865
+You know, a POC may happen between that, but a
+POC to a contract is, you know, a whole another
+
+
+00:18:10,865 --> 00:18:13,184
+gulf that you need to to to get over.
+
+
+00:18:13,345 --> 00:18:17,105
+So, ultimately, for us, in a perfect world, I'm
+getting to know them six to twelve months in
+
+
+00:18:17,105 --> 00:18:17,345
+advance.
+
+
+00:18:17,579 --> 00:18:19,259
+We're socializing them across the business.
+
+
+00:18:19,259 --> 00:18:22,940
+They're seeing where they could potentially
+have, you know, a customer relationship or
+
+
+00:18:22,940 --> 00:18:24,219
+other types of relationships.
+
+
+00:18:24,460 --> 00:18:27,099
+And, you know, then we're both invigorated
+together.
+
+
+00:18:27,099 --> 00:18:31,019
+It's it's a mutual interest in wanting to do
+something and knowing and being forthright that
+
+
+00:18:31,019 --> 00:18:34,954
+it's going to take time, but but we're excited
+because, you know, businesses, startups take
+
+
+00:18:34,954 --> 00:18:37,515
+ten, fifteen, twenty years to to really come to
+fruition.
+
+
+00:18:37,515 --> 00:18:41,914
+So, you know, waiting two years out of 20 is,
+you know, maybe not so long after all.
+
+
+00:18:42,154 --> 00:18:46,234
+What percentage of the investments that you
+make actually end up having a commercial deal,
+
+
+00:18:46,714 --> 00:18:47,914
+as well as the investment?
+
+
+00:18:48,769 --> 00:18:49,089
+Yeah.
+
+
+00:18:49,089 --> 00:18:50,210
+It's it's a great question.
+
+
+00:18:50,210 --> 00:18:54,609
+So I would say, you know, at investment, you
+know, a 100% of the opportunities have some
+
+
+00:18:54,609 --> 00:18:56,450
+strategic angle as we do them.
+
+
+00:18:56,529 --> 00:19:00,289
+And then from there, you know, maybe 30% never
+actually get there.
+
+
+00:19:00,369 --> 00:19:06,184
+30% may run through a POC or initial contract
+and then kind of spin off in some way, and then
+
+
+00:19:06,184 --> 00:19:10,904
+30% will engage in a longer term relationship
+that is lasting and whether it's a customer
+
+
+00:19:10,904 --> 00:19:15,384
+relationship, capacity, distribution, etcetera,
+but it's an ongoing multiyear relationship.
+
+
+00:19:15,465 --> 00:19:15,785
+Yeah.
+
+
+00:19:15,785 --> 00:19:16,424
+That's interesting.
+
+
+00:19:16,424 --> 00:19:21,929
+I I mean, we've seen, jeez, anywhere from not
+much of any commercial relationship.
+
+
+00:19:22,250 --> 00:19:27,529
+It's just an independent corporate investment
+arm operating more like a VC to some groups.
+
+
+00:19:27,529 --> 00:19:29,609
+I think it was Northrop Grumman.
+
+
+00:19:30,329 --> 00:19:34,355
+80% of the investments they make come out with
+a side by side commercial agreement.
+
+
+00:19:34,355 --> 00:19:38,515
+Do you have a business unit sponsorship
+required as you make investments, or are you
+
+
+00:19:38,515 --> 00:19:39,875
+operating more independently?
+
+
+00:19:40,994 --> 00:19:43,875
+I wouldn't I wouldn't call it a sponsorship.
+
+
+00:19:44,740 --> 00:19:46,500
+You know, it's not as black and white as that.
+
+
+00:19:46,500 --> 00:19:49,940
+It's you know, typically, you know, we've
+developed relationships across the various
+
+
+00:19:49,940 --> 00:19:54,660
+lines of business, and we can say, you know, x
+y z, and I have had a handful of conversations.
+
+
+00:19:54,660 --> 00:19:56,339
+We've, know, introduced the company to them.
+
+
+00:19:56,804 --> 00:20:00,724
+There you know, there's legitimate interest in
+potentially chasing something down here knowing
+
+
+00:20:00,724 --> 00:20:02,644
+that it's not gonna happen in, you know,
+tomorrow.
+
+
+00:20:03,204 --> 00:20:07,605
+But, you know, as we're underwriting, you know,
+we we typically try to find at least one, if
+
+
+00:20:07,605 --> 00:20:10,210
+not two or three, opportunities that are
+strategic.
+
+
+00:20:10,529 --> 00:20:12,690
+The more shots on goal, the better, as as you
+can imagine.
+
+
+00:20:12,690 --> 00:20:12,849
+Right?
+
+
+00:20:12,849 --> 00:20:14,289
+And it's just a probability game.
+
+
+00:20:14,529 --> 00:20:19,170
+So, anytime we're considering it, we don't
+necessarily have a corporate champion or
+
+
+00:20:19,170 --> 00:20:21,089
+sponsor who's gonna come to IC and talk about
+it.
+
+
+00:20:21,244 --> 00:20:25,884
+It's it's more so just documented that we have
+had those conversations, and we believe that
+
+
+00:20:25,884 --> 00:20:27,005
+there's something to be done.
+
+
+00:20:27,565 --> 00:20:36,599
+You mentioned that you're almost always or
+always following lead investment from someone
+
+
+00:20:36,599 --> 00:20:36,920
+else?
+
+
+00:20:36,920 --> 00:20:42,440
+Is it I'm I'm envisioning most of the time
+that's a traditional financial focused VC, or
+
+
+00:20:42,440 --> 00:20:46,759
+are you finding yourselves more and more
+following the lead investment of a CVC?
+
+
+00:20:47,480 --> 00:20:48,759
+It's it's a great question.
+
+
+00:20:48,759 --> 00:20:53,674
+We've definitely done both, but I would say, by
+and large, it's typically, you know, a
+
+
+00:20:53,674 --> 00:20:56,794
+traditional institutional VC that's setting the
+terms.
+
+
+00:20:57,595 --> 00:21:02,714
+And, you know, one of the things that were
+where we said is, you know, as we mentioned,
+
+
+00:21:02,714 --> 00:21:06,075
+kinda whether it's warranted or not, that kind
+of negative connotation around CVCs.
+
+
+00:21:06,619 --> 00:21:11,019
+So, you know, in our view, to make sure that,
+you know, we're all aligned in, you know,
+
+
+00:21:11,019 --> 00:21:14,859
+creating the the greatest kind of capital
+appreciation for everyone on the cap table,
+
+
+00:21:14,859 --> 00:21:19,019
+founders included, that, you know, we find that
+the market is just more accepting of
+
+
+00:21:19,019 --> 00:21:20,865
+institutional lead.
+
+
+00:21:21,105 --> 00:21:23,904
+So we favor that, you know, where possible.
+
+
+00:21:24,384 --> 00:21:25,025
+Yeah.
+
+
+00:21:25,025 --> 00:21:30,945
+And then are you managing the m and a
+activities at Nationwide?
+
+
+00:21:30,945 --> 00:21:35,200
+How how acquisitive is Nationwide as a
+corporate?
+
+
+00:21:35,200 --> 00:21:40,720
+We're finding more and more that either M and A
+and CVC are sort of tucked under the same sort
+
+
+00:21:40,720 --> 00:21:45,440
+of eight person team, or in some cases, no,
+corporate development is completely separate
+
+
+00:21:45,734 --> 00:21:49,575
+from the early stage investment strategy of the
+of the corporate venture?
+
+
+00:21:49,575 --> 00:21:51,095
+How does it work within Nationwide?
+
+
+00:21:51,494 --> 00:21:51,894
+Yeah.
+
+
+00:21:51,894 --> 00:21:53,575
+So we're under the same umbrella.
+
+
+00:21:54,214 --> 00:21:58,809
+So Eric Ross manages both the venture team as
+well as the corporate development team and sits
+
+
+00:21:58,809 --> 00:21:59,929
+on top of both.
+
+
+00:22:00,490 --> 00:22:03,850
+I think in aggregate, maybe the team is 15
+folks.
+
+
+00:22:03,850 --> 00:22:08,730
+Like I said, there's eight of us, or, I guess,
+seven of us on on the VC team if you include
+
+
+00:22:08,730 --> 00:22:09,529
+Eric, eight.
+
+
+00:22:09,529 --> 00:22:13,130
+And then I think there's maybe a handful or a
+little bit more on the, m and a side.
+
+
+00:22:13,130 --> 00:22:16,914
+So I would say when we invest, we do not invest
+to acquire.
+
+
+00:22:16,914 --> 00:22:19,795
+It's not really the mandate that we're that
+we're envisioning.
+
+
+00:22:19,795 --> 00:22:22,755
+So and and we're, you know, we're getting
+forthright with founders, whereas, you know, if
+
+
+00:22:22,755 --> 00:22:25,234
+you're taking a check from Nationwide, don't
+assume that in twenty four months we're gonna
+
+
+00:22:25,234 --> 00:22:26,274
+turn around and buy you.
+
+
+00:22:26,835 --> 00:22:31,589
+But I will say just kind of on a on a writ
+large basis, Nationwide has been quite
+
+
+00:22:31,589 --> 00:22:34,549
+acquisitive over the last twelve to eighteen
+months.
+
+
+00:22:34,549 --> 00:22:37,909
+There's, you know, a number of, you know,
+publicly available press releases about some of
+
+
+00:22:37,909 --> 00:22:41,750
+the deal activity that's that's been done on
+Nationwide's side on the acquisition side as as
+
+
+00:22:41,750 --> 00:22:43,109
+well as the divestiture side.
+
+
+00:22:43,384 --> 00:22:47,144
+So Eric has certainly been busy across, you
+know, the investments we're making as well as
+
+
+00:22:47,144 --> 00:22:49,224
+the acquisitions and divestitures that they're
+making.
+
+
+00:22:49,865 --> 00:22:52,025
+So you got your corporate venture activity.
+
+
+00:22:52,025 --> 00:22:53,785
+You got corp dev handling that.
+
+
+00:22:53,785 --> 00:22:56,585
+Are you also making LP commitments into VC
+funds?
+
+
+00:22:57,289 --> 00:22:57,929
+We are.
+
+
+00:22:58,250 --> 00:23:04,250
+There's one gal in the team who's responsible
+for that, and I would say she's quite busy on
+
+
+00:23:04,250 --> 00:23:05,129
+that side as well.
+
+
+00:23:06,009 --> 00:23:11,924
+We or she will make anywhere from, you know,
+zero to three net new, fund investments per
+
+
+00:23:11,924 --> 00:23:12,404
+year.
+
+
+00:23:12,724 --> 00:23:16,565
+And it's it's been a pretty successful, I would
+say, endeavor.
+
+
+00:23:17,125 --> 00:23:19,365
+We've met a bunch of great GPs.
+
+
+00:23:19,525 --> 00:23:21,125
+They've shared some best practices.
+
+
+00:23:21,684 --> 00:23:22,964
+They're sharing deal flow.
+
+
+00:23:22,964 --> 00:23:25,769
+They're they're sharing kind of some they're
+bubbling up some of the same research that
+
+
+00:23:25,769 --> 00:23:29,609
+they're, you know, finding in very specific
+verticals that maybe we're not spending as much
+
+
+00:23:29,609 --> 00:23:33,849
+time in, cyber being a perfect example given,
+you know, how technical of a sector that really
+
+
+00:23:33,849 --> 00:23:34,410
+is.
+
+
+00:23:35,289 --> 00:23:40,090
+So, you know, she has found, I think, lot of
+success investing in some of those more kind of
+
+
+00:23:40,090 --> 00:23:43,284
+vertically oriented funds that are still in the
+early stage.
+
+
+00:23:43,284 --> 00:23:47,125
+So let's call them, you know, seed and a, as
+well as, you know, even a click earlier that
+
+
+00:23:47,125 --> 00:23:51,204
+are more focused on, you know, Intrutech and
+Fintech, which are kind of precede seed, which
+
+
+00:23:51,204 --> 00:23:55,169
+are, you know, doing the legwork, finding
+businesses that we're not seeing, bringing them
+
+
+00:23:55,169 --> 00:23:59,250
+to the forefront, telling us what they like,
+what they don't like, and, you know, helping,
+
+
+00:23:59,250 --> 00:24:02,609
+you know, essentially establish some of that
+really early stage pipeline that you can really
+
+
+00:24:02,609 --> 00:24:05,409
+only get if you're on the ground in, you know,
+San Francisco, New York City, something like
+
+
+00:24:05,409 --> 00:24:05,809
+that.
+
+
+00:24:06,210 --> 00:24:11,615
+As she looks at new relationships, is it
+primarily driven by enthusiasm for a new
+
+
+00:24:11,615 --> 00:24:15,294
+industry sector and finding managers in that
+particular industry sector?
+
+
+00:24:15,294 --> 00:24:20,734
+Is it driven by geography, or is it more just a
+capability of the management team with a solid
+
+
+00:24:20,734 --> 00:24:23,775
+track record that are likely to produce quality
+deal flow?
+
+
+00:24:24,409 --> 00:24:24,809
+Yeah.
+
+
+00:24:24,809 --> 00:24:25,049
+No.
+
+
+00:24:25,049 --> 00:24:26,169
+It's it's a great question.
+
+
+00:24:26,169 --> 00:24:27,849
+It kinda touches on a little bit of everything.
+
+
+00:24:27,849 --> 00:24:32,329
+So she has done some investments that are
+specific to a geography as well as specific to
+
+
+00:24:32,329 --> 00:24:33,049
+a vertical.
+
+
+00:24:33,529 --> 00:24:37,369
+She's also done some that are just more
+oriented around helping us with pipeline.
+
+
+00:24:37,875 --> 00:24:40,355
+And then there's just some deals that yeah.
+
+
+00:24:40,355 --> 00:24:44,195
+Just a phenomenal GP that had a great track
+record in doing something that, you know,
+
+
+00:24:44,195 --> 00:24:45,554
+appeared to be differentiated.
+
+
+00:24:46,434 --> 00:24:48,914
+And so it's it's a little bit of a mixed bag.
+
+
+00:24:49,730 --> 00:24:53,809
+And at the end of the day, she's done a really
+nice job aggregating, I think, a pool of very
+
+
+00:24:53,809 --> 00:24:56,690
+high quality managers that have, you know,
+done, I think, a nice job on behalf of
+
+
+00:24:56,690 --> 00:24:57,250
+Nationwide.
+
+
+00:24:57,809 --> 00:24:58,609
+Awesome.
+
+
+00:24:58,769 --> 00:25:01,410
+We've talked a little bit about trends in
+industry sectors.
+
+
+00:25:01,945 --> 00:25:05,144
+Let's talk a little bit about trends as it
+relates to corporate venture capital
+
+
+00:25:05,144 --> 00:25:06,025
+specifically.
+
+
+00:25:06,105 --> 00:25:10,184
+I mean, one of the things that we're seeing is
+some corporate venture groups are establishing
+
+
+00:25:10,184 --> 00:25:14,825
+an independent brand separate from sort of
+their corporate parent.
+
+
+00:25:15,839 --> 00:25:21,119
+Some are certainly going from passive roles at
+the series C and series D, where they were just
+
+
+00:25:21,119 --> 00:25:29,440
+providing sort of follow on financing of a lead
+financial VC to earlier in the financing food
+
+
+00:25:29,440 --> 00:25:33,464
+chain, operating like you are from seed to sort
+of a and b.
+
+
+00:25:34,024 --> 00:25:38,104
+And then some are even taking board roles now
+or at least, you know, consistently taking
+
+
+00:25:38,265 --> 00:25:39,384
+board observer roles.
+
+
+00:25:39,384 --> 00:25:40,585
+Those are some of the things we're seeing.
+
+
+00:25:40,585 --> 00:25:43,784
+Any other trends that you would highlight or
+anything else that you think is interesting as
+
+
+00:25:43,784 --> 00:25:50,589
+as corporate venture sort of evolves to become,
+you know, a major part of the overall sort of,
+
+
+00:25:50,589 --> 00:25:53,069
+you know, venture capital investing ecosystem?
+
+
+00:25:53,069 --> 00:25:54,190
+I mean, it's been pretty amazing.
+
+
+00:25:54,190 --> 00:25:55,470
+What what's your sense?
+
+
+00:25:55,789 --> 00:25:56,269
+Yeah.
+
+
+00:25:56,269 --> 00:25:56,509
+No.
+
+
+00:25:56,509 --> 00:25:57,710
+I think you're a 100% right.
+
+
+00:25:57,710 --> 00:26:02,605
+You're you're seeing an evolution of of all
+these corporates kind of, in some cases,
+
+
+00:26:02,605 --> 00:26:04,284
+looking a little bit more institutional.
+
+
+00:26:04,365 --> 00:26:08,605
+In in other in other ways, you know, I think,
+you know, growing even stronger kind of in that
+
+
+00:26:08,605 --> 00:26:10,444
+strategic corporate kind of lens.
+
+
+00:26:10,605 --> 00:26:13,724
+But, you know, one thing that I think is
+interesting that kind of highlights a little
+
+
+00:26:13,724 --> 00:26:17,150
+bit more of the, you know, transition into more
+of an institutional look is that the
+
+
+00:26:17,150 --> 00:26:18,109
+multistrategy look.
+
+
+00:26:18,109 --> 00:26:22,589
+You know, you're starting to see some of these
+corporates that began, to your point, in, you
+
+
+00:26:22,589 --> 00:26:26,509
+know, c through b that are now launching, you
+know, opportunity funds or growth vehicles that
+
+
+00:26:26,509 --> 00:26:30,029
+are sitting on that kind of b to pre IPO that
+tend to be larger.
+
+
+00:26:30,269 --> 00:26:33,994
+And, you know, ultimately, it's it's some of
+that same idea of, oh, hey.
+
+
+00:26:33,994 --> 00:26:36,474
+We missed x, you know, at the seed in the a.
+
+
+00:26:36,474 --> 00:26:38,714
+We really liked them, and they grew outside of
+this vehicle.
+
+
+00:26:38,714 --> 00:26:42,874
+We can't we can't chase it, or we can't chase
+them getting any type of meaningful ownership.
+
+
+00:26:42,875 --> 00:26:46,634
+So, you know, they've gone back to the well,
+convinced, you know, the mothership to, you
+
+
+00:26:46,634 --> 00:26:50,180
+know, grant them a larger vehicle to take,
+ownership in those types of businesses.
+
+
+00:26:50,340 --> 00:26:56,100
+So I think, you know, you're almost seeing a
+mirror of, you know, what institutional was
+
+
+00:26:56,100 --> 00:27:00,674
+doing over the last ten years is now kind of
+coming a little bit into the CBC world because
+
+
+00:27:00,674 --> 00:27:04,754
+I think it does make sense, you know,
+particularly in in a strategic concept where,
+
+
+00:27:04,914 --> 00:27:08,755
+you know, most of these seed and series a
+companies are years away from really being able
+
+
+00:27:08,755 --> 00:27:10,595
+to work for with with large enterprises.
+
+
+00:27:10,595 --> 00:27:12,274
+I mean, that's just kind of the reality of it.
+
+
+00:27:12,434 --> 00:27:17,759
+So it almost feels like it's an it's a more
+natural fit to be investing at the BCD.
+
+
+00:27:18,640 --> 00:27:21,759
+But, you know, staying ahead of the business,
+think, is also important in staying at the
+
+
+00:27:21,759 --> 00:27:23,759
+forefront of technology to share those
+learnings.
+
+
+00:27:23,759 --> 00:27:27,394
+But then I think from a financial perspective,
+to be able to take advantage of those learnings
+
+
+00:27:27,394 --> 00:27:32,034
+as as they've actually matured into a real
+business and and one that's going to, you know,
+
+
+00:27:32,034 --> 00:27:36,194
+continue to grow quite large or even IPO to
+take advantage of kind of that their financial
+
+
+00:27:36,194 --> 00:27:39,714
+upside of kind of the earned financial upside
+of the work that you've done on the early side
+
+
+00:27:39,714 --> 00:27:43,119
+to understand where it's going and knowing the
+companies and knowing the management teams.
+
+
+00:27:43,279 --> 00:27:47,920
+So I think that's been an interesting kind of
+evolution of CVC that, you know, mirrors a
+
+
+00:27:47,920 --> 00:27:51,680
+little bit more of a look of institutional, but
+I think really does make a lot of sense, you
+
+
+00:27:51,680 --> 00:27:55,200
+know, if you've been working in the early stage
+for, you know, years and kind of developed that
+
+
+00:27:55,200 --> 00:27:55,680
+muscle tissue.
+
+
+00:27:56,164 --> 00:27:59,365
+Do you think the industry is well, you've been
+around for ten years now.
+
+
+00:27:59,365 --> 00:28:03,524
+Do you think the new entrants into the market
+are using it as a visibility campaign to
+
+
+00:28:03,524 --> 00:28:06,964
+interesting innovation that may be relevant to
+their business units?
+
+
+00:28:06,964 --> 00:28:10,950
+How do you think they're new entrants that have
+come in over the last five years on the
+
+
+00:28:10,950 --> 00:28:11,910
+corporate venture side?
+
+
+00:28:11,910 --> 00:28:17,509
+Because I think it's I think GCV maybe it was
+GCV or somebody else that said it's like 30% to
+
+
+00:28:17,509 --> 00:28:20,950
+40% of all venture backed deals are now coming
+from corporate investment.
+
+
+00:28:20,950 --> 00:28:23,829
+I mean, that's a pretty sizable amount of the
+venture ecosystem.
+
+
+00:28:23,829 --> 00:28:29,715
+So some of that is sort of, to your point,
+maybe visibility to innovation and then maybe
+
+
+00:28:29,715 --> 00:28:33,634
+taking advantage of of the financial return
+opportunity at the early stage.
+
+
+00:28:33,634 --> 00:28:34,674
+Is that kinda how you view it?
+
+
+00:28:34,674 --> 00:28:37,554
+What what would you add or edit with regard to
+what I just said?
+
+
+00:28:38,434 --> 00:28:41,150
+You know, it's it's it's a great question.
+
+
+00:28:41,150 --> 00:28:46,029
+You know, I think what's driving some of that
+growth, I think, ultimately, certainly is is
+
+
+00:28:46,029 --> 00:28:48,190
+the r and d piece, the innovation piece.
+
+
+00:28:49,309 --> 00:28:53,674
+And, you know, there there was there's just the
+reality that, you know, on a kind of the pre
+
+
+00:28:53,674 --> 00:28:56,315
+COVID right into COVID basis, the returns were
+eye popping.
+
+
+00:28:56,315 --> 00:29:00,315
+I mean, there was a reason why there was an
+absolute flood of, you know, institutional
+
+
+00:29:00,315 --> 00:29:02,875
+endowment and otherwise LP capital into the
+space.
+
+
+00:29:03,275 --> 00:29:05,274
+You know, everyone's kind of chasing that
+alpha.
+
+
+00:29:05,434 --> 00:29:08,919
+So, you the corporates just tend to move a
+little bit slower.
+
+
+00:29:08,919 --> 00:29:12,200
+You've you've got other, you know, kind of
+approvals to kind of go through, so it may
+
+
+00:29:12,200 --> 00:29:17,480
+still be somewhat reflexive on that, that there
+is this opportunity to create, you know, a
+
+
+00:29:17,480 --> 00:29:20,599
+large financial return out of a very small
+group of people and a relatively small check
+
+
+00:29:20,599 --> 00:29:25,224
+comparable to, you know, the revenue and the
+incomes of these large enterprises.
+
+
+00:29:25,625 --> 00:29:30,265
+But, you know, I I do think there is something
+special about having boots on the ground,
+
+
+00:29:30,265 --> 00:29:34,345
+particularly in large geographies, that the
+enterprise certainly wouldn't typically be
+
+
+00:29:34,345 --> 00:29:35,065
+working in.
+
+
+00:29:35,545 --> 00:29:40,359
+So, you know, whether it's, you know, a JetBlue
+Ventures in the Valley or Goodyear or Xerox or
+
+
+00:29:40,359 --> 00:29:44,359
+whatever the case may be, you know, having
+people in a different geo who are seeing and
+
+
+00:29:44,359 --> 00:29:47,000
+hearing different things and are just
+ultimately involved in a different environment
+
+
+00:29:47,000 --> 00:29:51,000
+writ large, I think are going to just bring
+back a different type of learning versus, you
+
+
+00:29:51,000 --> 00:29:55,375
+know, an r and d lab that's sitting in, you
+know, Atlanta, Georgia, whatever the case may
+
+
+00:29:55,375 --> 00:29:56,414
+be for Coca Cola.
+
+
+00:29:56,414 --> 00:29:56,894
+Right?
+
+
+00:29:57,455 --> 00:30:01,134
+So I think there's something special to that,
+and maybe the the organizations are catching on
+
+
+00:30:01,134 --> 00:30:01,615
+to that.
+
+
+00:30:01,615 --> 00:30:06,410
+I mean, it also could just be, you know, a bit
+a of a FOMO situation.
+
+
+00:30:06,410 --> 00:30:09,289
+If your if your competitor or competitors are
+all doing it, then you probably feel like you
+
+
+00:30:09,289 --> 00:30:10,410
+have you have to do it too.
+
+
+00:30:10,410 --> 00:30:13,210
+And as it grows, that just may be a natural
+symptom of it.
+
+
+00:30:13,210 --> 00:30:15,130
+I think that's certainly part of it for sure.
+
+
+00:30:15,130 --> 00:30:19,529
+I think some of the new entrants from I'd say
+50% of the calls that I've done recently or
+
+
+00:30:19,529 --> 00:30:22,964
+other other interviews of new entrants into the
+corporate venture space.
+
+
+00:30:23,125 --> 00:30:27,284
+A lot of discussion about defense tech,
+robotics, humanoids.
+
+
+00:30:27,444 --> 00:30:32,164
+Those areas relevant to Nationwide, or are
+those a little bit separate from from sort of
+
+
+00:30:32,164 --> 00:30:33,444
+the industry sectors that you're targeting?
+
+
+00:30:33,970 --> 00:30:34,529
+Sure.
+
+
+00:30:34,529 --> 00:30:38,450
+So from, you know, from a defense perspective,
+definitely a little far afield.
+
+
+00:30:38,450 --> 00:30:42,450
+That being said, I have started to see, you
+know, satellite insurance companies.
+
+
+00:30:42,450 --> 00:30:45,570
+Because, I mean, obviously, as, you know,
+Starlink is going up and many of these other
+
+
+00:30:45,570 --> 00:30:48,769
+kind of space oriented companies, which, you
+know, I think defense and space are somewhat
+
+
+00:30:48,769 --> 00:30:49,250
+interconnected.
+
+
+00:30:50,384 --> 00:30:54,305
+But there's, you know, new insurance that is
+popping up associated with these new
+
+
+00:30:54,305 --> 00:30:58,144
+technologies, which I think, you know, poses a
+really interesting question, whether it's
+
+
+00:30:58,144 --> 00:31:04,819
+autonomous vehicles or it's humanoids or it's
+satellites or it's, you know, AI models in and
+
+
+00:31:04,819 --> 00:31:07,859
+coding, you know, who owns the risk at the end
+of the day?
+
+
+00:31:07,859 --> 00:31:08,099
+Right?
+
+
+00:31:08,099 --> 00:31:11,140
+And and then where's the risk transfer
+occurring from an insurance perspective?
+
+
+00:31:11,140 --> 00:31:13,140
+It's it's hard to say who actually owns the
+risk.
+
+
+00:31:13,140 --> 00:31:14,339
+Is it the model writer?
+
+
+00:31:14,339 --> 00:31:17,940
+Is it the person who told the humanoid to do x,
+y, z?
+
+
+00:31:17,940 --> 00:31:21,815
+Is it, you know, the the maker of the hardware
+because it was faulty and it wasn't able to
+
+
+00:31:21,815 --> 00:31:24,694
+grip the pot of coffee which then fell and
+burnt someone?
+
+
+00:31:24,694 --> 00:31:27,095
+You know, the the questions kind of unravel
+over time.
+
+
+00:31:27,335 --> 00:31:30,134
+And it it's a really interesting question from
+an insurance perspective.
+
+
+00:31:30,134 --> 00:31:33,980
+You know, these are the things of the future,
+we do need to think about the risks associated
+
+
+00:31:33,980 --> 00:31:37,900
+with them and who's who's ultimately, you know,
+going to to to bear that risk.
+
+
+00:31:37,900 --> 00:31:40,619
+So I I think it's really interesting from an
+insurance perspective to think about these
+
+
+00:31:40,619 --> 00:31:42,059
+these new innovations.
+
+
+00:31:42,059 --> 00:31:42,380
+Yeah.
+
+
+00:31:42,380 --> 00:31:43,099
+I do too.
+
+
+00:31:43,099 --> 00:31:43,900
+That that is interesting.
+
+
+00:31:44,825 --> 00:31:45,305
+Okay.
+
+
+00:31:45,305 --> 00:31:46,025
+We've made it, Josh.
+
+
+00:31:46,025 --> 00:31:48,025
+We've made it to the rapid fire portion of the
+program.
+
+
+00:31:48,585 --> 00:31:50,664
+I got a couple of last couple of questions for
+you.
+
+
+00:31:50,984 --> 00:31:53,305
+Favorite podcast or industry publication?
+
+
+00:31:53,305 --> 00:31:57,470
+I mean, a lot there's a lot of discussion about
+acquired and all in and, obviously, doom
+
+
+00:31:57,470 --> 00:31:58,830
+scrolling LinkedIn.
+
+
+00:31:58,830 --> 00:32:00,990
+I could, you know, I I could do it for hours.
+
+
+00:32:00,990 --> 00:32:02,910
+There is a lot of interesting stuff on there.
+
+
+00:32:02,910 --> 00:32:05,470
+You gotta be careful about how much time you
+spend on it.
+
+
+00:32:05,470 --> 00:32:09,230
+But favorite favorite pod podcast or industry
+publication?
+
+
+00:32:09,884 --> 00:32:13,164
+So, you know, from a pure entertainment
+perspective, I do like All In.
+
+
+00:32:13,164 --> 00:32:14,605
+It's it's a weekly listen of mine.
+
+
+00:32:14,605 --> 00:32:18,525
+But I will say and it's also a very popular one
+that most folks probably have heard of.
+
+
+00:32:18,525 --> 00:32:24,700
+But if they hadn't, it's called Founders by
+David Senra, where he does you know, I'd call
+
+
+00:32:24,700 --> 00:32:26,460
+it short form versus long form podcast.
+
+
+00:32:26,460 --> 00:32:29,420
+So let's call it, like, hour to an hour and a
+half, where he's covering, you know,
+
+
+00:32:29,420 --> 00:32:32,380
+entrepreneurs that have done something
+successfully for at least fifteen plus years.
+
+
+00:32:32,460 --> 00:32:35,900
+So they're they're not flashes in the pan, and
+it's across you know, it's every industry you
+
+
+00:32:35,900 --> 00:32:41,704
+can imagine, whether it's Coco Chanel, whether
+it's, you know, JPMorgan, whether it's Elon
+
+
+00:32:41,704 --> 00:32:42,264
+Musk.
+
+
+00:32:42,505 --> 00:32:45,625
+It's it's, you know, both new, recent, as well
+as old.
+
+
+00:32:45,625 --> 00:32:50,345
+And I think all of the stories are, a, very
+interesting, but it's it's something you can
+
+
+00:32:50,345 --> 00:32:50,744
+learn from.
+
+
+00:32:50,744 --> 00:32:54,519
+And and there's commonalities across all of the
+various founding stories and, essentially, the
+
+
+00:32:54,519 --> 00:32:57,880
+characters that drive them and what drives
+them, what motivates them, and drives them
+
+
+00:32:57,880 --> 00:33:01,480
+ultimately or or what earns them the the
+success at the end of the day.
+
+
+00:33:01,480 --> 00:33:06,200
+I think it's it's just always amazing to me to
+hear those stories, how these folks have
+
+
+00:33:06,200 --> 00:33:09,565
+changed the world, the products they've
+created, and ultimately how the similarities
+
+
+00:33:09,565 --> 00:33:14,765
+may still exist whether, you know, it's Enzo
+Ferrari from eighty years ago or it's Elon Musk
+
+
+00:33:14,765 --> 00:33:16,444
+who's taking us to Mars tomorrow.
+
+
+00:33:17,085 --> 00:33:21,484
+You know, it's I I think it's for someone who's
+in the technology space, whether you're a
+
+
+00:33:21,484 --> 00:33:25,320
+venture capitalist or you're a founder
+yourself, think it's a great podcast to listen
+
+
+00:33:25,320 --> 00:33:25,480
+to.
+
+
+00:33:25,480 --> 00:33:26,039
+It's very inspiring.
+
+
+00:33:26,039 --> 00:33:26,440
+Founder
+
+
+00:33:26,840 --> 00:33:27,559
+sounds great.
+
+
+00:33:27,559 --> 00:33:27,960
+Okay.
+
+
+00:33:27,960 --> 00:33:30,200
+And then one, I'll finish with a personal
+question.
+
+
+00:33:30,359 --> 00:33:34,519
+You may know that I had a thought leadership
+project that I did as part of my time in the
+
+
+00:33:34,519 --> 00:33:36,204
+Kaufman Fellows program.
+
+
+00:33:36,444 --> 00:33:40,524
+And, I ended up writing a book on strategic
+planning for life and Kaufman was kind enough
+
+
+00:33:40,524 --> 00:33:43,484
+to distribute it out at at one of their their
+summits.
+
+
+00:33:43,804 --> 00:33:47,164
+And part of the book basically talks about how
+we launch our days.
+
+
+00:33:47,164 --> 00:33:52,019
+How would the morning routine that sort of
+allows you to bring your A game to not only
+
+
+00:33:52,019 --> 00:33:54,420
+sort of life, but also the work that you do?
+
+
+00:33:54,420 --> 00:33:59,700
+I guess your mornings are a little chaotic
+these days with a new baby at home.
+
+
+00:33:59,779 --> 00:34:04,644
+But anything you do in particular to sort of
+kick start your day to bring your sort of a
+
+
+00:34:04,644 --> 00:34:06,724
+game to, to life into work?
+
+
+00:34:07,125 --> 00:34:07,525
+Yeah.
+
+
+00:34:07,525 --> 00:34:11,204
+Well, you know, there's nothing quite like
+chasing a toddler at 07:30 in the morning at
+
+
+00:34:11,204 --> 00:34:14,164
+full speed trying to get their diaper changed
+to get the the synapses firing.
+
+
+00:34:14,565 --> 00:34:19,920
+But but, you know, realistically, you know,
+outside of that, I really do enjoy taking, you
+
+
+00:34:19,920 --> 00:34:23,679
+know, whether it's, you know, a ten or fifteen
+minute shower, just a hot shower, kinda gets
+
+
+00:34:23,679 --> 00:34:25,360
+the brain moving, get thinking.
+
+
+00:34:25,360 --> 00:34:26,719
+You know, it's a quiet space.
+
+
+00:34:26,719 --> 00:34:30,320
+You can kind of, you know, close your eyes and
+just kind of meditate almost on on the day and
+
+
+00:34:30,320 --> 00:34:33,644
+what's to come, the meetings that are, you
+know, forthcoming, you know, the deliverables
+
+
+00:34:33,644 --> 00:34:37,085
+that might be on your table, or, you know,
+maybe some of the the deep dives that you're
+
+
+00:34:37,085 --> 00:34:40,045
+doing thematically on, you know, whether it's
+new technology or vertical.
+
+
+00:34:40,364 --> 00:34:42,444
+I find it's a it's a cleansing exercise.
+
+
+00:34:42,444 --> 00:34:46,210
+It's a little bit energizing as well because it
+it gives you the clarity on, you know, kind of
+
+
+00:34:46,210 --> 00:34:48,130
+what you wanna do and how you're gonna do it.
+
+
+00:34:48,609 --> 00:34:50,849
+So one one of my favorite parts of the day for
+sure.
+
+
+00:34:51,569 --> 00:34:52,529
+Thanks for sharing that.
+
+
+00:34:52,529 --> 00:34:58,690
+I've the I was reading some stuff on longevity
+about the power of, not only watch showers but
+
+
+00:34:58,690 --> 00:35:01,264
+saunas and how this has got to be part of a
+routine.
+
+
+00:35:01,264 --> 00:35:05,505
+So I'm I'm currently trying to lobby with my
+wife about buying a, sauna for her home.
+
+
+00:35:05,505 --> 00:35:06,704
+We'll see if I'm successful.
+
+
+00:35:07,585 --> 00:35:11,424
+On behalf of the team at SerraCap Impact
+Venture Capital and the Coffin fellows, thanks
+
+
+00:35:11,424 --> 00:35:13,505
+to Josh Balicki for spending a little bit of
+time with us.
+
+
+00:35:14,244 --> 00:35:15,204
+Jack, it was a pleasure.
+
+
+00:35:15,204 --> 00:35:16,405
+Thank you so much for the time.
+
+
+00:35:17,125 --> 00:35:18,005
+That's a wrap.

@@ -1,0 +1,3297 @@
+Raymond Zheng joins Jack Crawford to discuss his journey from Cisco to leading Honda Accelerator Ventures. They explore the significance of networking and insights from the corporate venture capital community. The conversation highlights Honda Accelerator Ventures' mission, emphasizing sustainability and their investment stages, with a focus on the startup Silk. Raymond shares how Honda adds value to startups through unique structure and co-investment strategies. They delve into the role of speed, syndication, AI, and robotics in the venture ecosystem, balancing investment returns with strategic impact. The episode concludes with rapid-fire questions and a glimpse into Raymond's morning routines.
+
+
+00:00:01,199 --> 00:00:04,799
+Welcome to Impact TV, a corporate venture video
+series in collaboration with the Kaufman
+
+
+00:00:04,799 --> 00:00:05,200
+fellows.
+
+
+00:00:05,200 --> 00:00:05,440
+Hi.
+
+
+00:00:05,440 --> 00:00:08,959
+I'm Jack Crawford, a founding general partner
+at Seracap Impact Venture Capital.
+
+
+00:00:09,039 --> 00:00:13,904
+Alongside my colleague, Pat Bumpus, and my
+Kaufman fellow co chair, Alessandro Centro,
+
+
+00:00:13,904 --> 00:00:18,464
+we're thrilled to welcome to today's show,
+Raymond Zeng, senior managing director at Honda
+
+
+00:00:18,464 --> 00:00:19,344
+Accelerator Ventures.
+
+
+00:00:19,344 --> 00:00:20,545
+Raymond, how are doing today?
+
+
+00:00:20,545 --> 00:00:21,105
+Good.
+
+
+00:00:21,105 --> 00:00:21,344
+Good.
+
+
+00:00:21,344 --> 00:00:21,824
+Fantastic.
+
+
+00:00:21,824 --> 00:00:23,344
+Hope you had a good Thanksgiving.
+
+
+00:00:23,904 --> 00:00:24,304
+Hey.
+
+
+00:00:24,304 --> 00:00:29,289
+Congratulations on being named to the power
+list by the Global Corporate Venturing Group.
+
+
+00:00:29,529 --> 00:00:32,090
+Jim and the GCV Group are doing some amazing
+things.
+
+
+00:00:32,090 --> 00:00:35,049
+Are you pretty active with regard to their
+events or other activities?
+
+
+00:00:35,289 --> 00:00:35,530
+Yeah.
+
+
+00:00:35,530 --> 00:00:37,530
+Well, thank thank you very much for that first.
+
+
+00:00:37,850 --> 00:00:38,170
+Yeah.
+
+
+00:00:38,170 --> 00:00:40,170
+So, Janice and Jim, great team.
+
+
+00:00:41,675 --> 00:00:45,995
+In the CBC community, as you know, it's a
+really precarious community.
+
+
+00:00:45,995 --> 00:00:46,234
+Right?
+
+
+00:00:46,234 --> 00:00:47,594
+There's there's up and downs.
+
+
+00:00:47,594 --> 00:00:53,355
+And I really I think what Jim and Janice did
+together with this community, putting great
+
+
+00:00:53,355 --> 00:00:58,420
+events together for networking, trainings they
+provide for newcomers.
+
+
+00:00:58,820 --> 00:01:00,500
+It's just fantastic.
+
+
+00:01:00,500 --> 00:01:04,340
+And and as a member, we are we are a member of
+paying a due as a member.
+
+
+00:01:04,900 --> 00:01:06,900
+We just want to contribute more.
+
+
+00:01:06,980 --> 00:01:08,980
+Sometimes we sponsor events with them as well.
+
+
+00:01:10,254 --> 00:01:15,375
+And and I think this community, it's actually
+going through some cycles right now, is the
+
+
+00:01:15,375 --> 00:01:20,415
+best place at least for our profession to kind
+of get together, talk about best practices,
+
+
+00:01:20,415 --> 00:01:26,030
+share pain points, show the scars, and just be
+therapists to each other, actually.
+
+
+00:01:26,030 --> 00:01:26,670
+The
+
+
+00:01:27,629 --> 00:01:33,630
+organization's amazing, and Jim is is is is
+just been a great collaborator on on building
+
+
+00:01:33,630 --> 00:01:35,310
+out the the corporate ecosystem.
+
+
+00:01:35,310 --> 00:01:40,144
+I got a chance to see him in London briefly as
+the Kaufman Fellows celebrated their thirtieth
+
+
+00:01:40,144 --> 00:01:43,104
+year anniversary of the Kaufman Fellows
+program.
+
+
+00:01:43,104 --> 00:01:45,025
+So that was quite fun earlier this month.
+
+
+00:01:45,104 --> 00:01:47,424
+Let's talk about your background at at Cisco.
+
+
+00:01:47,424 --> 00:01:49,185
+So you spent about fifteen years there.
+
+
+00:01:49,665 --> 00:01:51,905
+It's iconic Silicon Valley company.
+
+
+00:01:51,905 --> 00:01:57,079
+Maybe just talk a little bit about your role
+there and then how that sort of was, I guess, a
+
+
+00:01:57,079 --> 00:02:00,520
+bit of a stepping stone into what you're doing
+now with with Honda Accelerator Ventures.
+
+
+00:02:00,760 --> 00:02:01,319
+Yeah.
+
+
+00:02:01,319 --> 00:02:01,719
+Yeah.
+
+
+00:02:01,959 --> 00:02:04,840
+Well, actually, the fifteen years is, is not
+right.
+
+
+00:02:05,000 --> 00:02:10,444
+I kinda cut that short on the on the LinkedIn
+because usually the relevance are are the
+
+
+00:02:10,444 --> 00:02:11,085
+shorter term.
+
+
+00:02:11,085 --> 00:02:17,645
+Anyway, so I think the Cisco experience, in my
+view, I mean, my own it's kinda defined me and
+
+
+00:02:18,444 --> 00:02:23,564
+really drove my passion, what I wanna do, and
+actually shaped my career in general.
+
+
+00:02:23,564 --> 00:02:25,540
+It's that pretty impactful.
+
+
+00:02:26,419 --> 00:02:32,979
+I actually started as an engineer when Cisco
+had about 2,000 plus people very early at a
+
+
+00:02:32,979 --> 00:02:33,460
+time.
+
+
+00:02:33,780 --> 00:02:35,300
+The stop went up and up.
+
+
+00:02:35,300 --> 00:02:35,699
+Right?
+
+
+00:02:36,020 --> 00:02:41,625
+What I've seen in Cisco was pure
+professionalism across everybody on a team.
+
+
+00:02:41,625 --> 00:02:42,504
+It's teamwork.
+
+
+00:02:42,504 --> 00:02:47,784
+It's doing the best to design, to build, to
+validate the software and the hardware for the
+
+
+00:02:47,784 --> 00:02:48,264
+networking.
+
+
+00:02:48,264 --> 00:02:48,825
+Right?
+
+
+00:02:49,544 --> 00:02:55,409
+There are driven by a lot of excitements every
+couple months, the stock doubles.
+
+
+00:02:55,409 --> 00:02:55,969
+Right?
+
+
+00:02:55,969 --> 00:03:02,849
+It is at that time, it was I believe it's,
+like, the best, you know, best scale technology
+
+
+00:03:02,849 --> 00:03:05,090
+and capitalism coming together.
+
+
+00:03:05,090 --> 00:03:05,329
+Right?
+
+
+00:03:05,915 --> 00:03:11,194
+What it did for me is actually offer me a lot
+of opportunities to inside of the bigger
+
+
+00:03:11,194 --> 00:03:14,715
+company like sis Cisco to kinda work on
+different technologies.
+
+
+00:03:14,715 --> 00:03:19,990
+I work on gig of Ethernet, fiber channels,
+optical networking, video conferencing,
+
+
+00:03:19,990 --> 00:03:21,030
+security, blah blah blah.
+
+
+00:03:21,030 --> 00:03:25,349
+Many things I came across, at least 20 plus
+projects, different ones.
+
+
+00:03:25,990 --> 00:03:31,669
+And it's I can always find, like, the next
+interesting and challenging things to do.
+
+
+00:03:31,669 --> 00:03:34,069
+That's what I like about, you know, Cisco.
+
+
+00:03:34,604 --> 00:03:40,125
+And before I knew it, I was sort of knee deep
+into business.
+
+
+00:03:40,125 --> 00:03:40,764
+Right?
+
+
+00:03:40,844 --> 00:03:46,125
+I'm using my technology and analytics skill,
+trying to help Cisco to buy companies.
+
+
+00:03:47,180 --> 00:03:55,340
+So I involved about 20 odd m and a projects,
+and it was a crazy busy time at a time.
+
+
+00:03:55,340 --> 00:03:59,099
+At one point, we did about 14 m and a's in
+twelve months.
+
+
+00:03:59,739 --> 00:04:04,814
+And I have this is the the worst like, not the
+worst, but the busiest time I've worked.
+
+
+00:04:04,814 --> 00:04:08,335
+I have done, like, thirty six hours, no no
+sleep.
+
+
+00:04:08,495 --> 00:04:09,135
+Right?
+
+
+00:04:09,135 --> 00:04:10,655
+And we were driven.
+
+
+00:04:10,655 --> 00:04:12,495
+Really, it was exciting time.
+
+
+00:04:13,855 --> 00:04:21,139
+And and then in the last gonna last few time
+periods in in Cisco, actually, I can also work,
+
+
+00:04:21,300 --> 00:04:22,579
+with start up a lot.
+
+
+00:04:22,740 --> 00:04:27,779
+I was sort of the acting CTO for, you know, the
+global innovation center.
+
+
+00:04:27,779 --> 00:04:32,025
+I work with start up to build joint solutions,
+and I get a taste of the innovation, the
+
+
+00:04:32,025 --> 00:04:39,625
+creativities out of entrepreneurs, which kind
+of, you know, kinda leads me to this this, you
+
+
+00:04:39,625 --> 00:04:41,464
+know, this direction of working with start ups.
+
+
+00:04:42,230 --> 00:04:49,110
+And my epiphany is that I know our value is
+best if I were to take advantage of my
+
+
+00:04:49,110 --> 00:04:51,990
+technical analytical skill, but also on the
+business knowledge.
+
+
+00:04:51,990 --> 00:04:57,670
+I compared to an engineer, which I was on a
+path, now I'm more of a journalist, right, not
+
+
+00:04:57,670 --> 00:04:58,764
+a specialist.
+
+
+00:04:58,845 --> 00:04:59,884
+I it's funny.
+
+
+00:04:59,884 --> 00:05:04,925
+Actually, I did a Toastmaster, session that
+talked about how am I being very proud of
+
+
+00:05:04,925 --> 00:05:07,245
+myself being a journalist and how we can
+contribute.
+
+
+00:05:07,245 --> 00:05:10,045
+So, yeah, that that's my time in in Cisco.
+
+
+00:05:10,045 --> 00:05:11,645
+It was, pretty great.
+
+
+00:05:12,759 --> 00:05:17,879
+Talk a little bit about how maybe that set the
+stage for you migrating to Honda Accelerator
+
+
+00:05:17,879 --> 00:05:21,959
+Ventures, and give us a little bit of an
+overview on what you're actually doing now.
+
+
+00:05:21,959 --> 00:05:25,560
+I mean, most people know Honda, the automotive
+company, but maybe they're a little less
+
+
+00:05:25,560 --> 00:05:28,120
+familiar with with Honda Accelerator Ventures.
+
+
+00:05:28,975 --> 00:05:32,574
+Maybe describe the kind of the program and how
+you're how you're engaging with the venture
+
+
+00:05:32,574 --> 00:05:33,454
+ecosystem.
+
+
+00:05:33,935 --> 00:05:34,334
+Yeah.
+
+
+00:05:34,334 --> 00:05:38,014
+So so it I joined about eight years ago.
+
+
+00:05:38,654 --> 00:05:39,935
+Just give a little background.
+
+
+00:05:39,935 --> 00:05:46,939
+So when I joined, the Honda in Accelerator
+Venture actually started way back in, let's
+
+
+00:05:46,939 --> 00:05:49,660
+say, I think it's twenty two thousand five.
+
+
+00:05:49,660 --> 00:05:51,339
+Honda was actually pretty innovative.
+
+
+00:05:51,339 --> 00:05:58,504
+They are they were actually the first kinda OEM
+to step in the Silicon Valley and have a CVC
+
+
+00:05:58,504 --> 00:05:59,064
+unit.
+
+
+00:05:59,064 --> 00:05:59,705
+Right?
+
+
+00:06:00,105 --> 00:06:03,144
+But this is part of learning.
+
+
+00:06:03,144 --> 00:06:07,305
+After a couple of projects later and some
+reorg, that things went away.
+
+
+00:06:08,024 --> 00:06:10,104
+So so then then people will say, what do we do?
+
+
+00:06:10,104 --> 00:06:10,264
+Right?
+
+
+00:06:10,779 --> 00:06:14,620
+And we still have this very vibrant Silicon
+Valley ecosystem.
+
+
+00:06:14,620 --> 00:06:20,379
+So, you know, they decided to do, to tap into
+the software developer ecosystem.
+
+
+00:06:20,379 --> 00:06:27,865
+And this is this is team this location where we
+started really the first kinda Apple CarPlay
+
+
+00:06:27,865 --> 00:06:30,105
+Apple CarPlay Android Auto.
+
+
+00:06:30,105 --> 00:06:30,585
+Right?
+
+
+00:06:30,585 --> 00:06:35,625
+So it progresses from, you know, in the
+beginning investment to engaging with startups,
+
+
+00:06:35,625 --> 00:06:40,025
+working together with startups to bring the
+technology into Cisco's I'm sorry, Honda's
+
+
+00:06:40,025 --> 00:06:40,264
+product.
+
+
+00:06:41,149 --> 00:06:45,550
+And then in 2017, this is where I was joining.
+
+
+00:06:46,589 --> 00:06:48,910
+It is called Honda Accelerator.
+
+
+00:06:48,990 --> 00:06:49,389
+Right?
+
+
+00:06:49,389 --> 00:06:56,654
+And that the focus there is to introduce
+interesting startups connecting with the Honda
+
+
+00:06:56,654 --> 00:07:03,534
+r and d team, facilitating paying for POC so
+that the the technology can be demonstrated to
+
+
+00:07:03,534 --> 00:07:05,615
+the business units so that they can adopt it.
+
+
+00:07:05,615 --> 00:07:06,094
+Right?
+
+
+00:07:06,094 --> 00:07:07,694
+So that's sort of a Honda accelerator.
+
+
+00:07:08,439 --> 00:07:13,160
+Three about three years ago, the corporate of
+Honda said, well, you guys did a great job.
+
+
+00:07:13,160 --> 00:07:17,639
+I think we need to put the money behind where
+my our mouth is and to start it to invest in
+
+
+00:07:17,639 --> 00:07:18,920
+the early stage startups.
+
+
+00:07:18,920 --> 00:07:21,000
+So that's where it came about, Honda
+Accelerator Venture.
+
+
+00:07:21,524 --> 00:07:24,725
+Kind of a from a collaboration model to more of
+an investment model.
+
+
+00:07:24,725 --> 00:07:24,964
+Right?
+
+
+00:07:24,964 --> 00:07:26,165
+A traditional VC.
+
+
+00:07:26,165 --> 00:07:26,805
+I see.
+
+
+00:07:26,805 --> 00:07:31,925
+And then can you just talk a little bit about
+kind of stage sector geography?
+
+
+00:07:32,164 --> 00:07:34,964
+Sort of how do you think about what what's the
+optimal stage?
+
+
+00:07:35,560 --> 00:07:37,399
+Are you thinking about sort of industry
+sectors?
+
+
+00:07:37,399 --> 00:07:42,759
+I know bit of focus on mobility, obviously,
+safety, things like carbon neutrality.
+
+
+00:07:42,759 --> 00:07:46,759
+Maybe just go a little bit deeper on how you
+think about sectors.
+
+
+00:07:46,919 --> 00:07:52,335
+And then geography, I'm assuming globally given
+the the Japanese parent.
+
+
+00:07:52,495 --> 00:07:55,694
+Yeah, stage sector and geography would be great
+for you to comment on.
+
+
+00:07:55,855 --> 00:07:56,175
+Yeah.
+
+
+00:07:56,175 --> 00:07:56,814
+Thank you, Jack.
+
+
+00:07:56,814 --> 00:07:58,574
+Thanks for actually doing the homework.
+
+
+00:07:59,694 --> 00:08:03,295
+And, Bobby, look at some of the some of the,
+the areas we covered.
+
+
+00:08:04,019 --> 00:08:06,339
+Just to recap, and I'm gonna break it down a
+little bit.
+
+
+00:08:06,339 --> 00:08:10,500
+So the mobility side is really about moving
+people around.
+
+
+00:08:11,539 --> 00:08:16,019
+And not just moving people around, but moving
+them and creating joy when doing it and the
+
+
+00:08:16,019 --> 00:08:17,939
+cons customer having that.
+
+
+00:08:17,939 --> 00:08:23,834
+And that's really about the different type of
+transportation vehicles, car, motorcycle, on
+
+
+00:08:23,834 --> 00:08:29,514
+the land, and then we have motors for boats,
+recreational boats.
+
+
+00:08:29,514 --> 00:08:29,995
+Right?
+
+
+00:08:29,995 --> 00:08:34,075
+And that's on the sea, and then we have planes,
+and we also have retail projects, which
+
+
+00:08:34,320 --> 00:08:36,320
+transporting people in the air.
+
+
+00:08:36,559 --> 00:08:41,919
+And part of this mobility is also we look at
+different from modality of transportation as
+
+
+00:08:41,919 --> 00:08:42,399
+well.
+
+
+00:08:42,480 --> 00:08:47,535
+So that's part of this investment kinda scope
+is looking at what are the upcoming kind of new
+
+
+00:08:47,535 --> 00:08:48,735
+way of transportation.
+
+
+00:08:49,695 --> 00:08:52,975
+When we're doing that and transporting people,
+we wanna do it in a safe way.
+
+
+00:08:52,975 --> 00:08:59,659
+So the one of the mission from from Corporate
+Honda is to say we want zero fatalities by 2050
+
+
+00:08:59,659 --> 00:09:00,539
+on our vehicle.
+
+
+00:09:00,539 --> 00:09:01,980
+I mean, that's a really high goal.
+
+
+00:09:01,980 --> 00:09:02,539
+Think about it.
+
+
+00:09:02,539 --> 00:09:02,860
+Right?
+
+
+00:09:02,860 --> 00:09:07,100
+There's a lot of things not within our control,
+but within our vehicle, we wanna be as safe as
+
+
+00:09:07,100 --> 00:09:07,740
+possible.
+
+
+00:09:09,019 --> 00:09:15,834
+So this is actually achieved through autonomy,
+assisted driving, sensors, sort of
+
+
+00:09:15,834 --> 00:09:20,714
+intelligence, hardware, software, all these
+robotic related technology we are all
+
+
+00:09:20,714 --> 00:09:22,154
+interested in investing.
+
+
+00:09:22,794 --> 00:09:29,279
+And and if you look at sort of a carbon
+neutrality side of things, Honda was and I
+
+
+00:09:29,279 --> 00:09:33,279
+think it still is the biggest internal
+combustion engine maker.
+
+
+00:09:33,279 --> 00:09:37,759
+If you include cars, motorcycles, and
+everything else and the lawn mowers, power
+
+
+00:09:37,759 --> 00:09:38,399
+generators.
+
+
+00:09:38,399 --> 00:09:38,879
+Right?
+
+
+00:09:38,960 --> 00:09:43,084
+So it was great before, but now it's become a
+challenge to us.
+
+
+00:09:43,084 --> 00:09:48,445
+How do we make sure the world is clean and and
+sustainable with our product?
+
+
+00:09:48,845 --> 00:09:52,204
+So we're exploring into kind of three areas.
+
+
+00:09:52,204 --> 00:09:56,709
+One is energy, kind of a renewable energy
+sourcing.
+
+
+00:09:57,110 --> 00:09:58,789
+The second one is recycling.
+
+
+00:09:58,789 --> 00:10:03,029
+How do we make sure we can build a car from an
+old car, so to speak?
+
+
+00:10:03,509 --> 00:10:08,149
+And the third one is carbon neutrality within
+our factories, within our own company.
+
+
+00:10:08,149 --> 00:10:13,154
+So any technology or start up that deals with
+those deals with those areas, we're interested
+
+
+00:10:13,154 --> 00:10:18,194
+in take a look at them and see how they can be
+part of us, we can part of them to kind of
+
+
+00:10:18,194 --> 00:10:19,794
+change to a transformation.
+
+
+00:10:19,954 --> 00:10:29,009
+Beyond that, really, the core real goal of our
+investment is to discover and create and
+
+
+00:10:29,009 --> 00:10:35,330
+capture opportunities, for new business and
+technology for both Honda and industry.
+
+
+00:10:35,475 --> 00:10:36,674
+And that's really the goal.
+
+
+00:10:36,674 --> 00:10:40,034
+It's it's not so much breaking out of the
+mobility, fatality, all that stuff.
+
+
+00:10:40,034 --> 00:10:45,714
+But, you know, that's why we're looking at
+other things such as quantum space, advanced
+
+
+00:10:45,714 --> 00:10:51,570
+materials, sort of all the deep tech that
+relates to mobility in general, but also
+
+
+00:10:51,570 --> 00:10:54,690
+relates to what could be Honda's new business.
+
+
+00:10:55,490 --> 00:11:01,570
+You mentioned earlier in in during our prep
+call, sort of, internal language, Horizon one,
+
+
+00:11:01,570 --> 00:11:04,529
+two, three, sort of how you're how you're sort
+of thinking about different states.
+
+
+00:11:04,605 --> 00:11:08,204
+Can you describe for the outside world, you
+know, what does that mean horizon one, two,
+
+
+00:11:08,204 --> 00:11:13,164
+three, and and what phase of engagement are you
+thinking about in each, of those horizons?
+
+
+00:11:13,404 --> 00:11:13,804
+Right.
+
+
+00:11:13,804 --> 00:11:14,365
+Oh, yes.
+
+
+00:11:14,365 --> 00:11:14,605
+Thanks.
+
+
+00:11:14,605 --> 00:11:18,365
+I I I forgot one answer I wanna give you is the
+stage of investment.
+
+
+00:11:19,164 --> 00:11:23,570
+So we invest into early what we call early
+stage startups.
+
+
+00:11:24,210 --> 00:11:29,330
+And if you look at the bell curve is series a
+is where, most of our focus are.
+
+
+00:11:29,330 --> 00:11:33,649
+However, with that said, we did invest in a
+seed, and we did invest into b and c.
+
+
+00:11:34,049 --> 00:11:41,384
+And if there's even later stage, we consider
+ourselves as the gateway for corporate Honda if
+
+
+00:11:41,384 --> 00:11:43,544
+they wanna invest into a d.
+
+
+00:11:44,184 --> 00:11:46,345
+You know, it usually come from us to say, hey.
+
+
+00:11:46,345 --> 00:11:50,264
+This is good for you and, you know, and the
+money will come come out of the corporate.
+
+
+00:11:50,264 --> 00:11:52,184
+But, so that's that's that.
+
+
+00:11:54,639 --> 00:11:58,160
+So horizon one, two, three.
+
+
+00:11:58,160 --> 00:12:05,495
+So if you think about Honda's current project
+current product and future technologies, what I
+
+
+00:12:05,495 --> 00:12:10,294
+call horizon zero is whatever Honda already has
+in our company.
+
+
+00:12:10,294 --> 00:12:10,695
+Right?
+
+
+00:12:10,695 --> 00:12:15,975
+Cars, motorcycles, manufacturing, like, things
+you see Honda building.
+
+
+00:12:15,975 --> 00:12:22,870
+So within those horizons, you know, horizon
+one, Honda is very good in our engineering.
+
+
+00:12:23,190 --> 00:12:28,070
+We pretty much knows everything that needs to
+be done and how do we optimize things.
+
+
+00:12:28,629 --> 00:12:30,524
+So that's horizon one.
+
+
+00:12:30,524 --> 00:12:34,925
+So horizon two is where I call it the kind of
+emerging area.
+
+
+00:12:35,165 --> 00:12:40,605
+So these are adjacent area that today is not a
+Honda's business, but maybe in the future, it
+
+
+00:12:40,605 --> 00:12:40,924
+could be.
+
+
+00:12:41,420 --> 00:12:42,059
+Right?
+
+
+00:12:42,059 --> 00:12:45,100
+One example of such could be battery recycling.
+
+
+00:12:45,100 --> 00:12:45,340
+Right?
+
+
+00:12:45,340 --> 00:12:51,580
+If we have we right now, building batteries,
+putting the cars, that's horizon one.
+
+
+00:12:51,580 --> 00:12:55,575
+But the recycling part of it, we don't actually
+have that business.
+
+
+00:12:55,815 --> 00:12:59,735
+But if we have a lot of battery, perhaps we
+could turn that into a business.
+
+
+00:12:59,735 --> 00:12:59,975
+Right?
+
+
+00:12:59,975 --> 00:13:01,654
+So that's kinda horizon two.
+
+
+00:13:01,815 --> 00:13:04,375
+Horizon three is what I call moonshots.
+
+
+00:13:04,774 --> 00:13:08,855
+These are things, you know, maybe 10 out,
+fifteen years out.
+
+
+00:13:09,629 --> 00:13:12,990
+One of such could be nuclear fusion.
+
+
+00:13:13,149 --> 00:13:13,790
+Right?
+
+
+00:13:14,590 --> 00:13:16,350
+So that's sort of what we see.
+
+
+00:13:16,350 --> 00:13:23,950
+So if we will engage in horizon one with the
+startups, most of the chances are we we need to
+
+
+00:13:23,950 --> 00:13:25,230
+have the BU buy in.
+
+
+00:13:25,845 --> 00:13:26,245
+Right?
+
+
+00:13:26,245 --> 00:13:30,725
+Because they they are the expert, and they has
+to be the customer.
+
+
+00:13:30,725 --> 00:13:34,404
+So it has to go through a sort of validation
+with the business unit.
+
+
+00:13:34,404 --> 00:13:36,804
+Horizon two may or may not be.
+
+
+00:13:36,964 --> 00:13:38,725
+Horizon three usually not.
+
+
+00:13:39,990 --> 00:13:40,389
+Yeah.
+
+
+00:13:40,389 --> 00:13:41,269
+That's super helpful.
+
+
+00:13:41,269 --> 00:13:46,870
+We've we've invested in I guess, would be in
+your horizon one or two mostly in the AI chip
+
+
+00:13:46,870 --> 00:13:48,710
+space or AI infrastructure space.
+
+
+00:13:48,710 --> 00:13:52,790
+In doing some homework on your background, I
+saw you recently joined as board observer at
+
+
+00:13:52,790 --> 00:13:55,110
+Silk, a four d imaging company in the chip
+space.
+
+
+00:13:55,404 --> 00:13:58,125
+I thought maybe you'd just describe sort of a
+just a high level.
+
+
+00:13:58,125 --> 00:13:59,964
+What what's that what's that company?
+
+
+00:13:59,964 --> 00:14:03,884
+And and, maybe tell us a little bit about that
+company and and your enthusiasm for that
+
+
+00:14:03,884 --> 00:14:05,164
+particular industry space.
+
+
+00:14:05,485 --> 00:14:05,884
+Yeah.
+
+
+00:14:05,884 --> 00:14:07,565
+So the it's a great company.
+
+
+00:14:09,325 --> 00:14:10,980
+I don't know how many people heard of Leida.
+
+
+00:14:10,980 --> 00:14:13,220
+I'm sure anybody now knows what the Leida is.
+
+
+00:14:13,220 --> 00:14:15,299
+Basically, a Leida is a sensor.
+
+
+00:14:18,019 --> 00:14:21,459
+Not a visual sensor, but it's it's based on
+different technology.
+
+
+00:14:21,459 --> 00:14:27,565
+You can sense not just as the the objects, but
+also the distance and and in some case as the
+
+
+00:14:27,565 --> 00:14:28,125
+speed.
+
+
+00:14:28,445 --> 00:14:33,725
+So Silk, the company, is one of the best, I
+would say, so far, one of the best LIDAR sensor
+
+
+00:14:33,725 --> 00:14:39,485
+that uses the latest and greatest what they
+what they call FMCW technology, which gave them
+
+
+00:14:39,840 --> 00:14:41,440
+almost like the radar.
+
+
+00:14:41,440 --> 00:14:45,680
+They can actually tell the speed of objects
+coming your way or leaving you.
+
+
+00:14:45,759 --> 00:14:46,399
+Right?
+
+
+00:14:46,480 --> 00:14:54,080
+And I do believe Silk is has the highest
+accuracy and and resolution in the LIDAR space,
+
+
+00:14:54,615 --> 00:14:56,215
+so it's very accurate.
+
+
+00:14:56,934 --> 00:15:01,975
+On top of it, they are doing silicon photonics,
+which means that their technology can be
+
+
+00:15:01,975 --> 00:15:03,254
+massively produced.
+
+
+00:15:04,134 --> 00:15:09,575
+What implication that is then it can actually
+drop the price to low $100 range.
+
+
+00:15:09,980 --> 00:15:10,300
+Right?
+
+
+00:15:10,300 --> 00:15:12,779
+200 maybe or even less.
+
+
+00:15:13,420 --> 00:15:14,940
+Now Honda builds cars.
+
+
+00:15:14,940 --> 00:15:18,940
+We build kind of mid range cars and maybe lower
+range cars like Civics.
+
+
+00:15:18,940 --> 00:15:19,420
+Right?
+
+
+00:15:19,420 --> 00:15:23,845
+CRVs, those are 30,000 around there.
+
+
+00:15:24,164 --> 00:15:29,125
+We cannot afford to put very expensive LIDAR in
+our cars.
+
+
+00:15:29,125 --> 00:15:34,804
+So that's why we work with this company trying
+to co develop something that can be, you know,
+
+
+00:15:34,804 --> 00:15:36,820
+lower cost, high performance.
+
+
+00:15:36,820 --> 00:15:41,700
+So that's that's Honda's sort of, you know,
+kind of selfish goal, right, working with this
+
+
+00:15:41,700 --> 00:15:42,179
+company.
+
+
+00:15:42,179 --> 00:15:46,980
+But the company itself actually has other
+business as well, other applications.
+
+
+00:15:47,700 --> 00:15:52,355
+One of them is robotic vision for automation.
+
+
+00:15:52,355 --> 00:15:58,355
+This indicates, for example, you they can put
+it on a conveyor belt on top of conveyor belt.
+
+
+00:15:58,434 --> 00:16:02,034
+They can measure the dimension of packages
+going through a conveyor belt.
+
+
+00:16:02,034 --> 00:16:02,434
+Right?
+
+
+00:16:02,434 --> 00:16:06,440
+And then kinda educate down the line how the
+robot hands can handle things.
+
+
+00:16:06,679 --> 00:16:09,720
+They can tell the material of the package.
+
+
+00:16:09,720 --> 00:16:10,039
+Right?
+
+
+00:16:10,039 --> 00:16:13,320
+So that's the for industrial application,
+that's pretty powerful.
+
+
+00:16:13,720 --> 00:16:18,534
+And then the last one they do is on the sort of
+a do you side, the defense side.
+
+
+00:16:18,534 --> 00:16:23,815
+Because the fact that they have such a great
+technology and this is I never heard about
+
+
+00:16:23,815 --> 00:16:29,654
+this, but this is the first time I heard about
+it, is they can detect a drone for two
+
+
+00:16:29,654 --> 00:16:33,014
+kilometers, five kilometers, even 10 kilometers
+away.
+
+
+00:16:33,389 --> 00:16:33,790
+Right?
+
+
+00:16:33,790 --> 00:16:38,430
+Think about that application for for for
+security and surveillance.
+
+
+00:16:39,389 --> 00:16:41,070
+So, yeah, I'm excited about the company.
+
+
+00:16:41,070 --> 00:16:43,790
+And if, know, just if you wanna know they're
+raising serious b.
+
+
+00:16:43,790 --> 00:16:43,950
+So
+
+
+00:16:44,590 --> 00:16:45,230
+Oh, okay.
+
+
+00:16:45,230 --> 00:16:45,550
+Okay.
+
+
+00:16:45,550 --> 00:16:46,190
+That's interesting.
+
+
+00:16:46,190 --> 00:16:50,335
+So I I I love learning stuff like frequency
+modulated continuous wave.
+
+
+00:16:50,335 --> 00:16:50,575
+Okay.
+
+
+00:16:50,575 --> 00:16:52,254
+So now this is about distance.
+
+
+00:16:52,254 --> 00:16:52,575
+Right?
+
+
+00:16:52,575 --> 00:16:53,934
+Distance control and measurements.
+
+
+00:16:53,934 --> 00:16:57,054
+So I'll have to do a little bit of research and
+and come back to you with some follow-up
+
+
+00:16:57,054 --> 00:16:57,535
+questions.
+
+
+00:16:57,615 --> 00:17:01,375
+It sounds like very interesting technology, and
+an interesting company.
+
+
+00:17:01,375 --> 00:17:05,739
+So, congratulations on the board observer role,
+and look into the the the series b.
+
+
+00:17:06,220 --> 00:17:11,579
+Let's talk a little bit about how corporates
+are adding value beyond capital.
+
+
+00:17:11,980 --> 00:17:17,785
+We've had some experience with in in corporates
+providing market insight into, you know, new
+
+
+00:17:17,785 --> 00:17:19,384
+opportunities for startups.
+
+
+00:17:19,785 --> 00:17:26,505
+Being an early customer, beta customer,
+collaborating on a prototype, being a partner,
+
+
+00:17:26,744 --> 00:17:27,865
+certainly being an investor.
+
+
+00:17:27,865 --> 00:17:33,119
+Corporate venture now represents, I think,
+somewhere between 4045% of all venture backing
+
+
+00:17:33,119 --> 00:17:34,640
+comes from from corporates.
+
+
+00:17:34,640 --> 00:17:38,240
+And then they always represent, you know, sort
+of an acquirer, hence, you know, some of your
+
+
+00:17:38,240 --> 00:17:40,720
+background at at Cisco and acquiring companies.
+
+
+00:17:40,880 --> 00:17:47,265
+As you sort of think about Honda Accelerator
+Ventures working with founders, is there a
+
+
+00:17:47,265 --> 00:17:51,585
+particular area where you find yourself adding
+more value or well positioned to add value?
+
+
+00:17:52,065 --> 00:17:52,704
+Yeah.
+
+
+00:17:52,704 --> 00:17:53,265
+Definitely.
+
+
+00:17:53,265 --> 00:18:01,340
+I think one thing that I think is different, I
+would say our differentiation for as a Honda
+
+
+00:18:01,340 --> 00:18:06,779
+Accelerator Venture is that I think you you
+kinda coined this term to multi touch point.
+
+
+00:18:06,779 --> 00:18:07,339
+Right?
+
+
+00:18:08,619 --> 00:18:12,299
+So if you look at our name Accelerator Venture,
+there's two pieces.
+
+
+00:18:12,299 --> 00:18:13,340
+One is Accelerator piece.
+
+
+00:18:13,474 --> 00:18:15,394
+The other one is venture piece.
+
+
+00:18:15,795 --> 00:18:22,595
+The Accelerator accelerator piece is really
+about engaging without the funding, engaging
+
+
+00:18:22,595 --> 00:18:26,674
+with startups, introduction of startups with
+our the proper r and d team.
+
+
+00:18:26,674 --> 00:18:28,035
+There are many in in Honda.
+
+
+00:18:28,200 --> 00:18:32,919
+Our role is to find the right one, knowing what
+their requirements are, and then find a start
+
+
+00:18:32,919 --> 00:18:34,679
+up and bridge them together.
+
+
+00:18:35,159 --> 00:18:40,519
+So we actually knows what different business
+unit wants, and that is a value add, I think,
+
+
+00:18:41,105 --> 00:18:46,944
+to kind of, you know, for the stop that we
+engage with is not just the customer, but also
+
+
+00:18:47,664 --> 00:18:53,825
+kind of proving for from a cons from a start up
+perspective, proving their product market fits.
+
+
+00:18:54,539 --> 00:18:55,100
+Right?
+
+
+00:18:55,100 --> 00:18:57,660
+And even improve that product market fit.
+
+
+00:18:57,900 --> 00:19:04,059
+So that's why I think the accelerated piece is
+very it has offer tremendous value to the
+
+
+00:19:04,059 --> 00:19:04,859
+startups.
+
+
+00:19:05,900 --> 00:19:11,344
+And that's, I would say, at least half as much
+as we do, like, our our mission.
+
+
+00:19:12,944 --> 00:19:18,144
+The second piece, of course, is investment is,
+we also, you know, put money in in different
+
+
+00:19:18,144 --> 00:19:18,944
+early stage.
+
+
+00:19:19,380 --> 00:19:23,700
+Now if you think about from a start up
+perspective, what would be the outcome?
+
+
+00:19:24,180 --> 00:19:24,740
+Right?
+
+
+00:19:24,820 --> 00:19:25,940
+There are many path.
+
+
+00:19:25,940 --> 00:19:26,180
+Right?
+
+
+00:19:26,180 --> 00:19:31,619
+It could be just if sometimes they're happy to
+hinder a big customer for them.
+
+
+00:19:32,099 --> 00:19:32,339
+Right?
+
+
+00:19:32,339 --> 00:19:34,500
+Pays their bills and part of the bills at
+least.
+
+
+00:19:35,515 --> 00:19:41,835
+Sometimes could be developed into kinda joint
+development, joint research, and maybe co co
+
+
+00:19:41,835 --> 00:19:46,234
+sharing IPs if Honda contribute part of our
+expertise into it.
+
+
+00:19:46,234 --> 00:19:48,075
+So maybe we go to market together.
+
+
+00:19:48,154 --> 00:19:48,474
+Right?
+
+
+00:19:50,460 --> 00:19:58,140
+M and a is one method, but our we are actually
+not necessarily kind of fixated on m and a
+
+
+00:19:58,140 --> 00:19:59,659
+being the ultimate goal.
+
+
+00:20:00,220 --> 00:20:07,674
+Really, the question to ask is what would be
+the best long term relationship and partnership
+
+
+00:20:07,674 --> 00:20:14,075
+between Honda and the start up that actually
+can create the maximized values maximum values
+
+
+00:20:14,075 --> 00:20:15,194
+for both ends?
+
+
+00:20:15,674 --> 00:20:20,150
+It could be m and a, but sometimes it could be
+I IPO.
+
+
+00:20:20,150 --> 00:20:20,789
+Right?
+
+
+00:20:20,950 --> 00:20:27,029
+If we can help to get the funding from the
+public market, continue to help and drive at
+
+
+00:20:27,029 --> 00:20:32,575
+certain stage of the startups that continue to
+turn out innovations after one out of the
+
+
+00:20:32,575 --> 00:20:34,815
+other, and Honda be a partner with it.
+
+
+00:20:34,815 --> 00:20:39,294
+We'll continue the industry will continue to
+enjoy the benefit of the innovation.
+
+
+00:20:39,295 --> 00:20:41,615
+So that's really what our thoughts are about.
+
+
+00:20:41,615 --> 00:20:42,974
+Like, what is the best outcome?
+
+
+00:20:42,974 --> 00:20:47,739
+It's pretty flexible, and it's really in for
+kind of win win situation.
+
+
+00:20:48,619 --> 00:20:56,859
+I think your flexibility and your view on sort
+of building a long term relationship with the
+
+
+00:20:56,859 --> 00:21:02,054
+founder puts you in a great position to add a
+lot of value beyond beyond capital.
+
+
+00:21:02,054 --> 00:21:07,575
+Because I could absolutely see Honda being a
+valuable customer, work you know, you funding
+
+
+00:21:07,575 --> 00:21:10,295
+joint venture opportunities to bring something
+new to market.
+
+
+00:21:10,909 --> 00:21:13,710
+Clearly, you could add value as a corporate
+investor.
+
+
+00:21:13,710 --> 00:21:18,190
+And then, you know, always maybe with some
+visibility to does it make sense to acquire
+
+
+00:21:18,190 --> 00:21:19,470
+this and bring it in house?
+
+
+00:21:19,710 --> 00:21:21,309
+So that that thanks for that explanation.
+
+
+00:21:21,309 --> 00:21:22,750
+That that that makes great sense.
+
+
+00:21:22,750 --> 00:21:28,105
+Let's talk about structure for the CVC aspect
+of what you're doing.
+
+
+00:21:28,105 --> 00:21:32,825
+What we're seeing is some evolution in the
+corporate venture world where, I mean, you
+
+
+00:21:32,825 --> 00:21:37,945
+know, another Japanese company, Sony, is
+bringing in outside LPs, right, as part of
+
+
+00:21:37,945 --> 00:21:39,304
+their their last fund.
+
+
+00:21:39,465 --> 00:21:44,390
+There's there's certainly CVCs that are
+spinning out and rebranding themselves, so
+
+
+00:21:44,390 --> 00:21:49,509
+they're not so closely tied to the the parent
+company.
+
+
+00:21:49,750 --> 00:21:51,429
+They're operating a bit independently.
+
+
+00:21:51,429 --> 00:21:53,190
+Can you just talk a little bit about the
+structure?
+
+
+00:21:53,190 --> 00:21:56,884
+Obviously, you're taking advantage of a
+globally recognized brand, probably top 10
+
+
+00:21:56,884 --> 00:21:59,525
+brand in the world, right, with regard to
+recognition.
+
+
+00:22:00,085 --> 00:22:03,845
+So it seems like there's real value to to,
+embracing that brand.
+
+
+00:22:04,244 --> 00:22:06,805
+May maybe talk a little bit about how the fund
+itself is structured.
+
+
+00:22:07,369 --> 00:22:07,769
+Yeah.
+
+
+00:22:07,769 --> 00:22:08,329
+Yep.
+
+
+00:22:08,410 --> 00:22:10,970
+So just on the background, I totally agree with
+you.
+
+
+00:22:10,970 --> 00:22:18,009
+I mean, since I joined this field, I've seen,
+you know, having a independent unit, their own
+
+
+00:22:18,009 --> 00:22:19,690
+fund is a trend.
+
+
+00:22:19,690 --> 00:22:23,765
+And in many case, the goal for many of the CVCs
+for a good reason.
+
+
+00:22:23,765 --> 00:22:24,005
+Right?
+
+
+00:22:24,005 --> 00:22:29,125
+The good reason is you can be able to you
+you'll be able to hire more experts in the
+
+
+00:22:29,125 --> 00:22:30,164
+investment side.
+
+
+00:22:30,884 --> 00:22:32,724
+You have you can make a quicker decision.
+
+
+00:22:35,059 --> 00:22:40,019
+On the other kind of flip side of the coin is
+that, well, they are then kinda separate from
+
+
+00:22:40,019 --> 00:22:41,059
+the corporate side.
+
+
+00:22:41,140 --> 00:22:41,700
+Right?
+
+
+00:22:42,819 --> 00:22:49,380
+At certain point in time, the CEO or the CFO
+will look at them and say, what value do you
+
+
+00:22:49,380 --> 00:22:54,394
+add to the company besides the the return,
+which could could be, you know, interesting to
+
+
+00:22:54,394 --> 00:22:54,874
+them?
+
+
+00:22:56,315 --> 00:23:00,794
+What I'm trying to say is there's actually no
+good answer to it really depends on the
+
+
+00:23:00,794 --> 00:23:03,835
+culture, and the risk taking level.
+
+
+00:23:04,559 --> 00:23:10,000
+What and and the the key one is what do you
+really want to achieve with that unit, CVC
+
+
+00:23:10,000 --> 00:23:10,559
+unit?
+
+
+00:23:10,880 --> 00:23:11,279
+Mhmm.
+
+
+00:23:11,600 --> 00:23:16,960
+As you I've just mentioned before, as we
+started as a journey as a accelerator sort of
+
+
+00:23:18,075 --> 00:23:24,714
+collaborating, collaboration with the startups,
+we are very much strategic focus, and we
+
+
+00:23:24,714 --> 00:23:26,954
+actually don't have an independent fund.
+
+
+00:23:27,515 --> 00:23:31,434
+We all of us, pay by salaries in the corporate.
+
+
+00:23:31,434 --> 00:23:31,674
+Right?
+
+
+00:23:33,319 --> 00:23:39,400
+And we have about you know, Japan have
+allocated 10,000,000,000 yen every year.
+
+
+00:23:39,400 --> 00:23:44,839
+So it's a $6,065,000,000 dollar depends on the
+exchange rate every year that we can invest
+
+
+00:23:44,839 --> 00:23:45,720
+into startups.
+
+
+00:23:47,835 --> 00:23:54,474
+And doing that, I think and the the way that we
+structure and organize, the goal here is to
+
+
+00:23:54,474 --> 00:23:57,994
+really have a good tie into the internal r and
+d team.
+
+
+00:23:58,730 --> 00:23:59,289
+Right?
+
+
+00:23:59,289 --> 00:24:03,369
+And we don't wanna be too far away in
+organizational wise so that they will ignore
+
+
+00:24:03,369 --> 00:24:03,609
+us.
+
+
+00:24:03,609 --> 00:24:05,529
+So that's why we structure it this way.
+
+
+00:24:05,529 --> 00:24:09,210
+Do you ever make independent investments, or
+does it always require some level of business
+
+
+00:24:09,210 --> 00:24:09,930
+unit sponsorship?
+
+
+00:24:10,904 --> 00:24:14,744
+So if it's horizon one, absolutely.
+
+
+00:24:15,144 --> 00:24:22,345
+Horizon two, case by case, there are there were
+some cases where we did not actually have, view
+
+
+00:24:22,424 --> 00:24:28,099
+buy ins, but horizon three, because just brand
+new to Honda, we usually don't have the
+
+
+00:24:28,099 --> 00:24:32,660
+expertise anyway, so we go outside for for
+evaluation and decision making.
+
+
+00:24:33,220 --> 00:24:36,660
+Any co investments with, Alphabet on the
+moonshots?
+
+
+00:24:36,660 --> 00:24:41,684
+I know that they have a a whole sort of a
+strategic investment arm just focused on things
+
+
+00:24:41,684 --> 00:24:45,605
+that have an investment horizon of, you know,
+ten, fifteen years out.
+
+
+00:24:45,845 --> 00:24:49,605
+You know, I don't know I don't know if this is
+data centers on the moon or or, you know, what
+
+
+00:24:49,605 --> 00:24:52,484
+what we're talking about, but there's a but
+they definitely have a long horizon.
+
+
+00:24:53,470 --> 00:24:57,229
+Any co investments with Alphabet or others that
+are really focused on the moonshots?
+
+
+00:24:57,309 --> 00:24:57,869
+Not yet.
+
+
+00:24:57,869 --> 00:25:00,429
+Looking forward to to the opportunity, but not
+yet.
+
+
+00:25:00,429 --> 00:25:00,989
+Right.
+
+
+00:25:01,470 --> 00:25:02,029
+Awesome.
+
+
+00:25:02,029 --> 00:25:03,230
+Let's let's Data center.
+
+
+00:25:03,230 --> 00:25:03,549
+Yeah.
+
+
+00:25:03,549 --> 00:25:04,349
+Go ahead.
+
+
+00:25:04,349 --> 00:25:04,669
+Yeah.
+
+
+00:25:04,669 --> 00:25:04,829
+Yeah.
+
+
+00:25:04,829 --> 00:25:05,149
+Sorry.
+
+
+00:25:05,149 --> 00:25:06,109
+Data center space.
+
+
+00:25:06,109 --> 00:25:07,789
+That's a that's a new new things.
+
+
+00:25:07,789 --> 00:25:08,109
+Right?
+
+
+00:25:08,109 --> 00:25:08,349
+So
+
+
+00:25:10,265 --> 00:25:16,984
+let's talk about speed required for operating,
+in the venture ecosystem at the seed and early
+
+
+00:25:16,984 --> 00:25:17,545
+stage.
+
+
+00:25:17,545 --> 00:25:17,865
+Right?
+
+
+00:25:18,184 --> 00:25:24,080
+Oftentimes, you meet a company and and hot
+companies, you know, publish their their ARR
+
+
+00:25:24,080 --> 00:25:28,000
+results after a couple months and and sort of
+the trajectory looks amazing.
+
+
+00:25:28,640 --> 00:25:33,359
+Or, you know, maybe hardware is functional
+hardware is just released, and some of these
+
+
+00:25:33,359 --> 00:25:34,799
+companies move pretty quickly.
+
+
+00:25:35,519 --> 00:25:41,815
+So what I'm seeing is is corporate venture
+groups develop a bit of a an investment road
+
+
+00:25:41,815 --> 00:25:49,335
+map or, proactively develop, investment themes
+in what they would consider investable areas so
+
+
+00:25:49,335 --> 00:25:54,119
+that they're already well versed on what is an
+investable area.
+
+
+00:25:54,119 --> 00:25:56,200
+And when they see it, they know it, and they
+can move quickly.
+
+
+00:25:56,200 --> 00:25:56,679
+Right.
+
+
+00:25:56,679 --> 00:25:57,240
+Mhmm.
+
+
+00:25:57,240 --> 00:26:02,200
+What's your sense on is there anything that
+you're doing to ensure you're operating at the
+
+
+00:26:02,200 --> 00:26:06,759
+speed required for success here in investing in
+in early stage companies?
+
+
+00:26:07,454 --> 00:26:07,934
+Yeah.
+
+
+00:26:07,934 --> 00:26:09,214
+Thank you for the great question.
+
+
+00:26:09,214 --> 00:26:15,054
+I think I got these questions every answer
+panel that that talks about CVCs.
+
+
+00:26:15,615 --> 00:26:20,414
+It's definitely on top of mind of ourselves and
+also a lot of, startup as well.
+
+
+00:26:20,414 --> 00:26:24,460
+What I can say is this, what I find
+interesting, it is a a legitimate concern.
+
+
+00:26:24,460 --> 00:26:25,019
+Right?
+
+
+00:26:25,420 --> 00:26:32,299
+The way because we're doing strategic
+investments, a collaboration, many times, the b
+
+
+00:26:32,299 --> 00:26:33,579
+u is in the picture.
+
+
+00:26:34,380 --> 00:26:40,514
+So we think of ourselves, the CVC unit, as a
+synchronizer on both sides.
+
+
+00:26:41,075 --> 00:26:46,994
+And the key here is to communicate, to
+communicate to a start up why we are deliberate
+
+
+00:26:46,994 --> 00:26:50,994
+and and such therefore, it takes a little bit
+long time to make certain decisions.
+
+
+00:26:52,000 --> 00:26:57,759
+And communicating to the business unit why is a
+start up doing and need something quick.
+
+
+00:26:57,759 --> 00:26:58,079
+Right?
+
+
+00:26:58,079 --> 00:26:59,919
+So that's that's one way to do it.
+
+
+00:27:00,079 --> 00:27:06,079
+And the other way is really for us, what we
+learn and and become more effective now was to
+
+
+00:27:06,079 --> 00:27:11,404
+engage with the start up early even before the
+fundraising.
+
+
+00:27:12,125 --> 00:27:13,724
+Even if they are coming to say, hey.
+
+
+00:27:13,724 --> 00:27:15,244
+Can you invest in series seed?
+
+
+00:27:15,244 --> 00:27:18,765
+Of course, we can't move that fast, but let's
+look at a.
+
+
+00:27:18,765 --> 00:27:19,085
+Right?
+
+
+00:27:19,085 --> 00:27:22,445
+Series, like, a a raise and see how that looks
+like.
+
+
+00:27:22,900 --> 00:27:27,859
+So if we we give ourselves a bit more time that
+way, yeah, and have more understanding of the
+
+
+00:27:27,859 --> 00:27:29,539
+the context and environment.
+
+
+00:27:30,339 --> 00:27:30,980
+Makes sense.
+
+
+00:27:30,980 --> 00:27:40,714
+But but what what I wanna say also is that this
+seeming similarly a problem, but in effect, in
+
+
+00:27:40,714 --> 00:27:43,835
+our context, it many times, it's not.
+
+
+00:27:43,994 --> 00:27:48,394
+Many of the start up that we work with are,
+hardware centric.
+
+
+00:27:48,394 --> 00:27:48,714
+Right?
+
+
+00:27:48,714 --> 00:27:49,595
+Some with software.
+
+
+00:27:50,160 --> 00:27:52,559
+There's one for the two days, software.
+
+
+00:27:53,039 --> 00:27:55,759
+But this these are type of things what we call
+hard tech.
+
+
+00:27:55,759 --> 00:27:57,200
+It takes time to develop.
+
+
+00:27:57,200 --> 00:27:58,720
+It takes time to be proven.
+
+
+00:28:00,080 --> 00:28:05,384
+And and MIT MIT called it tough tech, and some
+people call it patient capital.
+
+
+00:28:05,384 --> 00:28:09,065
+Well, whatever you call it, it basically means
+it takes a longer time, more money.
+
+
+00:28:10,904 --> 00:28:17,360
+Like so it's different than you say investing
+to a SaaS or AI application where you have to
+
+
+00:28:17,360 --> 00:28:20,799
+make this decision tomorrow, otherwise, you'll
+miss the window for high return.
+
+
+00:28:21,039 --> 00:28:26,400
+But in those the case that we work with, these
+start up understand it's a longer journey than
+
+
+00:28:26,400 --> 00:28:27,839
+most in most cases.
+
+
+00:28:29,039 --> 00:28:35,904
+So I think what I observation is that many of
+the startup we work with, it's okay for for,
+
+
+00:28:35,904 --> 00:28:40,625
+you know, for for us to doing sort of slow and
+deliberate, progressive.
+
+
+00:28:40,704 --> 00:28:41,184
+Yep.
+
+
+00:28:41,424 --> 00:28:46,144
+Mostly hardware companies, or what what's the
+balance of hardware and software investments?
+
+
+00:28:47,630 --> 00:28:49,470
+Well, hardware, it's a loose term.
+
+
+00:28:49,470 --> 00:28:57,470
+So if you think about our portfolio, I would
+say many, actually, most are not software, I
+
+
+00:28:57,470 --> 00:28:58,109
+should put it right.
+
+
+00:28:58,109 --> 00:29:04,845
+Sometimes it could be, kinda chemical related,
+like, you know, you know, a power plant or a
+
+
+00:29:04,845 --> 00:29:06,764
+battery, a battery recycling.
+
+
+00:29:07,325 --> 00:29:11,085
+We have invested a couple of software before.
+
+
+00:29:11,085 --> 00:29:15,085
+One is helm.ai, which is autonomous driving,
+pure software.
+
+
+00:29:15,900 --> 00:29:24,220
+The other one, which we eventually invent work
+together, invested, and we acquired is called
+
+
+00:29:24,220 --> 00:29:30,384
+DriveMode, which is was a bit like, you know,
+Android Auto before Android Auto's time.
+
+
+00:29:30,384 --> 00:29:30,944
+Right?
+
+
+00:29:31,505 --> 00:29:34,944
+So, yes, there are there are there are a mixed
+software and hardware.
+
+
+00:29:47,529 --> 00:29:49,930
+I'm back.
+
+
+00:29:49,930 --> 00:29:52,170
+I was muted for a a moment there.
+
+
+00:29:52,170 --> 00:29:54,009
+Pat got me off mute.
+
+
+00:29:54,170 --> 00:29:55,289
+Thanks for that, Pat.
+
+
+00:29:55,615 --> 00:29:58,974
+Let's talk about syndication for a second.
+
+
+00:29:58,974 --> 00:30:04,974
+How you're working with traditional VCs or
+other CVCs and co investments.
+
+
+00:30:05,454 --> 00:30:05,855
+Yeah.
+
+
+00:30:06,095 --> 00:30:07,134
+It'd curious.
+
+
+00:30:07,134 --> 00:30:10,960
+And then maybe in addition to sort of
+syndicating rounds, maybe you could also
+
+
+00:30:10,960 --> 00:30:15,359
+mention, are you looking at actually making LP
+commitments in the VC funds?
+
+
+00:30:15,359 --> 00:30:19,519
+You know, sorta what does the collaboration
+look like between you and VC firms, traditional
+
+
+00:30:19,519 --> 00:30:21,359
+VC firms and traditional CVCs?
+
+
+00:30:21,704 --> 00:30:22,184
+Yeah.
+
+
+00:30:22,184 --> 00:30:22,825
+Yep.
+
+
+00:30:22,984 --> 00:30:29,144
+You know, traditional VC firms are really an
+important part of our ecosystem, and I would
+
+
+00:30:29,144 --> 00:30:30,105
+say constituents.
+
+
+00:30:30,105 --> 00:30:30,585
+Right?
+
+
+00:30:30,904 --> 00:30:38,500
+We as expected, we work with them very much on
+working deal flows for the ones especially, you
+
+
+00:30:38,500 --> 00:30:42,179
+know, specializing in some of the areas that we
+are focusing on.
+
+
+00:30:43,059 --> 00:30:46,899
+And we also talk very frequently and talk about
+different trends.
+
+
+00:30:47,299 --> 00:30:49,220
+We look at co investment opportunities.
+
+
+00:30:50,434 --> 00:30:55,954
+Sometimes we look for help on the portfolio
+companies on each on both sides.
+
+
+00:30:56,994 --> 00:30:57,315
+Yeah.
+
+
+00:30:57,315 --> 00:31:02,835
+So typical collaboration, we don't typically
+lead around.
+
+
+00:31:05,440 --> 00:31:12,079
+If we and when we do, we will definitely
+tapping into the the all the financial VCs.
+
+
+00:31:12,960 --> 00:31:14,559
+And we do invest in funds.
+
+
+00:31:14,640 --> 00:31:22,174
+Historically, we invested in funds where we,
+for lack of a better word, dipping our toe into
+
+
+00:31:22,174 --> 00:31:22,734
+something.
+
+
+00:31:23,375 --> 00:31:23,855
+Right?
+
+
+00:31:23,855 --> 00:31:31,375
+Geographically, for instance, when we started
+back in 2017, as accelerator, we actually
+
+
+00:31:31,455 --> 00:31:39,769
+invested into funds in Europe, in Israel, and
+even at the time, China, and also North
+
+
+00:31:39,769 --> 00:31:40,490
+America.
+
+
+00:31:40,970 --> 00:31:47,529
+So that it's a way to kinda get our, you know,
+get our food get our feet wet and understanding
+
+
+00:31:47,529 --> 00:31:52,444
+what are we dealing with, who are the, you
+know, who are the players, you know, to get
+
+
+00:31:52,444 --> 00:31:54,604
+educational purposes at least.
+
+
+00:31:54,924 --> 00:31:55,164
+Yeah.
+
+
+00:31:55,164 --> 00:32:00,845
+The two things I've seen are, LP commitments by
+geography to get visibility into deal flow from
+
+
+00:32:00,845 --> 00:32:05,319
+maybe a geography that or an ecosystem that you
+don't fully have access to.
+
+
+00:32:05,319 --> 00:32:07,960
+The other thing I've seen is by industry
+sector.
+
+
+00:32:08,039 --> 00:32:08,919
+If you feel like, hey.
+
+
+00:32:08,919 --> 00:32:14,679
+This team has particular experience in AI that
+we don't have or or in cybersecurity that we
+
+
+00:32:14,679 --> 00:32:15,159
+don't have.
+
+
+00:32:15,159 --> 00:32:16,679
+Those those are the two things that I've seen.
+
+
+00:32:16,679 --> 00:32:18,119
+Is there anything that you're targeting now?
+
+
+00:32:18,464 --> 00:32:20,624
+I guess it's a bit of a self serving question.
+
+
+00:32:21,025 --> 00:32:24,224
+Is there anything that you're targeting now
+that we could be helpful with or that other VC
+
+
+00:32:24,224 --> 00:32:26,224
+firms that are out there could be helpful with?
+
+
+00:32:26,384 --> 00:32:27,424
+Very interestingly, yes.
+
+
+00:32:27,424 --> 00:32:28,384
+That's a good question.
+
+
+00:32:28,865 --> 00:32:36,839
+We we do look at specific, like, specialized
+funds to look at certain sectors.
+
+
+00:32:38,119 --> 00:32:43,639
+Anyway, so we did not invest into sort of
+mobility funds in in in the last few years.
+
+
+00:32:43,880 --> 00:32:50,625
+We nowadays, we intend to continue to invest in
+funds on a specific kind of a character of
+
+
+00:32:50,625 --> 00:32:51,505
+investments.
+
+
+00:32:51,505 --> 00:32:54,784
+And what we're talking about is what we call
+wow startups.
+
+
+00:32:55,744 --> 00:33:02,839
+Startup that actually has founders that are
+have bold ideas, unique implementation or
+
+
+00:33:02,839 --> 00:33:10,359
+unique IP or technology, and can create great
+impacts for the society and for the company.
+
+
+00:33:10,599 --> 00:33:17,454
+So that's that is much broader than than just,
+like, certain sectors.
+
+
+00:33:18,575 --> 00:33:22,095
+But it tends to be more deep tech focused, let
+me put it this way.
+
+
+00:33:22,494 --> 00:33:24,815
+Let's talk a little bit more about your KPIs.
+
+
+00:33:25,055 --> 00:33:32,179
+In addition to sort of impact, I'm assuming,
+investment returns, strategic value.
+
+
+00:33:32,420 --> 00:33:38,500
+You know, how do you balance sort of the the
+clear mission driven corporate organization
+
+
+00:33:38,500 --> 00:33:39,940
+that is always looking at impact?
+
+
+00:33:39,940 --> 00:33:44,944
+I mean, mobility for to to create joy is a
+pretty mission driven, you know, statement at
+
+
+00:33:44,944 --> 00:33:48,065
+the, you know, at at the, at the parent
+company, level.
+
+
+00:33:48,065 --> 00:33:53,825
+How do you balance sort of investment returns,
+strategic value back to the parent corporation,
+
+
+00:33:54,144 --> 00:33:55,904
+and positive impact on the world?
+
+
+00:33:55,904 --> 00:33:56,944
+How do you think about those things?
+
+
+00:33:57,340 --> 00:33:57,740
+Yeah.
+
+
+00:33:57,740 --> 00:34:03,100
+So I think the highest priority is the last
+two, actually, is is what's the impact to to
+
+
+00:34:03,100 --> 00:34:07,339
+the company, company's product, the future, and
+what's impact to the society.
+
+
+00:34:08,300 --> 00:34:15,465
+For the financial side, we don't wanna lose
+money, so we we still do this the diligence as
+
+
+00:34:15,465 --> 00:34:16,265
+people do.
+
+
+00:34:16,744 --> 00:34:22,265
+Look at you know, one example could be, what
+people say, three t's, like, technology, and
+
+
+00:34:22,744 --> 00:34:23,785
+the TAM.
+
+
+00:34:23,785 --> 00:34:24,105
+Right?
+
+
+00:34:25,239 --> 00:34:31,239
+But our focus really is on what does this
+technology bring to the future of Honda, what
+
+
+00:34:31,239 --> 00:34:37,800
+it mean for newer technology that could be part
+of the business, and what it means for the
+
+
+00:34:37,800 --> 00:34:38,200
+society.
+
+
+00:34:38,704 --> 00:34:44,224
+We track you know, for for this is I would say,
+actually, rather difficult to track, but the
+
+
+00:34:44,224 --> 00:34:49,824
+track record would be looking at is this
+product have a gen JDA or joint research or
+
+
+00:34:49,824 --> 00:34:54,500
+joint development coming out of this
+collaboration?
+
+
+00:34:55,059 --> 00:35:00,420
+Does the investment you know, is there a
+customer engagement?
+
+
+00:35:00,420 --> 00:35:03,059
+So these type of things is kinda solved, I
+would say.
+
+
+00:35:04,914 --> 00:35:09,394
+And other KPI, just looking at the team
+performance, really just day by day.
+
+
+00:35:09,795 --> 00:35:11,154
+How much deals are saying?
+
+
+00:35:11,154 --> 00:35:14,355
+How much, you know, proposal we are making and
+these type of things.
+
+
+00:35:14,355 --> 00:35:14,755
+Yep.
+
+
+00:35:15,154 --> 00:35:15,635
+That's helpful.
+
+
+00:35:16,369 --> 00:35:18,530
+Raymond, you and I have just set a record.
+
+
+00:35:18,530 --> 00:35:22,929
+There were two investors that have been having
+discussions about technology, and we haven't
+
+
+00:35:22,929 --> 00:35:24,690
+mentioned AI in forty minutes.
+
+
+00:35:24,690 --> 00:35:25,809
+This is amazing.
+
+
+00:35:25,809 --> 00:35:27,650
+I'm convinced that we absolutely set a record.
+
+
+00:35:27,809 --> 00:35:28,289
+To, though.
+
+
+00:35:28,289 --> 00:35:28,530
+Right?
+
+
+00:35:28,530 --> 00:35:29,250
+You have to.
+
+
+00:35:29,890 --> 00:35:31,410
+So so we gotta make sure.
+
+
+00:35:31,410 --> 00:35:34,904
+We we've only got a few minutes left here, but
+we've gotta talk we we we've gotta talk about
+
+
+00:35:34,904 --> 00:35:36,425
+AI a little bit, don't we?
+
+
+00:35:36,664 --> 00:35:36,984
+Yeah.
+
+
+00:35:36,984 --> 00:35:37,944
+Of course.
+
+
+00:35:37,944 --> 00:35:45,065
+The application, of AI to security, to finance,
+digital health, to energy, it really is
+
+
+00:35:45,065 --> 00:35:45,385
+amazing.
+
+
+00:35:45,890 --> 00:35:50,690
+Then there's infrastructure, with regard to
+sort of how to make, you know, sort of,
+
+
+00:35:50,930 --> 00:35:55,410
+artificial intelligence faster, more more
+secure, more more sort of energy efficient at
+
+
+00:35:55,410 --> 00:35:57,809
+the data center level or the infrastructure
+level.
+
+
+00:35:57,809 --> 00:36:01,454
+How do you think about sort of AI as an
+industry sector?
+
+
+00:36:01,454 --> 00:36:07,855
+And what any subsectors that that Honda or
+Honda Accelerator Ventures is looking at as it
+
+
+00:36:07,855 --> 00:36:11,775
+relates to AI applied, to to some areas that
+are relevant?
+
+
+00:36:11,934 --> 00:36:12,174
+Yeah.
+
+
+00:36:12,174 --> 00:36:17,619
+What you said was actually you know, you know,
+hit it right on now is the last piece is what
+
+
+00:36:17,619 --> 00:36:18,820
+does it apply to us.
+
+
+00:36:19,219 --> 00:36:19,539
+Right?
+
+
+00:36:19,539 --> 00:36:26,820
+Of course, you guys this, you know, this Hypes
+about gen gen you know, gen generative AI, the
+
+
+00:36:26,820 --> 00:36:28,099
+agent, the Gentic.
+
+
+00:36:28,420 --> 00:36:32,474
+But what we're really interested is how do we
+help the product and the people.
+
+
+00:36:32,954 --> 00:36:38,074
+In our case, would be related to robotics,
+related to physical world.
+
+
+00:36:38,074 --> 00:36:38,394
+Right?
+
+
+00:36:38,394 --> 00:36:42,635
+So I think the term physical AI is a bit
+overused.
+
+
+00:36:42,954 --> 00:36:48,599
+It kinda losses the meaning, but it is, you
+know, how do we understanding the world around
+
+
+00:36:49,000 --> 00:36:56,039
+the card robots is what we are most interested
+in, from an investment perspective.
+
+
+00:36:57,000 --> 00:37:05,535
+Will that be, robots in the homes of elderly,
+helping them to move things from one side of
+
+
+00:37:05,535 --> 00:37:11,615
+the house to the other, helping with cooking,
+helping with notification camaraderie?
+
+
+00:37:11,695 --> 00:37:16,460
+Will that be things on on the outside of a
+residential home?
+
+
+00:37:16,460 --> 00:37:20,380
+How what do you envision the early adoption and
+early applications will be in the robotic
+
+
+00:37:20,380 --> 00:37:20,940
+space?
+
+
+00:37:21,340 --> 00:37:23,579
+I think well, it's it's the dose.
+
+
+00:37:23,739 --> 00:37:27,820
+That's sort of I think it's the future, but the
+most immediate one is specific use cases, for
+
+
+00:37:27,820 --> 00:37:28,860
+example, in the factories.
+
+
+00:37:28,860 --> 00:37:29,099
+Right?
+
+
+00:37:29,795 --> 00:37:31,155
+Sometimes we call cobots.
+
+
+00:37:31,155 --> 00:37:38,835
+Sometimes we or in an environment where human
+doesn't go in or is too too dangerous or sort
+
+
+00:37:38,835 --> 00:37:41,155
+of maybe on the moon.
+
+
+00:37:41,394 --> 00:37:41,954
+Right?
+
+
+00:37:41,954 --> 00:37:48,210
+How do we have drive a robot going there with
+the AI help to understand better about the
+
+
+00:37:48,210 --> 00:37:54,210
+environment something's in and then taking
+actions and considering consequences when take
+
+
+00:37:54,210 --> 00:37:55,170
+certain actions?
+
+
+00:37:55,889 --> 00:38:03,344
+I think some of these robot robotic, humanoids
+or whatever that new forms of robot would have
+
+
+00:38:03,344 --> 00:38:08,065
+to first serve the industry first to get
+proven.
+
+
+00:38:08,465 --> 00:38:12,144
+And then we talk about more general purposes,
+more generic things.
+
+
+00:38:13,230 --> 00:38:18,910
+I was able to get a backstage pass at Sony, on
+some of their r and d efforts.
+
+
+00:38:18,989 --> 00:38:22,269
+And one of the things that was introduced to me
+was a robotic pet.
+
+
+00:38:22,269 --> 00:38:23,070
+And I thought, wow.
+
+
+00:38:23,070 --> 00:38:28,355
+That's kind of an interesting stepping stone to
+getting humans comfortable with a robot in
+
+
+00:38:28,355 --> 00:38:28,835
+their house.
+
+
+00:38:28,835 --> 00:38:33,155
+This robotic pet that you don't have to clean
+up after, and it's quite friendly all the time.
+
+
+00:38:33,474 --> 00:38:38,114
+So my wheels started turning about sort of, you
+know, how will adoption actually take place and
+
+
+00:38:38,114 --> 00:38:42,800
+how will humans get comfortable with some other
+movement in their home besides the besides the
+
+
+00:38:42,800 --> 00:38:43,360
+human.
+
+
+00:38:43,519 --> 00:38:47,920
+That whole space is is is fascinating, and so
+we'll have to watch closely to see if there's
+
+
+00:38:47,920 --> 00:38:49,520
+opportunities to collaborate there.
+
+
+00:38:49,840 --> 00:38:50,559
+Okay.
+
+
+00:38:50,559 --> 00:38:54,894
+I'm gonna shift to the rapid fire portion of
+the program, the last two questions for you.
+
+
+00:38:55,135 --> 00:38:55,375
+Mhmm.
+
+
+00:38:55,375 --> 00:38:57,214
+Just quick response.
+
+
+00:38:57,454 --> 00:39:00,574
+Your favorite podcast or industry publication?
+
+
+00:39:00,574 --> 00:39:03,375
+I always like to hear what people are reading
+or listening to.
+
+
+00:39:03,534 --> 00:39:07,135
+Anything that's captured your attention from a
+from a podcast or publication?
+
+
+00:39:07,940 --> 00:39:08,340
+Yeah.
+
+
+00:39:08,340 --> 00:39:10,820
+So, I listen to different podcasts.
+
+
+00:39:11,140 --> 00:39:14,740
+In the early days, I I was started here at
+smoking tire.
+
+
+00:39:14,740 --> 00:39:17,780
+It's it's really about automotive cars.
+
+
+00:39:18,099 --> 00:39:21,460
+But right now, my favorite is has been
+acquired.
+
+
+00:39:22,125 --> 00:39:23,565
+Have you been listening to yeah.
+
+
+00:39:23,565 --> 00:39:25,085
+That was that was fantastic.
+
+
+00:39:25,085 --> 00:39:28,125
+It's very entertaining as a business focus.
+
+
+00:39:29,644 --> 00:39:30,045
+Yeah.
+
+
+00:39:30,045 --> 00:39:33,324
+So and thanks for for cluing in the all in.
+
+
+00:39:33,324 --> 00:39:36,590
+Like, I need to remember to go back go back to
+that again.
+
+
+00:39:37,949 --> 00:39:39,230
+Last question for you.
+
+
+00:39:39,469 --> 00:39:45,550
+As part of my Kaufman Fellows experience, I, I
+my thought leadership project was on strategic
+
+
+00:39:45,550 --> 00:39:50,030
+planning for life and and how you, you know,
+basically take business practices and apply
+
+
+00:39:50,030 --> 00:39:53,605
+them to your personal life to help live your
+best life.
+
+
+00:39:53,605 --> 00:39:59,204
+Actually, at the thirtieth anniversary party in
+London, I distributed a book that I wrote on
+
+
+00:39:59,204 --> 00:40:01,525
+strategic planning for life for entrepreneurs.
+
+
+00:40:01,605 --> 00:40:05,045
+So as they're building their companies, they
+could also build their lives with maybe a
+
+
+00:40:05,045 --> 00:40:05,924
+similar tool set.
+
+
+00:40:06,030 --> 00:40:11,150
+But I I mentioned that as a preface to, I
+started to look into how people start their
+
+
+00:40:11,150 --> 00:40:16,429
+days, how they kick start each day because
+sometimes that can, lead to optimal
+
+
+00:40:16,429 --> 00:40:18,269
+performance, superhuman performance.
+
+
+00:40:18,375 --> 00:40:20,534
+Is there anything special you do in the morning
+to sort of
+
+
+00:40:20,855 --> 00:40:21,094
+Yeah.
+
+
+00:40:21,094 --> 00:40:21,815
+It's very good.
+
+
+00:40:21,815 --> 00:40:23,815
+It's the same almost the same every day.
+
+
+00:40:23,894 --> 00:40:26,135
+So my cat actually is my son's cat.
+
+
+00:40:26,454 --> 00:40:28,295
+It's the alarm clock for me.
+
+
+00:40:28,295 --> 00:40:33,974
+So she woke me up every morning, and I started
+my my morning feeding her.
+
+
+00:40:34,920 --> 00:40:39,239
+I don't know if you know about this, but cats
+always feed themselves if they have to, but
+
+
+00:40:39,239 --> 00:40:41,800
+they love being fed hand fed.
+
+
+00:40:41,960 --> 00:40:42,519
+Right?
+
+
+00:40:42,519 --> 00:40:44,359
+So I do that every morning.
+
+
+00:40:44,359 --> 00:40:47,320
+And after I feed the cat, I cook breakfast to
+feed the humans.
+
+
+00:40:48,735 --> 00:40:53,295
+And then after that, I go off, have breakfast,
+and then run on the treadmill.
+
+
+00:40:54,494 --> 00:40:58,494
+And then after that, shower and off to start my
+new day.
+
+
+00:40:59,135 --> 00:40:59,535
+Okay.
+
+
+00:40:59,535 --> 00:41:04,010
+So I'm I'm gonna I'm gonna make a bold forecast
+that sometime in the next five years, you're
+
+
+00:41:04,010 --> 00:41:08,570
+gonna have a robotic cat and an actual cat in
+your home, and and we're gonna see who gets the
+
+
+00:41:08,570 --> 00:41:10,650
+most attention and who gets hand fed.
+
+
+00:41:11,849 --> 00:41:13,530
+I still I think still to live.
+
+
+00:41:13,530 --> 00:41:13,690
+Yeah.
+
+
+00:41:13,690 --> 00:41:14,090
+Thanks
+
+
+00:41:16,409 --> 00:41:17,449
+for thanks for sharing that.
+
+
+00:41:17,594 --> 00:41:22,474
+On behalf of Seracap Impact Venture Capital and
+the Kaufman fellows, thanks to Raymond Zhang
+
+
+00:41:22,474 --> 00:41:23,755
+for spending a little bit of time with us.
+
+
+00:41:23,755 --> 00:41:24,554
+Thanks, Raymond.
+
+
+00:41:24,635 --> 00:41:26,155
+Thank you very much for the conversation.
+
+
+00:41:26,155 --> 00:41:26,715
+My pleasure.

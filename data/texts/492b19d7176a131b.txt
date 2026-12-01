@@ -1,0 +1,67 @@
+What Is an SPV? A Founder's Guide to Special Purpose Vehicles
+Founders who take an angel check often find out later that the money arrived through a special purpose vehicle (SPV). One line on the cap table turns out to be a group of backers, and the manager who signed is the only one you'll ever speak to.
+The terms that govern how that group votes and what it can ask you for sit inside the vehicle rather than in your term sheet. This guide covers what an SPV is, how it changes your cap table and how to vet one before you take the check.
+What Is an SPV
+An SPV is a legally distinct entity with a limited mandate, set up to hold one asset and nothing else. On your cap table it appears as one investor, even when several backers supplied its capital, because their money and ownership sit inside the vehicle. Outside startup financings, organizations use SPVs to confine one project's financial risk to an entity with its own assets and obligations.
+In venture financings, an SPV is usually a single-deal Delaware limited liability company (LLC) that holds one investment several backers fund. The backers own interests in the SPV; the SPV owns the startup security. As a result, your cap table records one owner, not every underlying member, and any exit proceeds pass through the SPV before reaching them.
+How an SPV Works in a Startup Round
+From your side, an SPV involves a few emails, one signature block and one incoming wire, and the sequence runs in this order:
+- Allocation: The lead asks you for a slot in the round, say $500,000, before the SPV exists.
+- Formation: Your lead investor then forms a Delaware LLC, adopts its operating agreement, opens a bank account and becomes its manager.
+- Investor onboarding: Members sign subscription agreements with the SPV rather than with you, and the manager checks each one against the Securities and Exchange Commission's (SEC) accredited investor test. Accreditation starts at $200,000 of annual income or $1 million of net worth excluding a primary residence.
+- One wire: The pooled capital reaches your account as a single payment. Round documents need one signature from the SPV instead of execution pages from each of its 25 members.
+- Distributions: At an exit, the proceeds reach the SPV's account first, and the operating agreement sets whether the manager returns capital before splitting any gain. The manager then dissolves the SPV after the final distributions.
+After allocation, the manager handles member onboarding, signatures and distributions. Your company and its counsel still complete the financing close.
+How an SPV Differs From a Venture Fund and a Syndicate
+Venture funds raise a blind pool, where backers commit money before anyone knows which companies the fund will buy. From there the fund invests across many companies, calls capital in pieces and operates for a decade or more.
+An SPV takes one position, collects all the capital up front and ends when that holding does. The backers who came in through an SPV chose your company on its own, and this guide to seed investors covers what that means for the attention you get afterward.
+In a syndicate, one lead brings each deal to a following of backers who opt in individually. A syndicate forms a fresh SPV for every company it backs, and that SPV is the legal entity through which the group invests. Standalone SPVs exist too, when a manager assembles a one-time group with no ongoing relationship behind it.
+What Investors Get From Forming an SPV
+One administrator alone handled 769 SPV deals into venture-backed startups in 2024, up from 274 two years earlier, and more than a third were seed stage. Managers pick the structure for a few recurring reasons:
+- Follow-on room: A fund that backed you at seed may want its full pro rata in your Series A with its reserves already spent. Partners then form an SPV with fresh money to fill that slot.
+- Deals outside the thesis: A fintech mandate blocks a check into a robotics company, and a fund near its concentration limit can't add more to a winner.
+- Track record: Most small SPVs come from solo managers who haven't raised a fund yet and are building a track record one deal at a time.
+- Access for backers: Pooling lets backers whose commitments fall below a founder's minimum direct check reach the round.
+Managers typically take carried interest on gains, and some SPVs also charge a management fee. Members pay both out of their share of any exit, so the cost never reaches your round.
+What an SPV Means for Your Cap Table
+SPVs consolidate angels into a single entity, a mechanic our cap table guide covers in more depth. An SPV also introduces governance questions the cap table itself doesn't show. When the owner of record is an LLC and not a person, the entry, the votes, the updates and the pro rata rights all behave differently.
+Single Cap Table Entry
+A group of 20 backers coming in through one SPV shows up as one line on your cap table. Your finance team handles one signature, one set of tax documents and the onboarding work once, not 20 times.
+Several SPVs on one cap table change that picture, and hot artificial intelligence (AI) companies have ended up with multiple SPVs there, each one a crowd of small investors. Series A investors will want to know who is behind every vehicle, and a cap table with four of them draws extra diligence questions.
+Voting and Consent Rights
+Your company needs the SPV to behave like a single stockholder. The governing documents give the manager authority to vote the block and to sign consents, waivers and future round documents for everyone inside. One signature then covers the stockholder consent you need the night before a close, and one person's schedule and negotiating position stands in for 20 votes.
+Information and Reporting Obligations
+Investor updates go to the manager, who exercises the information rights for the members. That way, you owe the SPV whatever your investor rights agreement grants, not 20 separate quarterly emails. Your team may never learn the members' names through that channel. Members with questions about your burn reach you through the manager, if at all.
+Pro Rata and Follow-On Rights
+Pro rata rights, if you grant them, belong to the SPV and not to its members. The manager typically decides whether to exercise or waive them, subject to the operating agreement. When the manager does exercise, the follow-on usually runs through a second SPV and produces one more subscription for you to process. You can limit your exposure by granting pro rata only above a dollar threshold.
+The Trade-Offs of Taking Money Through an SPV
+Accepting an SPV costs you things a direct check wouldn't, and most of those costs arrive months after the wire clears. Founders weigh these consequences before they say yes:
+- Passive capital: The members chose the deal, but the person you'll talk to is the manager, and some managers run several SPVs at once.
+- No relationship with the members: An operator who put $25,000 in because she loved the product may not have a direct relationship with you.
+- A membership list you may not see: Nothing requires the manager to name every member, and a competitor or a fund that backs one can be inside without your knowledge.
+- Fee drag on your backers: Carry and administration costs come out of what members receive at your exit, and layered SPVs add another fee at each level.
+- A party round in disguise: A round that's mostly SPVs with no lead has nobody who negotiated your valuation, staked a reputation or committed to the next raise. Priced rounds get much harder without a lead to set terms, and Series A investors will ask why no serious investor stepped up.
+You will not find any of this in the term sheet, and the manager is the only person who can answer for it once the round closes.
+How to Vet an SPV Before You Accept the Check
+A week of calls and one document request covers most of the risk, and none of it requires a lawyer to begin. Most managers expect the questions, and one who bristles at them has told you something useful. You want the manager first, then the member list and the governing documents.
+The Lead's Track Record
+A founder the manager has already backed will tell you more than any document, especially one the manager didn't introduce you to. Several conversations with the manager's other founders are worth having before you commit, and one of them should be with a founder whose company struggled. Useful reference check questions cover whether that person returned emails after the wire and handled a down round without drama.
+The Investor List
+You can request the participant list before you sign, and a refusal is itself an answer. Direct competitors and funds that back them are the names to catch, along with anyone a future investor would make you explain. The manager can also tell you which Regulation D exemption the SPV relies on, Rule 506(b) or 506(c), and whether any member is non-accredited and brings extra disclosure obligations. Rule 506(c) permits general solicitation, and a manager relying on it may have raised from strangers you have every right to ask about.
+The Governance and Fee Terms
+Counsel should review the operating agreement to see who manages the SPV, who can sign on its behalf and how the parties resolve disputes. You'll also want confirmation of what rights the SPV receives under your investor rights and voting agreements, because it doesn't automatically inherit the benefit of terms your lead negotiated. Managers who earn carry on an SPV without committing any of their own fund's capital have a potential conflict, and the members bear the primary financial risk.
+When Founders Set Up Their Own SPV
+Companies that want many small checks in one cap table line can form the SPV themselves, with a founder or an administrator acting as manager. In this founder-led model, the company pays the setup as a fundraising expense. Founder-led vehicles often skip carry, so the angels keep their full return before other applicable fees and expenses. That structure is sometimes called a roll-up vehicle, but the SPV is the same Delaware LLC an investor would use.
+Consolidation pays off when the checks are too small to justify separate cap table lines of their own. Regulatory headroom caps you at 100 beneficial owners, or up to 250 if the SPV qualifies as a venture capital fund with no more than $12 million in assets. Someone still has to run the vehicle, usually the same founder who's trying to ship, and flat-fee administrators exist for exactly that reason.
+How SPVs Fit Into an Early Stage Round
+An SPV tells you almost nothing about whether the investor behind it will be useful to you. Inside one vehicle you might find an operator-angel who'll take your call on a Sunday, or a broker three layers removed from your company. You gain more from a lead who takes a board seat and keeps participating in later rounds than from the structure the check arrives in. CRV led Vercel's Series A and backed the company through its B, C, D and E rounds. That commitment has a price limit, and in October 2024 we returned the Select fund's $275 million in uninvested capital because later stage valuations didn't justify deploying it.
+If you're an early stage founder looking for a lead, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions About SPVs
+Who pays the cost of setting up an SPV?
+In an investor-led SPV, the manager typically charges formation and administration costs to the members as an upfront fee or an annual charge, not to the company. Founder-led SPVs reverse that, and the company covers setup as a fundraising expense, since it's the one asking angels to consolidate.
+Is an SPV the same as a special purpose acquisition company?
+No, they work differently. Special purpose acquisition companies (SPACs) raise money through a public listing before they have any target, then hunt for a private company to merge with and take public. An SPV is private, knows its target from day one and usually runs a small fraction of a SPAC's size.
+How many investors can join a single SPV?
+Most SPVs have a handful to a few dozen members. Ceilings run to 100 beneficial owners, or 250 when the SPV qualifies as a venture capital fund under the SEC's $12 million threshold. The manager should confirm that every participant meets the accreditation requirements applicable to the SPV.
+What happens to an SPV after an acquisition or exit?
+Exit proceeds go to the SPV's account first. The manager may return capital, take carry on the gains as the operating agreement directs and pass the rest to the members. After an initial public offering (IPO), the manager waits out any applicable lockup period before distributing proceeds. Once the last dollar is out, a final tax return closes the books and the SPV formally dissolves.

@@ -1,0 +1,46 @@
+Welcome to Ignition, Catalyst Investors’ briefing on what we’re seeing at the intersection of AI, robotics, software, and growth equity, combining the best of human and AI expertise.
+In this issue:
+- Nvidia lines up $500 billion
+- Zoox reinvents the automobile
+01 — THE SIGNAL
+Lending Against Used Cars GPUs
+Last issue we enumerated the exogenous capital in the AI infrastructure layer. On August 10, Nvidia announced it lined up $500 billion more via memorandums of understanding with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR to establish compute financing platforms.
+Beyond the headline number, the mechanism is more interesting, and it is borrowed almost directly from auto finance.
+Why This Is Not Circular Financing
+The reflexive criticism arrived within hours. UBS noted that the structure raises further questions about suppliers helping fund purchases of their own products. The Lucent comparison, a vendor that financed its customers into the dotcom crash, has been circulating for months.
+The criticism is mostly wrong here. Lucent lent its own balance sheet to its own customers to buy its own equipment. Nvidia is persuading Apollo, BlackRock, Brookfield and the rest to underwrite the capital, while contributing only a partial guarantee on the collateral. The money is exogenous. It comes from insurers, pension funds, and the long-duration pools that alternative managers control. That is new capital entering the infrastructure layer, not endogenous capital recycling through it.
+Nvidia has plenty of circular exposure elsewhere, including equity and commitments across OpenAI, Anthropic, and CoreWeave, which Bloomberg has tallied at roughly $750 billion this summer. This announcement is not that, however, and conflating the two obscures what is novel about it.
+The Certified Pre-Owned Play
+The product looks like capital access, but it is really a mechanism for a used chip market. Nvidia is offering what Huang calls residual-value support for up to 25% of an opportunity, assessed project by project. If an operator defaults and the lender liquidates below book value, Nvidia covers a quarter of the shortfall. That is a floor under the resale value of used hardware, which is a precondition for a secondary market existing at all.
+Used cars trade the way they do not because buyers independently converged on what a three-year-old sedan is worth, but because a financing infrastructure exists that is willing to lend against one. Residual value guarantees, lease returns, and certified pre-owned programs all do the same job. They make the depreciation curve predictable enough that a lender will write against it. Once lenders write against it, the asset trades. Once it trades, the curve flattens, because there is always a bid.
+Where the Analogy Turns Against Them
+We flagged depreciation asymmetry last issue as one of the least priced risks in the buildout. This structure addresses it and creates a new risk at the same time.
+The auto industry has run this experiment. Residual value guarantees work smoothly for years and then stop working all at once. Lease returns flood the market when the economy turns and resale prices break through the guaranteed floor. The automakers learned this the hard way, taking heavy write-downs during the Global Financial Crisis.
+Nvidia’s version has the same shape. Its obligation grows when chip resale values fall, resale values fall when AI demand weakens, and when AI demand weakens Nvidia’s revenue is probably falling too. The exposure peaks when the guarantor is least able to absorb it.
+This is not a reason to dismiss the structure. The 25% cap and the project-level assessment are real limits, and the credit market’s initial alarm, sharp enough that Huang went to X and to television to clarify, has since eased.
+What Changed This Week
+Not $500 billion. These are memorandums of understanding, subject to final agreements, mobilizing capital over an unspecified horizon.
+What changed is the category. Institutional capital that treated GPUs as equipment, depreciating on a fixed schedule toward zero, is being invited to treat them as infrastructure with a residual, financeable the way vehicle fleets and aircraft are financeable. If that reclassification holds, it lowers the cost of capital for every operator in the data center layer.
+The used car market is real, liquid, and enormous. It is also a market where the manufacturer’s guarantee is the backstop, and where that guarantee has failed before. Nvidia is betting it can build the first version without eventually experiencing the second.
+Sources: NVIDIA press release (August 10, 2026), TechCrunch / Julie Bort (August 13, 2026), Axios / Matt Phillips (August 12, 2026).
+02 — ROBOTICS RADAR
+Cars Will Stop Looking Like Cars
+Catalyst has been long autonomy for some time. The question to us is not whether robotaxis will work, but what a vehicle should look like once nobody has to drive it. On July 30, NHTSA gave the first federally sanctioned answer.
+The agency granted Zoox a Part 555 exemption covering commercial deployment of a vehicle with no steering wheel, no pedals, and no side mirrors. On August 11, Zoox began charging passengers on the Las Vegas Strip. It is a small deployment under tight conditions. It is also the first time an American regulator has blessed a passenger vehicle designed from a blank sheet around the passenger.
+Zoox vehicle – courtesy of Zoox, Inc. press room
+Subtracting the Driver
+Nearly everything that makes a car look like a car exists to serve a human operator. The hood, sized for an engine and for the sightlines of someone steering around it. The dashboard and pedal box. The seating arrangement that faces everyone the same direction because one of them has a job to do.
+Remove the driver and every one of those constraints becomes dead weight. Zoox removed them. Its vehicle is a bidirectional pod, four seats in two facing rows, no front and no back, 75 mph top speed, built in Hayward, California, at a plant scaled for roughly 10,000 units a year. The cabin is the product. Everything else is packaging around it. The shape of a car was never natural; it was the residue of a century of designing around the person at the wheel.
+Waymo runs modified Jaguar I-Pace vehicles. Tesla runs Model Ys. Both are compliance artifacts, carrying full driver controls no one will ever touch, because the alternative required a permission that until three weeks ago did not exist.
+There may be a second round of subtraction behind the first. Crash standards are written on the assumption that human error is the baseline hazard. If autonomous fleets eventually demonstrate materially lower collision rates, the case for building every cabin around a survivable human-caused impact weakens, and mass and structure now spent on crashworthiness become available for comfort. We would not underwrite that yet. The comparative safety data is thin, Zoox has no meaningful record of its own, and crash standards move on government timescales. But the direction is worth watching.
+The OEMs Have a Problem
+The traditional manufacturers are not positioned for this, and it is not for lack of engineering talent. Their entire apparatus, from platforms to dealer networks, is organized around vehicles sold to individuals who drive them.
+The incumbents are not slow to the pod. They are structurally unable to want it, because wanting it would concede the ultimate death of the human-driven automobile. GM built the Cruise Origin, then shut the program down rather than see the exemption through.
+This is just a test, for now
+Zoox has 2,500 vehicles a year for two years, revocable, with reporting conditions attached. That is a test, not a market position.
+But national AV performance standards are being written now, and regulators are allowing a test that allows real life data to be collected. Zoox is generating an evidence base for what a car is allowed to be.
+Sources: NHTSA Part 555 exemption grant (July 30, 2026), Associated Press, FOX5 Vegas / Kim Passoth (August 11, 2026).
+ir@catalyst.com
+261 5th Ave
+Suite 1102
+New York NY 10016

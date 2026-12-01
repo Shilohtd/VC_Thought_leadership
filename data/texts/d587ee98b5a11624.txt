@@ -1,0 +1,23 @@
+TFX would like to congratulate SkyFi on the launch of the SkyFi Model Context Protocol (MCP). The SkyFi MCP makes satellite imagery and select geospatial analytics directly accessible via MCP-compatible AI platforms or agents, including Claude and ChatGPT.
+The SkyFi MCP enables users to search imagery archives, task new satellite captures, place recurring orders, and run analytics using natural language, while developers can integrate the same capabilities without building custom API connections.
+“More people are turning to AI to research and make decisions about real-world risks and opportunities,” said Luke Fischer, SkyFi’s CEO. “Without current, trusted geospatial imagery, the answers they arrive at are guesses. The SkyFi MCP puts our satellite provider ecosystem and analytics inside the AI tools individuals and enterprise users already use, so that when someone asks about port traffic, wildfire risk, infrastructure development, or geopolitical threats, the answer is grounded in real satellite data they can order in the same conversation.”
+For example, a user can ask their AI assistant to find recent cloud-free imagery of a specific data center under construction and price the best option from SkyFi’s ecosystem of satellite providers. With the SkyFi MCP connected, the assistant searches SkyFi’s catalog, compares sources, and returns priced options that the user can then ask their AI to order, all in the same chat.
+What the SkyFi MCP Delivers
+The SkyFi MCP connects AI applications and agents to the SkyFi platform.
+- Access to SkyFi’s capabilities through plain language prompts
+- Interactive maps in the chat for previewing imagery, adjusting an area of interest, and tasking from a live price form
+- Archive search across 300+ satellite and aerial sources, spanning optical, radar (SAR), and stereo imagery
+- New satellite tasking, with feasibility checks, satellite pass selection, and cloud-cover forecasts
+- Analytics that run on ordered imagery, delivered as GeoTIFFs ready for GIS tools
+- Area-of-interest tools, including place-name geocoding, boundary creation, and automated re-orders
+- Transparent pricing and order validation before any purchase
+- Order tracking and delivery of finished imagery and data
+Ask AI About Any Place on Earth
+With the SkyFi MCP connected, users can ask questions in their preferred AI system and get answers grounded in real imagery. Examples include:
+- Show me the most recent available SAR satellite image of the Port of Long Beach.
+- Find cloud-free imagery of Singapore from the past week and price the best option.
+- Task a new high-resolution capture of this site for next week, and first tell me the cost.
+- Measure vegetation health across fields at these coordinates in Iowa and flag areas of stress.
+- Save this area and alert me when a new cloud-free image is captured.
+- Compare the Lake Mead reservoir’s surface water today with that of six months ago.
+Read the entire press release here.

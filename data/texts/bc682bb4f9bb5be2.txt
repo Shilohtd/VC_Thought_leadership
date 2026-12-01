@@ -1,0 +1,217 @@
+Diffusion Without Tears
+Background context and a primer for our “History of Diffusion” interviews with Jascha Sohl-Dickstein, Yang Song and Sander Dieleman.
+We’re excited to release our “History of Diffusion” interviews with Jascha Sohl-Dickstein, Yang Song, and Sander Dieleman. Those interviews have some surprising revelations about the research hunches, near misses, and other behind-the-scenes ups-and-downs that led to landmark diffusion papers.
+The revelations are much more interesting with a little background knowledge about diffusion. When Yang Song says, for example, that the simplicity of the closed-form reverse-time SDE was a surprise to him and his coauthors, it helps to know what that equation is and why it was surprising.
+That’s the purpose of this article: to give the background context that will help you get the most out of the interviews with Jascha, Yang Song, and Sander. The post has two parts: Part 1 is a self-contained explanation of diffusion models. It covers the SDE interpretation, and works out a 2D example “by hand” to give some geometric intuition. Part 2 is a brief history, focusing on Jascha’s original paper, DDPM, and SDEs.
+To read this, it helps to remember a little vector calculus. Here’s a (open book) quiz. Let \(f(x,y) = (x^2 + y^2, x+y)\). What is \(\partial_y f\) What is the work integral of \(\partial_y f\) along the line segment from \((0,0)\) to \((1,1)\) Using Stoke’s/Green’s Theorem, what is \(\int_{\partial D} f\), where \(D\) is the unit disk? If you can answer these questions, you’re good to go.
+Part 1: Diffusion Explained
+In Part 1, we’ll explain diffusion three times:
+- Once at a high level,
+- Once at a lower level, quickly
+- Once at that same lower level, slowly, with a worked example in 2D.
+The advantage of doing an example in 2D is that it builds some geometric intuition for what’s going on. Throughout all of this, we’ll talk mainly about image generation models, since that’s most intuitive and that’s what many of the original papers were about.
+We’re not going to cover diffusion guidance at all. This a major omission, since classifier-free guidance is what most people have in mind when they think about Midjourney, Ideogram, or other image-generation tools (inputting “ultra realistic iPhone photo of a panda on a water slide” is the classifier-free text guidance you use with Midjourney, Ideogram, Dalle, etc.) The reason I’m not covering guidance is that you don’t need to understand it to appreciate the papers we cover in the interviews. However, guidance is an interesting and important subject, and I highly recommend Sander’s excellent post as a starting point; it should be very accessible after reading this post.
+Once at a High Level
+At a high level, image gen diffusion models work like this:
+- You get a big dataset of images.
+- You corrupt those images. Specifically, you iteratively add noise to those images over time. Let’s call \(x_0\) your original image and \(x_t\) your image at time \(t\) When \(t\) is small, you’ve only added a little noise and \(x_t\) looks like a fuzzy / static-y version of \(x_0\). When \(t\) is large, \(x_t\) looks like “pure noise”.
+- During training, you remove the noise. We train a neural network to take the input \((x_t,t)\) and produce the output \(x_0\). The network is rewarded for successfully removing the noise from \(x_t\) to reconstruct the original \(x_0\). (This step is actually a little more complicated, and I’m fudging the explanation, as you’ll see when you keep reading; but this paragraph is still approximately correct.)
+- During inference, you input pure noise into your trained model. Your model will think this is \((x_T,T)\) for some very large time \(T\), and it’ll try to output the corresponding image \(x_0\). And if you trained your model well, \(x_0\) will look like the original images from your data set. Another way to think about this is that the model will “hallucinate, on purpose” a clean image \(x_0\) when given pure noise \(x_T\).
+That’s it in a nutshell, and it’s useful to keep the high-level picture in mind. However, this explanation isn’t quite correct (some details have been over-simplified), and it leaves a lot unspecified. Let’s go deeper.
+Once at a Lower Level, Briefly
+There are several different ways to interpret diffusion models. I’m going to explain the stochastic differential equation interpretation, developed by Song et al. This method works by adding noise through a stochastic differential equation (SDE), and removing noise through a different SDE.
+There are a few moving parts in this diffusion interpretation, and I think the best way to understand them is to see them twice:
+- Once briefly, so that you can see all the parts at once and keep the big picture in mind; and
+- Once slowly, so that you can build intuition for each part individually.
+This section is the fast overview. I recommend reading it once, then reading the next section (fully-worked 2D example), and then coming back to this section again. For structure, we’ll mirror the high-level overview (the section above) by going deeper into data, adding noise, removing noise, and inference. We’ll do the same thing in the next section.
+Our Data
+To start, we imagine that our images \(x_0\) are drawn from some unknown “data distribution” with mass function \(p_0\). We’ll never actually calculate these probabilities, but we’re imaging that \(p_0\) assigns a probability density to every point in \(\mathbb{R}^{512\times512\times3}\), or whatever the dimension of our image data is.
+Adding Noise
+The way we add noise to our images is through a stochastic differential equation:
+where w is Brownian motion. If you’ve never seen an SDE before, you can think of this as roughly equivalent to a sequence \(x_0, x_1, x_2, ...\) where:
+\(\Delta_t = (t_n-t_{n-1})\) , and \(\Delta_w \sim N(0,I\Delta_t)\) is a small amount of Gaussian random noise. If you let \(\Delta_t \to 0\), you get the infinitesimal \(dt\). Something analogous is true for Brownian motion \(\Delta_w \to dw\), but the details are more complicated.
+You can roughly think of this whole scheme as the continuous version of adding Gaussian noise over time. We know that it means to go from \(x_t\) to \(x_t + \epsilon_{\Delta_t}\), where \(\epsilon_{\Delta_t} \sim N(0,I\Delta_t)\). What happens when we let \(\Delta_t \to 0\)? You get an SDE, as above.
+Here’s a picture of some sample paths in one dimension when \(dx = xdt + t^2dw\):
+Removing Noise
+The way we remove noise is through a reverse-time stochastic differential equation. If we run time forwards with \(dx = f(x,t)dt + g(t)dw\), we can run it backwards with:
+There’s a lot going on in this equation, so I’ve highlighted a few parts with different \(\text{{\color{red}c}{\color{red}o}{\color{green}l}{\color{orange}o}{\color{red}r}{\color{purple}s}}\) so that we can examine them more closely now. We already know \({\color{red}f(x,t)}\), and \({\color{red}g(t)}\) from our forward-time equation; these are just functions that we assume as given. The function \({\color{orange}p_t(x)}\) is the deformation of our data distribution \(p_0\) at time \(t\), obtained by applying the forward-time SDE. You can obtain samples from \(p_t\) by sampling \(x_0\) from your data set and then using the forward-time SDE to get a sample \(x_t\). The expression \({\color{purple}d\bar{w}}\) is the differential of reverse-time Brownian motion \(\bar{w}\); you can interpret \(\bar{w}\) as a Brownian bridge or, simply, view \(d\bar{w}\) as a formal expression to be integrated.
+The important thing is that \(dw\) and \(d\bar{w}\) are sort-of-identical, because on an infinitesimal scale, forward- and reverse-time Brownian motion have the same distribution. (Go watch some pollen particles get jostled around; you can’t tell which direction time is running.) Finally, KaTeX can only parse string typed expression is the data gradient. If \(x = (x_1,..., x_n)\), then:
+During training, we train a neural network with params \(\theta\) as an approximator \(s_\theta(x,t) \approx s(x,t)\) for the score function. Specifically, our ideal choice \(\theta^*\) for \(\theta\) is given by:
+This expression for \(\theta^*\) looks more complicated than it is. We want to make \(||s_\theta(x_t,t) - \nabla_x\log(p_t(x_t|x_0))||^2\) small. Given a starting point \(x_0\), we want to do this across all \(x_t | x_0\), weighted by the probability of going from \(x_0\) to \(x_t\). That’s the innermost \({\color{magenta}\mathbb{E}}\). And of course, we want to do this weighed by the probability of the first \(x_0\) in the first place. That’s the middle \({\color{brown}\mathbb{E}}\). And we should do this across all \(t\) (the outermost \({\color{cyan}\mathbb{E}}\)). We want some weighing function \(\lambda\) because our job is easy for small \(t\) and hard for large \(t\). The advice from Song et al is to choose:
+Inference
+Once we’ve actually trained \(s_\theta(x,t) \approx \nabla_x\log(p_t(x))\), we can generate samples by using the reverse-time equation. Here’s how it works. For reasonable choices of \(f\) and \(g\), \(p_T\) is going to be Gaussian distributed for large enough \(T\). In practice, the whole point of diffusion is to make \(p_T\) as simple as possible, so usually we set things up so that \(p_T = N(0,\sigma_T^2I)\) for some scalar \(\sigma_T\).
+To go from \(x_T\) to \(x_0\), you first generate KaTeX can only parse string typed expression, where \(\Sigma_T\) is the covariance for \(p_T\) and \(\mu_T\) is the mean. Then you iteratively use the reverse time equation \(dx = [f(x,t)-g(t)^2s_\theta(x,t)] dt + g(t)d\bar{w}\) to go from \(t=T\) to \(t=0\). That’s it.
+Here’s one way to think about this. For every time \(t\), we have a vector field \(F_t(x) = [f(x,t)-g(t)^2\nabla_xs_\theta(x,t)]\). We sample some \(x_T \sim N(\mu_T,\Sigma_T)\), nudge it slightly with the vector field \(F_T(x_T)dt\) and then add some random noise \(g(T)d\bar{w}\). Now do the same thing with some slightly smaller \(T' = T - \delta\), using the vector field \(F_{T'}(x_{T'})\) and noise \(g(T')d\bar{w}\). We do the same thing all the way from \(t=T\) down to \(t=0\). In theory, this should leave us with a sample \(x_0\) from our data distribution \(p_0\).
+All of this will be more geometrically obvious in the next section.
+Summing It Up
+Now let’s summarize things, refining our high level description from the last section with some lower-level details from this section.
+1. You get a big dataset of images.
+You imagine that those images \(x_0\) are drawn from some unknown data distribution \(p_0\):
+2. You corrupt those images. Specifically, you iteratively add noise to those images over time. Let’s call \(x_0\) your original image and \(x_t\) your image at time \(t\). When \(t\) is small, you’ve only added a little noise and \(x_t\) looks like a fuzzy / static-y version of \(x_0\). When \(t\) is large, \(x_t\) looks like “pure noise”.
+The specific way that you add noise to your images is through the forward-time SDE:
+where \(f\) and \(g\) are functions that you choose.
+3. During training, you remove the noise. We train a neural network to take the input \((x_t,t)\) and produce the output \(x_0\). The network is rewarded for successfully removing the noise from \(x_t\) reconstruct the original \(x_0\).
+We’ll actually train the network to predict the score function \(s(x,t) = \nabla_x\log(p_t(x))\). Once we have this score function, we can go from \(x_t\) to \(x_0\) as desired, using the reverse-time SDE:
+where \(s_\theta\) is our learned approximator \(s_\theta \approx s\).
+4. During inference, you input pure noise into your trained model. Your model will think this is \((x_T,T)\) for some very large time \(T\), and it’ll try to output the corresponding image \(x_0\). And if you trained your model well, \(x_0\) will look like the original images from your data set. Another way to think about this is that the model will “hallucinate, on purpose” a clean image \(x_0\) when given pure noise \(x_T\).
+We sample \(x_T \sim N(0,\sigma_T^2I)\) for some large \(T\), and then use the reverse-time equation as above.
+Here’s some stylized code, for those who prefer that:
+T = 10 # max time
+mse_loss = nn.MSELoss()
+optimizer = optim.Adam(model.parameters(), lr=0.01)
+## NN to learn the score function
+class ScoreNet(nn.Module):
+	pass
+	
+## Return someting from the image data set
+def sample_data():
+  pass
+# See page 5 of https://arxiv.org/pdf/2011.13456
+# We can efficiently estimate the score function conditional
+# on knowing x_0.
+def numeric_conditional_score_estimate(x_0,x_t,t):
+	pass
+ 
+# Adding Noise, forward-time
+def add_noise(x_0, t, f, g):
+	x_last = x_0
+	dt = 0.00001
+	current_t = 0
+	
+	while current_t < t:
+		dw = np.random.normal(0,np.sqrt(dt))
+		drift = f(x_last,current_t)
+		noise = g(x_last,current_t)
+		dx = drift*dt + noise*dw
+		x_next = x_last + dx
+		
+		current_t += dt
+		x_last = x_next
+# Removing Noise, reverse-time
+def inference(x_T, T, f, g, score_function):
+	x_last = x_T
+	dt = 0.00001
+	current_t = T
+	while current_T > 0:
+	dwbar = np.random.normal(0,np.sqrt(dt))
+	drift = f(x_last, current_t) - (g(x_last, current_t)**2)*score_function(x_T,T)
+	noise = g(x_last, current_t)
+	# negative sign because dt is negative in the paper's conventions
+	dx = -drift*dt + noise*dwbar
+	x_next = x_last + dx
+	current_t -= dt
+	x_last = x_next
+	
+# Training Loop
+def training_loop(score_net):
+  x_0 = sample_data()
+  t = np.random.uniform(0,T)
+  x_t = add_noise(x_0,t)
+  
+  predicted_score = score_net(x_t,t)
+  true_score = numeric_conditional_score_estimate(x_0,x_t,t)
+  
+  loss = mse_loss(predicted_score, true_score)
+	optimizer.zero_grad()
+  loss.backward()
+  optimizer.step()
+Once at a Lower Level, With an Example
+Now let’s do things with a simple example in two dimensions. Again, we’ll break things down into data, adding noise, removing noise, and inference.
+Our Data
+As before, we’re going to let \(x_0\) be a sample from some data distribution \(p_0\). In this case, we’ll simply let \(p_0\) be the uniform distribution on the unit circle. Here’s 50 samples \(x_0\):
+Notice that the “data manifold” is 1-dimensional, a lower dimension than the 2D embedding space. This happens in higher dimensions too. Typically the data set of 512x512x3 (or whatever dimension) images will lie on a lower dimensional manifold.
+Adding Noise
+Now let’s add noise to our “images” using the SDE \(dx = -xtdt + \sqrt{t}dw\). Here’s what those 50 samples look like at \(t=0, 0.1, 1.0\).
+And here’s an animation of the process:
+We’re transforming not just these points \(x_0\) but the entire data distribution \(p_0\). \(p_t\) is what you get when you apply the forward-time SDE to \(p_0\) for \(t\) units of time. Here’s a kernel density estimation of what \(p_t\) looks like at each time step \(t\).
+If we used more data points for the KDE, we’d see that this distribution looks approximately normal by the time that \(t=2\). \(p_t\) starts out as the uniform distribution on the circle, but it “forgets” this information as time goes on, and ends up looking like an isotropic Gaussian. In some sense, this is the whole point of the diffusion process. We transition smoothly from a “complicated” distribution \(p_0\) to a “simple” distribution \(p_T\). We can then sample easily from \(p_T\) and, during the reverse process, go backwards in time to get a sample from \(p_0\).
+(In the image above, the “toy” distribution \(p_0\) is a mixture of two Gaussians. \(p_T\) is a single Gaussian. The diffusion process takes from a complex distribution \(p_0\) to a simple one, \(p_T\), which we can easily sample from. We can then use the reverse-time diffusion process to turn this \(p_T\) sample into a sample from \(p_0\).)
+Removing Noise
+So how exactly are we going to reverse the process? We need to know \(s(x,t) = \nabla_x\log(p_t(x,t))\) in order to use the reverse-time SDE \(dx = [f(x,t)-g(t)^2s(x,t)] dt + g(t)d\bar{w}\).
+Our goal is to train a neural network \(s_\theta(x,t)\) to approximate \(s(x,t)\). As we said in the last section, the optimal choice of \(\theta\) is given by:
+Let’s ignore \(\lambda\) (set \(\lambda(t)=1\) identically) for now. The key observation is that once \(x_0\) is known/fixed, the conditional distribution for \(x_t |x_0\) is just a Gaussian. I’ll spare the reader the calculations, but for our specific SDE \(dx = -xtdt + \sqrt{t}dw\), we have that:
+where
+and
+Knowing the equations for \(x_t | x_0\), we can write down our conditional score function \(\nabla_{x_t}(\log(p_t(x_t|x_0)))\) explicitly:
+You might be reading this and thinking “If we can just explicitly write down the true score function, why are we bothering to learn it with a neural network?” The answer is that the expression above is only the score function conditional on \(x_0\), and we want to learn an unconditional score function. Imagine choosing a specific sample \(x_t\). There are many possible \(x_0\) that it could have come from. That makes calculating \(p_t(x_t)\) hard, because we have to integrate over all these possible starting points, weighted by their probabilities. But calculating \(p_t(x_t | x_0)\) is easy, because we know that \(x_t\) evolves from \(x_0\) through an explicitly-defined diffusion process. Here’s a stylized sketch of the situation:
+In the sketch above: “the same” \(x_t\), or two \(x_t\)s that are very close to each other, could have come from two very different \(x_0s\). That’s why \(\nabla_{x_t}\log(p_t(x_t|x_0))\) and \(\nabla_{x_t}\log(p_t(x_t))\) can be very different. In general, the latter is difficult to evaluate because it involves integrating over the unknown/complicated distribution \(p_0\). In our toy example, \(p_0\) is the uniform distribution on a circle, which actually makes calculating \(\nabla_{x_t}(p_t(x_t))\) tractable. But in general, this isn’t true, so we should try to avoid leaning on this crutch—though I will lean on it once more in a minute.
+With this, we know what we’re going to do during our training loop. Sample \(x_0\), i.e. choose a point from our data set. Then choose \(t\) uniformly on \([0,T]\) (we’ll use \(T=1)\). Then put \((x_t,t)\) into our neural net to get \(s_\theta(x_t,t)\). Finally, backprop to make this closer to \(\nabla_{x_t}(\log(p_t(x_t|x_0)))\).
+Let’s go ahead and do that for our points on the circle. I used a simple MLP:
+class ScoreNetwork(nn.Module):
+    def __init__(self):
+        super(ScoreNetwork, self).__init__()
+        self.net = nn.Sequential(
+            nn.Linear(3, 64),
+            nn.ReLU(),
+            nn.Linear(64, 64),
+            nn.ReLU(),
+            nn.Linear(64, 64),
+            nn.ReLU(),
+            nn.Linear(64, 64),
+            nn.ReLU(),
+            nn.Linear(64, 2)
+        )
+    def forward(self, x_t, t):
+        t = t.unsqueeze(1)
+        input = torch.cat([x_t, t], dim=1)
+        return self.net(input)
+And here’s what the learned \(s_\theta(x_t,t)\) looks like after 1000 epochs of batch size 128:
+Notice that for small values of \(t\), \(s_\theta(x_t,t)\) has learned to move points towards the circle, which makes sense, because this is where all the data density is. But for larger values of \(t\), \(s_\theta\) is just mapping things towards the origin. This also makes sense, because \(p_t\) becomes Gaussian as \(t\) increases, and the true score function for the Gaussian distribution \(N(0,\sigma^2I)\) is just \(-x/\sigma^2\).
+Inference
+Now let’s use this score function to simulate some reverse-time trajectories, using the reverse-time SDE:
+We’ll also illustrate the “drift vector field” \(f(x,t)-g(t)^2s_\theta(x,t) = -t(x + s_\theta(x,t))\). Here’s what it looks like when we run time backwards, starting with samples from \(p_T\) and using the reverse-time SDE to get samples from \(p_0\). In the gif below, I’ve stopped time at \(t=0.1\) rather than going all the way to \(t=0\), so that you can see what the reverse-time SDE is doing right before all the points freeze.
+(Confession: I cheated in making this, because instead of using my learned \(s_\theta(x,t)\), I used the “true” score function \(s(x,t)\). Normally, we wouldn’t be able to calculate \(s(x,t)\), but, in this case, we can because \(p_0\) is so simple. The reason I cheated is that in training runs, I struggled to get \(s_\theta(x,t)\) to have large-enough magnitude for small \(t\), though the trained \(s_\theta(x,t)\) vector fields did point in the right directions. In the gif above, you can see that \(f(x,t) - g(t)^2s_\theta(x,t)\) explodes as \(t \to 0\). This is because \(g(t)^2/\sigma(t)^2 \to \infty\). Moral of the story: choose better \(f\) and \(g\), or else choose a better KaTeX can only parse string typed expression. Remember, I cavalierly set \(\lambda = 1\))
+Part 2: History
+In Part 1, we gave an overview of diffusion models. With that knowledge at hand, now let’s do a historical tour of three key papers:
+- “Deep Unsupervised Learning using Nonequilibrium Thermodynamics”,
+- “Denoising Diffusion Probabilistic Models”, and
+- "Score-Based Generative Modeling through Stochastic Differential Equations”.
+2015 — Deep Unsupervised Learning using Nonequilibrium Thermodynamics
+“Deep Unsupervised Learning using Nonequilibrium Thermodynamics” — by Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, and Surya Ganguli — invented modern diffusion models. The paper did two key things. First, it showed that diffusion models work for image synthesis. In the figure below, (a) contains true samples \(x_0\), (b) contains noised samples \(x_t\), (c) contains conditional samples — think of these as the model’s predictions for \(x_0\) given \(x_t\), and (d) contains “pure noise” samples — think of these as predictions for \(x_0\) given “pure noise” \(x_T\).
+These CIFAR-10 images might not look impressive today, but remember that this paper came out in 2015. This was impressive image gen at the time.
+The second thing this paper did was to set up the basic forward-time vs reverse-time framing, where the reverse-time process is actually tractable. The heritage for this idea comes from a very old stochastic processes paper by Feller:
+Going a little deeper into details, the approach in this 2015 paper was a bit different from the SDE strategy described in the rest of this blog post above. The paper used a discrete-time Markov chain, where you go from time step \(t-1\) to time step \(t\) using the “forward diffusion kernel”
+This is equivalent to a forward-time SDE with \(dx =(x\sqrt{1-\beta_t})dt + \beta_tdw\). What’s the probability of following some specific path \(x_0 \to x_1 \to \cdots \to x_T\)? It’s
+What’s the probability of going from \(x_0\) to \(x_2\) following any path? It’s
+And similarly,
+Obviously, this expression is intractable for all but the simplest possible transition kernels, which is why we use one of the simplest possible transition kernels (independent Gaussians).
+That’s the forward-time process. For reverse-time, instead of using a reverse-time SDE, the paper used a “reverse diffusion kernel”
+where you train a neural network to learn the mean \(f_\mu(x_t,t)\) and covariance \(f_\Sigma(x_t,t)\) functions. This paper made the important observation that if \(q(x_t|x_{t-1})\) is Gaussian, than so is \(p(x_{t-1}|x_t)\). That’s why we don’t have to learn some super complicated distribution to learn for \(p(x_{t-1}|x_t)\). We just have to learn a mean vector \(f_\mu\) and a covariance matrix \(f_\Sigma\). This “Gaussian in both directions” observation is sort of equivalent to noticing that our forward- and reverse-time SDEs have the same functional form.
+The training objective is to maximize the model log likelihood:
+where \(q\) is the true data distribution, and \(p\) is the model’s fitted data distribution. Some math tells us that \(L \geq K\) where
+(Here we’re capitalizing \(X_t\) to emphasize that the entropies treat \(x_t\) as a stochastic process, not a deterministic input vector as in the integral above.)
+The point is that \(q(x_{t-1}|x_t,x_0)\) and \(p(x_{t-1}|x_t)\) are both Gaussian, which means that there’s a closed-form analytic expression for their KL divergence. So this whole expression can be easily calculated.
+Notice that there’s no score matching in this paper. We’re trying to maximize the log likelihood directly.
+2020 — DDPM
+GANs dominated image generation from 2015 to 2020. But in 2020, Jonathan Ho, Ajay Jain, and Pieter Abbeel published their “Denoising Diffusion Probabilistic Models”. Historically, the main thing that this paper accomplished was showing that diffusion models could generate high-quality samples:
+The approach is very similar to Jascha’s 2015 paper. You have a forward-time kernel
+and a reverse time kernel
+with learned mean \(\mu_\theta\) and covariance \(\Sigma_\theta\) functions. The training objective is the model log-likelihood:
+So what’s different from the 2015 paper? DDPM introduced a simplified training objective which worked well empirically:
+where \(x_t \sim \sqrt{\bar{\alpha}_t}x_0 + \sqrt{1-\bar{\alpha}_t}\epsilon\) for some params \(\bar{\alpha}_t\) that are deterministic in \(t\). (The exact definition isn’t important; the point is that you get from \(x_0\) to \(x_t\) by summing independent Gaussians, so the “straight shot” from \(x_0\) to \(x_t\) is also Gaussian. People call this the “reparameterization trick”, but it’s really just noticing that the sum of independent Gaussians in Gaussian.) The actual training process works by sampling \(t \in [0,T]\) uniformly, sampling \(\epsilon \sim N(0,I)\), sampling a data point \(x_0\), and then plugging these into the equation \(x_t = \sqrt{\bar{\alpha}_t}x_0 + \sqrt{1-\bar{\alpha}_t}\epsilon\) to get \(x_t\). We then backprop to make the predicted error \(\epsilon_\theta(x_t,t)\) closer to the true error \(\epsilon\).
+The notation for the loss function is a little confusing. Reading it, you might wonder: “Why not just set \(\epsilon_\theta =0\) identically, since we can’t do better than that to minimize \(||\epsilon - \epsilon_\theta(x_t,t)||^2\) if \(\epsilon \sim N(0,I)\)?” But keep in mind this picture from earlier, which has a DDPM equivalent:
+There are lots of different \(x_0\)s and \(\epsilon\)s that could have produced \(x_t\) through the equation \(x_t = \sqrt{\bar{\alpha}_t}x_0 + \sqrt{1-\bar{\alpha}_t}\epsilon\). Because \(\epsilon\) is truly just noise, the job of \(\epsilon_\theta\) is implicitly to predict the probability-weighted mean across all the \(x_0\)s that could have produced \(x_t\). Or rather, the job of \(\epsilon_\theta\) is to predict \(\epsilon=(x_t - \sqrt{\bar{\alpha}_t}x_0)/\sqrt{1-\bar{\alpha}_t}\), which amounts to the same thing if \(x_t\) and \(t\) are given.
+Notice the similarity between the DDPM loss and the Score Based Generative Modeling loss we explained earlier:
+You can think of this loss function as a discretized version of score matching. As we’ll see in a minute, SGBM achieves DDPM as a special case.
+2020 — Score Based Generative Modeling through SDEs
+Later in 2020, Yang Song, Jascha Sohl-Dickstein (author of the 2015 paper above), Durk Kingma, Abhishek Kumar, Stefano Ermon, and Ben Poole published "Score-Based Generative Modeling through Stochastic Differential Equations”. This was a unification paper. It showed that Song & Ermon’s earlier score matching paper and DDPM could be interpreted as variations of the same idea. This paper should look very familiar, since Part 1 from this blog post was all about SBGM.
+This paper introduced the forward time \(dx = f(x,t)dt + g(t)dw\) and reverse-time \(dx = (f(x,t) -g(t)s(x_,t))dt + g(t)d\bar{w}\) diffusion equations, and the SDE score matching objective
+This paper realizes DDPM as a special case, with values of \(f\) and \(g\) set to
+where \(\beta(t)\) that ranges linearly from \(\beta(1) = 0.0001\) to \(\beta(1000) = 0.02\).
+We didn’t talk about this earlier, but this paper also describes an ordinary (non-stochastic) differential equation approach to diffusion. The equation for the ODE is
+and the point is that if we take \(p_0\) and evolve it forward in time, using this equation, to get \(p_t\), that’s the same \(p_t\) that we would have gotten had we used the SDE instead of the ODE. This might be surprising (it was to me), but it’s actually a fairly general result about SDEs. The Fokker-Planck equation tells us that if \(dx = f(x,t)dt + g(x,t)dw\), then
+where \(D\) is the “diffusion tensor” \(D(x,t) = \frac{1}{2}g(x,t)g(x,t)^T\) and \(\nabla \cdot h_i(x) = \sum_i\frac{\partial h}{\partial x_i}\) is divergence. More explicitly,
+Some calculation shows us that if we write
+then
+Notice that there is no diffusion term. In fact, if we apply Fokker-Plank to the ODE
+we get the same expression. The upshot is that the \(p_t(x)\) that we get from the ODE \(dx = \tilde{f}(x,t)dt\) is the same \(p_t(x)\) that we get from the SDE \(dx = f(x,t)dt + g(x,t)dw\). So we can recover \(p_t\) without resorting to stochastics.
+Notice that if \(g(x,t) = g(t)\) is scalar and doesn’t depend on \(x\), then the equation for \(\tilde{f}\) simplifies to
+This gives us the ODE that we mentioned earlier,
+Knowing that there’s a deterministic way to go from \(p_T\) to \(p_0\) opens up few- and even single-step reverse diffusion processes, and points the way towards consistency models — a story for another time.
+Further Reading
+Sander Dieleman’s blog is full of high-quality, deep explanations of diffusion concepts. It’s the single best resource for building intuition about diffusion.
+Yang Song has a great post explaining score matching, Langevin sampling, and diffusion SDEs/ODEs. Highly recommended.
+The best textbooks on stochastic calculus are J Michael Steele’s Stochastic Calculus and Financial Applications (theory) and Särkkä and Solin’s Applied Stochastic Differential Equations (worked examples). I also have a personal-site post about stochastic integration.
+If you’d like to see the math for DDPM worked out explicitly, I recommend Lilian Weng’s post on diffusion. Lilian has great stuff more broadly.
+For a cookbook on practical methods to get diffusion models to actually work, look no further than “Elucidating the Design Space of Diffusion-Based Generative Models” or, as Sander Dieleman calls it, “The Diffusion Bible”.
+Tiny Diffusion lets you play around with 2D diffusion, following DDPM.

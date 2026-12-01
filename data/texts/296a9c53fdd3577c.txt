@@ -1,0 +1,2940 @@
+The internet was built without identity at the protocol level. Now AI makes it nearly impossible to know who or what you're interacting with online. Alien is a decentralized unique identity platform built on the principle of one human, one account — no government required, no central authority, just a cryptographically verifiable way to prove you're human and link that identity to the AI agents acting on your behalf. Mainnet is live now.  In this episode of High Bit, Brett Gibson talks with Kirill Avery, founder and CEO of Alien, about why identity has always been the missing layer of the internet, how Alien combines biometrics, social graphs, and verifiable credentials into a single trust framework, and why the company built its own blockchain rather than deploy on Ethereum or Solana. Kirill also explains why 50 countries already have CBDCs and why building an alternative is the only real answer, what it looks like when one agent manages a thousand agents each managing a thousand more, and why proving you're human online will always be probabilistic — never absolute.  Chapters:  (00:00) Are you human? Why the answer is always probabilistic  (00:19) What Alien is and why unique identity matters  (01:08) Kirill's background: VK, bots, and the identity problem  (03:11) Why the internet was built without an identity layer  (05:01) How AI made the identity problem urgent  (06:24) Why Alien needed its own blockchain  (07:22) CBDCs, centralized identity, and why an alternative is necessary  (10:30) Consensus mechanisms as voting machines and Bitcoin's honesty problem  (12:15) How Alien ensures one person, one account  (16:04) Biometrics, birthdates, and social graphs as layered verification  (19:54) The Alien coin and how value accrues to participants  (22:39) Why early adopter concentration is a design flaw  (27:42) Agent hierarchies and why human-linked agent identity matters  (30:06) How Alien uses AI internally to build with a smaller team  (35:15) What's next: Mainnet phases, Alien coin, and Solana integration     Follow Kirill and Alien for more:  X:@kirillzzy@alienorg  LinkedIn:   linkedin.com/in/kirillzzy    linkedin.com/company/alienorg      Follow Brett and Initialized:  X: @brettdg / @Initialized  LinkedIn: linkedin.com/in/brettdgibson    linkedin.com/company/initialized-capital  
+
+
+00:00:00,040 --> 00:00:05,600
+I believe that the future of 
+proving something online is 
+
+
+00:00:05,680 --> 00:00:07,720
+never absolute, it's always a 
+probability. 
+
+
+00:00:08,000 --> 00:00:10,640
+So are you human or not? 
+Is a probabilistic question. 
+
+
+00:00:16,239 --> 00:00:18,920
+Karel, thanks for joining me. 
+Thank you for having me. 
+
+
+00:00:19,200 --> 00:00:21,880
+Maybe we start off by you 
+explaining what alien is. 
+
+
+00:00:22,320 --> 00:00:26,800
+Alien is a decentralized unique 
+identity platform. 
+
+
+00:00:27,240 --> 00:00:30,320
+And unique identity here is very
+important in a sense that 
+
+
+00:00:31,640 --> 00:00:34,240
+usually when when people when 
+you talk about digital identity,
+
+
+00:00:34,240 --> 00:00:35,920
+they kind of like dismiss that 
+word. 
+
+
+00:00:36,760 --> 00:00:41,080
+But unique is meaning that one 
+human equals to one account. 
+
+
+00:00:41,480 --> 00:00:45,800
+So you can think about this as 
+like an SSN in the age of AI 
+
+
+00:00:46,680 --> 00:00:49,560
+online that is not connected to 
+any specific country. 
+
+
+00:00:50,000 --> 00:00:56,520
+And that is a scalable new 
+blockchain that is growing 
+
+
+00:00:56,520 --> 00:00:59,520
+virally by users inviting each 
+other and vouching for each 
+
+
+00:00:59,520 --> 00:01:01,400
+other and verifying for each 
+other. 
+
+
+00:01:01,400 --> 00:01:04,400
+And we have just launched a few 
+days ago. 
+
+
+00:01:04,400 --> 00:01:06,720
+We've been in stealth and 
+building this whole thing. 
+
+
+00:01:06,720 --> 00:01:09,000
+So mainnet is life today. 
+Awesome. 
+
+
+00:01:09,040 --> 00:01:11,200
+Congrats. 
+All right, Well, I'm, I think 
+
+
+00:01:11,200 --> 00:01:13,240
+there's a lot of parts of that 
+that I'd love to dig into, but 
+
+
+00:01:13,240 --> 00:01:16,040
+maybe first, like, why? 
+Like how did you come to build 
+
+
+00:01:16,040 --> 00:01:17,960
+this? 
+Why are you building this like 
+
+
+00:01:17,960 --> 00:01:19,640
+me? 
+Tell us about your background 
+
+
+00:01:19,640 --> 00:01:23,120
+and motivation, right? 
+Well, I, I started quoting at 10
+
+
+00:01:23,120 --> 00:01:26,800
+years old and, and I, I've been 
+as a teenager hiking around like
+
+
+00:01:26,800 --> 00:01:29,840
+different kind of products and, 
+and, and, and small things. 
+
+
+00:01:29,840 --> 00:01:34,720
+And at one point I was a 
+youngest employee of VKVK is 
+
+
+00:01:34,720 --> 00:01:37,920
+kind of the Facebook of Eastern 
+Europe, one of the largest 
+
+
+00:01:37,920 --> 00:01:40,840
+social networks. 
+And back then when I was a 
+
+
+00:01:40,840 --> 00:01:46,080
+teenager, when I was a teenager,
+there was a thing called social 
+
+
+00:01:46,080 --> 00:01:51,000
+graph API and like API that 
+somehow was also available on, 
+
+
+00:01:51,040 --> 00:01:53,840
+on Facebook before that. 
+But then on, on BK, it was 
+
+
+00:01:53,840 --> 00:01:56,760
+widely, widely kind of 
+accessible and very simple to 
+
+
+00:01:56,760 --> 00:01:59,440
+use. 
+And so I was building different 
+
+
+00:01:59,440 --> 00:02:03,520
+apps and bots on top of this 
+platform to kind of propagate 
+
+
+00:02:04,960 --> 00:02:08,880
+different messages and try to 
+like create some awareness on 
+
+
+00:02:08,880 --> 00:02:12,800
+the social network. 
+When you get like access to 
+
+
+00:02:12,800 --> 00:02:15,960
+people messages and, and, and 
+not to messages, but to, to send
+
+
+00:02:15,960 --> 00:02:21,760
+them messages and, and, and like
+being able to notify a lot of 
+
+
+00:02:21,760 --> 00:02:27,240
+people, you could create a lot 
+of like information, kind of 
+
+
+00:02:27,240 --> 00:02:29,360
+like networks build on top of 
+social networks. 
+
+
+00:02:29,640 --> 00:02:36,280
+And so I've seen what's possible
+back then in terms of like how 
+
+
+00:02:36,280 --> 00:02:40,040
+you can create really easily and
+manage a lot of bots just by by 
+
+
+00:02:40,040 --> 00:02:46,360
+being a single person. 
+And I also was a part of the 
+
+
+00:02:46,680 --> 00:02:49,240
+largest social network, really 
+scalable. 
+
+
+00:02:49,480 --> 00:02:54,160
+I was building a bunch of social
+apps and mobile social apps for 
+
+
+00:02:54,160 --> 00:02:57,120
+teenagers. 
+And one of the things that 
+
+
+00:02:57,120 --> 00:03:02,960
+always kinda I saw is the 
+reputation on the on this 
+
+
+00:03:02,960 --> 00:03:05,720
+platforms that exists, but 
+actually does not exist. 
+
+
+00:03:05,760 --> 00:03:07,920
+And the reason why it doesn't 
+exist is because you constantly 
+
+
+00:03:07,920 --> 00:03:10,200
+need to recreate the social 
+graphic, also need to recreate 
+
+
+00:03:10,200 --> 00:03:14,480
+the identity layer. 
+And Internet has is like the 
+
+
+00:03:14,480 --> 00:03:18,480
+perfect kind of like protocol 
+for sending information over 
+
+
+00:03:18,480 --> 00:03:23,080
+there. 
+Like large distances for a lot 
+
+
+00:03:23,080 --> 00:03:28,360
+of people does not really allow 
+you to coordinate people. 
+
+
+00:03:28,560 --> 00:03:30,240
+And that is, that is that is 
+quite weird. 
+
+
+00:03:30,360 --> 00:03:32,840
+That's what I what I, what I 
+noticed after moving actually 
+
+
+00:03:32,840 --> 00:03:42,960
+here the as a, like a immigrant,
+having seen a lot of kind of 
+
+
+00:03:42,960 --> 00:03:48,080
+like things, for example, the, 
+these are situations for, for 
+
+
+00:03:48,080 --> 00:03:49,320
+immigrants, it's quite 
+difficult. 
+
+
+00:03:49,320 --> 00:03:54,200
+And, and all of that, it has 
+always somehow connected and has
+
+
+00:03:54,200 --> 00:03:57,560
+been connected for me to one 
+single problem, which is 
+
+
+00:03:58,320 --> 00:04:00,480
+identity. 
+And identity is usually not a 
+
+
+00:04:00,480 --> 00:04:02,000
+consumer product. 
+So people don't think about 
+
+
+00:04:02,000 --> 00:04:04,000
+identity. 
+But if you look at like Internet
+
+
+00:04:04,000 --> 00:04:06,600
+identity has never been built 
+and embedded inside of the 
+
+
+00:04:06,600 --> 00:04:12,080
+protocol, while we have RTTPS 
+and, and RTTP and other 
+
+
+00:04:12,080 --> 00:04:18,040
+protocols. 
+So the that kind of became like 
+
+
+00:04:18,040 --> 00:04:22,480
+the initial spark for that. 
+We need to solve this. 
+
+
+00:04:22,600 --> 00:04:24,920
+Otherwise the a lot of companies
+are suffering. 
+
+
+00:04:25,480 --> 00:04:27,800
+There is a centralized power 
+inside of the corporations. 
+
+
+00:04:27,800 --> 00:04:30,480
+Governments are suppressing, 
+like in Russia, governments are 
+
+
+00:04:30,480 --> 00:04:35,040
+suppressing people with 
+censorship and like a lot of 
+
+
+00:04:35,040 --> 00:04:38,440
+different things like that. 
+So, and then the interesting 
+
+
+00:04:38,440 --> 00:04:41,440
+thing is like when I started 
+building this AI became a thing 
+
+
+00:04:42,000 --> 00:04:49,240
+and it became clear that it will
+be very, very soon if you 
+
+
+00:04:49,240 --> 00:04:54,160
+include the compound effects of 
+AI that will not be able to 
+
+
+00:04:54,160 --> 00:04:56,320
+distinguish like anything 
+online. 
+
+
+00:04:56,320 --> 00:04:59,080
+And so that that Internet theory
+became kind of like a myth 
+
+
+00:04:59,080 --> 00:05:03,040
+that's everybody started to 
+think more and more so. 
+
+
+00:05:04,560 --> 00:05:08,680
+And currently I guess with Net 
+Banana, it's kind of like 
+
+
+00:05:08,680 --> 00:05:11,200
+already clear what's going to 
+happen with videos soon and 
+
+
+00:05:11,200 --> 00:05:15,360
+stuff like that. 
+So every single like information
+
+
+00:05:15,360 --> 00:05:19,680
+that is being shared online is 
+actually coming from a single 
+
+
+00:05:19,680 --> 00:05:22,960
+point of truth, which is someone
+who is writing it either like AI
+
+
+00:05:22,960 --> 00:05:26,320
+or a person. 
+And being able to 
+
+
+00:05:26,320 --> 00:05:31,000
+cryptographically prove that and
+sign different messages kind of 
+
+
+00:05:31,000 --> 00:05:33,880
+creates this trust framework for
+for the Internet. 
+
+
+00:05:33,880 --> 00:05:38,040
+And so that is kind of like what
+Helen is all about. 
+
+
+00:05:38,320 --> 00:05:41,280
+Yeah, yeah, that there's a 
+there's I guess a lot of 
+
+
+00:05:41,280 --> 00:05:42,640
+interesting things in there 
+pack. 
+
+
+00:05:42,640 --> 00:05:45,840
+I guess what strikes me is like,
+yeah, like it makes sense. 
+
+
+00:05:45,840 --> 00:05:49,200
+There's there's this, there's 
+this Internet wide problem of 
+
+
+00:05:49,200 --> 00:05:53,720
+identity in that it's now easy 
+to create, you know, this like 
+
+
+00:05:53,720 --> 00:05:58,880
+kind of symbol problem across 
+all network systems. 
+
+
+00:06:00,200 --> 00:06:03,720
+And it's also like a very cute 
+problem in distributed 
+
+
+00:06:04,040 --> 00:06:07,520
+consensus. 
+And it's interesting that like 
+
+
+00:06:07,520 --> 00:06:10,800
+the solution is, is a form of 
+distributed consensus. 
+
+
+00:06:10,800 --> 00:06:13,720
+So like, what brought you to 
+like, was it just like you're 
+
+
+00:06:13,720 --> 00:06:17,760
+like, I want to solve identity. 
+There does likely need to be a 
+
+
+00:06:17,760 --> 00:06:20,720
+blockchain at the core of this 
+or like how, you know, talk, 
+
+
+00:06:20,720 --> 00:06:24,040
+talk about like that fundamental
+architectural decision. 
+
+
+00:06:24,560 --> 00:06:29,560
+Yeah, great question. 
+So the the interesting thing is 
+
+
+00:06:29,560 --> 00:06:32,280
+like, if you look at all the 
+projects that are claiming to be
+
+
+00:06:32,400 --> 00:06:35,800
+doing something about identity, 
+they're usually in two camps. 
+
+
+00:06:35,800 --> 00:06:39,920
+Like 1 is extremely technical, 
+not thinking about distribution 
+
+
+00:06:39,920 --> 00:06:43,520
+at all. 
+And just like purely a their 
+
+
+00:06:43,520 --> 00:06:46,200
+their, their promise is like you
+can own your data, which is a 
+
+
+00:06:46,200 --> 00:06:48,960
+cool promise, but actually 
+people do not consumer abstract.
+
+
+00:06:48,960 --> 00:06:50,480
+It's an abstract. 
+Consumers don't really care. 
+
+
+00:06:52,200 --> 00:06:53,800
+If they cared about this, then 
+there would be already a 
+
+
+00:06:53,800 --> 00:06:56,240
+solution. 
+And as we see like Facebook 
+
+
+00:06:56,240 --> 00:06:57,760
+owning all data, people are fine
+with that. 
+
+
+00:06:58,080 --> 00:07:04,480
+So, and the, the other camp is 
+kind of like centralized 
+
+
+00:07:04,480 --> 00:07:07,360
+solutions. 
+So the, the, the centralized 
+
+
+00:07:07,360 --> 00:07:10,960
+solutions is like actually both 
+for the companies that trying to
+
+
+00:07:10,960 --> 00:07:15,480
+create like an ID system like 
+Stripe or governments, like a 
+
+
+00:07:15,480 --> 00:07:19,400
+lot of governments are actually 
+introducing CBDCS and CBDCS are 
+
+
+00:07:19,400 --> 00:07:21,920
+directly connected to like 
+centralized digital identity. 
+
+
+00:07:22,480 --> 00:07:27,920
+So those two camps are are 
+happening and I would actually 
+
+
+00:07:28,160 --> 00:07:30,280
+would not even think about the 
+first one because they, they 
+
+
+00:07:30,280 --> 00:07:32,520
+have just 0 users. 
+I haven't seen any, any product 
+
+
+00:07:32,520 --> 00:07:35,080
+like that, that, that. 
+But if you look at the second 
+
+
+00:07:35,080 --> 00:07:39,800
+camp with CBD CS, the the 
+interesting thing is like it's 
+
+
+00:07:39,800 --> 00:07:44,000
+an inevitable future if we don't
+do anything about it because 
+
+
+00:07:44,000 --> 00:07:46,280
+governments have a tendency to 
+like total control. 
+
+
+00:07:47,840 --> 00:07:52,840
+I think right now there are like
+49 or like I got the actual 
+
+
+00:07:52,840 --> 00:07:54,040
+number. 
+I think something like 50 
+
+
+00:07:54,040 --> 00:07:55,680
+countries already have 
+implemented it. 
+
+
+00:07:56,920 --> 00:08:01,520
+And the, the only kind of 
+solution is not to say like we 
+
+
+00:08:01,520 --> 00:08:04,840
+don't need that or like we will 
+not use that, but actually to 
+
+
+00:08:04,840 --> 00:08:09,360
+build an alternative. 
+So the coming back to your 
+
+
+00:08:09,360 --> 00:08:13,160
+question about the, the being 
+the solution to be a, a 
+
+
+00:08:13,160 --> 00:08:20,560
+consensus, like the, the looking
+inside of the solutions and, and
+
+
+00:08:20,560 --> 00:08:23,720
+thinking about like, how can we 
+make this not just technically 
+
+
+00:08:23,720 --> 00:08:26,360
+possible, but also how can we 
+distribute it to a lot of 
+
+
+00:08:26,360 --> 00:08:28,600
+people? 
+It became clear that the 
+
+
+00:08:28,600 --> 00:08:31,960
+solution definitely needs to be 
+decentralized. 
+
+
+00:08:32,760 --> 00:08:35,200
+And now the question is like, 
+should you build it on top of 
+
+
+00:08:35,200 --> 00:08:37,400
+some other decentralized 
+networks or you should build 
+
+
+00:08:37,400 --> 00:08:40,679
+your own? 
+And if you think about 
+
+
+00:08:40,679 --> 00:08:43,360
+decentralized networks, they all
+have a lot of problems. 
+
+
+00:08:43,360 --> 00:08:47,680
+Like speed is one of them. 
+Or you can also think about them
+
+
+00:08:47,680 --> 00:08:50,360
+as like countries and 
+governments with their own kind 
+
+
+00:08:50,360 --> 00:08:52,160
+of rules. 
+So when you build on top of 
+
+
+00:08:52,160 --> 00:08:55,880
+them, you inherit a lot of kind 
+of like foundational decisions 
+
+
+00:08:55,880 --> 00:09:01,560
+that have been made. 
+And the other interesting thing 
+
+
+00:09:01,560 --> 00:09:06,160
+is like building a solution like
+that, if you actually can enable
+
+
+00:09:06,160 --> 00:09:11,320
+it to grow to a lot of people, 
+the value that this whole 
+
+
+00:09:11,320 --> 00:09:14,920
+network would create for the for
+the people who will own that 
+
+
+00:09:14,920 --> 00:09:16,440
+value. 
+Because in essentialist 
+
+
+00:09:16,440 --> 00:09:19,960
+networks, more people own the 
+value than in essentialist 
+
+
+00:09:19,960 --> 00:09:23,200
+networks. 
+So the in case that like a lot 
+
+
+00:09:23,200 --> 00:09:25,200
+of people are asking us like 
+what if you build this on top of
+
+
+00:09:25,200 --> 00:09:26,800
+Ethereum? 
+Like if you build this on top of
+
+
+00:09:26,800 --> 00:09:30,040
+Ethereum then all the EEK. 
+Holders. 
+
+
+00:09:30,040 --> 00:09:33,640
+EEK holders or like which is 
+like a minority actually they 
+
+
+00:09:33,640 --> 00:09:38,040
+have they did an ICO where they 
+have minted like 70% of the 
+
+
+00:09:38,040 --> 00:09:39,280
+total supply. 
+Right now it's like I think 
+
+
+00:09:39,280 --> 00:09:42,480
+still 60 or 50% of the total 
+supply of the whole life is 
+
+
+00:09:42,680 --> 00:09:45,640
+being held by those ICO like a 
+few thousand people. 
+
+
+00:09:46,600 --> 00:09:48,680
+They will become richer because 
+the theorem will definitely 
+
+
+00:09:48,680 --> 00:09:52,920
+become richer because there's 
+going to be like more kind of 
+
+
+00:09:52,920 --> 00:09:58,600
+like value created for that. 
+So, but fundamentally, if you 
+
+
+00:09:59,040 --> 00:10:02,320
+want to build a system that 
+tries to be the most credible, 
+
+
+00:10:02,320 --> 00:10:09,200
+neutral and, and like trustless,
+the only solution is to for 
+
+
+00:10:09,280 --> 00:10:12,720
+everyone to use it is to give 
+everyone the value that they 
+
+
+00:10:12,720 --> 00:10:14,840
+produce. 
+And that became kind of the 
+
+
+00:10:14,840 --> 00:10:17,920
+initial kind of like insight for
+us that we can actually do that.
+
+
+00:10:18,360 --> 00:10:23,920
+And so we use identity inside 
+and we use the unique identity, 
+
+
+00:10:23,920 --> 00:10:26,920
+which is some other people call 
+proof of personhood or proof of 
+
+
+00:10:26,920 --> 00:10:31,480
+human on the consensus level. 
+And the, the way we think about 
+
+
+00:10:31,480 --> 00:10:37,080
+this is every consensus 
+mechanism is actually a, a 
+
+
+00:10:37,080 --> 00:10:39,680
+voting machine. 
+Proof of work. 
+
+
+00:10:39,680 --> 00:10:42,720
+People vote with CP us proof of 
+state, people vote with dollars.
+
+
+00:10:43,880 --> 00:10:47,440
+And but they all dismiss their 
+simple fact that actually the 
+
+
+00:10:47,440 --> 00:10:49,240
+whole system is built usually on
+trust. 
+
+
+00:10:49,240 --> 00:10:51,280
+It's not all purely cryptography
+and math. 
+
+
+00:10:52,280 --> 00:10:58,640
+Bitcoin white paper has the word
+honest I think 20 times or 
+
+
+00:10:58,640 --> 00:11:03,600
+something like that. 
+And he also he always talks 
+
+
+00:11:03,600 --> 00:11:05,960
+about like that the system is 
+for honest participants. 
+
+
+00:11:06,800 --> 00:11:09,680
+So honesty is very important. 
+If honesty didn't exist, Bitcoin
+
+
+00:11:09,680 --> 00:11:17,160
+would not exist. 
+So the for us, the, the system 
+
+
+00:11:17,360 --> 00:11:22,960
+works because we understood that
+proof of work and proof of stake
+
+
+00:11:22,960 --> 00:11:25,720
+are kind of proxies to the ideal
+voting system, which is 1 human 
+
+
+00:11:25,720 --> 00:11:28,480
+one vote. 
+And when you think about one 
+
+
+00:11:28,480 --> 00:11:31,160
+human one vote, and if you 
+actually can do that, you 
+
+
+00:11:31,160 --> 00:11:36,560
+dismiss the blockchain dilemma, 
+which people kind of like things
+
+
+00:11:36,560 --> 00:11:40,840
+these days as one of the 
+blockers that you cannot 
+
+
+00:11:40,840 --> 00:11:44,360
+actually surpass like specific 
+limitations. 
+
+
+00:11:45,120 --> 00:11:47,120
+And it allows you to scale the 
+system. 
+
+
+00:11:47,200 --> 00:11:50,960
+So thinking about like. 
+Because like like most attacks 
+
+
+00:11:50,960 --> 00:11:54,480
+on distribution, does this have 
+some grounding in in civil 
+
+
+00:11:54,480 --> 00:11:56,760
+based? 
+Yeah, I guess the the the, the 
+
+
+00:11:56,760 --> 00:11:59,360
+general problem of the 
+decentralized systems with 
+
+
+00:11:59,480 --> 00:12:01,400
+decentralized voting, you need 
+to know that the person didn't 
+
+
+00:12:01,400 --> 00:12:04,440
+vote more than one time. 
+This is why the core innovation 
+
+
+00:12:04,440 --> 00:12:11,240
+of of of Bitcoin exists. 
+So the and yeah. 
+
+
+00:12:11,240 --> 00:12:16,800
+And so the that's kind of like. 
+Alright, so then it becomes a 
+
+
+00:12:16,840 --> 00:12:19,080
+similar question of like, 
+there's a lot of lots on back 
+
+
+00:12:19,080 --> 00:12:20,440
+and like, can you do this? 
+So what? 
+
+
+00:12:20,440 --> 00:12:22,240
+What convinced what convinced 
+you that you could 
+
+
+00:12:22,240 --> 00:12:28,720
+cryptographically ensure that 
+you could pull together a system
+
+
+00:12:28,720 --> 00:12:31,600
+that cryptographically insured 
+one person was one Yeah, 
+
+
+00:12:31,960 --> 00:12:34,640
+account. 
+Well, it's important to say that
+
+
+00:12:34,640 --> 00:12:37,200
+we still haven't reached a 
+billion users, so we don't know 
+
+
+00:12:37,400 --> 00:12:40,320
+if we actually succeeded. 
+But supposingly that I have 
+
+
+00:12:40,320 --> 00:12:42,880
+thought about this for like a 
+really, really a lot of 
+
+
+00:12:43,080 --> 00:12:47,800
+sleepless nights. 
+I would say that I started to 
+
+
+00:12:47,800 --> 00:12:50,400
+think about this as a hacker 
+from the side of a hacker, like 
+
+
+00:12:51,600 --> 00:12:54,040
+if you're thinking about 
+security systems. 
+
+
+00:12:54,560 --> 00:12:56,920
+Adversarial. 
+Yeah, you think about like, how 
+
+
+00:12:56,920 --> 00:12:59,840
+would you hack it? 
+And so how would you not allow 
+
+
+00:12:59,840 --> 00:13:06,280
+others to hack it? 
+And so the, I, I think the one 
+
+
+00:13:06,280 --> 00:13:10,800
+of the interesting things is 
+like people know a lot of a lot 
+
+
+00:13:10,800 --> 00:13:18,160
+of ways on how to verify 
+someone, but none of those 
+
+
+00:13:18,320 --> 00:13:24,560
+solutions actually help you to 
+solve all of the things at the 
+
+
+00:13:24,560 --> 00:13:27,840
+same time, which is being 
+decentralized, being able to 
+
+
+00:13:27,840 --> 00:13:33,520
+have a simple UX, being able to 
+verify a billion people and. 
+
+
+00:13:33,680 --> 00:13:35,720
+Like an example would be like go
+down somewhere with your 
+
+
+00:13:35,720 --> 00:13:38,440
+passport and like. 
+Right, example of that is, is 
+
+
+00:13:38,440 --> 00:13:43,800
+that or like biometric device or
+like and privacy is very 
+
+
+00:13:43,800 --> 00:13:46,960
+important as well. 
+And, or, or there is like a 
+
+
+00:13:46,960 --> 00:13:52,040
+system called web of trust or 
+some other versions is like, 
+
+
+00:13:52,360 --> 00:13:55,120
+yeah, verify with your passport 
+or with any like government 
+
+
+00:13:55,120 --> 00:13:58,280
+identity. 
+So the government had any 
+
+
+00:13:58,280 --> 00:14:01,240
+problem is like you have a trust
+to, to a specific kind of party.
+
+
+00:14:01,640 --> 00:14:04,960
+So we cannot just focus on that 
+because at some point when it 
+
+
+00:14:04,960 --> 00:14:07,920
+become too big, governments 
+would be able to create fake 
+
+
+00:14:07,920 --> 00:14:10,160
+identities, which you don't want
+to happen. 
+
+
+00:14:11,080 --> 00:14:17,080
+And the what, what I realized is
+that there is no ideal solution.
+
+
+00:14:17,720 --> 00:14:21,440
+And but one of the things that I
+think a lot of founders dismiss 
+
+
+00:14:21,440 --> 00:14:24,560
+these days is like thinking 
+about heart problems and 
+
+
+00:14:24,560 --> 00:14:27,480
+thinking about like that it's 
+actually, there is a hard 
+
+
+00:14:27,480 --> 00:14:30,680
+problem. 
+It's actually might be curious 
+
+
+00:14:30,680 --> 00:14:32,840
+to think about how you can solve
+it rather than like dismisses 
+
+
+00:14:32,840 --> 00:14:35,920
+this like impossible, you know. 
+And so this is the path we 
+
+
+00:14:35,920 --> 00:14:38,720
+chose. 
+And we found a way to think 
+
+
+00:14:38,720 --> 00:14:45,960
+about this in a, in a kind of an
+analytical way where we could 
+
+
+00:14:45,960 --> 00:14:50,560
+combine multiple factors of 
+purification, all those known 
+
+
+00:14:50,560 --> 00:14:53,800
+like biometrics, like social 
+graphs and web of trust, like 
+
+
+00:14:53,840 --> 00:14:58,200
+verifiable credentials to a 
+single kind of like chain of 
+
+
+00:14:58,200 --> 00:15:00,840
+events. 
+And if you combine those, you 
+
+
+00:15:00,840 --> 00:15:04,320
+can attack one single kind of 
+factor. 
+
+
+00:15:04,800 --> 00:15:08,040
+But if you combine those 
+together, it's kind of becomes 
+
+
+00:15:08,040 --> 00:15:09,400
+really, really expensive to 
+attack. 
+
+
+00:15:10,000 --> 00:15:13,480
+So it's AI mean it like a lot of
+things that grow in crypto into 
+
+
+00:15:13,480 --> 00:15:17,680
+central because it becomes as 
+probabilistic yes, approach 
+
+
+00:15:17,680 --> 00:15:22,920
+where it's you may not have 
+perfectly, you know, proof that 
+
+
+00:15:22,920 --> 00:15:25,920
+that's one person, but it's is 
+it get you can get it to where 
+
+
+00:15:25,920 --> 00:15:27,600
+it's approaching approaching 
+impossible. 
+
+
+00:15:27,680 --> 00:15:31,480
+I would say it's impossible to 
+say with certainty 100% ever 
+
+
+00:15:31,480 --> 00:15:35,280
+because we live in a in a high 
+entropy world. 
+
+
+00:15:36,200 --> 00:15:42,160
+So yeah, the, but it's, it's 
+always about the cost. 
+
+
+00:15:42,400 --> 00:15:48,520
+And I believe that the future of
+proving something online is 
+
+
+00:15:48,560 --> 00:15:50,640
+never absolute. 
+It's always a probability. 
+
+
+00:15:50,920 --> 00:15:53,560
+So are you human or not is a 
+probabilistic question. 
+
+
+00:15:54,440 --> 00:15:57,520
+Yeah, OK. 
+And what, what got you to 
+
+
+00:15:57,520 --> 00:16:00,480
+confidence that you'd come up 
+with a system that 
+
+
+00:16:00,480 --> 00:16:03,760
+probabilistically, you know, 
+resolved that question? 
+
+
+00:16:04,160 --> 00:16:11,640
+Yeah, we thought about like step
+by step, like OK, but the reason
+
+
+00:16:11,640 --> 00:16:17,720
+biometrics, for example, the 
+biometrics, there are multiple 
+
+
+00:16:17,720 --> 00:16:20,440
+ways of doing biometrics. 
+Like if you if you say if you, 
+
+
+00:16:20,520 --> 00:16:23,000
+if you if you take your phone 
+and take a front camera of your 
+
+
+00:16:23,000 --> 00:16:27,640
+phone and scan your face, there 
+is a you you actually can create
+
+
+00:16:27,640 --> 00:16:30,360
+a uniqueness, but in a small 
+cluster of people. 
+
+
+00:16:31,560 --> 00:16:36,720
+There's some other ways of like 
+hacking this, but the then the 
+
+
+00:16:36,720 --> 00:16:39,480
+question becomes like, OK, if 
+you, if you can do this for a 
+
+
+00:16:39,480 --> 00:16:41,760
+small cluster of people, how can
+you make it for for a bigger 
+
+
+00:16:41,760 --> 00:16:44,600
+cluster of people? 
+And, and to make it for a bigger
+
+
+00:16:44,600 --> 00:16:46,480
+cluster of people, you need to 
+take the whole humanity and 
+
+
+00:16:46,560 --> 00:16:49,160
+clusterize it somehow. 
+How can you deterministically 
+
+
+00:16:49,160 --> 00:16:53,360
+clusterize the humanity? 
+Well, there are actually 
+
+
+00:16:53,360 --> 00:16:55,520
+multiple ways of doing that. 
+One of the things that most 
+
+
+00:16:55,520 --> 00:16:59,440
+people have, and it's quite 
+deterministic and you cannot 
+
+
+00:16:59,440 --> 00:17:03,360
+change it is your birthday. 
+Now the question is, OK, if you 
+
+
+00:17:03,360 --> 00:17:05,280
+cluster as people based on your 
+birth date, how can you make 
+
+
+00:17:05,280 --> 00:17:08,480
+sure that the birthday that 
+people tell you is actually the 
+
+
+00:17:08,520 --> 00:17:12,800
+the right birthday? 
+So, and we found the answer for 
+
+
+00:17:12,800 --> 00:17:14,359
+that. 
+And then the question is like, 
+
+
+00:17:14,359 --> 00:17:18,119
+OK, if you cluster as other 
+people and you know that they're
+
+
+00:17:18,119 --> 00:17:21,280
+they come from the right date, 
+how can you make sure that they 
+
+
+00:17:21,920 --> 00:17:27,319
+did not use different faces of 
+their friends for different 
+
+
+00:17:27,319 --> 00:17:29,840
+dates, birthdays? 
+So they can like create multiple
+
+
+00:17:29,840 --> 00:17:32,520
+combinations and have basically 
+unlimited kind of like. 
+
+
+00:17:33,040 --> 00:17:35,480
+And we found the answer for 
+that, that actually the answer 
+
+
+00:17:35,480 --> 00:17:38,920
+for that is, is social graph, 
+which can your friends can 
+
+
+00:17:38,920 --> 00:17:40,400
+confirm that this is actually 
+you? 
+
+
+00:17:42,320 --> 00:17:45,560
+And there is like a game of 
+theory incentive system inside 
+
+
+00:17:45,560 --> 00:17:49,680
+for that. 
+And then in the end, like we 
+
+
+00:17:49,680 --> 00:17:53,960
+have like thought about this and
+like, OK, can we make this as 
+
+
+00:17:53,960 --> 00:17:58,280
+simple so people actually would 
+do this and it would be like low
+
+
+00:17:58,280 --> 00:18:02,600
+friction and they would be quite
+easy to onboard other people. 
+
+
+00:18:02,600 --> 00:18:08,040
+And so and and we found the 
+answer for that. 
+
+
+00:18:08,120 --> 00:18:10,000
+Yeah, 'cause you're already, I 
+mean, you're already on a cost 
+
+
+00:18:10,000 --> 00:18:12,800
+consumer where like what the one
+end of the spectrum is like 
+
+
+00:18:12,800 --> 00:18:15,280
+going and paying someone to 
+verify everybody. 
+
+
+00:18:15,280 --> 00:18:17,560
+And so like that's, this is 
+always this constraint of your 
+
+
+00:18:17,560 --> 00:18:21,200
+system is that you need to 
+onboard everybody and do it in a
+
+
+00:18:21,280 --> 00:18:26,040
+cost, not cost prohibitive way. 
+So it's very, I mean, it sounds 
+
+
+00:18:26,040 --> 00:18:31,480
+like the steps were just very 
+just finding bottlenecks and 
+
+
+00:18:31,760 --> 00:18:33,240
+yeah, it's. 
+Kind of like, it's kind of like 
+
+
+00:18:33,280 --> 00:18:39,880
+a step by step approach. 
+And I wouldn't say that I, I 
+
+
+00:18:39,880 --> 00:18:43,920
+would, I wouldn't say that this 
+approach is kind of like as a 
+
+
+00:18:43,920 --> 00:18:48,920
+perfectionist engineer. 
+I, I would like 100% love it. 
+
+
+00:18:49,440 --> 00:18:52,880
+There are a lot of like things 
+that I don't like about it, but 
+
+
+00:18:52,880 --> 00:18:54,800
+I like talking to a lot of 
+people. 
+
+
+00:18:55,920 --> 00:18:58,520
+I don't think there is. 
+There is like another solution 
+
+
+00:18:58,840 --> 00:19:10,280
+that would kind of attribute to 
+the levels of our requirements. 
+
+
+00:19:11,120 --> 00:19:13,920
+And then you then you also know 
+that like you're not entirely 
+
+
+00:19:13,920 --> 00:19:17,200
+sure until it's at scale because
+there's, you know, this 
+
+
+00:19:17,200 --> 00:19:20,440
+clustering all, all, all these, 
+all these things are, are, are a
+
+
+00:19:20,440 --> 00:19:25,040
+function of number of people on 
+the system and collisions are 
+
+
+00:19:25,040 --> 00:19:27,640
+the like, right. 
+Well, there are there are 
+
+
+00:19:27,640 --> 00:19:30,120
+possible collisions. 
+We we social graph actually 
+
+
+00:19:30,120 --> 00:19:32,400
+helps you to solve collisions. 
+Other are like a lot of corner 
+
+
+00:19:32,400 --> 00:19:33,760
+cases. 
+When you think about scalability
+
+
+00:19:33,760 --> 00:19:37,080
+of 280 billion people and how to
+make it autom automized, because
+
+
+00:19:37,080 --> 00:19:41,360
+like a lot of like corner cases 
+in centralized systems are being
+
+
+00:19:41,360 --> 00:19:47,560
+solved manually by people. 
+So here is just going to be also
+
+
+00:19:47,560 --> 00:19:51,280
+people, but they're going to be 
+in a like, in a decentralized 
+
+
+00:19:51,280 --> 00:19:54,240
+network, being able to kind of 
+like vote for their decisions. 
+
+
+00:19:56,000 --> 00:20:01,640
+The, the, the important thing 
+here is also like, if you 
+
+
+00:20:01,640 --> 00:20:04,280
+actually can technically do 
+this, like what would be the 
+
+
+00:20:05,000 --> 00:20:09,680
+motivation of people doing that?
+And so as I coming back to the 
+
+
+00:20:10,160 --> 00:20:14,920
+initial conversation, this value
+that is being produced inside of
+
+
+00:20:14,920 --> 00:20:18,520
+the network is being represented
+in in in a form of an Ln coin. 
+
+
+00:20:18,840 --> 00:20:21,800
+And Ln coin is being given to 
+people for verifying who they 
+
+
+00:20:21,800 --> 00:20:25,640
+are. 
+Network becomes more mature. 
+
+
+00:20:25,640 --> 00:20:28,680
+The Ln coin value becomes more 
+mature. 
+
+
+00:20:28,680 --> 00:20:33,440
+Mature based on Matkov's Law. 
+If you're familiar with Matkov's
+
+
+00:20:33,440 --> 00:20:38,600
+Law. 
+So the and over time. 
+
+
+00:20:38,600 --> 00:20:41,400
+Weights of the the The value of 
+the network is the square of 
+
+
+00:20:41,400 --> 00:20:44,880
+the. 
+Right logarithm of the. 
+
+
+00:20:45,880 --> 00:20:48,560
+Number of participants, right? 
+So it grows. 
+
+
+00:20:48,680 --> 00:20:55,680
+Yeah, it grows exponentially and
+and we actually can see that in 
+
+
+00:20:55,680 --> 00:20:59,360
+in form of like Facebook shares 
+that is being distributed to 
+
+
+00:20:59,360 --> 00:21:02,040
+Shell shareholders. 
+With more users are coming to 
+
+
+00:21:02,040 --> 00:21:05,440
+Facebook, obviously there is 
+more utility and we need to 
+
+
+00:21:05,440 --> 00:21:09,840
+build this more utility inside 
+of the inside of the system so. 
+
+
+00:21:10,120 --> 00:21:12,440
+And then so all right, so this 
+is like a separate thing. 
+
+
+00:21:12,440 --> 00:21:15,200
+Now you, you have, you feel like
+you've gotten a confidence in 
+
+
+00:21:15,200 --> 00:21:19,640
+that you have a, a method for 
+verifying people and you and you
+
+
+00:21:19,640 --> 00:21:23,720
+think that this should this sort
+of system works best and is if 
+
+
+00:21:23,720 --> 00:21:26,600
+it lives in the Commons 
+effectively and is owned by all 
+
+
+00:21:26,600 --> 00:21:29,960
+the participants. 
+And now you have like a crypto 
+
+
+00:21:29,960 --> 00:21:31,960
+economic system to design on 
+your hands. 
+
+
+00:21:31,960 --> 00:21:34,200
+Like how did you approach that? 
+I mean, this is a whole 
+
+
+00:21:34,200 --> 00:21:37,320
+different type of engineering 
+and thinking about problem 
+
+
+00:21:37,320 --> 00:21:39,760
+solving and that it's perhaps 
+emergent, right? 
+
+
+00:21:40,080 --> 00:21:41,920
+Yeah. 
+Yeah. 
+
+
+00:21:41,960 --> 00:21:46,320
+Well, like crypto economics is 
+actually very interesting. 
+
+
+00:21:47,440 --> 00:21:53,560
+It's very, it's very hard these 
+days to go against the status 
+
+
+00:21:53,560 --> 00:21:56,200
+quo. 
+And I think one of the things we
+
+
+00:21:56,200 --> 00:22:01,400
+did is like we did a lot of 
+unique decisions that are not 
+
+
+00:22:01,400 --> 00:22:04,880
+approved by the current like 
+market conditions and how like 
+
+
+00:22:04,880 --> 00:22:08,560
+the coins should be launched. 
+The thing is a lot of people are
+
+
+00:22:08,560 --> 00:22:13,360
+launching coins, they become 
+rich, but their protocols are 
+
+
+00:22:13,360 --> 00:22:17,360
+ultimately never reached the 
+scale to be as useful as we want
+
+
+00:22:17,360 --> 00:22:21,680
+the protocol to be. 
+And so if we if we haven't seen 
+
+
+00:22:21,680 --> 00:22:24,080
+that, then the question is like 
+then probably something is wrong
+
+
+00:22:24,720 --> 00:22:28,000
+and people are not asking that 
+question like people just doing 
+
+
+00:22:28,000 --> 00:22:30,640
+what what they what others are 
+doing and it. 
+
+
+00:22:30,640 --> 00:22:32,280
+Lives in tension with people 
+cared. 
+
+
+00:22:32,280 --> 00:22:34,760
+Like perhaps the thing that made
+them rich got people to care 
+
+
+00:22:34,760 --> 00:22:36,080
+about the network in the 1st 
+place. 
+
+
+00:22:36,080 --> 00:22:37,960
+So you're like balancing. 
+That's right. 
+
+
+00:22:38,120 --> 00:22:39,200
+You need to balance it. 
+Yeah. 
+
+
+00:22:39,520 --> 00:22:44,240
+The the, the, the, the main 
+problem that we we saw is that 
+
+
+00:22:46,040 --> 00:22:50,640
+most of the networks out there 
+are giving more. 
+
+
+00:22:50,640 --> 00:22:54,760
+Actually I think all of them are
+giving value, most of the value 
+
+
+00:22:54,760 --> 00:22:58,320
+to early adopters. 
+That is a very limited amount of
+
+
+00:22:58,320 --> 00:23:00,240
+people. 
+For example, if you take 
+
+
+00:23:00,240 --> 00:23:06,920
+Bitcoin, the people who have 
+mined Bitcoin in the first like 
+
+
+00:23:07,040 --> 00:23:11,240
+4 years of existing of the 
+network are going to be there 
+
+
+00:23:11,560 --> 00:23:14,640
+and some of them are already the
+richest people in the world. 
+
+
+00:23:15,680 --> 00:23:19,680
+And your children or me who was 
+like born like 5 to 10 years 
+
+
+00:23:19,680 --> 00:23:25,320
+later than I, I when I could 
+actually buy some Bitcoin, I 
+
+
+00:23:25,320 --> 00:23:27,560
+never going to be able to have 
+that opportunity. 
+
+
+00:23:28,160 --> 00:23:30,880
+So that is not, I believe like 
+quite fair. 
+
+
+00:23:30,880 --> 00:23:34,240
+But at the same time, it creates
+this huge kind of like belief 
+
+
+00:23:34,240 --> 00:23:37,280
+for early adopters and being 
+able to to propagate the. 
+
+
+00:23:37,840 --> 00:23:42,280
+Yeah, it's both. 
+The the, the, the distribution 
+
+
+00:23:42,280 --> 00:23:46,040
+for the network to maximize 
+utility at scale is like 
+
+
+00:23:46,160 --> 00:23:53,040
+misaligned with the actual 
+utility of like, like the the 
+
+
+00:23:53,040 --> 00:23:55,240
+earlier adopters are higher 
+utility in terms of getting the 
+
+
+00:23:55,360 --> 00:23:58,760
+network off the ground, but then
+suddenly not anymore once it, 
+
+
+00:23:58,760 --> 00:24:01,200
+once it reaches some threshold. 
+So it's like, so that you're, 
+
+
+00:24:01,400 --> 00:24:04,400
+you're finding this needle of 
+like, how do I figure out what I
+
+
+00:24:04,400 --> 00:24:07,680
+want to be on the other side 
+walls while not risking no one 
+
+
+00:24:07,680 --> 00:24:09,400
+caring? 
+So the the the. 
+
+
+00:24:10,800 --> 00:24:13,840
+I think it's pretty clear in 
+terms of how to create a new 
+
+
+00:24:13,840 --> 00:24:16,400
+store of value and Bitcoin and 
+so on. 
+
+
+00:24:16,400 --> 00:24:19,480
+And Ethereum have shown that 
+like you, it's, it's, it's very 
+
+
+00:24:19,520 --> 00:24:22,920
+understandable how to create 
+store of value, how to make it 
+
+
+00:24:23,000 --> 00:24:25,320
+grow over time. 
+Just need to shrink the supply 
+
+
+00:24:25,320 --> 00:24:31,760
+over time. 
+The but to be able to do 
+
+
+00:24:31,760 --> 00:24:37,400
+something more than that, you 
+need to think about how to give 
+
+
+00:24:37,400 --> 00:24:42,120
+more value to bigger number of 
+people and how to kind of like 
+
+
+00:24:42,280 --> 00:24:46,400
+have the inflation rates 
+sustainable over time. 
+
+
+00:24:46,600 --> 00:24:49,360
+And one of the things that Ellen
+does that it don't, I haven't 
+
+
+00:24:49,360 --> 00:24:51,480
+seen any other network to do is 
+because we have the unique 
+
+
+00:24:51,480 --> 00:24:53,240
+identity. 
+So we know actually how many 
+
+
+00:24:53,240 --> 00:24:54,680
+participants there are in the 
+network. 
+
+
+00:24:55,240 --> 00:25:02,840
+We can we can have a 
+deterministic supply based on 
+
+
+00:25:03,240 --> 00:25:06,640
+packed basically to the amount 
+of users in the network. 
+
+
+00:25:07,080 --> 00:25:09,160
+And we can do this in a 
+automated way. 
+
+
+00:25:09,160 --> 00:25:11,280
+So there is no kind of like 
+central authority that is like 
+
+
+00:25:11,280 --> 00:25:13,880
+issuing this currency. 
+So it's all a protocol based 
+
+
+00:25:13,880 --> 00:25:19,000
+currency. 
+OK, I guess switching gears 
+
+
+00:25:19,000 --> 00:25:22,760
+slightly like they're, you know,
+in your early days of working on
+
+
+00:25:22,760 --> 00:25:25,760
+social networks, like the 
+identity probably arises based 
+
+
+00:25:25,760 --> 00:25:30,680
+on just this bot problem. 
+And now we have AI and, and the 
+
+
+00:25:30,680 --> 00:25:35,360
+entire thing has gotten way 
+worse and crazier and, and, and 
+
+
+00:25:35,360 --> 00:25:40,080
+it's even more complicated in 
+that these, these these agents 
+
+
+00:25:40,080 --> 00:25:44,240
+feel a little bit more like real
+entities as opposed to just 
+
+
+00:25:44,600 --> 00:25:47,480
+wrote bots. 
+And so like, how like when, when
+
+
+00:25:47,480 --> 00:25:50,320
+you think about, you know, like,
+I guess tie this back a little 
+
+
+00:25:50,320 --> 00:25:53,040
+bit to like what's going on in 
+the AI and like, what are you 
+
+
+00:25:53,040 --> 00:25:55,440
+thinking about when you're 
+building alien relative to 
+
+
+00:25:55,920 --> 00:25:58,160
+agents being everywhere? 
+Are they participants in the 
+
+
+00:25:58,160 --> 00:25:59,760
+system? 
+Are they more things? 
+
+
+00:26:00,040 --> 00:26:02,400
+Are they just something you need
+to defend against as a more 
+
+
+00:26:02,400 --> 00:26:04,960
+aggressive Sybil or you know 
+what? 
+
+
+00:26:05,280 --> 00:26:07,360
+Yeah. 
+Well, first of all, I haven't 
+
+
+00:26:07,360 --> 00:26:13,000
+seen yet a actual agent that I 
+would be able to say, yeah, this
+
+
+00:26:13,000 --> 00:26:15,840
+is like a smart thing that can 
+do a lot of things, you know, 
+
+
+00:26:15,880 --> 00:26:17,840
+so. 
+There's another level to the, I 
+
+
+00:26:17,840 --> 00:26:19,880
+guess the turn. 
+There's a lot of people talking 
+
+
+00:26:19,880 --> 00:26:22,560
+about that and I haven't seen a.
+Project but we could but at 
+
+
+00:26:22,560 --> 00:26:25,960
+least like you could it feels 
+much more, but it's definitely 
+
+
+00:26:25,960 --> 00:26:27,640
+possible that. 
+It's going to be, it's going to 
+
+
+00:26:27,640 --> 00:26:30,120
+be, it's going to happen. 
+We're definitely on the trend of
+
+
+00:26:30,120 --> 00:26:37,400
+like over kind of like hyping 
+the the term. 
+
+
+00:26:38,120 --> 00:26:45,680
+But the interesting thing about 
+agents is we can apply the 
+
+
+00:26:45,680 --> 00:26:50,680
+scales of apply the compound 
+effects of of and and 
+
+
+00:26:50,680 --> 00:26:59,320
+scalability of AI and how they, 
+it, it moves and how quickly 
+
+
+00:26:59,320 --> 00:27:04,840
+becomes like smarter and smarter
+to, to agents and think that 
+
+
+00:27:04,840 --> 00:27:12,200
+agents are actually just kind of
+like software engineering tools 
+
+
+00:27:12,760 --> 00:27:16,400
+with intelligence inside. 
+So over time, we definitely 
+
+
+00:27:16,800 --> 00:27:21,800
+going to be able to build those 
+tools that are becomes much more
+
+
+00:27:21,800 --> 00:27:28,640
+autonomous and can do many, many
+more things that humans cannot 
+
+
+00:27:28,640 --> 00:27:34,440
+do. 
+And the when that when that's 
+
+
+00:27:34,440 --> 00:27:38,320
+going to happen, I think the 
+world is not ready because 
+
+
+00:27:38,480 --> 00:27:41,240
+again, I've seen what's possible
+with like age every bots that 
+
+
+00:27:41,240 --> 00:27:44,840
+one person can do. 
+Actually, Russia is still using 
+
+
+00:27:44,880 --> 00:27:49,680
+Kremlin bots for propagating a 
+lot of misinformation and those 
+
+
+00:27:49,680 --> 00:27:52,960
+and then I and they are using 
+real people behind those. 
+
+
+00:27:53,880 --> 00:27:57,440
+So imagine that you now don't 
+need people because people are a
+
+
+00:27:57,440 --> 00:28:00,080
+problem. 
+You can just do this on your 
+
+
+00:28:00,080 --> 00:28:01,760
+own. 
+Like you can one agent that 
+
+
+00:28:01,760 --> 00:28:04,880
+you're going to manage like 1000
+agents, that's each going to 
+
+
+00:28:04,880 --> 00:28:07,200
+manage another, manage another 
+like 1000 agents, right. 
+
+
+00:28:07,440 --> 00:28:13,480
+So, and agents are definitely 
+going to be part of the society 
+
+
+00:28:14,160 --> 00:28:20,160
+and we definitely will start 
+treating them as some other 
+
+
+00:28:20,160 --> 00:28:27,840
+entities in our society. 
+And saying that like this is bad
+
+
+00:28:27,960 --> 00:28:31,800
+is kind of like thinking against
+like the technology and 
+
+
+00:28:31,800 --> 00:28:36,240
+progress. 
+But how can we apply what we 
+
+
+00:28:36,240 --> 00:28:41,400
+know about trust and, and, and, 
+and cryptography to those 
+
+
+00:28:41,400 --> 00:28:44,720
+systems to be able to propagate 
+trust and actually be able to 
+
+
+00:28:44,720 --> 00:28:52,360
+use those agents to help humans 
+rather than like being to treat 
+
+
+00:28:52,360 --> 00:28:56,680
+them like in a bad way. 
+So I believe that Ellen is 
+
+
+00:28:56,680 --> 00:29:02,320
+actually the solution to that 
+because human identity, agent 
+
+
+00:29:02,320 --> 00:29:05,800
+identity, agent identity is 
+actually much easier in some 
+
+
+00:29:05,800 --> 00:29:07,240
+ways. 
+In some ways it's harder. 
+
+
+00:29:07,560 --> 00:29:13,200
+But the you can link people, 
+people's identities and an agent
+
+
+00:29:13,200 --> 00:29:15,920
+identities. 
+And now you have a cryptographic
+
+
+00:29:15,920 --> 00:29:19,240
+proof that some specific agent 
+is acting on behalf of a real 
+
+
+00:29:19,240 --> 00:29:25,040
+human, which is, I think very, 
+very valuable because now as a 
+
+
+00:29:25,040 --> 00:29:31,400
+website owner, you, you will not
+be able to you, you'll be 
+
+
+00:29:31,400 --> 00:29:33,920
+welcomed to, to, to get, to get 
+an agent from a real human. 
+
+
+00:29:33,920 --> 00:29:36,720
+Because it's kind of like, it's 
+almost like in a human coming to
+
+
+00:29:36,720 --> 00:29:41,680
+your website rather than a 
+random bot that tries to like 
+
+
+00:29:41,680 --> 00:29:44,240
+scam you or something like that.
+So persistent reputation that 
+
+
+00:29:44,240 --> 00:29:47,200
+can be inheritable to agents is 
+another concept. 
+
+
+00:29:47,240 --> 00:29:52,200
+And giving permissions, custom 
+permissions to agents for like 
+
+
+00:29:52,200 --> 00:29:58,960
+what data they can use of yours 
+or what like money access they 
+
+
+00:29:58,960 --> 00:30:03,560
+have and and different things 
+like that is another kind of 
+
+
+00:30:03,560 --> 00:30:07,760
+like layer on top of it. 
+I guess again, so you're 
+
+
+00:30:07,760 --> 00:30:12,160
+slightly so like like AI, you 
+know, is changing a lot of how 
+
+
+00:30:12,160 --> 00:30:14,120
+software gets written. 
+You're on a software. 
+
+
+00:30:14,320 --> 00:30:16,240
+What does that look at like 
+internally Alien? 
+
+
+00:30:16,240 --> 00:30:19,080
+Is it like kind of up to the 
+people on your team decide what 
+
+
+00:30:19,080 --> 00:30:20,880
+they want to use? 
+You have to like an imperative 
+
+
+00:30:20,880 --> 00:30:24,400
+the people start using more AI 
+based coding tools or what's 
+
+
+00:30:24,400 --> 00:30:25,720
+the. 
+Oh, that's very interesting 
+
+
+00:30:25,720 --> 00:30:28,960
+topic. 
+We are currently like one of my 
+
+
+00:30:28,960 --> 00:30:34,280
+kind of like first employees, 
+one of my closest actually 
+
+
+00:30:34,280 --> 00:30:41,240
+friends is constantly pushing me
+everyday that I'm not using AI 
+
+
+00:30:41,240 --> 00:30:44,520
+enough. 
+And what we started doing is we 
+
+
+00:30:44,520 --> 00:30:49,400
+started thinking about how we 
+how can we create like systems 
+
+
+00:30:49,400 --> 00:30:52,440
+and specifications for the 
+protocol for the products that 
+
+
+00:30:52,440 --> 00:30:56,880
+we're building using AI to be 
+able to have a smaller team 
+
+
+00:30:56,880 --> 00:31:02,120
+count and and be able to build 
+more and more efficiently than 
+
+
+00:31:02,160 --> 00:31:03,760
+big companies. 
+I don't think that a lot of 
+
+
+00:31:03,760 --> 00:31:06,240
+people are doing that. 
+I talk to a lot of people and I 
+
+
+00:31:06,240 --> 00:31:09,440
+haven't seen many of them doing 
+anything like that. 
+
+
+00:31:09,440 --> 00:31:14,000
+The interesting fact here is as 
+a developer and as as a non 
+
+
+00:31:14,000 --> 00:31:18,480
+developer, as a product manager,
+you both can use those tools and
+
+
+00:31:18,480 --> 00:31:20,320
+I don't think that a lot of 
+product managers have thought 
+
+
+00:31:20,320 --> 00:31:23,680
+about this. 
+Well, I mean, because you're a 
+
+
+00:31:23,680 --> 00:31:27,400
+both, you both are a team of 
+developer of both developers and
+
+
+00:31:27,400 --> 00:31:30,080
+have a party products developer 
+facing, right. 
+
+
+00:31:30,080 --> 00:31:33,360
+So I think imagining, thinking 
+through how development is is 
+
+
+00:31:33,360 --> 00:31:35,600
+happening is important on both 
+sides. 
+
+
+00:31:36,960 --> 00:31:44,400
+And do you think that I guess is
+that does that inform like how 
+
+
+00:31:44,400 --> 00:31:46,280
+you're making decisions about 
+how people might integrate? 
+
+
+00:31:46,280 --> 00:31:50,440
+Like are you trying to think 
+through what what is going to 
+
+
+00:31:50,440 --> 00:31:52,680
+happen with the next generation 
+developers, how they're going to
+
+
+00:31:52,680 --> 00:31:55,400
+integrate and and build on top 
+of your network? 
+
+
+00:31:57,160 --> 00:31:59,240
+Yeah, we definitely think about 
+that. 
+
+
+00:32:02,240 --> 00:32:06,720
+I we, we actually would, we like
+experimenting a lot like 
+
+
+00:32:06,720 --> 00:32:09,320
+different things that we build 
+inside for ourselves. 
+
+
+00:32:09,320 --> 00:32:13,160
+And then we're thinking, how can
+others utilize that? 
+
+
+00:32:14,640 --> 00:32:16,480
+And if there's something like. 
+It's like. 
+
+
+00:32:16,480 --> 00:32:19,080
+If you find it useful, that's 
+probably makes sense. 
+
+
+00:32:19,160 --> 00:32:22,360
+Certainly as well. 
+Yeah, yeah, yeah, yeah. 
+
+
+00:32:22,360 --> 00:32:25,560
+I don't think we have. 
+I, I I have too many things to 
+
+
+00:32:25,560 --> 00:32:27,920
+share here. 
+How do you, how do you balance 
+
+
+00:32:29,520 --> 00:32:30,600
+building? 
+Building? 
+
+
+00:32:30,600 --> 00:32:32,520
+I mean, 'cause it's like, I 
+think that like what I, what I 
+
+
+00:32:32,520 --> 00:32:35,200
+can hear is that there's, 
+there's a lot of things that 
+
+
+00:32:35,200 --> 00:32:38,680
+like, you know, the, the current
+generation models are very good 
+
+
+00:32:38,680 --> 00:32:40,240
+off the shelf. 
+Like they're well represented in
+
+
+00:32:40,240 --> 00:32:42,520
+the data set. 
+They can go spit out like a one 
+
+
+00:32:42,520 --> 00:32:45,840
+off CRUD application fairly 
+quickly. 
+
+
+00:32:46,120 --> 00:32:48,600
+There are things where it's much
+harder to get it to do what you 
+
+
+00:32:48,600 --> 00:32:51,200
+want. 
+It probably can, but the 
+
+
+00:32:51,200 --> 00:32:57,400
+decision making around what what
+to build is kind of lost on on 
+
+
+00:32:57,440 --> 00:33:01,520
+the AI by default because a lot 
+of a lot of what actual human 
+
+
+00:33:01,520 --> 00:33:04,640
+doing is pruning what not to do 
+before they start writing. 
+
+
+00:33:04,640 --> 00:33:08,200
+And so that means that like you 
+could spend a lot of time 
+
+
+00:33:08,200 --> 00:33:11,200
+writing a bunch of harnesses for
+your internal coding practices, 
+
+
+00:33:11,560 --> 00:33:14,360
+but you also could just wait to 
+see if the next generation's 
+
+
+00:33:14,360 --> 00:33:15,960
+better. 
+And like, like is that about, is
+
+
+00:33:15,960 --> 00:33:17,920
+that something you think about 
+in terms of balancing? 
+
+
+00:33:17,920 --> 00:33:19,400
+Like how much? 
+How much to like? 
+
+
+00:33:19,800 --> 00:33:21,320
+How many? 
+How many cycles spend on 
+
+
+00:33:21,320 --> 00:33:25,920
+internal tools? 
+Yeah, well, there are some 
+
+
+00:33:25,920 --> 00:33:29,480
+fundamental things that I think 
+are not going to change very 
+
+
+00:33:29,480 --> 00:33:35,640
+soon with like models, like for 
+example, memory is the is the 
+
+
+00:33:35,640 --> 00:33:38,240
+part that everyone dismisses 
+right now. 
+
+
+00:33:38,240 --> 00:33:40,920
+But they will need to start 
+thinking about this more because
+
+
+00:33:40,920 --> 00:33:43,840
+this is a fundamental thing. 
+And we, for example, thought 
+
+
+00:33:43,840 --> 00:33:46,680
+about this because different 
+things. 
+
+
+00:33:46,680 --> 00:33:54,640
+But the, the, the interesting 
+thing I feel like is if you look
+
+
+00:33:54,640 --> 00:34:04,600
+at Office 4.5, it is a extremely
+intelligent model that you 
+
+
+00:34:04,600 --> 00:34:10,320
+actually don't use enough as a 
+developer or product manager at 
+
+
+00:34:10,320 --> 00:34:14,120
+all. 
+Like it is very nuanced. 
+
+
+00:34:14,120 --> 00:34:18,880
+Like how can you use it to make 
+it actually to be able to 
+
+
+00:34:18,880 --> 00:34:21,199
+utilize like at least 80% of 
+what it can do? 
+
+
+00:34:21,679 --> 00:34:23,960
+So a lot of people actually 
+don't don't need that much of 
+
+
+00:34:23,960 --> 00:34:26,159
+intelligence for, for their, for
+their regular tasks. 
+
+
+00:34:28,239 --> 00:34:34,280
+The but I think it's quite clear
+when you're, when you're in a 
+
+
+00:34:34,280 --> 00:34:37,920
+space and you and you talk to a 
+lot of people and you like try 
+
+
+00:34:37,920 --> 00:34:39,520
+different products and you see 
+what's going on. 
+
+
+00:34:39,679 --> 00:34:42,560
+It's kind of you, you can 
+extrapolate in terms of what's 
+
+
+00:34:42,560 --> 00:34:44,600
+going to happen in the next like
+6 to 12 months. 
+
+
+00:34:45,480 --> 00:34:51,040
+And then the question is like 
+what's going to happen after? 
+
+
+00:34:51,199 --> 00:34:52,880
+And then this is like usually a 
+guess. 
+
+
+00:34:53,040 --> 00:34:54,880
+And, and that is the most 
+interesting question. 
+
+
+00:34:55,239 --> 00:34:57,720
+And if, if, because if that is 
+going to happen, then you can 
+
+
+00:34:57,720 --> 00:34:59,800
+build for this right now and 
+you'll be ready in 12 months 
+
+
+00:34:59,800 --> 00:35:01,880
+rather than like if it's going 
+to happen in six months, you're 
+
+
+00:35:01,880 --> 00:35:04,320
+kind of already late. 
+Yeah, that makes sense. 
+
+
+00:35:04,320 --> 00:35:07,320
+It is so kind of like you do 
+have to bed around on the line 
+
+
+00:35:07,320 --> 00:35:09,400
+of sight and there's like timing
+risk and all this stuff. 
+
+
+00:35:10,520 --> 00:35:11,280
+What? 
+So what? 
+
+
+00:35:11,280 --> 00:35:12,960
+What's like what's next for 
+Alien? 
+
+
+00:35:12,960 --> 00:35:15,040
+What should we, what should we 
+be looking forward to? 
+
+
+00:35:15,840 --> 00:35:18,080
+There are a lot of cool things 
+that are coming soon. 
+
+
+00:35:18,440 --> 00:35:21,200
+Well, first, so we just launched
+the main net, it's phase zero. 
+
+
+00:35:21,520 --> 00:35:25,920
+There are multiple phases about 
+how we are rolling out the 
+
+
+00:35:25,920 --> 00:35:29,240
+network. 
+So Phase 1 is coming, then Phase
+
+
+00:35:29,240 --> 00:35:37,400
+2L like middle next year, this 
+year 2026, then the L in coin 
+
+
+00:35:37,400 --> 00:35:41,280
+market. 
+So is kind of like being rolled 
+
+
+00:35:41,280 --> 00:35:44,680
+out in the process right now. 
+Some people can already buy it, 
+
+
+00:35:44,680 --> 00:35:51,200
+sell it and the we have given an
+integration with Solana. 
+
+
+00:35:51,280 --> 00:35:54,760
+So proof of person who exists in
+Solana and we are actually 
+
+
+00:35:54,760 --> 00:35:57,600
+creating a lot of a lot of 
+different really cool projects 
+
+
+00:35:57,600 --> 00:36:04,320
+and products as like use cases 
+inside of the LNA that are 
+
+
+00:36:04,320 --> 00:36:07,080
+coming soon. 
+And we are going to be releasing
+
+
+00:36:07,080 --> 00:36:13,160
+them like every week or so and 
+just scaling and and and and one
+
+
+00:36:13,160 --> 00:36:14,800
+use around this. 
+Awesome. 
+
+
+00:36:15,000 --> 00:36:17,400
+Well, that all sounds really 
+exciting. 
+
+
+00:36:17,400 --> 00:36:19,160
+So I don't know. 
+This has been really 
+
+
+00:36:19,160 --> 00:36:20,760
+fascinating. 
+Thank you for joining me. 
+
+
+00:36:21,000 --> 00:36:22,440
+Thank you so much for having us.

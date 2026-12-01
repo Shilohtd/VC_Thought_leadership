@@ -1,0 +1,7 @@
+Congratulations to Syed Ali, Reza Kazerounian, and the entire Alif Semiconductor team on their acquisition by Analog Devices for over $1.6 billion.
+We invested early in Alif with a clear thesis: the next chapter of AI will not just be about bigger models and bigger data centers. It will also be about bringing intelligence to the edge—where compute, power efficiency, latency, and privacy all matter.
+Alif built for that future from day one. Its AI-native microcontrollers (MCUs) and fusion processors are for edge devices such as wearables, hearables, smart glasses, cameras, medical devices, industrial sensors, security systems, and smart home products.
+Unlike a conventional MCU, Alif integrates CPUs, dedicated neural-processing units, memory, security, connectivity, and aggressive power management into a single chip.
+As models get smaller and NPUs more efficient, privacy, latency, and cloud economics are pushing more inference to the edge. Alif saw that shift early and built the silicon to power it.
+We also believed deeply in the team. Syed previously co-founded and led Cavium through its $6 billion acquisition by Marvell. Reza built and ran multibillion-dollar semiconductor businesses at Freescale and STMicroelectronics. Together, they brought the vision, experience, and conviction required to build foundational technology ahead of the market.
+Congratulations, Syed, Reza, and team on this tremendous milestone. A great outcome, and an exciting validation of the future of Edge AI. We’re honored to have been part of your journey.

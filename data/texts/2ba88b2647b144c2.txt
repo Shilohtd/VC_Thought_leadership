@@ -1,0 +1,64 @@
+What Is a Data Room? What Investors Look for Inside Yours
+The first meeting went better than you expected, with sharp questions about the product and real interest in the roadmap. An email arrives the next morning asking for your data room. What happens after you send it shapes whether the round moves or stalls.
+This guide covers what a data room means, how investors review yours and what they evaluate once they're inside it.
+What a Data Room Means
+A data room organizes documents for investor diligence and lets you control access and track activity. It exists so investors can verify the claims in your pitch without a new document request every week. Founders hear the term used loosely, and three things are worth separating: where it came from, how it differs from a shared drive and what changes in a venture raise.
+Physical and Virtual Rooms
+Physical data rooms came first. Sellers in a mergers and acquisitions (M&A) deal printed and cataloged every document in a secured room, then admitted buyer teams to review the material on site. Virtual rooms now handle the overwhelming majority of that work, on cost and remote access alone. Diligence documents sit in a virtual data room (VDR) that investors open from anywhere.
+Deal Rooms and File Sharing Tools
+Founders hear three terms interchangeably (data room, deal room and virtual data room), and for a venture raise you can treat all three as the same thing. The distinction that carries weight is between a data room and a shared drive, and it comes down to four controls:
+- Activity logging: A data room records who opened which file and when. Dropbox and Google Drive were never built to give you that record.
+- Named access: Entry ties to a named recipient instead of a link anyone can forward.
+- Revocable permissions: You can shut a viewer out once a conversation ends.
+- Confidentiality gating: A non-disclosure agreement (NDA) can sit in front of the room, though investors rarely sign one before diligence.
+A shared folder gives you none of that, which is why a venture raise calls for a real room. The tracking and access control are what separate sharing files from running a process.
+Venture Rooms and Transaction Rooms
+A transaction room works differently from a venture room, whether it supports an acquisition, an initial public offering (IPO) or an audit. An M&A room supports a broad review with tighter access controls and formal workflows. A venture room needs far less machinery. Document-level tracking and link-based sharing cover a seed or Series A raise, while question-and-answer modules and bulk provisioning add cost at that stage without adding value.
+How Investors Review a Data Room
+Investors read your room in a sequence. Understanding that sequence tells you what to polish first and how to read the questions that come back. The deal team makes the first pass, and a sponsoring partner turns what they find into an investment memo. That memo goes to the wider partnership for a discussion that tests the case.
+The First Pass
+The initial pass concentrates on a short list of corporate and legal records: the cap table, the financial model, the articles of incorporation and the intellectual property (IP) assignment agreements. Reviewers move through them quickly, and a hole in any one surfaces before anyone touches the rest of your room. Priorities broaden from there to product and IP, then customers, team and security.
+The Investment Memo
+Material from your room becomes an investment memo, the internal case a sponsoring partner makes to the rest of the partnership. Length and structure vary by firm. Most memos cover market opportunity, team, product, financials, risks with mitigants and a recommendation to invest, pass or keep digging. Your cohort data, customer references and financial model feed that memo, and anything missing weakens the argument your sponsor is making on your behalf.
+The Partner Discussion
+At this stage the memo goes in front of the people whose job is to find holes in it. Your sponsor presents the deal, and founders often attend to give a tighter version of the pitch and take extended questions. Few companies reach this room, and the venture capital (VC) investors in it are underwriting judgment no document can verify. Investors consistently rank the team above the business itself when they decide whether to invest.
+What Investors Evaluate in Your Data Room
+This part of diligence tests whether your records support the claims in your pitch. Investors work through a standing checklist covering the numbers, the cap table, ownership of the technology and proof behind the traction claims. Problems in any of those areas slow a round down without ending it, while clean records build trust across the rest of diligence.
+Agreement Across the Numbers
+Investors treat inconsistent numbers as a warning about trust. When burn or revenue differs between the deck, the model and the accounting records, the gap suggests carelessness or something worse, and either reading damages the deal. Your annual recurring revenue (ARR) in the deck should reconcile to the underlying billing, contract and revenue schedules. Any difference from recognized accounting revenue belongs in the room with an explanation.
+A Single Version of the Cap Table
+Investors expect one cap table file that settles ownership, with nothing else in the room contradicting it. The cap table and any simple agreement for future equity (SAFE) draw close attention, because together they establish who owns the company now and who will own it after conversion.
+Those instruments pile up quickly now that SAFEs and convertible notes carry most rounds under $4 million. The usual culprits behind a conflicting percentage are an unconverted SAFE, an undocumented option grant or a spreadsheet number with no stock purchase agreement behind it. Cap-table inconsistencies can stall a deal after the term sheet while lawyers untangle who owns what.
+Clean Ownership of the Technology
+Missing IP assignments from engineers and contractors are one of the more common legal gaps in technology-company diligence. Paying for development work does not, by itself, create the written chain of title an investor wants. Without a signed assignment, nobody can confirm the company owns the software it depends on.
+The gap often traces to a departed co-founder or early contractor, and resolving it once that person has moved on can run against the clock on a term sheet. Handling the paperwork before you raise takes a few documents, while handling it during diligence means emergency legal work under deal pressure.
+Proof Behind the Traction Claims
+Every claim in your pitch needs something behind it in the room. Evidence means monthly ARR history, cohort retention curves, customer acquisition cost (CAC) by channel and customer churn by segment, with the underlying invoices still available. One customer reference that contradicts a retention claim can undo confidence late in diligence. A claim with nothing behind it invites investors to re-check everything else you've said.
+How Data Room Expectations Shift by Funding Stage
+Your room should build cumulatively as the company raises, with the bar rising each time. Investors put more weight on verifiable performance at every stage while still assessing the team. What carries a pre-seed room will not carry a Series A one. Our data room setup walkthrough lists the documents to prepare at each stage.
+Pre-Seed Rooms
+A pre-seed room should stay tight, and a sparse, well-organized room reads better than a padded one. There's rarely revenue or product data to lean on yet, so a room stuffed with filler reads as compensation. Pre-seed investors are betting on the team. Your founder background probably does more work than anything else in the room. Incorporation papers, a clean cap table and early proof points like customer interviews or a waitlist round it out.
+Seed Rooms
+The strongest evidence of traction belongs at the front of a seed room, whether that's revenue growth or retention data. Seed investors are still underwriting vision and team, but they want early momentum they can verify. We recommend including past investor updates, because they show how the business moved month to month and that you keep backers informed. Whichever file holds your traction evidence should be easy to find and consistent with the deck.
+Series A Rooms
+Series A changes the kind of room you need more than the size of it. Investors have raised the bar on the revenue and financial metrics they expect before writing a Series A check. The financial scrutiny surprises founders most: monthly management accounts, actuals compared to plan, expense breakdowns by function and roughly two years of detailed financials.
+Investors look hard at cohort retention, and customer reference calls turn formal. Your metrics file does more work than any other file at this round, and definitions that shift between documents cost you credibility.
+The Data Room Mistakes That Slow a Round Down
+Investors read the process around your room as information about how the company is run, and the cost of getting it wrong shows up as added weeks, not a hard no. A handful of process failures come up again and again:
+- Volume over curation: A padded room buries the handful of files that move a decision. Reviewers slow down, and you look like you can't tell the important files from the filler.
+- Stale documents: Outdated financials force investors to ask for replacements before they can assess current cash and performance. That extra cycle creates delay and weakens confidence in the rest of the room.
+- Disclosure in pieces: One item surfaces, then a second appears only after an investor presses. Piecemeal sharing reads as a behavioral red flag, and investors can spot a fix you backdated after their request landed.
+- One link for everyone: A single shared link means recipients forward files, versions drift and you can't prove who accessed what. A unique link per investor preserves tracking and lets you revoke access cleanly.
+All of these are visible from outside the company. They cost time even when the business underneath them is sound.
+What Your Data Room Tells Investors About How You Operate
+CRV is an early stage VC firm, and our partners run diligence themselves without handing it to junior staff. A clean room keeps a strong business from losing momentum when its records fall behind its story. CRV-backed Mercury is a useful example here. Mercury's founding team formalized decision authority and equity structure before raising institutional capital.
+The founders who move fastest treat the room as part of the raise itself. They build it before outreach and keep it current, because diligence is the first time an investor watches them operate. We tell founders to stand the room up one to two months ahead of a raise rather than the week an investor asks. If you're an early stage founder looking for a lead investor who reads your room closely and tells you plainly where they stand, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions About Data Rooms
+How much does a data room cost for a startup?
+A Notion or Google Drive room works at pre-seed, when you're sharing a deck and a handful of documents. Once you begin a formal seed or Series A raise, a dedicated VDR may make sense because these tools add access controls and engagement analytics. Prices and plan limits change often, so compare current offerings on user counts and the storage you need.
+Do investors sign an NDA before you share a data room?
+Almost no institutional investor signs an NDA before diligence, and the request itself tends to read as inexperience. VCs see hundreds of decks and generally avoid taking on legal exposure for pitches that may overlap. Most founders stage access instead. They share the deck and summary materials early, hold sensitive material until diligence is underway and use view-only links in place of NDA gates.
+Can you tell which investors opened your data room?
+Yes, if you use a dedicated tool. Depending on the tool, you may get page-level activity data and notifications when someone opens a link. Return visits and sustained attention to financial or legal documents can justify a timely follow-up, but an open by itself is a weak signal.
+What happens to your data room after an investor passes?
+Nothing happens automatically, which is why revoking access belongs in your process. Most dedicated tools let you revoke access or set expiring links. Without an NDA in place, do not assume that material you shared carries a confidentiality obligation. Holding the most sensitive material back until late diligence keeps investors who pass early from ever seeing it.

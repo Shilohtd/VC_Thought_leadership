@@ -1,0 +1,3 @@
+LLMs got a free cold start from the internet. Robotics didn’t. Josh Gao, co-founder and CEO of Mecka, explains why robot training data comes down to pixels, actions and logic, and why almost none of it exists in a form a foundation model can learn from. Mecka’s answer runs end to end: build the wearable hardware, run the collection, own the quality gates. 
+
+#Robotics #PhysicalAI

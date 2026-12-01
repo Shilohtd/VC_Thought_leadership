@@ -1,0 +1,46 @@
+🌟 Highlights
+- Our Fund I portfolio company Agility Robotics filed to go public through a SPAC with Churchill Capital Corp XI, signaling that humanoid robots are ready to leave the lab–and their makers are ready for the public markets.
+- Eka Robotics, our Fund II portfolio company, emerged from stealth mode. The startup, cofounded by MIT Professor Pulkit Agrawal, is building Vision-Force-Action models that enable safe interactions between humans and robots.
+- Two of our portfolio companies were featured in the NatSec100 list of private firms whose innovations are being adopted by the Department of Defense–PsiQuantum (#11) and Agility (#89).
+- We had a busy spring, making a number of new investments across MFV Partners Fund II and Harper Court Ventures. They include Eka Robotics, Samara Aerospace, Volt Harbor, CavilinQ, and several more still in stealth mode.
+🆕 Portfolio Spotlight
+Agility Robotics
+- Agility Robotics announced its intent to go public at a $2.5B pre-money equity valuation. Proceeds from the event will be used to execute on existing customer orders, expand commercial deployments, scale production of the Digit v5, and continue investing in the integrated platform.
+- After completing a pilot, Agility Robotics announced it had signed a commercial agreement with Toyota Motor Manufacturing Canada.
+- Agility has been driving the safety standards for Humanoid robotics and became the first customer of NVIDIA’s new Halos for Robotics program in factories and logistics facilities.
+PsiQuantum
+- PsiQuantum recently broke ground on a new facility in Queensland, Australia. The Australian facility will house large-scale cryogenic infrastructure and tens of thousands of photonic quantum chips networked together with standard optical fiber.
+- PsiQuantum signed a Letter of Intent for $100M of federal incentives under the CHIPS and Science Act to accelerate the domestic manufacturability of components for utility-scale quantum computing, such as high-performance optical switches and advanced packaging technologies.
+- PsiQuantum released Construct as a free and open-access platform to accelerate the development of fault-tolerant quantum algorithms.
+Samara Aerospace
+- After raising a $10M Seed round last year, Samara Aerospace wasted no time in launching Cicada, its prototype satellite actuator, into space.
+Chef Robotics
+- Chef announced that it completed 100 million servings of food in production at customer facilities
+- Looking forward, Chef announced that it is developing a new bi-manual physical AI system, including a two-handed robot and a novel foundation model, to automate more complex back-of-house tasks like burrito assembly
+Conifer
+- Conifer, which designs and builds motors and powertrains for Robotics, drones, micro-mobility, and data center applications, commissioned its first R&D lab and first dedicated manufacturing facility. This is a major step in building rare-earth-magnet-free powertrains with not just a domestic supply chain, but a re-shored value chain as well.
+💡 MFV Partners Team Insights
+📈 Karthee Madasamy: Why Quantum Requires a Full Stack Rebuild
+Quantum computing breaks every layer of the classical computing stack — memory, networking, compilers, all of it — and each layer has to be rebuilt from scratch. Every broken layer is a company waiting to be built, and the article lays out how we've been mapping that opportunity since Fund I.
+📈 Karthee Madasamy: The Great AI Decoupling
+Public markets have opened a ~30-point gap between semiconductors and software because AI is still constrained by physics. The article breaks down why value is accruing to the enablers — and how we’ve positioned around the bottlenecks: inference, memory, power, and networking.
+📈 Ashish Gupta: The Epicenter Effect
+When technology is changing fast, proximity to the epicenter — for AI, that's the Bay Area — compounds into an unfair advantage through talent, tribal knowledge, and serendipity. The article lays out why that advantage holds only while the rate of change stays high and what it means for where you build.
+📈 Aaron Pickard: Orbital Data Centers
+Orbital data centers are drawing serious capital, but the real bottleneck isn't launch costs or cooling — it's getting data up and down, where radio spectrum limits and ground station access constrain the whole business case. The article breaks down why data throughput is the key constraint, and why the value may not sit at the scale of the space vehicle itself.
+💡 MFV – From the Field
+During SF Climate Week, MFV Partners hosted a dinner with founders and investors operating at the intersection of energy, climate, and deep tech. We discussed a broad range of topics from rare earth minerals to material science, as well as changes in the climate space over the past few years. Earlier in the week, we hosted a Physical AI happy hour with Hitachi Ventures, Antler, and Tandem. People across the ecosystem gathered to chat about the intersection between climate investing and novel approaches to AI.
+During SF Deep Tech Week, we hosted an evening event featuring founder and investor panels about Physical AI and Robotics with the Kauffman Fellows. Karthee moderated the founder panel, featuring Agility Robotics co-founder Damion Shelton and Chef Robotics founder Rajat Bhageria. More than 100 VCs, founders, and ecosystem partners joined to hear the panels and continue the conversation over hors d’oeuvres.
+We hosted a deep tech event in Tokyo in partnership with Deloitte Tohmatsu, part of our longstanding engagement with the Japan ecosystem. Karthee led a fireside chat with Damion Shelton on Agility Robotics' journey and what lies ahead for humanoid robots. Pina Yoichiro, co-founder and CEO of Asteria, shared their global technology strategy and how their partnership with MFV Partners gives them a bridge to Silicon Valley.
+🧠 MFV on the global stage
+We have been actively sharing insights on the business side of deep tech globally:
+- Karthee sat on the jury of the Deep Tech Momentum Energy Semi-Final in Berlin, Germany.
+- Karthee authored an article in the Startup City newsletter about humanoid robot roll-outs.
+- Dr. Ruchi spoke at the INSEAD Family Business Conference about capital allocation in emerging markets.
+🎙️ Portfolio Voices in the Wild
+Our portfolio companies have been featured in several podcasts, publications, and forums:
+- Agility Robotics CEO Peggy Johnson sat down for a fireside chat with Peter Diamandis at the Abundance Summit.
+- Agility Robotics Chief Robotics Officer and co-founder Dr. Jonathan Hurst delivered a TEDx Talk titled “The Future of Humanoid Robots.”
+- PsiQuantum CTO and co-founder Mark Thompson joined John Thornhill of the Financial Times for a fireside chat at Slush 2025 about the state of the quantum computing industry.
+- Samara Aerospace CEO and co-founder Pat Haddox was featured on Balerion Space Ventures’s Eye of the Dragon podcast, where he discussed satellite control technologies and their applications to defense and commercial space missions.
+- Chef Robotics CEO and founder Rajat Bhageria appeared on The Spoon to discuss the startup’s milestone of assembling more than 100 million meals.

@@ -1,0 +1,25 @@
+5 Insights for Building in Enterprise AI
+Kimberly Tan, Joe Schmidt, Marc Andrusko, Olivia Moore
+AI has become a strategic priority for virtually every enterprise: OpenAI claims 10% of the world’s systems now use their products, and many Fortune 500 companies have adopted CEO-led mandates to integrate AI.
+However, AI companies behave differently from traditional SaaS businesses — much of the common wisdom about what worked for SaaS doesn’t seem to hold true. When we meet with founders, they consistently have questions around what great AI companies look like, where to expect product commoditization, and how to build a company with enduring value. Based on those conversations, we’ve synthesized some overarching takeaways around how enterprise AI startups are adapting, growing, and breaking out today.
+More from a16z: Top Articles and Podcasts
+Aaron Levie on AI’s Enterprise Adoption
+Box’s cofounder and CEO unpacks how enterprise AI adoption differs from the consumer wave, why incumbents may be better positioned than people think, and how the role of the individual contributor is shifting from executor to orchestrator.
+AI, Data Engineering, and the Modern Data Stack
+dbt Labs founder and CEO Tristan Handy explores the next chapter of data engineering — from the rise (and plateau) of the modern data stack to the growing role of AI in analytics and data engineering. The interesting question here, he argues, is human-in-the-loop versus human-not-in-the-loop.
+Why You Should Engage With Analysts
+Analysts can either be powerful allies or quiet blockers. Putting effort into analyst relations early on can pay dividends in shaping buyer perception and clinching enterprise deals.
+Metronome’s CEO explains how AI is fundamentally changing the value proposition of software — and why that shift demands a rethink of the traditional SaaS business model.
+AI’s Unsung Hero: Data Labeling and Expert Evals
+Labelbox CEO Manu Sharma joins a16z Infra partner Matt Bornstein to discuss the evolution of data labeling and evaluation in AI, from early supervised learning to today’s sophisticated reinforcement learning loops.
+Inside a Billion Dollar Company Using AI to Supercharge Marketing and Sales
+Vanta’s VP of Growth breaks down what real innovation with AI looks like in go-to-market teams today. Moving past hype, she and a16z partner Seema Amble discuss the tools, workflows, and feedback loops that are actually moving the needle.
+How AI Will Impact Emergency Response
+The CEO and cofounder of Prepared, an AI emergency response platform, reveals how AI is transforming public safety — starting with 911 call centers.
+Enabling Agents and Battling Bots on an AI-Centric Web
+Arcjet CEO David Mytton discusses the increasing complexity of managing who can access websites and other web apps. One challenge: determining whether automated traffic is coming from bad actors and bots — or whether it’s AI agents trying to buy a product on behalf of a real customer.
+Recent Investment News
+We’re backing the world-class team behind virtually every major recent AI research and product breakthrough: RL (PPO, TRPO, GAE), reasoning, multimodal, Character, and, of course, ChatGPT.
+An AI-powered desktop assistant that delivers real-time support during everyday moments — whether meetings, customer support calls, project brainstorming sessions, or collaborative tasks.
+Announcing a $131 million Series C to deliver a concierge customer experience.
+A grid operator for LLMs that handles failover, load balancing, and routing so developers can focus on building. Additionally, the platform gives users a single API to access hundreds of LLMs.

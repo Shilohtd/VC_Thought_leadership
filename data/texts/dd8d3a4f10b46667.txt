@@ -1,0 +1,10 @@
+Following the acquisition of TFX Portfolio Company LeakSignal by F5, Kunal Anand the Chief Innovation Officer of F5 published a blog post about their reasoning, and the increased capabilities this acquisition will bring;
+“We’re addressing the critical data protection gaps that have emerged as organizations embrace modern and AI-powered applications.”
+– Kunal Anand, Chief Innovation Officer, F5
+These capabilities come through our acquisition of LeakSignal, a leading provider of data governance and protection solutions. LeakSignal was recognized by the National Institute of Standards and Technology (NIST) for pioneering data classification, proactive remediation, and AI-driven policy enforcement of data in-transit.
+In the coming months, this functionality will be integrated across F5 solutions to protect sensitive and proprietary data in APIs, traditional and AI applications, and at endpoints, as well as mediate data input and output for large language models (LLMs). Here is a glimpse of what you can expect:
+- Real-time data classification and analysis: Organizations will be able to precisely identify what type of data is being transmitted and where it’s going, allowing them to apply policy-driven controls to manage risks effectively.
+- Policy-driven enforcement and incident response: With enhanced observability, organizations can do more than just see data flow—they can control it and they can act when needed.
+- Continuous monitoring and governance: Compliance isn’t a one-and-done activity. We will provide stronger oversight with ongoing auditing and monitoring of data access and transmission to ensure compliance with regulatory standards.
+Read More:
+https://www.f5.com/company/blog/strengthening-data-protection-and-governance-for-ai-applications

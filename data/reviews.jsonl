@@ -1,0 +1,175 @@
+{"id": "07cade5bdfa697ee", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a640e675eb4b8304", "stance": {"carry": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "1ecabe791871ff45", "stance": {"qsbs": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "f27fc9628462113b", "stance": {"qsbs": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "78b91796237fdd3a", "stance": {"qsbs": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "78b88d2fcfc7a6ca", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Argues NEPA's procedural reviews are the main reason big U.S. infrastructure takes decades, and lays out permitting reforms to build faster."}
+{"id": "498212b73e6a11d9", "stance": {"ipo": "neutral"}, "market_call": false, "reviewed": "2026-12-01"}
+{"id": "5e37f7b5430c8311", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "c03ff676e7a0e139", "stance": {"ai_preempt": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Argues courts are poorly equipped to police costly state AI laws, which hurts small AI companies, supporting a national standard over state-by-state rules."}
+{"id": "2942cc6c77a462fa", "stance": {"ai_preempt": "supports NVCA", "antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Lays out a federal AI framework: Congress regulates model development across state lines, enforcement targets harmful uses, states keep traditional domains."}
+{"id": "8d3a26d967b5459e", "stance": {"ai_preempt": "mixed"}, "market_call": null, "reviewed": "2026-12-01", "summary": "a16z policy leads argue AI rules should regulate harmful use, not model development, and keep open source open; aligns on a national standard, differs from NVCA's call for frontier-safety rules."}
+{"id": "2aff26d0a9e6038c", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Calls for an industrial strategy for batteries, motors and power electronics, including aggressive permitting reform so projects reach scale."}
+{"id": "e5172ba53a5461fd", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "3942721dbb413eef", "stance": {"energy_permit": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "8d14685e066efb95", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "e9fb34a660a92083", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "286c5e1998297154", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "b5fa5f148c31f6b7", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "01e114237ea9420c", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "df38c9da19b974fe", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "88a55cd170dbe7ec", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "2767cc5d8603139c", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "3e797ea0ddd2cbe5", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "4777c9681bbeefde", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "620beb52e7248d20", "stance": {"ai_preempt": "neutral"}, "market_call": true, "reviewed": "2026-12-01", "calls": ["These flows point to what we expect in 2026: a return of exits, broader adoption of AI agents with clear ROI, and the rise of small, highly leveraged teams building meaningful businesses with unprecedented efficiency."]}
+{"id": "6dd2aeb51af5cb1e", "stance": {"energy_credits": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "caaf5773ad2df4ce", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "89964eb0df084fe5", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "181bde738542f27f", "stance": {"drugs": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "58452dc96c44a4b5", "stance": {"research": "supports NVCA", "drugs": "neutral"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Argues private capital cannot replace NIH funding and that deep NIH cuts would mean fewer new drugs entering clinical testing."}
+{"id": "2bbe0c3a9c417e7f", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "4052e9494d30a497", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "66a8ad7989ef51e8", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "7a8d07ed24e2277f", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "694054e78853bab1", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "fef88446379c276c", "stance": {"energy_credits": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "ae781c48e702d618", "stance": {"energy_credits": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "f800b6aff8a863e1", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Explains why permitting reform matters for renewable projects and how states can speed approvals."}
+{"id": "2b00dab73710ca5c", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "e2f5b0d90be4eef9", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "0fe725dd6bc1447d", "stance": {"outbound": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "ca731a786053a614", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a579e9c00c88feb8", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "19e58d9e9dd4da1d", "stance": {"qsbs": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "768325e4a8b02a3e", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "60b5227f81b2049c", "stance": {"ai_preempt": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Says Congress should pass federal preemption of state AI laws, as it has for FDA-regulated products."}
+{"id": "881fc5e993bc1e14", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "44c4367c8324f336", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "3e8d868d38729ba7", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "f0f7a2cb2ba5758c", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "7204d6bc9aa4f7b5", "stance": {"energy_permit": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "9bd266bfcd9bff2d", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "f1a19221b3cbf064", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "3d517c142551748f", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "6510d19dedb93eb3", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "6a41a628f9867192", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a5d4aaac8f008c3a", "stance": {"privatefunds": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "5680c9bb0a3c1ce1", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "240786943faf8ced", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "e411728178fa97e9", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "e7234db58c5e8a28", "stance": {"ai_preempt": "mixed"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Steven Sinofsky argues AI does not need new rules yet and warns against early regulation; at odds with NVCA's call for a national framework covering frontier safety."}
+{"id": "dd75ad06d4174999", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a76b5eb2784298bf", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "440d729058141218", "stance": {"unrealized": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "ddc06d3c27656345", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "325aee50ee71e28d", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "94de5a99a8a3c1a5", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "ef38b7a40eac1f31", "stance": {"ai_preempt": "mixed"}, "market_call": null, "reviewed": "2026-12-01", "summary": "a16z policy leads argue AI rules should regulate harmful use, not model development, and keep open source open; aligns on a national standard, differs from NVCA's call for frontier-safety rules."}
+{"id": "e519bc8847a4fcfa", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "3f62abbdd9a0df01", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "e3284469928c339d", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a76140f2fac97547", "stance": {"energy_credits": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a4a76cdea0a5903f", "stance": {"ai_preempt": "supports NVCA", "energy_permit": "neutral"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Foundry's co-founder calls the Colorado AI Act and a proposed state income tax increase signals that Colorado is pushing away its biggest job creators."}
+{"id": "7ee0a54f42645595", "stance": {"energy_permit": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "de6fea960f7f9628", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "241f7c6c6d1fcbb0", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "85f332ccc1f8b8f6", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "6cb99e1d69cf991c", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "2f8b62fc738930e0", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a22a4adcd5cb6c2d", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "430238d06b8af191", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "34d965c280d912f3", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "8270e6a107f22e86", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "c4fce8e48c8c2180", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "30da590c64add4bd", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "bd65f752d0d240a1", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "64583f429f2dde27", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "56865225edd1963f", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "5313d951f326af9c", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "dcfd6d415e0a7fd4", "stance": {"unrealized": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "38cbf8735e91cddf", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "61c77789eb44db37", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "71e5bcff689fc4f3", "stance": {"qsbs": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Holds up the U.S. QSBS exclusion, with a cap far above Canada's equivalents, as the model for rewarding founders and early investors."}
+{"id": "a79b7e61bc888332", "stance": {"capgains": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "Argues Canadian capital gains tax hikes are pushing founders and wealthy investors to leave the country."}
+{"id": "072ab5ca69b4e74b", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "59661fcf3e03b5da", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "90e2970c5f5b0569", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "34c1e7307f15be55", "stance": {"ipo": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "a16z urges the SEC to raise the emerging growth company thresholds much further and lengthen the IPO on-ramp so only the largest public companies carry the full compliance load."}
+{"id": "0c11703d3e5691bd", "stance": {"ipo": "neutral", "privatefunds": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "eed23d082265a975", "stance": {"privatefunds": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "b0fdc0db2a04915b", "stance": {"ipo": "neutral", "privatefunds": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-01", "summary": "a16z tells the SEC and CFTC that Form PF reporting should focus on leveraged strategies tied to wider markets, not venture funds."}
+{"id": "dd8b6134ca6dfe75", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Pharma\u2019s appetite for acquisitions is growing The strong M&A activity anticipated at the beginning of 2026 has materialized, and the outlook for 2027 remains constructive.", "Capital is returning, but the recovery is uneven Increased M&A activity and healthier IPO markets are returning capital to investors, an important development for the venture capital ecosystem."]}
+{"id": "758cf58ec4d6b574", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "6f8181f86f3e6d04", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["\u201cWe believe returns will increasingly depend on a manager\u2019s ability to drive revenue and EBITDA growth through deep sector expertise and operating capabilities.\u201d \u2013 Brijesh Jeevarathnam, Partner & Global Head of Fund Investments Secondary Investments We believe the secondary market\u2026", "We expect this trend to continue in 2027, particularly within the small- to mid-market segment, where exit pathways have historically demonstrated greater variety and durability relative to the upper end of the market."]}
+{"id": "1fb179a6d345a991", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "e45aea983622342d", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "65079fe2485dae19", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "d9a6048a867c3ba1", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "e4e2ab3087f7af45", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "73bd3dacec3680d9", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "b2533ae3f9e2f877", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["The Federal Reserve raised interest rates a quarter point at its last meeting, and we expect further increases in 2026."]}
+{"id": "d20a90c91bac6932", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Five Consumer AI Predictions for 2027 1."]}
+{"id": "4df3b2d69b6ff9e4", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "450480780bf66130", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Outlook - With the U.S. administration\u2019s redirection of economic and social policies, we expect economic activity to remain healthy through the remainder of 2026."]}
+{"id": "bcabaedbfd3171b5", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "ab972a5b5c6a6aa8", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "4a3da1f4828c35f6", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "2744efd4bb846615", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "9901223965435e7b", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["We expect that by 2029, security for AI will be one of the largest line items in enterprise security budgets.", "The company that owns the agent governance lane will be a public-market story by 2031."]}
+{"id": "dca61c5b54c3c07a", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "f46a7766502319f1", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "c14acae36e6040cd", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "b33bc41a2b9efd61", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "cdc2c78bf65ab40e", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "51ec536339e10b6a", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["\u201cWe think 2026 is the year of confidential computing,\u201d he adds."]}
+{"id": "bde3e1a6e66b531f", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "b15c4c64a0db0a14", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["We believe the enterprise AI software market will compound at 30%+ annually through 2030."]}
+{"id": "ce55838625058b06", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["An AI correction will impact concentrated portfolios.", "The defense technology correction will create problems, both financially and politically."]}
+{"id": "f90ed9fd7435f0c1", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "add52179f6087177", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "d41e2aecad90336d", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "ada148d53864e4f4", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["We expect this trend to continue in 2026, as late-stage companies seek to add the scale required to reach IPO candidacy and AI-Natives seek to use their record funding to extend advantages."]}
+{"id": "10c0a1088f3143ab", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "6f83f316ffee43b2", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["I think 2026 will be the year of agents, and the year of agents means we need models to actually do things."]}
+{"id": "3dce440aaec3d4f5", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "9fc9cc80da1d896d", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "4fb4d7c1d22bd363", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "997aff4945aa3552", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "a7507e83d249d12a", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "d9d5ed676a99e2d7", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "fbdb07e1004d5384", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "a60655cb7513494e", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "e3fa4bfd6c4475ef", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Below is a snapshot of what we expect 2026 to bring.", "We expect to see tech forward enterprises adopt these approaches at scale in 2026, and the formation of a new GTM stack that could upend SaaS behemoths like Salesforce and Marketo.\u201d \u201cThe new, primary language for writing software will be\u2026"]}
+{"id": "bbb0dc6309c0beb3", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["As we wrote at the beginning of 2025, we expect continued volatility and uncertainty to be the prevailing theme for 2026."]}
+{"id": "526611facf658a7e", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "203ace18516bb812", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["\u201cVCs will largely prioritize funding their existing portfolio at the expense of investing in new companies, and although the IPO window may reopen, the huge backlog of companies waiting for exits will constrain the market,\u201d he said."]}
+{"id": "6707ff1365ffc388", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Here\u2019s what else we expect to see in 2026: Mark Sutton, Bain Capital CISO \u201cWe should expect meaningful shifts in attacker behavior and organizational response.", "I believe 2026 will see the rapid scaling of an autonomous red-teaming tool, powered by offensive expertise and thinking, that secures companies from the outside in, obviating tens of billions in spend that currently go to scanners, pen-testers, and PDF\u2026"]}
+{"id": "d2d1cb7055a11e5a", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "3c713cb69cb642d7", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "680a8b711dc62096", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["As such, we expect 2026 to be a defining year where \u201cAI + virtual first\u201d becomes a default point for a growing share of consumers.", "We expect this to rise in the next year with 53% of employers and 76% of health plans interested in performance-based contracts for future digital health purchasing."]}
+{"id": "58ff86a20edbbf0f", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "90e1332df1d39f51", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["The growth of these companies is extraordinary and we believe there\u2019s a strong chance they\u2019ll clear $2.5T in private market valuation next year \u2013 which for context, would equal the valuation of Oracle, Palantir, Salesforce, SAP, Shopify, Intuit, Adobe, ServiceNow,\u2026", "We are going a lot bigger with our prediction this year \u2013 10X to be precise \u2013 as we believe we will see a $50B+ acquisition of a private market software company in 2026."]}
+{"id": "558703b21b687052", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Now on to our predictions for 2026 \u2026 - Humana crashes.", "We believe the first glimmers of this progress will be seen starting in 2026. - Big talk but no progress on commercial drug trend."]}
+{"id": "4878ae866a727f59", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Predictions for 2026 In 2025, AI became the fastest-scaling software category in history."]}
+{"id": "de8354c81473ef69", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "fdc86ba17f25727b", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "ab58baf5aef724ee", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "5ba11d352abcb03d", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "ab661bde42906189", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "974708e07e7cc685", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "c3923fc0fbdd0c7a", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["I think that what\u2019s going to happen in the next 12 months is: the same thing is going to happen with input and output of images and video to these models."]}
+{"id": "a812365d897a2e16", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "581a595c0bc488af", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["Because the ROI is so strong for healthcare clinics, we expect to see 50-90+% penetration of this technology in healthcare clinics over the next decade."]}
+{"id": "22299da88a4c48e1", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "db3f666071627863", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "f42b59944e39807c", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "aafeab6f2723f366", "stance": {}, "reviewed": "2026-12-01", "market_call": true, "calls": ["We expect lower short-term interest rate policy from the Federal Reserve over the next 12 months, but the timing of the next rate cut is questionable."]}
+{"id": "bcf87b453f998a41", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "d85fbc1ba512274d", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "004c6a2e5c86e625", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "c9f4bd33420e7c59", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "ea6d912c12c98e28", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "391bbf8fecb05d4f", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "4a905f4f53710879", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "ca07ca4c2dc44b29", "stance": {}, "reviewed": "2026-12-01", "market_call": false}

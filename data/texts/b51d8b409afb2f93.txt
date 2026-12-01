@@ -1,0 +1,39 @@
+For early-stage founders, the question of hiring a first product leader has always been a pivotal decision. AI has made it more so.
+Today, a single engineer equipped with tools like Cursor, V0, or Claude can ship faster than small teams could just a few years ago. Product managers are prototyping, designers are generating production-ready code, and developers can access customer context that previously sat with product. As the boundaries between product, design, and engineering become more fluid, founders are rethinking not only the timing of this hire, but also the structure of product leadership itself.
+After working with nearly 50 venture-backed companies over the past few years, product leader and Norwest Senior Advisor Scott Williamson has seen this evolution play out from every angle. He’s experienced this transition firsthand as the first Vice President of Product at SendGrid and Chief Product Officer at GitLab.
+In a recent conversation with Norwest General Partner Dave Zilberman, Scott unpacked what signals indicate the right timing, how AI is reshaping the role, and why clarity about decision rights matters more than ever.
+Key Takeaways
+- Hiring a first product leader has always been a timing question. In the era of AI, it is also becoming a role design question: As product, design, and engineering workflows increasingly overlap, founders must think carefully about what product leadership responsibilities actually need to exist.
+- Many startups still hire a CPO too early, often before repeatable product-market fit. Founders may feel pressure to build out their executive team after a new fundraise, even if the product engine is still forming.
+- Founders should codify the partnership before it begins. Before writing the job description, founders should map out every product decision, meeting, and artifact in their company and determine the level of delegation they can commit to.
+- The most successful founder-to-product-leader transitions begin with clear expectations and honesty. As Scott shared: the role only works as a complement to how the founder works, so it’s critical that a founder shapes it based on how they actually want to operate.
+There is rarely a simple answer. Hire too early and the company risks layering in seniority before the business is ready for it. Hire too late and the founder becomes the bottleneck for product decisions and execution.
+Many companies are searching for the moment when the organization is ready for product leadership while the founder remains deeply involved in shaping the product. As Dave noted during the conversation, founders are often trying to identify that inflection point.
+As AI tools accelerate prototyping, reduce friction between functions, and enable smaller teams to move faster, founders are being forced to rethink not only when to hire a product leader, but what kind of product leader they actually need.
+The old default answer of hiring a VP Product or CPO once the company reaches a certain stage is becoming less useful. The more relevant question is what product work needs to happen, who should own it, and how much of it should still sit with the founder?
+The Timing Question Still Starts with Product-Market Fit
+Companies should resist hiring a senior product executive simply because it feels like the next milestone.
+This often happens after a financing event, Scott said. A company raises capital, begins filling out the executive team, and adds a senior product title because it appears to signal maturity. But product leadership only works well when the underlying business is ready for it.
+The key is to wait to hire a true product executive until the company has demonstrated a repeatable product-market fit. That means the company has a reasonably clear understanding of who buys the product, what problem it solves, how it retains users, and where the product is headed.
+Before that point, many product decisions remain existential. Those calls are difficult to delegate because they rely on context, urgency, and intuition that usually sit most with the founder.
+At the same time, it does not mean startups should avoid product hiring altogether. The founder should be precise about what they are solving for. In many cases, the right early hire is not a CPO but a strong senior PM, principal PM, or director-level operator who can improve execution while the founder retains ownership of product vision and core prioritization.
+AI Is Making the Traditional Product Org Less Predictable
+AI tools are blurring the lines that previously separated the roles and responsibilities of different job functions. That does not mean product management is disappearing, per se, but it does mean the historical logic behind certain leadership structures may no longer hold in the same way.
+For years, many scaling startups followed a familiar functional split: a CPO determined what to build and why, while a CTO determined how to build it and when. That model made sense when the product-development process was more segmented and handoffs were more rigid.
+For founders, that means hiring based on inherited org design can be a mistake. A company may need a strategic product partner or a manager of PMs or a more hybrid product-technical leader. Or, a company may need to postpone the hire.
+As Building Gets Easier, Judgment Becomes More Valuable
+As product teams gain the ability to move quicker, test faster, and ship more with fewer people, the core question becomes whether a product function should be built instead of if something can even be built.
+Scott’s point is that this is where product leadership matters most. Someone still has to determine which customer problems are worth solving, how product decisions ladder up to company strategy, what tradeoffs are justified, what belongs on the roadmap, and what should be left out.
+That judgement is more important in an AI-dense environment because speed can just as easily create noise. A company that can build ten things faster is not necessarily better off if it is building the wrong ten things.
+Most Founder-Product Leader Challenges Are Really Clarity Failures
+Founder-to-product-leader transition tends to fail because the role was never clearly defined.
+Founders often say they want help with product, but that can mean very different things. They may want better execution, more process discipline, stronger PM coaching, improved prioritization, or a true strategic partner.
+Those are not interchangeable needs, and they should not produce the same job description. Scott shared a framework for defining decision rights before founders even start the search.
+For each major area, from vision to strategy to KPIs, and investment allocation and beyond, the founder should outline one of the four models below:
+- The founder owns it completely
+- The founder owns it, with product leader input
+- The product leader owns it, with founder input
+- The product leader owns it fully
+For technical founders, this transition can be as emotional as it is operational. Product may be the function they feel closest to because it is the one they were already doing, whether formally or not. Many founders build the first version of the product themselves, and many still believe, often correctly, that they have the best instinct for what customers need.
+Even so, founders need to be honest about what they are prepared to delegate and disciplined enough to reinforce that decision once the product leader joins. Nothing erodes trust faster than nominal ownership or responsibility without real authority.
+Watch the full webinar for more on product leader-founder fit, delegation pitfalls, and how AI is reshaping the future of product leadership.

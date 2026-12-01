@@ -1,0 +1,12 @@
+NEWS
+Honda Xcelerator Ventures Announces Strategic Investment in Mythic to Advance Energy-Efficient AI Computing
+Honda Xcelerator Ventures is proud to share that we have invested in Mythic, a U.S.-based technology company pioneering Analog Processing Unit (APU) architectures for next-generation AI computing.
+Mythic’s APU technology delivers dramatically higher energy efficiency compared to conventional digital architectures, addressing the growing performance and sustainability challenges associated with deploying AI at scale. Joining a distinguished group of investors in the current round, this investment will support Mythic as it accelerates development of its analog compute platform and expands into key markets including automotive, robotics, and data center inference.
+Mythic has developed a breakthrough analog-in-memory computing approach that merges compute and memory into a single architecture. By reducing data movement and leveraging analog signal processing, Mythic’s platform enables up to 100x better performance-per-watt versus leading GPUs, unlocking high-performance AI inference in power-constrained environments.
+100x more energy-efficient than industry standard GPUs, Mythic’s analog processing units (APUs) promise a new era of accelerated computing across the AI hardware stack, at the data center and the edge.
+“Mythic will win based on this fundamental insight: energy efficiency will define the future of AI computing everywhere.” — CEO Taner Ozcelik
+Honda Xcelerator Ventures is proud to join Mythic on its journey to transform the industry, and we are committed to support them in driving the next generation of sustainable, high-efficiency AI computing and enabling new capabilities across mobility, robotics, and intelligent products.
+About Mythic
+Mythic is ushering in a new era of accelerated computing with its Analog Processing Units (APUs)—a fundamentally different approach to AI inference that collapses compute and memory into a single plane. By overcoming the energy bottlenecks of traditional digital architectures, Mythic delivers unparalleled performance-per-watt across edge devices, autonomous systems, and data centers. Its investors include DCVC, NEA, Atreides, S3 Ventures, Softbank KR, Future Ventures, Honda Motors, Lockheed Martin, One Madison Group, and Linse Capital, among others.
+Learn more at www.mythic.ai.
+See the announcement from Mythic: https://www.businesswire.com/news/home/20251217546249/en/Mythic-to-Challenge-AIs-GPU-Pantheon-with-100x-Energy-Advantage-and-Oversubscribed-%24125M-Raise

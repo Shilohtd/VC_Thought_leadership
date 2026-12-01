@@ -1,0 +1,13 @@
+Builders
+EP 4 | From 1% Coverage to Continuous Security Testing
+March 10, 2026
+Cybersecurity is entering a new phase: machine vs. machine.
+On this episode of Builders, Travis Lanham and Evan Pena discuss how Armadin is building AI that thinks like attackers to uncover vulnerabilities and help companies stay ahead of cyber threats.
+Inside the conversation:
+“The barrier to entry for a sophisticated threat actor is now a little bit lower because you don’t really have to be the best exploit developer to now use AI to create an exploit. ” — Evan Pena
+“Historically the issue with red teaming and proactive security has been, if you go and do a human led assessment you might cover 1% of your attack surface. We can cover 100% of your attack surface without costing you $100M.” — Travis Lanham
+“We know exactly what customers want. Instead of giving you a list of like a hundred different findings, you really wanna have that prioritized list of what’s gonna be the most critical based on those two things: exploitable risk and business impact.” — Evan Pena
+“How do you have full context or full knowledge over everything that’s happened in the environment? From a security perspective, it’s possible for an agent to have that. A human can never have that same capability.” — Travis Lanham
+Guests: Travis Lanham, Co-Founder and CTO of Armadin and Evan Pena, Offensive Security AI Project at Armadin
+Travis Lanham: LinkedIn: / travislanham
+Evan Pena: LinkedIn: / evanpena

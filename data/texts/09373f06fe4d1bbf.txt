@@ -1,0 +1,14 @@
+Thank you to those of you who joined us for the Mythos AI-Cyber call today, and for those of you who missed, we have captured the content and takeaways. And a special thank you to Chris Nims, EVP & Chief Information Security Officer at Capital One, and the offering for CXOs to leverage the Capital One VulnHunter platform.
+Chris shared Capital One’s approach to preparing for a new era of AI-powered cybersecurity and introduced VulnHunter, the company’s open-source AI platform designed to identify, validate, remediate, and verify software vulnerabilities at enterprise scale.
+Five Key Takeaways
+1. AI changes the rules of vulnerability management.
+AI-powered attackers can chain together low- and medium-severity vulnerabilities, making traditional prioritization models less effective. Security teams should assume that every exploitable vulnerability matters.
+2. The codebase is becoming the new perimeter.
+Rather than relying solely on network and perimeter defenses, organizations should focus on building software that is secure by design and continuously validated.
+3. AI can dramatically accelerate remediation.
+Capital One’s pilot uncovered thousands of previously unknown vulnerabilities, with approximately 80% automatically remediated using AI-generated fixes and automated verification.
+4. This is an engineering transformation—not just a security initiative.
+Security is moving earlier into the software development lifecycle, with AI helping developers find, fix, and prevent vulnerabilities before software reaches production.
+5. The discussion reinforced a new mindset.
+As Chris noted, “A backlog is no longer technical debt—it’s fuel for an adversary.” Organizations should rethink how they prioritize software risk in an era of AI-powered attacks.
+Resources

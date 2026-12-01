@@ -1,0 +1,68 @@
+Metrics Investors Track at Early Stage
+When your product starts showing a real signal, the next step is deciding which numbers belong in the deck. That choice looks different at seed than it does at Series A.
+This guide covers what investors look for at each stage, how expectations shift between them, the presentation mistakes that cost founders credibility and how the current fundraising market shapes all of it.
+What Seed Stage Investors Actually Evaluate
+Seed investors are answering a fundamentally different question than Series A investors. They're asking whether your team has genuine insight into a real problem and whether users care enough to come back.
+Most seed investors don't require proven unit economics. They're looking for early signals that the product is solving something real and the mix of quantitative metrics and qualitative indicators is intentional.
+Retention as the Leading Signal
+User retention is the single most diagnostic metric at seed stage. Products without product‑market fit tend to have retention curves that trend toward zero, while products with product‑market fit tend to have retention curves that flatten out at a non‑zero long‑term retention level.
+The benchmarks vary significantly by category: top-performing business-to-business (B2B) technology companies show three-month retention of 15.6 percent, while the median sits at 2.5 percent. Software-as-a-service (SaaS) and e-commerce products,show that eight-week retention can be materially higher. These numbers give you a frame of reference, but the trajectory of your cohort curves carries more weight than hitting a specific threshold.
+Revenue Growth and Early Traction
+At the seed stage, investors often look for consistent week-over-week growth in key metrics, though few companies sustain rapid growth for extended periods. Across the broader startup market, the speed of monetization appears to be accelerating.
+Strong seed stage companies often show consistent month-over-month growth in their primary metric. That early momentum is what attracts multi stage investors who want to back companies before unit economics fully mature.
+Qualitative Signals That Carry Weight
+The strongest qualitative indicator of product-market fit is when customers start pulling at you instead of you pulling at them, which shows up as unsolicited feature requests, organic referrals and users integrating your product into their workflows without prompting.
+Founder-market fit is the primary filter at seed: investors use your background, domain expertise and understanding of the problem as legitimate signals, not soft preferences. Investors often probe deeply into how you came to this problem and what you know that others don't.
+The Series A Metric Shift
+By Series A, the investor question has changed. It's no longer "can this team figure it out?" It's "has the business model been validated through repeatable execution?" Every metric you present should answer that second question directly.
+ARR and Growth Rate Benchmarks
+The long-standing "$1 million in annual recurring revenue (ARR) to raise a Series A" rule is no longer a reliable guide. Series A ARR benchmarks vary by source, and founders may face changing timelines between seed and Series A depending on market conditions.
+Early stage companies under $2.5 million ARR generally show higher annual growth rates than the broader private B2B SaaS market, while the median across all private B2B SaaS companies sits around 26 percent across major industry surveys.
+Series A companies should be growing materially faster than the overall market median, and investors will benchmark you against your stage cohort, not the full population.
+Unit Economics: LTV, CAC and Payback Period
+A lifetime value (LTV) to customer acquisition cost (CAC) ratio of at least 3:1 is a commonly used benchmark, with the observed LTV CAC median across nearly 1,000 B2B SaaS companies and top-performing companies exceeding 5:1.
+The CAC payback period has become equally useful as a benchmark for SaaS companies. CAC payback periods have increased roughly 12.5 percent at the median since 2022, so investors are calibrating expectations accordingly.
+Net Revenue Retention and Churn
+Net revenue retention (NRR) is one of the most useful investor metrics at Series A because an NRR above 100 percent means your existing customers are spending more over time, even before you add new ones.
+In the $1 million to $5 million ARR range, NRR around 100 percent or better is generally a healthy signal, with materially higher levels viewed more favorably. The median annual revenue churn across private B2B SaaS companies sits at 12.5 percent, with investors targeting meaningfully lower rates and wanting clear proof that expansion comes from real usage rather than aggressive upselling.
+How the Bar Moves from Seed to Series A
+The seed to Series A transition isn't the same test at a higher bar. Investors at each stage are asking categorically different questions and the metrics that prove your answers need to evolve with those questions. Understanding when and how to make that shift is one of the most consequential judgment calls a founder faces.
+From Founder Evaluation to Company Evaluation
+Seed investors evaluate founders, while Series A investors evaluate companies. At seed, scrutiny centers on your understanding of the market, your domain expertise and your ability to find and retain early users.
+The bar is explicitly qualitative, and quantitative answers rarely flip an investor from a default "no" to a "yes." At Series A, scrutiny shifts to demonstrated performance, and your traction slide needs to include unit economics like LTV and CAC alongside customer numbers.
+When to Start Building Series A Metrics
+Founders are usually better served by preparing for Series A readiness well before fundraising, which means connecting with potential investors, focusing on business model validation and building the internal financial discipline that Series A investors will scrutinize.
+Two specific danger zones emerge when founders don't prepare early enough: raising too much capital before product-market fit can weaken urgency and blur market feedback, and using excess capital to fund growth before unit economics mature can make later rounds harder.
+Common Mistakes Founders Make with Metrics
+Knowing which metrics matter at each stage is only half the equation. The other half is how you present them. The following patterns come from repeated pitch deck reviews and accelerator guidance, and they show up often enough to become repeated credibility killers. Avoiding them won't guarantee a term sheet, but presenting any of them will make an experienced investor question your judgment.
+Surface-Level Metrics and Cumulative Charts
+Total app downloads, social media followers and website traffic reveal little on their own about engagement, and presenting them without stronger engagement or retention metrics may signal that a founder doesn't understand what actually drives the company.
+Cumulative revenue charts are a close cousin of this mistake: nearly every time cumulative numbers appear in a Series A deck, founders are using them to conceal weaker figures they don't believe are strong enough to present directly, and investors recognize this pattern immediately.
+The better approach is to show month-over-month or quarter-over-quarter figures and address the trajectory directly, even if the numbers aren't where you want them yet.
+Numbers Without Context
+Metrics without narrative leave interpretation to the investor, and unexplained anomalies will be interpreted negatively by default. A revenue chart that shows a visible dip needs an annotation explaining why: one founder's chart showed a dip because the company removed a dishonest merchant from the business, and highlighting the anomaly with an explanation went a long way.
+For every metric you present, you should be able to explain three things: why this metric is the right one for your specific business model, what the trend direction demonstrates and what caused any visible anomalies.
+Choosing Metrics for Pitch Appeal Over Business Health
+Experienced investors at this stage often look for learning velocity and visible iteration rather than product completeness, which means the metrics you choose should reflect how fast you're learning, not how polished your numbers look.
+What the 2025-2026 Fundraising Market Means for Your Metrics
+Everything above applies regardless of market conditions, but the current fundraising environment adds a layer that changes how investors weigh these metrics in practice.
+The dominant structural trend is that artificial intelligence (AI) is consuming nearly half of all venture capital, with much of that funding concentrated in a handful of large AI rounds. Your metrics need to account for this reality.
+Capital Efficiency Over Growth at All Costs
+Capital efficiency and path to profitability have replaced growth rate as the primary investor filter outside of AI mega-deals, with AI companies raising AI funding data, representing 48 percent of total venture funding. Burn multiple, the ratio of cash burned to net new ARR, has become an increasingly important way to evaluate capital discipline, and early stage companies often run less efficiently than more mature SaaS businesses.
+AI Founders Face a Different Standard
+AI startups command a valuation premium data over non-AI peers at Series A, but that premium comes with heightened scrutiny because experimental enterprise budgets for AI tools are large enough to generate early revenue that mimics product-market fit signals without confirming genuine integration.
+The evaluation standards for AI companies have shifted toward concrete performance metrics: ARR trajectory, NRR from early customers, gross margin despite compute costs and clear advantages beyond the model layer. To distinguish real traction from experimental spending, AI founders should combine classic engagement metrics with qualitative tools like the Sean Ellis survey and depth interviews.
+The Sean Ellis "very disappointed" survey is often cited as a heuristic for assessing product-market fit, though available evidence does not substantiate it as one of the clearest leading indicators across all categories, which is why pairing it with retention cohorts and usage data remains the stronger approach.
+What Your Metrics Say About Your Judgment
+The metrics you choose to track and present say as much about your judgment as the numbers themselves do. At seed, retention curves and qualitative signals of product-market fit matter more than polished unit economics.
+By Series A, repeatable execution takes over: ARR trajectory, LTV-to-CAC ratios, NRR and capital efficiency become the metrics investors use to separate companies that have validated their model from those still searching. In between, the founders who stand out are the ones who understand what their numbers mean, where the gaps are and what they're doing about it.
+We've spent more than 55 years backing early stage companies from first check through late stage follow-on, and the pattern we see repeatedly is that metric discipline at seed translates directly into fundraising leverage at Series A. If you're an early stage founder looking for a multi stage partner who can help you build the metric foundation that carries from seed through growth, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+What is the most important metric for seed stage fundraising?
+User retention is the most universally cited metric at seed stage. Investors look at the shape of your retention curve rather than a single number. A retention curve that plateaus at a meaningful long-term level can signal product-market fit, while a curve trending toward zero signals the opposite. Revenue growth rate is also closely watched, but retention tells investors whether growth is durable.
+How much annual recurring revenue do you need to raise a Series A?
+The median ARR at Series A has risen to $2.9 million, with top-quartile companies raising at $6.8 million. In practice, investors will also weigh how long you've been operating and how efficiently you've grown. Benchmarks assume you're raising 18 to 24 months after seed, so if you've been operating longer, investors will expect more to show for that time.
+What metrics should AI founders track differently?
+AI founders face a specific false signal risk: high early revenue from experimental enterprise budgets that doesn't reflect genuine product dependency. Due to compute costs, gross margins can run lower for AI companies than for traditional SaaS. Engagement frequency with your paid product is useful alongside retention cohorts, and the Sean Ellis "very disappointed" survey can test whether users would genuinely miss your product if it disappeared.
+How do multi stage investors evaluate metrics differently from seed-only firms?
+Multi stage investors who participate in follow-on rounds evaluate seed metrics with an eye toward Series A readiness, looking for early signals of the unit economics they'll want to see 18 months later. They ask whether any early customers are expanding usage, whether churn is low enough to suggest NRR will improve at scale and whether the retention curve shows signs of plateauing. That follow-on orientation means evaluating seed companies partly through the lens of whether the business can reach Series A benchmarks within a reasonable timeframe.

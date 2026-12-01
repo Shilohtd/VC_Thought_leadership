@@ -1,0 +1,68 @@
+Faster Builds, Smarter Pipelines and Agent-First Forges Are Reshaping How Code Ships: The Innovators Leading the Shift
+Not long ago, writing code was the hard part. You’d spend most of your day in an editor, and the rest of the process moved at about the same speed you did. That’s no longer true. Engineers now kick off a handful of coding agents before their first coffee, and PMs and designers are shipping their own changes too.
+The catch is that code isn’t done once it’s written. It has to be validated: built, tested and checked before it goes live, a step called continuous integration, or CI. Historically, CI was a gate at the pull request. Opening one triggered a run, and the team waited on the result, usually on GitHub.
+Today, validation runs on every push, in two places: the inner loop, while an engineer or agent is still working, and the outer loop, when a change is shared for review and merge. Agents multiply the pushes, so more code means more builds. That’s fine as long as builds are fast. Slow ones hold back agents, which can’t move on until validation answers.
+The setup most teams built around GitHub was made for an earlier pace. A group of startups has noticed and is rebuilding the platform piece by piece. Below, we walk through what’s changed, how the stack fits together and who’s building what comes next.
+                            
+                        
+                                                            
+                                    
+                                
+                                    Three Layers to a Validated Change
+Every change passes through three layers of software before it counts as validated and ships, but most engineers only ever see one of them. The startups rebuilding this stack think of the three as one system for validating a change, and they’re working on it one layer at a time.
+- The forge is where code lives. It stores every version of a codebase, tracks who changed what and hosts the review process where teammates sign off on changes before they’re merged. This is what most people mean when they say “GitHub.” As agents write more of the code, review is also shifting earlier in the process to approving a plan before anything is built, so changes are validated before the pull request.
+- The orchestrator decides what happens when code changes, including which jobs run, in what order and what to do if one fails. On GitHub, this is called GitHub Actions. Teams describe their process in files called workflows, and over the years those files pile up into a detailed record of how a company builds and tests its software, which makes this layer stickier.
+- The runner is the machine that does the actual work of compiling code and running tests. Every minute a runner spends on a job is a minute an engineer, or an agent, spends waiting. CI is billed by the minute, so the runner is also where most of the cost sits, and a faster runner shortens the wait. Running less work, including skipping the tests a change doesn’t affect, cuts the wait and the bill even more.
+Leaving GitHub’s hosted runners takes one line of code in most cases. GitHub bundles the Actions orchestration service into its seat pricing and only meters usage on its own runners (GitHub Actions billing), so a team that points its workflows at a third-party runner keeps Actions and every workflow it has already written. It pays the new vendor only for the resources a build consumes, such as compute, storage and network. Over the past year, two shifts have made the decision even easier.
+                            
+                        
+                                                            
+                                    
+                                
+                                    GitHub Got Shaky When Agents Showed Up
+GitHub became less reliable. Over the past 12 months through early October 2026, IncidentHub counted 276 outages on GitHub, 78 of them major, and Actions was hit more than any other part of the platform with 61 outages. When CI goes down, nothing ships. A drawn-out move onto Azure has made things worse, and after CEO Thomas Dohmke stepped down in August 2025, Microsoft folded GitHub into its CoreAI organization without naming a replacement (The Register). At this point, it’s unlikely to fix itself. Actions runs on older hardware and bills by the minute, so we believe there’s little incentive for GitHub to speed builds up. Much of GitHub’s new load also comes from free and open-source accounts that don’t bring revenue to pay for more capacity, thus “weighing down the pack”.
+Agents changed the workload. Writing code is no longer limited to engineers. PMs, designers and others across the company can now describe a change, let an agent write it and push it for review. Far more people are sending code into CI than ever before. Engineers themselves might run several agents at once, each opening its own pull request and each triggering a full CI run. Run volume climbs even when engineering headcount stays flat, and small AI-native teams now see five-figure-plus monthly CI bills that keep climbing month over month. Speed matters as much as cost. An agent can’t move on until CI tells it whether its change worked, so slow builds cap how much work agents get done. Feedback has to reach the agent while it’s working, not after a PR is opened. And with so much more code coming in, review has become its own bottleneck. That’s why validation needs to happen earlier in the process.
+                            
+                        
+                                                            
+                                    
+                                
+                                    
+Who’s Building Each Layer
+                                    Runners. Runners were the first layer to break away, and the low switching cost is a big part of why. A team can try a new runner on one workflow, see quicker builds and a smaller bill within a day, and move everything else over in a few weeks with no changes to the workflows it already has.
+- Blacksmith has become one of the breakout names in the category by running GitHub Actions jobs on gaming-grade CPUs, which handle CI’s mostly single-threaded work better than standard cloud servers.
+- Peak has a fresh take on CI infrastructure with a deep systems approach to performance and optimization. They build their own machines tuned for CI and work closely with customers to optimize for their specific workloads. It works across most major CI platforms beyond GitHub Actions, and uses agents to tune each team’s pipelines over time and skip flaky or redundant tests.
+- Namespace used Mac runners as its wedge, giving iOS and macOS teams a quicker, cheaper way to build on Apple hardware.
+Several runner companies are now building past raw speed into test intelligence and orchestration.
+Orchestrators. The orchestrator is where workflows live, and established players are moving quickly here to keep up with agents. CircleCI (a Sapphire portfolio company), one of the most widely used CI platforms for more than a decade, is rebuilding around them. Its Chunk agent can spot slow or broken pipelines and suggest fixes, and Chunk sidecars let coding agents build, test, and fix changes in isolated environments before opening a pull request. Chunk factory connects these pieces: an engineer approves the plan, agents build, validate and fix, and then makes the final call on merge. Faster feedback across the entire process, in both the inner and outer loops, helps to ease the review bottleneck.
+Forges. The forge is the hardest layer to move, but agent-first workflows are giving new entrants a reason to try. Entire, founded by former GitHub CEO Thomas Dohmke, launched its full forge in late October. It swaps the pull request for Trails, an agentic review system built around evals, and keeps a searchable record of agent sessions and prompts. The AI labs want in as well: OpenAI is acquiring Pierre, and Cursor has pitched Origin as a Git forge for the agentic era.
+                            
+                        
+                                                            
+                                    
+                                
+                                    Where This Goes Next
+Runner companies are reaching up, incumbents are adding agent features and new forges are partnering with CI providers to fill out their stack. The layers are starting to converge, but with so many teams rethinking their CI setup at once, the next couple of years are a rare window for new players to win market share. As agents take on more of the work of writing code, we expect the systems that build, test and ship it to become one of the most important parts of the software stack.
+If you’re building faster runners, smarter pipelines, agent-first forges or anything else that helps teams ship agent-written code with confidence, we’d love to chat.
+Special thanks and shoutout to Veer Bhatia, Jim Rose, Rob Zuber, and Erin O’Leary for contributing their thoughts to the blog!
+                            
+                        
+                                                            
+                                    
+                                
+                                    
+Key Takeaways
+- Agents changed CI. More people are sending more code into review, and slow builds cap how much work agents can finish.
+- GitHub is showing strain. IncidentHub counted 276 outages over the 12 months through early October 2026, with GitHub Actions hit hardest at 61.
+- The stack is coming apart. Runners broke away first, since teams can switch by changing a single line of code.
+- New players have an opening. Runner startups, incumbents like CircleCI (a Sapphire portfolio company) and new forges like Entire are building for agent-written code. We believe the next couple of years are a great window to win market share.
+                                
+                            
+                                            
+                    
+                                            
+                            
+                                Legal disclaimer
+                            
+                                Sources
+This article is for informational purposes only. Nothing presented within this article is intended to constitute investment advice, and under no circumstances should any information provided herein be used or considered as an offer to sell or a solicitation of an offer to buy an interest in any investment fund managed by Sapphire. Information provided reflects Sapphires’ views as of a time, whereby such views are subject to change at any point and Sapphire shall not be obligated to provide notice of any change. Companies mentioned in this article are a representative sample of portfolio companies in which Sapphire has invested in which the author believes such companies fit the objective criteria stated in commentary, which do not reflect all investments made by Sapphire. A complete alphabetical list of investments made by Sapphire’s Growth strategy is available here. No assumptions should be made that investments listed above were or will be profitable. Due to various risks and uncertainties, actual events, results or the actual experience may differ materially from those reflected or contemplated in these statements. Nothing contained in this article may be relied upon as a guarantee or assurance as to the future success of any particular company. Past performance is not indicative of future results.

@@ -1,0 +1,79 @@
+AI can draft a legal memo in seconds. But can it catch the clause that would make a seasoned attorney nervous? It can build a financial model. But can it recognize when the underlying assumptions don’t hold up?
+As AI moves from answering questions to doing real work, the distinction between producing a convincing answer and producing the right answer has never mattered more. That creates one of the most interesting paradoxes in AI today.
+The more capable AI becomes, the more human expertise it takes to make it better.
+                                
+                            
+                        
+                                                            
+                                    That’s the opportunity Mercor is pursuing.
+Mercor is organizing the human intelligence that powers the next generation of AI. Drawing on a network of more than 5 million professionals in medicine, law, finance, engineering and hundreds of other fields, Mercor builds the tasks, evaluations and training environments that teach AI models to do real work. What started as a platform connecting experts with frontier labs is becoming critical infrastructure for the broader AI ecosystem. 
+The scale of what the team has accomplished in just a couple of years is remarkable. The metrics speak for themselves: Mercor crossed $2B in annualized gross revenue 24 months after reaching its first $1M, while generating positive free cash flow. It’s one of the fastest growth trajectories we’ve encountered, and we believe the opportunity ahead is even larger.
+We’re thrilled to partner with Brendan Foody, Adarsh Hiremath, Surya Midha, Sundeep Jain and the entire Mercor team, participating in the company’s $750M Series D.
+                            
+                        
+                                                            
+                            
+                        
+                                                            
+                                    
+                                
+                                    Why Smarter AI Needs More Human Expertise
+For years, the dominant approach to improving AI was to train larger models on more data. Increasingly, the frontier is shifting toward learning through practice. 
+Through reinforcement learning (RL), models attempt real tasks and receive feedback on how well they’ve performed. It’s an area we’re particularly excited about, mapping the market earlier this year. Think checking a company’s accounts or reviewing a patient’s medical form. Experts help define what a successful outcome looks like and those standards become the basis for training and evaluation. 
+The catch? Teaching AI to do expert work requires expert judgement. A model can generate thousands of plausible answers, but someone needs to know which ones are actually right. As AI improves, the bar keeps rising. Each new generation of models masters tasks that challenge predecessor models. Labs must continually develop harder problems in realistic environments and find rigorous ways to measure success. For this work, they need real human experts helping guide what success looks like.
+                            
+                        
+                                                            
+                                    
+                                
+                                    An End-to-End Approach That’s Winning Over Labs, AI Natives & Enterprises
+RL has become a top priority for frontier labs, and AI-native companies and large businesses are starting to follow. Mercor’s advantage goes beyond its expert network. The company combines expert sourcing with sophisticated task design, rigorous evaluations and realistic training environments, strengthened by its recent acquisition of Deeptune. Together, these capabilities position Mercor to serve not just frontier labs, but an expanding universe of AI-native companies and enterprises.
+Mercor handles every step between finding an expert and giving a model something useful to learn from.
+                                
+                            
+                        
+                                                            
+                                    Here’s how:
+- Finding the right people. Mercor started as an AI hiring platform and still uses AI-led interviews to vet experts before they take on work.
+- Designing the tasks. Working alongside the leading frontier labs, Mercor has learned how to break a job into clear steps, write grading rules that hold up when a model looks for shortcuts and confirm that training made the model better. 
+- Building the software models practice in. AI agents learn best inside copies of the tools people use at work, where attempts can be graded and mistakes cost nothing. In July 2026, Mercor acquired Deeptune, whose team has rebuilt hundreds of business apps, so agents can learn these tools before they touch real systems.
+                            
+                        
+                                                            
+                            
+                        
+                                                            
+                                    Owning all three is what separates Mercor from a marketplace of experts. It’s the end-to-end approach that has won over customers well beyond where Mercor started. Frontier labs came first, and demand is now expanding to AI-native companies, which increasingly compete on how well their products perform specialized work. For example, Mercor is helping Ramp build repeatable evals for accounting workflows and is partnering with Cognition on coding, Harvey on legal work and Sierra on banking customer support.
+Enterprises are the next opportunity. Before trusting agents with real work, companies need to know that agents can perform to their own standards, so Mercor Enterprise captures the expertise of top employees and turns it into training data and independent, model-agnostic evals. These become lasting assets that let companies benchmark performance, compare models and adopt better ones without starting over. As enterprises deploy agents across more workflows, we believe Mercor’s role will only grow.
+                            
+                        
+                                                            
+                                    
+                                
+                                    
+A Founding Team That Sees Around The Corner
+                                    Our conviction in Mercor starts with its team. Brendan Foody, Adarsh Hiremath and Surya Midha have worked together since their high school debate team days. They founded Mercor in 2023 as an AI-powered hiring platform, leaving Georgetown and Harvard, and later becoming Thiel Fellows to pursue it full-time. That experience gave them a foundation in sourcing and vetting talent at scale, positioning them to serve frontier labs as demand for expert training data exploded. They’ve since been joined by President Sundeep Jain, former Chief Product Officer of Uber, who brings deep experience scaling global marketplaces.
+What impresses us most is the team’s ability to anticipate what’s next. Mercor has evolved from expert sourcing to sophisticated task design, public benchmarks, simulated training environments and enterprise evals. We saw that foresight firsthand in our first meeting with Brendan. He was already describing a future of longer, more complex training tasks, richer environments and enterprises training agents on their own work. Mercor wasn’t waiting for that future to arrive. It was already building for it.
+That combination of vision and relentless execution is exactly what we look for in founders. We’re proud to partner with the Mercor team as they help shape the next chapter of AI.
+To learn more about Mercor, visit mercor.com and explore open roles here.
+                            
+                        
+                                                            
+                                    
+                                
+                                    
+Key Takeaways
+- Sapphire Ventures is participating in Mercor’s $750 Series D.
+- Extraordinary growth. Mercor crossed $2B in annualized gross revenue just 24 months after its first $1M, while generating positive free cash flow.
+- Critical AI infrastructure. Mercor’s network of 5M+ professionals helps build the training data, evaluations and environments that make AI more capable.
+- Expanding opportunity. Beyond frontier labs, Mercor is serving AI-native companies and enterprises that need specialized training and trusted evaluations.
+- A team that sees around corners. Mercor’s founders have repeatedly anticipated shifts in AI, expanding the business ahead of emerging demand.
+                                
+                            
+                                            
+                    
+                                            
+                            
+                                Legal disclaimer
+                            
+                                This article is for informational purposes only. Nothing presented within this article is intended to constitute investment advice, and under no circumstances should any information provided herein be used or considered as an offer to sell or a solicitation of an offer to buy an interest in any investment fund managed by Sapphire. Information provided reflects Sapphires’ views as of a time, whereby such views are subject to change at any point and Sapphire shall not be obligated to provide notice of any change. Companies mentioned in this article are a representative sample of portfolio companies in which Sapphire has invested in which the author believes such companies fit the objective criteria stated in commentary, which do not reflect all investments made by Sapphire. A complete alphabetical list of investments made by Sapphire’s Growth strategy is available here. No assumptions should be made that investments listed above were or will be profitable. Due to various risks and uncertainties, actual events, results or the actual experience may differ materially from those reflected or contemplated in these statements. Nothing contained in this article may be relied upon as a guarantee or assurance as to the future success of any particular company. Past performance is not indicative of future results.

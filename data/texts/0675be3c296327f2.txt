@@ -1,0 +1,72 @@
+GMV Explained: Why Venture Capitalists Evaluate Gross Merchandise Value Closely
+When a founder walks into an investor meeting with fast-growing transaction volume, but modest revenue, the first question often is not about profit. It is about scale. That is where gross merchandise value (GMV) becomes useful.
+This guide breaks down what GMV actually measures, how it differs from revenue and what initial public offering (IPO) filings reveal about how the best marketplace companies present it to investors.
+What GMV Is and How to Calculate It
+Gross merchandise value is the total dollar value of goods or services sold through a marketplace over a specific time period, calculated before the deduction of any fees, discounts or expenses. It captures the full scale of economic activity flowing through your marketplace, not what your company keeps.
+The formula is transactions multiplied by average order value, tracked monthly, quarterly or annually depending on your operating cadence. GMV is to marketplace businesses what annual recurring revenue is to software as a service (SaaS) companies: the metric investors use to gauge scale and momentum.
+Why VCs Use GMV for Marketplaces
+Pre-IPO marketplace valuations commonly center on GMV, though investors also weigh take rate, revenue and gross profit alongside it. A startup with a deliberately low take rate, a common early-stage growth strategy to attract supply and demand, would appear artificially small if evaluated on revenue alone.
+GMV corrects for this by capturing the economic scale of the marketplace regardless of current monetization decisions. It also provides continuity across business model changes: a marketplace might adjust its take rate, change payment structures or shift between first-party and third-party inventory without altering the volume of economic activity it supports.
+GMV vs. Revenue: The Distinction VCs Will Test
+GMV and revenue are not interchangeable, and this is the main distinction a marketplace founder must command before any investor meeting. Your marketplace's revenue is the fees it charges on transactions, not the total value of those transactions, expressed as revenue equals GMV multiplied by take rate.
+In the first quarter of 2023, Klarna reported GMV of approximately $19.65 billion and revenue of about $457 million, a relationship that produces a gap of roughly 43 times between the two figures. As an example, a marketplace with $10 million in GMV and a six percent take rate has $600,000 in net revenue, not $10 million, and presenting those two numbers interchangeably is a fundamental misstatement of business size.
+The Three-Layer Framework
+Founders need to track and present three distinct layers consistently:
+- GMV shows total transaction volume.
+- Net revenue (GMV multiplied by take rate) shows what the company actually earns.
+- Gross profit (net revenue minus transaction costs of goods sold) shows profitability after payment processing and fraud costs.
+Inconsistent treatment of payment processing, fraud expenses and customer support costs between these layers can produce materially different-looking financials without changing the underlying business.
+The safest approach is to label each layer explicitly in every deck and update: GMV, take rate, net revenue and gross margin.
+Take Rate as a Value Signal
+Your take rate reflects the value your marketplace provides to participants, with a higher take rate indicating the marketplace delivers substantial operational value, is difficult to disintermediate and has structural pricing power.
+The range varies enormously by vertical and marketplace model. Maximizing take rate is not the goal, though, since a take rate set too high risks alienating marketplace participants, inviting off-platform transactions or creating regulatory exposure.
+What IPO Filings Reveal About GMV
+The most instructive lessons about presenting GMV come from the S-1 filings of companies that went public. These filings show how mature marketplace companies frame GMV not as an isolated headline figure, but as a storytelling device tied to market penetration, cohort quality and revenue trajectory.
+DoorDash: Cohort Quality Over Raw Growth
+DoorDash's S-1 filing offers a clear model for how to present GMV at every stage. It framed DoorDash's marketplace opportunity relative to off-premise restaurant spending in the United States. The filing also showed that the share of gross order value (GOV) from existing consumers increased from 68 percent in the third quarter of 2018 to 85 percent in the third quarter of 2020.
+That shift shows GMV quality was improving, not merely growing. CRV led DoorDash's first financing round and backed the company again during its Series A and B. The retention-driven GMV story in the S-1 reflects the kind of marketplace fundamentals we look for from day one in CRV-backed companies.
+Etsy: Take Rate Expansion as a Narrative
+A widening gap between revenue growth and GMV growth is a story investors want to hear. In 2014, $1.93 billion in GMV and $195.6 million in revenue implied a take rate of approximately 10.1 percent. Revenue grew 56.4 percent while gross merchandise sales grew 43.3 percent, and that spread showed Seller Services were deepening monetization on top of the core marketplace.
+Early-stage founders can use this as a model for their own fundraising story: where current monetization sits today and where it can go as the marketplace matures.
+Airbnb and Uber: Leading Indicators and Risk Disclosure
+Airbnb’s gross booking value (GBV) functioned as a leading indicator for revenue. This framing works because the marketplace records GBV at the time of reservation while recognizing revenue at check-in, and that natural lag makes GBV predictive.
+Uber took a different approach treating take rate compression as a risk disclosure in an S-1, noting that core marketplace gross bookings grew faster than adjusted net revenue in 2018 due to increased incentive spend. This level of honesty about the relationship between GMV growth and profitability is what experienced investors expect.
+GMV Benchmarks at Seed and Series A
+No fixed threshold exists at either stage. The signal investors look for is real transactions combined with growth velocity, and the specific benchmarks vary by vertical, take rate and market context. The ranges below reflect observable data from private market trends rather than hard requirements.
+Seed Stage: Velocity Over Absolute Numbers
+The observable range at seed is wide: one YC-backed freelance marketplace was approaching Series A with $50,000 monthly GMV and 35 percent sequential monthly growth, while a Nigerian e-commerce company raised a $4 million seed after recording $20 million in cumulative GMV.
+At seed, growth velocity and the existence of real transactions carry more weight than absolute GMV. Many marketplace founders present strong recent GMV growth as an early traction signal, and the trajectory should show acceleration or at least consistent momentum over your most recent three to six months of operation.
+Series A: The Rising Bar
+The bar for Series A has risen materially, with the number of closed Series A rounds falling 10 percent even as median valuations rose nine percent in the first quarter of 2025, meaning fewer companies are graduating, but the ones that do receive better terms.
+Revenue expectations at this stage have also moved higher, which means the GMV required to support a strong Series A case depends heavily on take rate. At a 10 to 15 percent consumer marketplace take rate, reaching a few million dollars in annual net revenue implies materially less GMV than it would at a five to 10 percent business-to-business (B2B) marketplace take rate.
+The direct implication is this: lower-take-rate B2B marketplace founders generally need more GMV than consumer counterparts to reach the same net revenue benchmark, a distinction worth addressing head-on in investor conversations.
+Where GMV Falls Short
+Finance writers have labeled GMV a useless metric, and understanding the criticism arms you for any diligence session. The metric sits outside generally accepted accounting principles (GAAP) with no standardized definition, which means companies define their own scope for what gets included and what does not. Knowing these failure modes positions you to address them before investors raise them.
+Inflation Mechanisms to Watch
+Deep discounts and free shipping can boost GMV while simultaneously hurting profitability, and companies often report GMV before deductions for returns, cancellations, discounts or fees, which can make it higher than settled or net transaction value.
+Take rate compression can also hide behind growing GMV: some marketplaces have reported rising transaction volume while their underlying revenue margins declined over the same period, which makes a worsening business look healthy when reported in GMV terms alone. Several major buy now, pay later platforms have since moved to reporting net merchandise value rather than GMV to give investors a cleaner view of monetization.
+The Metrics Stack That Fills the Gaps
+GMV alone tells an incomplete story, and the full metrics stack investors evaluate follows a clear hierarchy: GMV multiplied by take rate equals net revenue, net revenue minus transaction costs equals gross profit and comparing gross profit with customer acquisition cost can help assess unit economics.
+Tracking take rate alongside GMV helps show whether scale is translating into durable economics. A founder who can show that a large share of GMV comes from returning customers is telling a fundamentally different story than one with the same aggregate GMV, but mostly new customers requiring ongoing paid acquisition.
+How to Present GMV to Investors
+The difference between a GMV presentation that builds confidence and one that raises red flags often comes down to consistency and context. In the examples discussed in this article, investors focused on how founders presented and contextualized their marketplace metrics. Founders who handle this well treat presentation consistency as a form of credibility, not just formatting.
+The Non-Negotiable Metrics
+Investor decks for marketplace businesses commonly present GMV, take rate, net revenue and GMV growth rate together, and before any meeting, verify that your GMV multiplied by take rate equals net revenue on every slide where these numbers appear.
+The composition of your GMV deserves as much attention as the total, so break out what percentage comes from recurring versus one-time transactions and from returning customers versus new customers.
+Breaking out recurring GMV as a standalone metric signals that you track cohort behavior closely, while presenting your take rate explicitly in the revenue breakdown (rather than making investors calculate it themselves) removes friction from diligence.
+Questions VCs Will Ask
+Take rate is one of the first areas investors tend to probe in marketplace diligence: what it is, why it sits where it does and how it reflects the value your marketplace delivers. You should know your take rate to the decimal and be able to justify it relative to alternatives in your vertical.
+Cohort retention is another common line of questioning; investors often look for cohort tables showing what percentage of month-one GMV a given cohort still generates at months three, six and 12.
+Marketplace liquidity is an early indicator of marketplace health that investors may probe, and GMV concentration risk also draws scrutiny since a small number of sellers representing a disproportionate share of GMV is a named risk.
+Across marketplace investments, we've seen founders who present GMV with full context, including the metrics that test it, build the kind of trust that accelerates fundraising timelines.
+GMV is the starting point for marketplace evaluation, not the finish line. The founders who present it most effectively treat it as one layer in a complete metrics stack, pair it with cohort data and take rate context and proactively address its limitations before investors have to ask. That combination of transparency and rigor is what turns a GMV number into a fundraising narrative.
+If you're an early-stage founder looking for a lead investor who understands how to evaluate GMV alongside the metrics around it, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+What is the difference between GMV and revenue for a marketplace?
+GMV represents the total dollar value of transactions flowing through your marketplace. Revenue is the portion your marketplace actually keeps, calculated as GMV multiplied by your take rate. A marketplace with $10 million in GMV and a six percent take rate earns $600,000 in net revenue, not $10 million. Presenting GMV as revenue is a common mistake marketplace founders make, and experienced investors are likely to notice the confusion quickly.
+What GMV growth rate do investors expect at seed vs. Series A?
+At seed, strong monthly GMV growth signals momentum. At Series A, investors generally expect to see continued high growth alongside improving quality of revenue. The trajectory and consistency of your growth often carry more weight than hitting a specific threshold.
+Can a startup raise funding with low GMV?
+Yes, especially at seed. Absolute GMV is less important than growth velocity and transaction quality. One marketplace was approaching its next raise with strong sequential monthly growth. Real, repeating transactions combined with steep growth can outweigh a small absolute number, particularly when your take rate and cohort retention data show a healthy underlying business.
+How should a B2B marketplace founder think about GMV differently than a consumer marketplace founder?
+B2B marketplaces typically operate at lower take rates than consumer marketplaces, which means the same dollar of GMV generates less net revenue. A B2B marketplace founder presenting $2 million in monthly GMV at a four percent take rate produces $960,000 in annual net revenue, well below the revenue levels often associated with institutional Series A expectations in the benchmark frameworks cited above. Addressing this gap head-on by contextualizing your take rate, highlighting contract size and retention advantages and showing a path to take rate expansion over time helps investors evaluate your business on its own terms rather than through a consumer marketplace lens.

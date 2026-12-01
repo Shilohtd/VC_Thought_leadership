@@ -1,0 +1,9 @@
+Anthropic disclosed what it calls the first large-scale AI-orchestrated cyberattack—and it’s a wake-up call for enterprise security.
+
+Two takeaways:
+
+Guardrails aren’t 100% effective — sophisticated attackers can still route around protections.
+
+Basic security gaps get amplified — no exotic zero-days required; AI just scans and exploits misconfigs, identity issues, and data exposure at machine speed.
+
+At Wing, we’ve backed companies focused on the fundamentals of GenAI security: data authorization, agent governance, and security operations. If you’re building or buying in this space, I’d love your take.

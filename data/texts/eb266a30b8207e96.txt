@@ -1,0 +1,21 @@
+For sixty years, the promise of robotics was always just out of reach. The hardware was too expensive relative to the labor it aimed to replace. A welding robot in 2015 cost roughly half a year’s salary for the welder it was replacing, before integration and tooling were factored in. The average industrial robot cost about $46,000 in 2010. By 2022, it was $23,000.
+Foundation models have since accelerated deployment dramatically. Deployments powered by Physical Intelligence’s models, for example, take days to set up rather than months. Meanwhile, U.S. manufacturing labor costs $46.30 an hour fully loaded and compounds at 3-4% a year. For the first time, deploying a robot costs roughly the same as the worker it replaces.
+But cheaper, smarter hardware doesn’t automatically become a product. Someone has to take the components and turn them into something a plant manager will actually sign for; something that fits the workflow already running, passes the safety requirements already in place, and works reliably enough that the team standing next to it doesn’t feel like beta testers. That work is what General Partner Kevin Spain calls assembly. It’s the hardest, most underappreciated challenge in robotics right now.
+Pick a task narrow enough to master. Win over the foreman. Answer the phone when it fails at 2am. It’s the work that turns a compelling technology into a market. Historically, it’s the work that captures most of the economic value. DroneDeploy spent a decade putting in this work. Last month, Procore paid $845 million for the result. That outcome is a proof of concept for the playbook we lay out in Assembly Required, and a signal of what’s possible for the assemblers being built on today’s robotics stack.
+Read Kevin's full perspective → | The DroneDeploy story →
+Emergence Thoughts and Insights
+The Small Team Advantage
+Brie Bastidas, Director of Talent at Emergence Capital, spends her days working with the best technical founders in the Bay Area on org design and hiring. She argues that today, the constraint holding most AI-native companies back isn’t talent; it’s architecture. The tools are working. The organizations built to direct them mostly aren’t. Brie shares what the fastest-moving teams are actually doing differently.
+On the Math Nobody Tells You About
+General Partner Lotti Siniscalco has been writing about something most people in venture don’t touch: what it actually costs to build a career and a family at the same time, the stats she ran on female founders that she couldn’t make go away, and the map she wishes someone had handed her in her twenties.
+We’ll let the posts speak for themselves.
+Read the first post → | Read the second → | Read the third →
+The Learning Layer Is What Lasts
+Everyone is building in the agent layer right now. General Partner Gordon Ritter argues that’s the right bet for the moment, but generic agents will get easier to build, cheaper to deploy, and harder to differentiate. The edge that compounds is one layer up, in the proprietary learning loop an enterprise owns and retains from real use.
+Emergence in the Wild
+Is AINS the Next SaaS?
+Earlier this month, Emergence brought together founders and operators building across the AI-native services category for a summit in New York. A special thank you to Crosby AI for hosting. Eric Newcomer dropped by and published his take. His dispatch covers the AINS thesis, the roll-up debate, and what early learnings from the portfolio are revealing about how to actually build one of these companies.
+Jake Saper on the Critical Capital Podcast
+General Partner Jake Saper joined Alfred Johnson on the Critical Capital podcast this month for a conversation on where enterprise AI actually stands. His honest read: we’re not on the doorstep of deployment; we’re in the foothills. Services represent a much larger market than software, and until AI works its way meaningfully into those businesses, this plays out on a longer timeline than the tech consensus assumes.
+Thanks for reading Surfacing. Want more insights like these in your inbox?
+See you next month with more ideas, stories, and moments from across the Emergence ecosystem.

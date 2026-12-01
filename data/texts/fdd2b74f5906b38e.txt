@@ -1,0 +1,2637 @@
+Allison Rhines joins Jack Crawford to discuss her career in infectious disease modeling and the strategic focus of JLabs in collaboration with Johnson & Johnson. They delve into the role of digital health, capital efficiency, and AI in drug discovery. Allison describes JLabs' global reach, its history, and support for early-stage startups. The episode highlights the mentorship provided by J&J, the scouting and selection process, and the qualities JLabs values in potential companies. Emerging tech trends in healthcare, particularly in early cancer detection and precision oncology, are explored. The episode concludes with insights into personal and professional development in the industry.
+
+
+00:00:00,000 --> 00:00:00,480
+Absolutely.
+
+
+00:00:00,480 --> 00:00:03,600
+So happy to tell you more about how we work
+with early-stage companies.
+
+
+00:00:03,759 --> 00:00:07,919
+I would say, as folks on this call are well
+aware, there is quite a bit of overlap, but
+
+
+00:00:07,919 --> 00:00:11,599
+also some distinctions between accelerators and
+incubators.
+
+
+00:00:12,000 --> 00:00:16,245
+And at JLABS, we are definitely an incubator,
+not an accelerator, although we run quite a bit
+
+
+00:00:16,245 --> 00:00:20,164
+of programming designed to shape and support
+early-stage companies.
+
+
+00:00:20,404 --> 00:00:26,404
+So thinking back to the beginning of JLABS,
+JLABS was created to essentially solve all of
+
+
+00:00:26,404 --> 00:00:32,409
+the non-scientific barriers to the early-stage
+companies facing their early days in the life
+
+
+00:00:32,409 --> 00:00:33,130
+sciences.
+
+
+00:00:38,490 --> 00:00:39,770
+Welcome to Impact TV.
+
+
+00:00:39,770 --> 00:00:43,210
+It's a corporate venture video series in
+collaboration between the Kauffman Fellows and
+
+
+00:00:43,210 --> 00:00:44,170
+Impact Venture Capital.
+
+
+00:00:44,265 --> 00:00:47,784
+Hi, I'm Jack Crawford, a founding general
+partner at Impact Venture Capital.
+
+
+00:00:47,784 --> 00:00:53,625
+And alongside my colleague from Impact, Pat
+Bumpus, and my Kauffman Fellow Co-Chair,
+
+
+00:00:53,625 --> 00:00:57,784
+Alessandra Santo, we're thrilled to welcome to
+the program Allison Rhines, the head of Johnson
+
+
+00:00:57,784 --> 00:00:59,704
+& Johnson's Innovation JLABS.
+
+
+00:00:59,909 --> 00:01:00,710
+Hi, Allison.
+
+
+00:01:00,869 --> 00:01:01,829
+Hi there, Jack.
+
+
+00:01:01,829 --> 00:01:02,950
+Delighted to be here.
+
+
+00:01:03,829 --> 00:01:05,430
+Thanks so much for making a little bit of time.
+
+
+00:01:05,430 --> 00:01:09,349
+Right, the icebreaker is sort of I'm hearing
+that you're stalking national parks across the
+
+
+00:01:09,349 --> 00:01:09,829
+country.
+
+
+00:01:09,829 --> 00:01:12,870
+Can you tell us a little bit about which ones
+we should go to first or second?
+
+
+00:01:13,385 --> 00:01:13,944
+I am.
+
+
+00:01:13,944 --> 00:01:15,385
+I love visiting national parks.
+
+
+00:01:15,385 --> 00:01:19,704
+I just visited my 30th national park, and I
+have to say of those that I visited, my
+
+
+00:01:19,704 --> 00:01:22,185
+favorite is North Cascades in Washington.
+
+
+00:01:22,344 --> 00:01:24,185
+Absolutely stunningly beautiful.
+
+
+00:01:24,745 --> 00:01:26,825
+Fantastic, all right, I'm gonna add it to my
+list.
+
+
+00:01:27,819 --> 00:01:28,859
+Doing that now.
+
+
+00:01:28,859 --> 00:01:31,260
+Okay, let's talk a little bit about your
+background.
+
+
+00:01:31,900 --> 00:01:38,140
+Spent some time at J&J, at the Gates
+Foundation, and now sort of driving the action
+
+
+00:01:38,140 --> 00:01:38,939
+at JLABS.
+
+
+00:01:38,939 --> 00:01:43,364
+Can you just sort of walk us through some of
+your history all the way up till sort of the
+
+
+00:01:43,364 --> 00:01:45,204
+stuff that you're working on now at JLABS?
+
+
+00:01:45,204 --> 00:01:49,284
+Absolutely, happy to take you through my career
+trajectory and feel free to stop me along the
+
+
+00:01:49,284 --> 00:01:52,965
+way if there are points that make sense to
+expound on.
+
+
+00:01:53,364 --> 00:01:55,844
+But going way, way back, my Ph.D.
+
+
+00:01:55,844 --> 00:01:57,844
+is in mathematical and computational biology.
+
+
+00:01:58,400 --> 00:02:02,560
+At the time I was in grad school, I was
+interested in life sciences, interested in
+
+
+00:02:02,560 --> 00:02:07,599
+math, and interested in problems that would be
+socially meaningful or helpful to humanity in
+
+
+00:02:07,599 --> 00:02:08,240
+some way.
+
+
+00:02:08,319 --> 00:02:13,334
+So I got interested in modeling the dynamics of
+infectious disease transmission, which now
+
+
+00:02:13,334 --> 00:02:15,655
+post-COVID, everyone has an opinion about.
+
+
+00:02:15,655 --> 00:02:19,495
+But at the time that I was in grad school, it
+was sort of a niche curiosity of a handful of
+
+
+00:02:19,495 --> 00:02:22,534
+applied mathematicians and mathematical
+biologists.
+
+
+00:02:22,614 --> 00:02:25,814
+But so anyways, I was modeling the dynamics of
+various infectious diseases.
+
+
+00:02:26,310 --> 00:02:30,629
+And I had the opportunity to do an internship
+at the Gates Foundation related to the work
+
+
+00:02:30,629 --> 00:02:35,510
+that I was doing, and had such a great
+experience that I did an internship at J&J in
+
+
+00:02:35,510 --> 00:02:40,069
+the same disease area the following summer, and
+then chose to do an industry postdoc to
+
+
+00:02:40,069 --> 00:02:44,534
+continue that work at J&J, which was in, as you
+mentioned, their global public health
+
+
+00:02:44,534 --> 00:02:45,335
+organization.
+
+
+00:02:45,895 --> 00:02:47,254
+So, wow, go ahead.
+
+
+00:02:47,254 --> 00:02:50,455
+Yeah, let me ask out of personal curiosity.
+
+
+00:02:50,455 --> 00:02:52,854
+So I have some kids that are math geniuses.
+
+
+00:02:52,854 --> 00:02:54,294
+I'll never be able to keep up with them.
+
+
+00:02:54,780 --> 00:03:01,819
+They're looking at applying math to sports or
+math to robotics or math to theater arts.
+
+
+00:03:03,500 --> 00:03:08,859
+Did you sort of, as you were sort of trying to
+look at places to apply math, how did you end
+
+
+00:03:08,859 --> 00:03:12,354
+up with infectious diseases or sort of looking
+at it as it relates to
+
+
+00:03:13,395 --> 00:03:18,675
+So I think at the time, I had these sort of
+three things floating around in my mind that I
+
+
+00:03:18,675 --> 00:03:20,354
+was passionate about life sciences.
+
+
+00:03:20,354 --> 00:03:23,810
+I was interested in using math to solve
+problems.
+
+
+00:03:23,810 --> 00:03:27,650
+So I'd say math makes everything better,
+quantifying everything makes everything better.
+
+
+00:03:28,129 --> 00:03:32,930
+And then I wanted to do something that I could
+be excited about and felt like was making the
+
+
+00:03:32,930 --> 00:03:33,729
+world a better place.
+
+
+00:03:35,215 --> 00:03:38,814
+And the thought that you could actually use
+those two sets of tools that I was interested
+
+
+00:03:38,814 --> 00:03:44,974
+in to control, contain, reduce the impact of
+pandemics.
+
+
+00:03:44,974 --> 00:03:47,935
+And I'm not just thinking about sort of, you
+know, acute pandemics like COVID-19.
+
+
+00:03:48,120 --> 00:03:52,840
+But at the time I was working on TB,
+tuberculosis, which at the time was one of the
+
+
+00:03:52,840 --> 00:03:56,599
+largest burden infectious diseases, together
+with HIV.
+
+
+00:03:57,239 --> 00:03:59,639
+And I was just really excited by the impact
+that that could have.
+
+
+00:04:00,894 --> 00:04:01,775
+Very cool.
+
+
+00:04:02,094 --> 00:04:08,814
+So J&J by industry sector, heavy focus on
+consumer healthcare products and medical
+
+
+00:04:08,814 --> 00:04:13,215
+technologies, 275 subsidiaries around the world
+with operations in more than 60 countries.
+
+
+00:04:13,215 --> 00:04:14,974
+I mean, big company, right?
+
+
+00:04:15,990 --> 00:04:23,029
+As you look at industry sectors that are most
+relevant to your day job and maybe source
+
+
+00:04:23,110 --> 00:04:27,670
+interesting ideas and concepts internally, but
+also reach out into the outside market, what
+
+
+00:04:27,670 --> 00:04:32,685
+are the industry sectors that you find most
+interesting and most relevant to what you're
+
+
+00:04:32,685 --> 00:04:33,645
+doing at JLabs?
+
+
+00:04:33,805 --> 00:04:34,205
+Sure.
+
+
+00:04:34,205 --> 00:04:38,285
+So happy to tell you a bit about JLabs,
+shifting gears a little bit and how we work and
+
+
+00:04:38,285 --> 00:04:39,645
+how we think about innovation.
+
+
+00:04:40,285 --> 00:04:45,644
+So JLabs focuses on the areas that J&J focuses
+on at a very high level.
+
+
+00:04:45,644 --> 00:04:47,810
+So pharmaceuticals and medical devices.
+
+
+00:04:48,449 --> 00:04:54,050
+Within those areas, we have certain areas of
+strategic focus where we have particular, I
+
+
+00:04:54,050 --> 00:04:57,169
+would say, expertise that we're able to connect
+the companies to within
+
+
+00:04:58,370 --> 00:05:03,764
+But JLabs is also J&J's earliest touchpoint
+with the innovation ecosystem.
+
+
+00:05:03,764 --> 00:05:08,004
+So we have the flexibility to bring in
+companies that are working in transformative
+
+
+00:05:08,004 --> 00:05:14,324
+areas of science that are strategy adjacent or
+not yet on strategy because data changes minds.
+
+
+00:05:14,324 --> 00:05:18,779
+And JLabs allows us to maintain those
+relationships with companies who would be too
+
+
+00:05:18,779 --> 00:05:24,779
+early for a deal or working in an area that's
+adjacent to a deal such that when data emerges
+
+
+00:05:25,579 --> 00:05:29,819
+that makes it make sense for a partnership or a
+transaction, that relationship is already
+
+
+00:05:29,819 --> 00:05:29,979
+there.
+
+
+00:05:30,845 --> 00:05:31,404
+I see.
+
+
+00:05:31,404 --> 00:05:37,485
+And what about areas like, we've researched a
+bit in the sort of the digital health space,
+
+
+00:05:37,485 --> 00:05:43,725
+electronic medical records and HIPAA-compliant
+interactions between a doctor and a patient
+
+
+00:05:43,725 --> 00:05:45,084
+remotely on mobile devices.
+
+
+00:05:45,300 --> 00:05:52,180
+We sort of, nothing required sort of FDA
+approval or sort of at the device level because
+
+
+00:05:52,180 --> 00:05:57,300
+at times some venture groups view that as like
+an extended time horizon to make banks that are
+
+
+00:05:57,300 --> 00:05:58,579
+overly capital intensive.
+
+
+00:05:58,579 --> 00:06:03,474
+But some of these other areas in digital health
+can be a bit more capital efficient and are
+
+
+00:06:03,474 --> 00:06:05,074
+big, big market opportunities.
+
+
+00:06:05,235 --> 00:06:06,514
+Any focus on that?
+
+
+00:06:07,154 --> 00:06:09,474
+Talk to me a little bit about those industry
+sectors.
+
+
+00:06:09,474 --> 00:06:09,875
+Yeah.
+
+
+00:06:09,875 --> 00:06:13,154
+So as I mentioned, J&J is primarily a
+pharmaceutical and medical device company.
+
+
+00:06:13,779 --> 00:06:19,300
+So the original purpose of JLabs was to connect
+J&J with companies that will essentially feed
+
+
+00:06:19,300 --> 00:06:25,139
+the R&D pipeline, developing transformative
+innovation that J&J can then take on board and
+
+
+00:06:25,139 --> 00:06:26,899
+develop to bring to patients.
+
+
+00:06:27,464 --> 00:06:28,985
+So I would say never say never.
+
+
+00:06:28,985 --> 00:06:34,185
+We're happy to look at a deck in areas like
+that, but our core focus is on pharmaceuticals
+
+
+00:06:34,185 --> 00:06:37,705
+and the underlying science and then medical
+devices and technology.
+
+
+00:06:38,185 --> 00:06:38,665
+Got it.
+
+
+00:06:38,665 --> 00:06:39,625
+Okay, that makes great sense.
+
+
+00:06:41,180 --> 00:06:43,819
+Let's talk a little bit about AI.
+
+
+00:06:44,379 --> 00:06:46,620
+There's this broad umbrella of AI.
+
+
+00:06:46,620 --> 00:06:51,500
+I remember the early days of the internet, it
+was viewed as a sort of niche technology and
+
+
+00:06:51,500 --> 00:06:53,019
+then all of a sudden it was applying
+everywhere.
+
+
+00:06:53,019 --> 00:06:59,595
+I think we're sort of scratching the surface of
+AI as an umbrella of innovation that will
+
+
+00:06:59,595 --> 00:07:06,714
+likely impact every industry sector, consumer
+business market, and everywhere else.
+
+
+00:07:06,714 --> 00:07:12,889
+We're looking at AI and how it applies to
+security, finance, digital health, education,
+
+
+00:07:13,370 --> 00:07:14,490
+some of these other areas.
+
+
+00:07:14,490 --> 00:07:20,170
+When you think about AI and how it might be
+applied, either internally as it relates to
+
+
+00:07:20,170 --> 00:07:25,865
+your decision-making or externally as you're
+sourcing sort of companies for JLabs and
+
+
+00:07:25,865 --> 00:07:26,985
+showing the application.
+
+
+00:07:27,145 --> 00:07:30,745
+Talk to me a little bit about your view on AI
+and how you guys are thinking about it.
+
+
+00:07:30,745 --> 00:07:34,745
+So I completely agree with you that we're only
+just scratching the surface of what AI is going
+
+
+00:07:34,745 --> 00:07:35,064
+to do.
+
+
+00:07:35,064 --> 00:07:40,080
+And I think we're going to see tremendous
+applications of AI in the next five years or
+
+
+00:07:40,080 --> 00:07:40,480
+so.
+
+
+00:07:40,480 --> 00:07:46,879
+When we think about the portfolio at JLabs,
+historically, there's been a large presence of
+
+
+00:07:46,879 --> 00:07:50,560
+companies that are using AI in drug discovery
+in some way.
+
+
+00:07:50,560 --> 00:07:56,314
+They're identifying new drug targets, which for
+the non-biologists on the line is places where
+
+
+00:07:56,314 --> 00:08:01,995
+that drugs essentially plug in, looking at new
+molecules for existing targets, plenty of other
+
+
+00:08:01,995 --> 00:08:05,514
+ways to think about designing drugs using AI.
+
+
+00:08:06,600 --> 00:08:11,240
+In more recent years, I've actually seen some
+interesting companies coming into the JLabs at
+
+
+00:08:11,240 --> 00:08:15,639
+TMC site here in Houston, which is the site
+that I lead that are increasingly involved in
+
+
+00:08:15,639 --> 00:08:17,720
+various aspects of drug manufacturing.
+
+
+00:08:17,959 --> 00:08:23,055
+Particularly for therapies that are complicated
+to manufacture like CAR T therapies, there have
+
+
+00:08:23,055 --> 00:08:27,855
+been a number of companies that we've accepted
+where AI is helpful in some way in improving
+
+
+00:08:27,855 --> 00:08:31,134
+speed or the accuracy of those types of
+processes.
+
+
+00:08:31,855 --> 00:08:33,455
+I think there's a lot more to come.
+
+
+00:08:33,455 --> 00:08:33,934
+Yeah.
+
+
+00:08:34,379 --> 00:08:43,419
+When did you launch the incubator and
+accelerator programs there in Texas?
+
+
+00:08:44,299 --> 00:08:47,419
+Tell me, is there one JLabs, is it in Texas?
+
+
+00:08:47,419 --> 00:08:48,700
+Or are there multiple JLabs?
+
+
+00:08:48,700 --> 00:08:51,445
+And when did it launch and how did it launch?
+
+
+00:08:51,445 --> 00:08:54,485
+Talk to me a little bit about how that all came
+to be.
+
+
+00:08:54,485 --> 00:08:55,044
+Sure.
+
+
+00:08:55,044 --> 00:08:57,205
+So there are 11 JLabs sites around the world.
+
+
+00:08:57,445 --> 00:09:02,245
+The original JLabs site was in San Diego, which
+was founded about 12 years ago.
+
+
+00:09:02,245 --> 00:09:05,850
+And then since then, sites have been added
+around the world all the time.
+
+
+00:09:06,490 --> 00:09:08,730
+Six of those sites are in North America.
+
+
+00:09:08,970 --> 00:09:12,410
+And the JLabs site here in Houston is coming up
+on 10 years.
+
+
+00:09:13,289 --> 00:09:20,725
+We ran an accelerator program where we brought
+MBA students, law students, and startups all
+
+
+00:09:20,725 --> 00:09:22,565
+together in sort of working teams.
+
+
+00:09:22,565 --> 00:09:30,644
+And it was sort of a 10- to 12-week mentoring
+program with a year-end showcase event that was
+
+
+00:09:30,644 --> 00:09:31,799
+like a demo day.
+
+
+00:09:31,799 --> 00:09:35,720
+Is that kind of programmatically how you're
+executing?
+
+
+00:09:36,519 --> 00:09:39,639
+Talk a little bit about the timeline and how
+the program works.
+
+
+00:09:39,639 --> 00:09:40,279
+Absolutely.
+
+
+00:09:40,279 --> 00:09:43,320
+So happy to tell you more about how we work
+with early-stage companies.
+
+
+00:09:43,480 --> 00:09:47,695
+I would say, as folks on this call are well
+aware, there is quite a bit of overlap, but
+
+
+00:09:47,695 --> 00:09:51,375
+also some distinctions between accelerators and
+incubators.
+
+
+00:09:51,695 --> 00:09:56,014
+And at JLabs, we are definitely an incubator,
+not an accelerator, although we run quite a bit
+
+
+00:09:56,014 --> 00:09:59,615
+of programming designed to shape and support
+early-stage companies.
+
+
+00:10:00,209 --> 00:10:06,209
+So thinking back to the beginning of JLabs,
+JLabs was created to essentially solve all of
+
+
+00:10:06,209 --> 00:10:12,129
+the non-scientific barriers that early-stage
+companies face in their early days in the life
+
+
+00:10:12,129 --> 00:10:12,529
+sciences.
+
+
+00:10:13,024 --> 00:10:17,264
+So in life sciences, we talk about the valley
+of death for early-stage startups.
+
+
+00:10:17,585 --> 00:10:20,945
+And there are all kinds of issues that
+companies encounter during this phase of their
+
+
+00:10:20,945 --> 00:10:21,345
+life.
+
+
+00:10:21,345 --> 00:10:26,429
+They either are not getting access to investors
+that can support them, they're not getting the
+
+
+00:10:26,429 --> 00:10:31,710
+right mentorship, or they're not getting
+scientific expertise from clinicians who can
+
+
+00:10:31,710 --> 00:10:36,990
+understand the various types of risks that the
+drug or the platform they are developing is
+
+
+00:10:36,990 --> 00:10:37,790
+going to face.
+
+
+00:10:38,509 --> 00:10:43,174
+And at JLabs, we sort of took a step back and
+said, What are all of these different causes of
+
+
+00:10:43,174 --> 00:10:44,695
+non-scientific failure?
+
+
+00:10:44,695 --> 00:10:48,455
+Because, yeah, especially in the biopharma
+space, there are plenty of companies that fail
+
+
+00:10:48,455 --> 00:10:49,654
+for scientific reasons.
+
+
+00:10:50,054 --> 00:10:53,254
+Science is empirical, and so you have to blame
+Mother Nature for that.
+
+
+00:10:53,414 --> 00:10:58,370
+But if there is a company that fails as a
+result of any one of these other aspects,
+
+
+00:10:58,370 --> 00:11:03,250
+that's a tragedy, because that's a drug that
+could have made a patient's life better or even
+
+
+00:11:03,250 --> 00:11:04,129
+saved a life.
+
+
+00:11:04,209 --> 00:11:08,875
+So when we look systematically at these
+different sources of potential failures, we
+
+
+00:11:08,875 --> 00:11:11,115
+thought about connectivity to investors.
+
+
+00:11:11,195 --> 00:11:16,475
+Part of the offering at JLabs involves our
+connections to an investor network, which is
+
+
+00:11:16,475 --> 00:11:21,514
+essentially a set of investors who understand
+the deep diligence that companies go through
+
+
+00:11:21,514 --> 00:11:26,889
+when they apply and become part of JLabs, the
+scientific review that takes place with J&J
+
+
+00:11:26,889 --> 00:11:27,929
+senior scientists.
+
+
+00:11:28,409 --> 00:11:32,169
+Investors have essentially said, this company
+is good enough for JLabs, it's good enough for
+
+
+00:11:32,169 --> 00:11:35,850
+me to take a meeting, and companies have access
+to that database on day one.
+
+
+00:11:36,434 --> 00:11:41,715
+We also have a network of trusted service
+providers, everything from IP legal to contract
+
+
+00:11:41,715 --> 00:11:45,794
+research organizations who, in the life
+sciences, do a lot of the lab work for
+
+
+00:11:45,794 --> 00:11:51,539
+early-stage companies a lot of the time, and
+companies have access to this database and also
+
+
+00:11:51,539 --> 00:11:57,779
+to the bulk discounts that can be negotiated
+with a high volume of companies from day one.
+
+
+00:11:58,100 --> 00:12:03,940
+One of the aspects that I think makes the JLabs
+offering most unique is the JLabs mentorship
+
+
+00:12:03,940 --> 00:12:04,339
+program.
+
+
+00:12:04,855 --> 00:12:10,294
+So every company gets a dedicated J&J leader,
+known as their J-PAL.
+
+
+00:12:10,294 --> 00:12:16,215
+That's someone who is either working in the
+company's area of scientific focus or someone
+
+
+00:12:16,215 --> 00:12:22,600
+in the J&J Innovation Organization who can help
+them with various aspects of their pitch or
+
+
+00:12:22,600 --> 00:12:24,120
+other aspects of fundraising.
+
+
+00:12:24,519 --> 00:12:27,959
+And that mentor and the company meet once per
+quarter.
+
+
+00:12:29,720 --> 00:12:31,720
+That relationship has sort of two goals.
+
+
+00:12:31,720 --> 00:12:36,904
+The first goal being to provide the company
+with essentially free non-confidential
+
+
+00:12:36,904 --> 00:12:42,585
+mentoring around the difference between an
+interesting science experiment and a compelling
+
+
+00:12:42,585 --> 00:12:47,144
+data package for a pharma partnership or equity
+investment or M&A transaction.
+
+
+00:12:47,649 --> 00:12:52,209
+We find especially with early career founders
+that mentorship around that distinction can be
+
+
+00:12:52,209 --> 00:12:52,929
+very useful.
+
+
+00:12:53,490 --> 00:12:59,570
+Then secondly, that mentor also serves as a
+conduit to broader J&J to help J&J keep updated
+
+
+00:12:59,570 --> 00:13:04,665
+on the company's progress so that when that
+company is deal-ready, both that relationship
+
+
+00:13:04,665 --> 00:13:08,185
+and also knowledge of the company's work is
+already there.
+
+
+00:13:08,585 --> 00:13:11,625
+And then finally, we run a regular cadence of
+events.
+
+
+00:13:11,705 --> 00:13:17,170
+So this is engagement with the ecosystem where
+we're bringing in investors, J&J leaders, and
+
+
+00:13:17,170 --> 00:13:23,330
+others to really have JLabs serve as an
+intellectual nexus of the biotech ecosystem.
+
+
+00:13:23,330 --> 00:13:27,410
+And then we also run quite a bit of programming
+for the companies with each other to
+
+
+00:13:27,410 --> 00:13:32,934
+essentially mentor each other and build that
+community on a journey that can be very
+
+
+00:13:32,934 --> 00:13:34,454
+isolating as an entrepreneur.
+
+
+00:13:34,615 --> 00:13:40,375
+Having a mentor like that and an internal
+champion at J&J seems incredibly valuable.
+
+
+00:13:40,375 --> 00:13:43,574
+So yeah, now I understand the value proposition
+much better.
+
+
+00:13:43,735 --> 00:13:51,879
+As you think back about why J&J started this
+incubator program and you compare it to other
+
+
+00:13:51,879 --> 00:13:56,679
+incubators and accelerators, my experience
+across a broad corporate network of
+
+
+00:13:56,679 --> 00:14:01,914
+relationships is sometimes it's about market
+insight into the next great opportunity or
+
+
+00:14:01,914 --> 00:14:04,235
+market trends more specifically.
+
+
+00:14:04,235 --> 00:14:08,554
+Sometimes it's about deal flow, just
+understanding which companies are out there.
+
+
+00:14:08,875 --> 00:14:11,034
+It can be about strategic investments.
+
+
+00:14:11,034 --> 00:14:14,794
+It can be about, hey, we want to buy this
+company because it's going to be our next
+
+
+00:14:14,794 --> 00:14:16,554
+billion-dollar business unit.
+
+
+00:14:16,769 --> 00:14:20,690
+Was there any initial driver in the early days?
+
+
+00:14:20,690 --> 00:14:25,009
+Was it one or more of those in the early days
+as JLabs was launched?
+
+
+00:14:25,090 --> 00:14:29,730
+I would say JLabs is primarily about
+relationships and scientific connectivity.
+
+
+00:14:30,394 --> 00:14:34,554
+So the opportunity, like I said, for those
+companies to get to know J&J, we know we have
+
+
+00:14:34,554 --> 00:14:39,195
+other pharma peers, and especially for the
+hottest, most scientifically exciting
+
+
+00:14:39,195 --> 00:14:42,634
+companies, there are plenty of opportunities
+for partnering.
+
+
+00:14:42,634 --> 00:14:46,960
+And so JLabs provides us with a chance to get
+to know the companies and the companies to get
+
+
+00:14:46,960 --> 00:14:49,360
+to know us and build that relationship.
+
+
+00:14:49,360 --> 00:14:53,440
+Like I said, so when the company is deal-ready,
+that relationship is already there.
+
+
+00:14:53,440 --> 00:14:58,105
+And there's already a sense for how J&J works
+from the company's perspective and then from
+
+
+00:14:58,105 --> 00:15:02,504
+the J&J perspective, a deep non-confidential
+knowledge of their technology.
+
+
+00:15:02,825 --> 00:15:07,945
+So all the companies coming into JLabs, that
+relationship is non-confidential unless there's
+
+
+00:15:07,945 --> 00:15:11,065
+a deal discussion going on, whether that's
+partnering or equity.
+
+
+00:15:11,470 --> 00:15:14,029
+And then at that time, a CDA would be put in
+place.
+
+
+00:15:14,190 --> 00:15:19,870
+I think it's fascinating how you've formalized
+what is, in my experience, mostly an informal
+
+
+00:15:20,269 --> 00:15:24,350
+collaboration between a business unit and a
+startup and other corporates.
+
+
+00:15:24,350 --> 00:15:29,315
+You really formalized it with the J-PAL system
+and the other programming that you're doing.
+
+
+00:15:29,315 --> 00:15:33,235
+I know you had an event in Q4 just this last
+quarter, right?
+
+
+00:15:33,235 --> 00:15:35,475
+Was that just one of your regular quarterly
+events?
+
+
+00:15:35,475 --> 00:15:36,115
+How did that go?
+
+
+00:15:36,115 --> 00:15:37,154
+Tell me a little bit about the event.
+
+
+00:15:37,649 --> 00:15:40,290
+So as I mentioned, we run several different
+types of events.
+
+
+00:15:40,290 --> 00:15:43,250
+The event I think you're referring to was an
+investor event.
+
+
+00:15:43,570 --> 00:15:48,930
+So at each of the JLabs sites around the world,
+many of them run investor days, which are
+
+
+00:15:48,930 --> 00:15:53,664
+points of connectivity with the venture
+ecosystem in that region and JLabs companies,
+
+
+00:15:53,664 --> 00:15:58,945
+but also other companies in the ecosystem that
+typically consist of a mix of programming and
+
+
+00:15:58,945 --> 00:16:00,865
+curated one-on-one connects.
+
+
+00:16:01,345 --> 00:16:06,945
+The event I think you're talking about was
+focused specifically on family office and other
+
+
+00:16:06,945 --> 00:16:07,585
+family funds.
+
+
+00:16:08,279 --> 00:16:13,879
+And we found that particularly exciting because
+here in Texas, we don't have the developed life
+
+
+00:16:13,879 --> 00:16:18,200
+sciences venture ecosystem that exists in, say,
+San Francisco or Boston.
+
+
+00:16:18,279 --> 00:16:21,240
+But we do have an incredible wealth of family
+office funding.
+
+
+00:16:22,054 --> 00:16:26,534
+Often these are families that have a particular
+connection to a specific disease area and are
+
+
+00:16:26,534 --> 00:16:31,815
+interested in equity as a venue for impact, and
+these families also have charitable interests
+
+
+00:16:31,815 --> 00:16:33,014
+in similar areas.
+
+
+00:16:33,654 --> 00:16:39,110
+Essentially, the event was an opportunity for
+our companies to get to know family offices and
+
+
+00:16:39,110 --> 00:16:44,149
+then for family offices to essentially get some
+education around life science investing and see
+
+
+00:16:44,149 --> 00:16:46,149
+some opportunities for those kinds of
+investments.
+
+
+00:16:46,309 --> 00:16:47,750
+Oh, sounds fantastic.
+
+
+00:16:47,829 --> 00:16:52,215
+It's difficult to get these family offices to
+get out and about, you did a good job
+
+
+00:16:52,215 --> 00:16:53,095
+mobilizing them.
+
+
+00:16:53,095 --> 00:16:53,735
+That's awesome.
+
+
+00:16:53,735 --> 00:16:58,695
+Let's talk a little bit about scouting and
+sourcing opportunities.
+
+
+00:16:58,695 --> 00:17:04,375
+I mean, as you're well aware, sort of venture
+funds are tapping into angel investment
+
+
+00:17:04,375 --> 00:17:06,779
+networks, family office networks, universities.
+
+
+00:17:06,779 --> 00:17:10,619
+I'm envisioning that you're interacting a bit
+more with sort of universities, research
+
+
+00:17:10,619 --> 00:17:16,220
+institutions, and maybe even interacting with
+some outside venture capital firms with regard
+
+
+00:17:16,220 --> 00:17:18,380
+to kind of scouting and sourcing new
+opportunities.
+
+
+00:17:18,865 --> 00:17:23,585
+But tell me, where are you finding sort of the
+most interesting opportunities?
+
+
+00:17:23,664 --> 00:17:24,304
+Sure.
+
+
+00:17:24,304 --> 00:17:25,424
+It's a real mix.
+
+
+00:17:25,744 --> 00:17:30,464
+So in my role, I interact both with tech
+transfer offices for those early, early
+
+
+00:17:30,464 --> 00:17:32,784
+companies that are being spun out of academic
+institutions.
+
+
+00:17:33,769 --> 00:17:39,450
+Here in Houston, JLabs really is the primary
+point of contact for the earliest stage
+
+
+00:17:39,450 --> 00:17:40,169
+companies.
+
+
+00:17:40,169 --> 00:17:45,049
+So companies can come into JLabs and take a
+single lab bench or a single workstation.
+
+
+00:17:45,049 --> 00:17:49,049
+And there are very few other places in Houston
+where companies can actually do that.
+
+
+00:17:49,345 --> 00:17:53,904
+And so we have the opportunity while they're
+here to essentially grow and also shape the
+
+
+00:17:53,904 --> 00:17:54,625
+companies too.
+
+
+00:17:54,785 --> 00:17:58,384
+As I mentioned earlier, from a mentorship
+perspective, it's not just a case of building
+
+
+00:17:58,384 --> 00:18:03,269
+that relationship, but also helping guide
+around the difference between, like I said,
+
+
+00:18:03,269 --> 00:18:07,590
+what actually moves the needle in terms of the
+types of data that companies should be focused
+
+
+00:18:07,590 --> 00:18:08,150
+on.
+
+
+00:18:08,710 --> 00:18:13,029
+But all of that said, as we're bringing
+companies in, we also have quite a bit of
+
+
+00:18:13,029 --> 00:18:14,549
+connectivity with the venture network.
+
+
+00:18:14,755 --> 00:18:18,835
+And the ways that we engage with venture funds,
+there are two primary ways.
+
+
+00:18:18,835 --> 00:18:23,875
+The first is for early-stage funds that are
+looking to incubate their companies, we can
+
+
+00:18:23,875 --> 00:18:28,990
+essentially provide a turnkey approach that
+de-risks many of the aspects that I just
+
+
+00:18:28,990 --> 00:18:31,869
+mentioned around company success in the early
+days.
+
+
+00:18:32,190 --> 00:18:37,390
+Then the other way that we work with venture
+funds quite often is they can have a look at
+
+
+00:18:37,390 --> 00:18:38,990
+the JLABS portfolio.
+
+
+00:18:39,470 --> 00:18:44,894
+There is a resource called the JLABS Navigator,
+which contains every company that's ever been
+
+
+00:18:44,894 --> 00:18:47,454
+through any one of the 11 JLABS sites.
+
+
+00:18:48,494 --> 00:18:53,134
+When we engage with venture funds and
+understand their investment theses, we can
+
+
+00:18:53,134 --> 00:18:56,494
+refer them to specific companies in the
+portfolio and they understand these are all
+
+
+00:18:56,494 --> 00:19:01,470
+companies that have been reviewed and
+diligenced for acceptance into JLABS.
+
+
+00:19:01,789 --> 00:19:02,750
+Super helpful.
+
+
+00:19:02,750 --> 00:19:03,150
+Okay.
+
+
+00:19:03,150 --> 00:19:06,349
+So you've got this large opportunity set that
+you're looking at.
+
+
+00:19:06,349 --> 00:19:09,549
+Sort of the next phase of that is selection,
+right?
+
+
+00:19:10,029 --> 00:19:12,349
+Who actually gets into JLABS?
+
+
+00:19:13,005 --> 00:19:17,085
+We look at about 2,000 or 3,000 investment
+opportunities each year.
+
+
+00:19:17,244 --> 00:19:23,005
+We sort of filter down and we're looking at
+selection criteria like what's the overall size
+
+
+00:19:23,005 --> 00:19:24,125
+of the market?
+
+
+00:19:24,125 --> 00:19:26,525
+Do we have a $10 billion market opportunity or
+larger?
+
+
+00:19:26,730 --> 00:19:31,210
+Do we have sustainable technology or an
+opportunity to create an IP intellectual
+
+
+00:19:31,210 --> 00:19:32,409
+property portfolio?
+
+
+00:19:32,650 --> 00:19:35,049
+What's the experience level of the team?
+
+
+00:19:35,049 --> 00:19:37,609
+What's the capital intensity of opportunity?
+
+
+00:19:38,250 --> 00:19:43,005
+What customer traction has been generated so
+far?
+
+
+00:19:43,005 --> 00:19:44,605
+How does that translate into revenues?
+
+
+00:19:44,605 --> 00:19:46,365
+Those are some of the things that we're looking
+at.
+
+
+00:19:46,365 --> 00:19:50,765
+Are you going through a similar process to a
+venture capital firm when it relates to your
+
+
+00:19:50,765 --> 00:19:51,644
+selection criteria?
+
+
+00:19:52,140 --> 00:19:55,740
+So as a bit of background, one thing that might
+be helpful would be to talk about the different
+
+
+00:19:55,740 --> 00:20:01,339
+aspects of J&J Innovation and the different
+essentially mechanisms that J&J has for
+
+
+00:20:01,339 --> 00:20:03,099
+engaging with early-stage companies.
+
+
+00:20:03,740 --> 00:20:08,875
+So as folks on this call are probably aware,
+J&J has a venture fund called JJDC, the J&J
+
+
+00:20:08,875 --> 00:20:13,194
+Development Corporation, that does equity
+investing across a company's lifetime.
+
+
+00:20:13,674 --> 00:20:16,154
+We also have an early innovation partnering
+arm.
+
+
+00:20:16,154 --> 00:20:18,954
+And that was actually my previous role before
+stepping into this role.
+
+
+00:20:19,349 --> 00:20:23,750
+I served as an early innovation partner focused
+on infectious disease and vaccines out in San
+
+
+00:20:23,750 --> 00:20:24,470
+Francisco.
+
+
+00:20:25,109 --> 00:20:29,910
+Essentially, the early innovation partnering
+arm is focused on all forms of non-dilutive
+
+
+00:20:29,910 --> 00:20:30,549
+capital.
+
+
+00:20:30,549 --> 00:20:34,630
+So think single asset licenses, research
+collaborations, and others.
+
+
+00:20:35,184 --> 00:20:38,625
+And then we have JLabs, which is the physical
+incubator space.
+
+
+00:20:38,705 --> 00:20:43,424
+So these three different aspects can work
+together to support companies as they need
+
+
+00:20:43,825 --> 00:20:49,105
+various kinds of capital at different points in
+their development lifetime.
+
+
+00:20:49,799 --> 00:20:55,559
+So for equity investment and for early
+innovation partnerships, these are situations
+
+
+00:20:55,720 --> 00:20:59,240
+where the companies obviously need to be a
+strong fit with J&J strategy.
+
+
+00:20:59,240 --> 00:21:00,999
+Otherwise, you wouldn't make the investment.
+
+
+00:21:01,319 --> 00:21:05,734
+For companies coming into JLABS, as I
+mentioned, we have the flexibility to work a
+
+
+00:21:05,734 --> 00:21:10,694
+bit outside of the strategic bull's-eye, I
+think a layer out to look at transformative
+
+
+00:21:10,694 --> 00:21:16,534
+science that's strategy adjacent, where a
+compelling data set has the potential to change
+
+
+00:21:16,534 --> 00:21:17,414
+the strategy.
+
+
+00:21:17,894 --> 00:21:23,390
+For companies coming into JLABS, we look first
+and foremost for that completely transformative
+
+
+00:21:23,390 --> 00:21:29,309
+science that is either on strategy or
+strategically adjacent in a way that it would
+
+
+00:21:29,309 --> 00:21:31,150
+have the potential to become on strategy.
+
+
+00:21:32,190 --> 00:21:32,509
+Awesome.
+
+
+00:21:33,565 --> 00:21:36,765
+Not only do I understand your selection
+criteria now, but I also understand the
+
+
+00:21:36,765 --> 00:21:40,365
+tremendous amount of resource support that you
+provide to people who are accepted into the
+
+
+00:21:40,365 --> 00:21:43,005
+program and the ongoing support beyond that.
+
+
+00:21:43,005 --> 00:21:48,460
+You've formalized it and programmed it in a
+different way than I've seen across a broad, we
+
+
+00:21:48,460 --> 00:21:50,940
+have a pretty broad network of corporate
+venture groups.
+
+
+00:21:51,019 --> 00:21:52,459
+Yeah, that's really impressive.
+
+
+00:21:52,460 --> 00:21:56,299
+Can you talk a little bit about what does
+graduation look like?
+
+
+00:21:56,299 --> 00:21:59,179
+If someone goes through graduation, are there
+key performance indicators?
+
+
+00:21:59,179 --> 00:22:07,184
+Hey, they got acquired by J&J or they secured a
+strategic investment from J&J or they went
+
+
+00:22:07,184 --> 00:22:11,825
+public on their own and were partners or they
+impacted this many lives.
+
+
+00:22:11,825 --> 00:22:17,240
+Can you just talk a little bit about what sort
+of graduation looks like or sort of the next
+
+
+00:22:17,240 --> 00:22:20,359
+step in the evolution following their
+participation in JLABS?
+
+
+00:22:20,359 --> 00:22:20,919
+Sure.
+
+
+00:22:20,919 --> 00:22:22,519
+So I think there's really two pieces to your
+question.
+
+
+00:22:22,519 --> 00:22:24,359
+The first is what happens after JLABS?
+
+
+00:22:24,359 --> 00:22:30,200
+And then the second is how has J&J historically
+over the decade plus that JLABS has been around
+
+
+00:22:30,200 --> 00:22:31,559
+engaged with JLABS companies?
+
+
+00:22:32,174 --> 00:22:37,375
+So to your first question, here at JLABS at
+TMC, every site is different, I should say
+
+
+00:22:37,375 --> 00:22:40,894
+JLABS at TMC is Texas Medical Center in
+Houston.
+
+
+00:22:40,894 --> 00:22:45,134
+We're known as JLABS at TMC because we're
+located on the Texas Medical Center campus.
+
+
+00:22:45,929 --> 00:22:52,329
+But here in Houston, the average time that a
+company spends in the site is about two years,
+
+
+00:22:52,329 --> 00:22:55,929
+but there's some very long tails on either side
+of the two-year period.
+
+
+00:22:56,089 --> 00:23:01,164
+And that's because companies come into JLABS
+looking to hit a growth inflection point, which
+
+
+00:23:01,164 --> 00:23:04,605
+takes different amounts of time for different
+companies, especially if you look at the
+
+
+00:23:04,605 --> 00:23:07,804
+differences between a pharma company and a
+medical device company.
+
+
+00:23:07,884 --> 00:23:11,244
+So essentially companies come into JLABS for
+what they need, and then they move on.
+
+
+00:23:11,920 --> 00:23:15,919
+We work with them to support them through that
+graduation transition.
+
+
+00:23:16,080 --> 00:23:19,919
+Typically it happens sometime after their
+Series B, but not always.
+
+
+00:23:20,480 --> 00:23:26,195
+Most often the driver is that they need some
+type of specialized support that is included in
+
+
+00:23:26,195 --> 00:23:27,714
+the JLABS facilities here.
+
+
+00:23:28,434 --> 00:23:33,315
+For pharma companies, often that's having
+on-site access to animal testing, so we don't
+
+
+00:23:33,315 --> 00:23:36,674
+run an animal facility here at JLABS.
+
+
+00:23:37,109 --> 00:23:42,309
+Sometimes it means having a clean room or
+having their own larger space than we're able
+
+
+00:23:42,309 --> 00:23:43,109
+to provide.
+
+
+00:23:43,670 --> 00:23:45,349
+Typically that's around 15 people.
+
+
+00:23:45,349 --> 00:23:49,750
+Once companies get close to the 15 employees
+on-site mark, we start having conversations
+
+
+00:23:49,750 --> 00:23:50,789
+about graduation.
+
+
+00:23:51,184 --> 00:23:55,825
+We very much view graduations as success
+because the objective is not for companies to
+
+
+00:23:55,825 --> 00:23:58,865
+stay in JLabs until they reach the size of J&J.
+
+
+00:23:58,865 --> 00:24:02,864
+It's to get what they need from the program and
+then move on.
+
+
+00:24:02,944 --> 00:24:05,505
+And we do keep in very close touch with our
+alumni.
+
+
+00:24:05,505 --> 00:24:10,130
+So when we track the portfolio, we track it in
+terms of both companies currently on-site and
+
+
+00:24:10,130 --> 00:24:15,170
+the alumni, because many of the alumni will go
+on to do deals with J&J as well.
+
+
+00:24:15,330 --> 00:24:20,454
+If they didn't hit that point of deal readiness
+while they happen to be on-site, so to the
+
+
+00:24:20,454 --> 00:24:26,054
+second part of your question around what sort
+of has J&J engagement been with JLabs
+
+
+00:24:26,054 --> 00:24:26,774
+companies?
+
+
+00:24:26,855 --> 00:24:31,974
+I mentioned 11 JLabs sites around the world,
+and there have been just about 1,100 companies
+
+
+00:24:31,974 --> 00:24:34,934
+that have come through the program over its
+lifetime.
+
+
+00:24:34,934 --> 00:24:40,990
+J&J has had some type of formal relationship
+with over a third of those companies.
+
+
+00:24:41,390 --> 00:24:44,990
+A formal relationship could be an equity
+investment, it could be various structures of
+
+
+00:24:44,990 --> 00:24:49,549
+partnership, a single asset license, or
+something as simple as a material transfer
+
+
+00:24:49,549 --> 00:24:49,950
+agreement.
+
+
+00:24:50,634 --> 00:24:56,634
+But that is a statistic that we think speaks to
+both the diligence that companies go through
+
+
+00:24:56,634 --> 00:25:00,874
+once they join JLabs and also the experience
+that they have while they're here.
+
+
+00:25:01,355 --> 00:25:06,079
+You may be the largest corporate incubator in
+the world with 1,100 companies.
+
+
+00:25:06,079 --> 00:25:10,480
+I mean, that's extraordinary to hear about that
+and then the ongoing participation after that.
+
+
+00:25:10,480 --> 00:25:13,759
+I think you touched on this a little bit
+earlier, but maybe you could just mention that
+
+
+00:25:13,759 --> 00:25:18,805
+they go through the program and then in some
+cases there's a strategic investment, in some
+
+
+00:25:18,805 --> 00:25:22,805
+cases a partnership, or in some cases they're
+maybe migrating out to a collaborative effort
+
+
+00:25:22,805 --> 00:25:23,845
+with another university.
+
+
+00:25:23,845 --> 00:25:29,045
+But as it relates to J&J and the corporate
+venture arm, is there anything that you're
+
+
+00:25:29,045 --> 00:25:35,190
+doing, are you accept a company into the JLabs
+program at a year end, you're starting to see
+
+
+00:25:35,190 --> 00:25:36,390
+some promising activities.
+
+
+00:25:36,390 --> 00:25:41,190
+And so you connect them at that point with the
+J&J corporate venture.
+
+
+00:25:41,190 --> 00:25:42,070
+How does that work?
+
+
+00:25:42,070 --> 00:25:45,515
+And maybe just talk a little bit more about
+your collaboration with the corporate venture
+
+
+00:25:45,515 --> 00:25:45,994
+arm.
+
+
+00:25:46,075 --> 00:25:49,595
+So that engagement is managed via the R&D
+organization.
+
+
+00:25:49,835 --> 00:25:54,634
+So essentially, J&J's venture fund is investing
+against the strategic priorities of the R&D
+
+
+00:25:54,634 --> 00:25:55,434
+organization.
+
+
+00:25:55,755 --> 00:26:00,410
+So every company will have a J-PAL who's
+someone working in their area of science.
+
+
+00:26:00,410 --> 00:26:05,690
+When that J-PAL thinks that that company has
+hit a data inflection point that's of interest,
+
+
+00:26:05,690 --> 00:26:07,690
+there'll be some review by the R&D team.
+
+
+00:26:07,769 --> 00:26:11,849
+And then there'll be a decision made that this
+is a company that would be appropriate to
+
+
+00:26:11,849 --> 00:26:14,170
+review for an equity investment.
+
+
+00:26:14,625 --> 00:26:17,505
+And then JJDC will sort of take on that
+discussion.
+
+
+00:26:17,505 --> 00:26:22,384
+And sometimes it happens that JJDC is
+introduced earlier for various reasons, but
+
+
+00:26:22,384 --> 00:26:27,585
+really the R&D strategy fit with that strategy
+is what drives both equity and partnership
+
+
+00:26:27,585 --> 00:26:28,224
+decisions.
+
+
+00:26:28,545 --> 00:26:29,265
+Awesome.
+
+
+00:26:29,265 --> 00:26:29,424
+Okay.
+
+
+00:26:30,289 --> 00:26:31,249
+Thanks for that.
+
+
+00:26:31,490 --> 00:26:32,049
+Okay.
+
+
+00:26:32,049 --> 00:26:40,130
+So this corporate venture video series has been
+distributed to 800-900 Kauffman Fellows who
+
+
+00:26:40,130 --> 00:26:42,690
+regularly comment on the value to them.
+
+
+00:26:42,765 --> 00:26:48,285
+But there's another segment of the technology
+ecosystem in entrepreneurs that are also
+
+
+00:26:48,285 --> 00:26:52,924
+getting a lot of value and really understanding
+where corporates are interested by stage, by
+
+
+00:26:52,924 --> 00:26:58,445
+sector, and how to engage in the different
+programs like JLabs that are out there.
+
+
+00:26:58,980 --> 00:27:04,740
+As we speak to the founders of new companies
+and sort of talk to them a little bit about the
+
+
+00:27:04,740 --> 00:27:12,419
+qualities or characteristics that you look for
+in bringing in a new company into JLabs, is
+
+
+00:27:12,500 --> 00:27:14,259
+there one or two or three things that you would
+highlight?
+
+
+00:27:15,034 --> 00:27:18,554
+I would say one, two, and three are
+transformative science, specifically
+
+
+00:27:18,554 --> 00:27:23,275
+transformative science in areas, like I said,
+that are either on strategy or strategy
+
+
+00:27:23,275 --> 00:27:24,154
+adjacent.
+
+
+00:27:24,394 --> 00:27:30,509
+They need not be on strategy today, but
+essentially to have the potential to be
+
+
+00:27:30,509 --> 00:27:32,909
+completely transformative if the company is
+successful.
+
+
+00:27:34,029 --> 00:27:34,750
+Awesome.
+
+
+00:27:35,789 --> 00:27:41,309
+Let me finish with, well, I got one quick
+question and then a rapid-fire section of the
+
+
+00:27:41,309 --> 00:27:42,029
+program for you.
+
+
+00:27:43,434 --> 00:27:48,554
+With regard to technology trends, part of what
+we're trying to do at Impact Venture Capital is
+
+
+00:27:49,515 --> 00:27:58,460
+source market insights on key technology trends
+to elevate our investing IQ as a seed-stage
+
+
+00:27:58,460 --> 00:27:59,259
+investor, right?
+
+
+00:27:59,259 --> 00:28:02,299
+We feel like the more corporates we talk to,
+the smarter we get.
+
+
+00:28:02,380 --> 00:28:04,539
+And then our deal selection gets better.
+
+
+00:28:04,539 --> 00:28:08,220
+If you were to sort of look out over the next
+five years and say, these are technology
+
+
+00:28:08,220 --> 00:28:11,259
+sectors that are really interesting.
+
+
+00:28:11,259 --> 00:28:15,265
+I mean, you've applied math to infectious
+diseases.
+
+
+00:28:15,265 --> 00:28:20,224
+You've evolved into thinking about
+pharmaceuticals and medical devices with your
+
+
+00:28:20,224 --> 00:28:21,504
+own professional career.
+
+
+00:28:21,744 --> 00:28:25,440
+Outside of that, personally and professionally,
+as you look forward in the next sort of three,
+
+
+00:28:25,440 --> 00:28:28,880
+four, five years, is there something that sort
+of captured your attention or created some
+
+
+00:28:28,880 --> 00:28:29,599
+curiosity?
+
+
+00:28:30,000 --> 00:28:30,640
+Sure.
+
+
+00:28:30,640 --> 00:28:34,480
+So I'll talk about what I spend most of my time
+thinking about, which is pharmaceuticals and
+
+
+00:28:34,480 --> 00:28:35,440
+medical devices.
+
+
+00:28:35,440 --> 00:28:40,664
+And that's the thing in working outside of
+work, I'm passionate about bringing innovation
+
+
+00:28:40,664 --> 00:28:41,544
+to patients.
+
+
+00:28:41,944 --> 00:28:47,625
+So within JLabs, like I said, we have a focus
+on both pharma and medical devices here on the
+
+
+00:28:47,625 --> 00:28:48,265
+Houston site.
+
+
+00:28:48,265 --> 00:28:50,424
+We're about 50-50 split between the two.
+
+
+00:28:51,144 --> 00:28:57,279
+Then on the pharma side, J&J has the largest
+focus in oncology, immunology, and
+
+
+00:28:57,279 --> 00:28:58,239
+neuroscience.
+
+
+00:28:58,319 --> 00:29:04,559
+But here in Houston, we have a very significant
+focus around oncology because we're based on
+
+
+00:29:04,559 --> 00:29:05,999
+the Texas Medical Center.
+
+
+00:29:06,000 --> 00:29:11,494
+We have MD Anderson right next door and other
+institutions that really excel in cancer.
+
+
+00:29:12,055 --> 00:29:17,255
+Before I moved to Houston, I wasn't aware of
+what a clinical center Houston was.
+
+
+00:29:18,214 --> 00:29:23,369
+But it turns out that there are 4 million
+people in Houston, and there are 8 million
+
+
+00:29:23,369 --> 00:29:26,250
+patient visits in Texas Medical Center every
+year.
+
+
+00:29:26,250 --> 00:29:29,450
+So either there's something terrible in the
+water in Houston or people are coming to
+
+
+00:29:29,450 --> 00:29:33,930
+Houston for clinical treatments, and especially
+oncology.
+
+
+00:29:34,345 --> 00:29:39,065
+So I'll talk about oncology because that's
+mostly what I see in the ecosystem.
+
+
+00:29:39,625 --> 00:29:45,305
+I would say that there's, in particular, a huge
+opportunity in immuno-oncology in the future.
+
+
+00:29:45,785 --> 00:29:50,019
+So I think quite a bit about in vivo CAR T
+approaches.
+
+
+00:29:50,259 --> 00:29:56,980
+So for folks on the call involved in health and
+life sciences, and particularly CAR T for solid
+
+
+00:29:56,980 --> 00:29:59,940
+tumors as well, I think those are areas where
+we're going to see really significant growth.
+
+
+00:30:00,815 --> 00:30:04,335
+Let me ask you two questions on the personal
+front for me.
+
+
+00:30:04,335 --> 00:30:11,375
+I went to the Mayo Clinic for an executive
+health check, and they offered an early cancer
+
+
+00:30:11,375 --> 00:30:13,054
+detection screen.
+
+
+00:30:13,214 --> 00:30:14,575
+And these are getting more and more popular.
+
+
+00:30:15,019 --> 00:30:16,539
+Are they legitimate?
+
+
+00:30:16,539 --> 00:30:22,139
+What's your sense of this idea of early cancer
+detection and the screens that are being done
+
+
+00:30:22,859 --> 00:30:25,659
+as a proactive measure in your own healthcare?
+
+
+00:30:26,220 --> 00:30:29,835
+So it's tough for me to comment on your
+specific patient experience.
+
+
+00:30:29,835 --> 00:30:30,714
+I wouldn't do that.
+
+
+00:30:30,714 --> 00:30:35,355
+But in terms of the field overall in precision
+oncology and early detection, I think this is
+
+
+00:30:35,355 --> 00:30:37,674
+an area where we'll see tremendous growth as
+well.
+
+
+00:30:37,674 --> 00:30:41,755
+We just had a company join JLabs working in
+dynamic precision oncology, and I think that's
+
+
+00:30:41,755 --> 00:30:43,835
+a further step in each area that's really
+exciting.
+
+
+00:30:44,609 --> 00:30:46,369
+I was fascinated by the study.
+
+
+00:30:46,450 --> 00:30:50,583
+And I've got a clean bill of health so far, I
+know there's no guarantee for that.
+
+
+00:30:50,583 --> 00:30:52,369
+So I was happy to hear that.
+
+
+00:30:52,450 --> 00:30:57,805
+The other thing that I found is that I have a
+tremendous personal interest in empowering
+
+
+00:30:57,805 --> 00:31:00,845
+people to think about their health care in a
+different way.
+
+
+00:31:00,924 --> 00:31:06,444
+And I have found that fitness devices somehow
+make the connection for most people between
+
+
+00:31:06,525 --> 00:31:09,164
+movement and their own health care.
+
+
+00:31:09,470 --> 00:31:15,630
+And so I'm fascinated by the evolution of the
+Fitbits of the world and the Whoops of the
+
+
+00:31:15,630 --> 00:31:16,669
+world, if you're familiar.
+
+
+00:31:16,670 --> 00:31:24,589
+Now the Oura Ring, of which I'm wearing one
+now, just to look at sleep and calories and
+
+
+00:31:23,505 --> 00:31:28,384
+stress and all these different things, of
+thinking about sort of weighing in on your
+
+
+00:31:28,384 --> 00:31:34,065
+health and how things are going with your body
+in a more real-time way, in a more proactive
+
+
+00:31:34,065 --> 00:31:34,464
+way.
+
+
+00:31:34,464 --> 00:31:36,625
+Do you view that as the medical device space?
+
+
+00:31:36,869 --> 00:31:43,269
+How do you view this sort of growing market
+demand for fitness devices and how that might
+
+
+00:31:43,269 --> 00:31:44,470
+intersect with health care?
+
+
+00:31:44,630 --> 00:31:48,549
+So personally, I'm a huge fan of these types of
+approaches.
+
+
+00:31:48,549 --> 00:31:50,630
+I wear both an Oura Ring and an Apple Watch.
+
+
+00:31:51,255 --> 00:31:53,174
+Huge fan of Peter Attia and his work.
+
+
+00:31:53,174 --> 00:31:58,214
+So I think as an individual thinking about your
+health, these are really, really great tools.
+
+
+00:31:58,934 --> 00:32:04,615
+When we think about medical devices in JLabs,
+it tends to be more sort of medical technology
+
+
+00:32:04,615 --> 00:32:06,294
+and medical interventions.
+
+
+00:32:06,295 --> 00:32:10,539
+But I think these are great tools and there's
+huge scope and a lot of great people working on
+
+
+00:32:10,539 --> 00:32:11,019
+those.
+
+
+00:32:11,259 --> 00:32:11,980
+Yep.
+
+
+00:32:12,380 --> 00:32:16,460
+Well, we'll have to keep comparing notes
+because the dashboards are getting better, the
+
+
+00:32:16,460 --> 00:32:21,180
+tracking is getting better, the sensors are
+getting better, the devices themselves are
+
+
+00:32:21,180 --> 00:32:23,304
+getting smaller and easier to wear.
+
+
+00:32:24,105 --> 00:32:25,304
+It's a fascinating space.
+
+
+00:32:25,384 --> 00:32:27,304
+Okay, the rapid-fire portion of the program.
+
+
+00:32:27,304 --> 00:32:29,384
+I'm just going to finish up by asking you two
+questions.
+
+
+00:32:29,544 --> 00:32:30,105
+All right.
+
+
+00:32:30,105 --> 00:32:36,460
+I love to hear about how people are sort of
+preparing for professional excellence and sort
+
+
+00:32:36,460 --> 00:32:42,140
+of trying to—we're trying to crowdsource best
+practices on how we can be great investors and
+
+
+00:32:42,380 --> 00:32:43,660
+continuously improve.
+
+
+00:32:44,539 --> 00:32:46,140
+Do you think about professional excellence?
+
+
+00:32:46,140 --> 00:32:51,674
+Is there anything that you're doing on the
+professional front to sort of stay at the tip
+
+
+00:32:51,674 --> 00:32:54,714
+of the spear as it relates to innovation and
+your own skills?
+
+
+00:32:55,115 --> 00:33:00,954
+So the most useful thing someone told me about
+professional excellence is that people are
+
+
+00:33:00,954 --> 00:33:02,634
+shaped by the first job they have.
+
+
+00:33:02,634 --> 00:33:05,950
+So if you want to know how somebody thinks
+fundamentally, it matters whether they went
+
+
+00:33:05,950 --> 00:33:08,829
+straight to work for McKinsey, went straight
+into investment banking, you know, whatever it
+
+
+00:33:08,829 --> 00:33:09,710
+is that they did.
+
+
+00:33:09,789 --> 00:33:12,669
+And for me, my first job was J&J.
+
+
+00:33:12,669 --> 00:33:17,309
+So the way that I have sort of learned to think
+about this is that J&J and their performance
+
+
+00:33:17,309 --> 00:33:22,914
+metrics have a what and a how for every aspect
+of everything that you do, which essentially
+
+
+00:33:22,914 --> 00:33:26,034
+means that what you do matters and then how you
+do it matters.
+
+
+00:33:26,434 --> 00:33:31,234
+That's in terms of the relationships you
+cultivate and approaching it with ethics and
+
+
+00:33:31,234 --> 00:33:31,634
+integrity.
+
+
+00:33:32,210 --> 00:33:37,329
+And so that's always the framework that I use
+when I think about excellence is that what am I
+
+
+00:33:37,329 --> 00:33:38,450
+looking to achieve?
+
+
+00:33:38,450 --> 00:33:40,769
+And then how am I looking to achieve it?
+
+
+00:33:42,049 --> 00:33:42,849
+Love it.
+
+
+00:33:42,849 --> 00:33:44,130
+Absolutely love it.
+
+
+00:33:44,210 --> 00:33:45,650
+Okay, final question, I promise.
+
+
+00:33:46,795 --> 00:33:53,355
+Your favorite podcast or industry publication,
+maybe something that we wouldn't expect where
+
+
+00:33:53,355 --> 00:33:57,515
+you hear about new ideas or new market trends
+or things that make you curious.
+
+
+00:33:57,515 --> 00:33:59,275
+Oh, I listen to BioTalk all the time.
+
+
+00:33:59,275 --> 00:33:59,674
+It's a favorite.
+
+
+00:33:59,674 --> 00:34:00,075
+Podcast.
+
+
+00:34:00,950 --> 00:34:01,750
+BioTalk.
+
+
+00:34:01,750 --> 00:34:02,230
+BioTalk.
+
+
+00:34:02,230 --> 00:34:02,710
+Okay.
+
+
+00:34:03,029 --> 00:34:04,710
+I'll have to check it out.
+
+
+00:34:05,109 --> 00:34:09,590
+Well, Allison, on behalf of Impact Venture
+Capital and the Kauffman Fellows Network, thank
+
+
+00:34:09,590 --> 00:34:11,349
+you for spending a little bit of time with us
+today.
+
+
+00:34:11,349 --> 00:34:12,390
+We really appreciate it.
+
+
+00:34:12,550 --> 00:34:13,110
+Terrific.
+
+
+00:34:13,110 --> 00:34:15,030
+Delighted to talk with you and happy to take
+any questions.
+
+
+00:34:16,755 --> 00:34:18,675
+That's a wrap for this week's show.
+
+
+00:34:18,914 --> 00:34:21,875
+We'll see you next time.

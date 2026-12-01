@@ -1,0 +1,14 @@
+The most efficient ML inference platform
+Our investment in Deep Infra
+Aydin Senkut
+The AI infrastructure landscape is evolving at breakneck speed, with companies racing to deploy increasingly sophisticated models that can transform industries.
+As these models grow in complexity and capability, the need for efficient, scalable, and cost-effective infrastructure to run them becomes paramount. This is where Deep Infra (opens in new tab) is making its mark with a platform that democratizes access to cutting-edge open source AI.
+Deep Infra stands out (opens in new tab) in the crowded AI infrastructure space by offering a unique combination of performance, flexibility, and cost-effectiveness. Their platform enables developers to deploy and run the latest open source AI models with unprecedented efficiency, reducing both the technical barriers and financial costs that have traditionally limited innovation in this space. By optimizing infrastructure specifically for AI workloads, Deep Infra is helping companies of all sizes harness the power of advanced reasoning models without building and maintaining complex infrastructure themselves. Now, because of Deep Infra, a small startup can deploy an AI app that is just as sophisticated and advanced as one built by a company with hundreds or thousands of engineers.
+The company is led by an exceptional founding team with deep expertise in infrastructure. Co-founders Nikola Borisov, Yessenzhar Kanapin, and Georgios Papoutsis have been winning international coding and math competitions for years. The team met while building the backend infrastructure for imo (opens in new tab)—over 200 million monthly active users and 1 billion downloads—one of the largest messaging platforms outside of WhatsApp. Their technical prowess is matched by clear opinions for how AI infrastructure should evolve to meet the needs of tomorrow's applications.
+We were immediately drawn to Deep Infra's mission to make advanced AI accessible to developers everywhere. We participated in their initial seed round of funding in 2022, and today we’re honored to be co-leading their Series A. In these two years of working together, we’ve been struck by Deep Infra’s shrewd understanding of the market and their ability to build such an advanced platform with a small team. And their growth has been explosive—from millions of tokens daily two years ago to over tens of billions tokens daily today, representing more than 8,000x growth. This isn’t just because their developer experience is amazing and simple; it’s because Deep Infra delivers the reliable inference that teams need to keep building.
+We're thrilled to partner with Deep Infra on their journey to build the infrastructure layer that will power the next generation of AI applications.
+Authors
+- Aydin Senkut Founder, Managing Partner
+Tags
+- AI
+- Infra

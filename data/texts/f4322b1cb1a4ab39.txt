@@ -1,0 +1,5 @@
+AI’s center of gravity is shifting—from training hype to inference reality. In this video, we break down why Big Tech is suddenly optimizing for latency, predictability, and system architecture—and why that’s changing how acquisitions get done.
+
+You’ll hear why Nvidia’s deal with Groq is less about revenue and more about specialized inference architecture (LPUs built for fast, deterministic execution), and how that helps unlock AI at real-world scale. Then we look at Meta’s acquisition of Manus as a bet on the next layer: AI that doesn’t just respond, but can plan, decide, and orchestrate work—pushing toward “agentic” interfaces where AI acts more like a creative operator than a chat box.
+
+If you’re building, investing, or operating in AI, this is the shift to watch.

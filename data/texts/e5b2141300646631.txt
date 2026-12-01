@@ -1,0 +1,16 @@
+The cybersecurity world is grappling with proliferating AI-based attacks, expanding attack surfaces, and surging daily alerts riddled with false positives. With potentially thousands of warnings flooding Security Operations Centers (SOCs) that something could be amiss, the sheer volume creates endless headaches for security teams.
+It’s the newest cybersecurity nightmare in the AI era. 
+“In cyber, you have this interesting angle where AI doesn’t only disrupt the ‘normal’ industry that everybody is familiar with, but it also disrupts how cyber attackers operate,” said Intezer Co-founder and CEO Itai Tevet. “There’s an arms race of AI not only on the defense side, but also on the offense side. So I think it’s a very interesting dynamic.”
+Intezer aims to tackle the “ staggering and unmanageable” problem of limited human capacity in cyberspace. As AI empowers bad actors to target enterprises at record scale, the problem isn’t a talent shortage per se, but that the sheer ability of technology will mean humans will never be physically able to catch up with the new threat landscape, including the 97% of false positive alerts that cause distraction and anxiety among overworked teams. 
+The Spiro Circle is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
+
+The company is part of a growing category of cybersecurity tools that use AI as an extension of human analysts to manage high alert volumes. It develops an AI-powered SOC analyst to investigate security alerts from existing tools and triage them in minutes, automatically resolving false positives and escalating only critical threats. 
+Founded roughly a decade ago but experiencing a surge in activity in 2024/2025, it recently raised $33 million in Series C funding by Norwest Venture Partners, bringing its total to $60 million. Its clients include giants like NVIDIA, Salesforce, MGM Resorts, and others. 
+As technology increases across all industries, AI will become essential for the survival of SOC teams amid rising threats from bad actors, nation-states, and others. According to Tevet, non-adopters could soon become obsolete. 
+And those who embrace the technology won’t be replaced by it, but rather be elevated by it; human roles will no longer be distracted by small-scale attacks, and they will be able to graduate to more superior positions. 
+“From a global perspective, but in my niche, I have a very clear idea of what’s going to happen,” added Tevet. “It all has to do with the nature of the SOC team job, which is going to absolutely change dramatically. Humans will supervise the AI instead of chasing tickets all day long.”
+You can watch the full exchange in the video above. 
+
+ 
+
+Get full access to The Spiro Circle at www.thespirocircle.com/subscribe

@@ -1,0 +1,35 @@
+The AI Architect: Why Your AI Needs a Human in the Loop
+February 24, 2026
+The most productive teams are the ones who know exactly when the AI is right and, more importantly, when it is wrong.
+By Temitope Sonuyi, Principal Engineer at Ogun Labs / DevTeamsOnDemand
+Last year, the tech world went into a panic. The headlines claimed that artificial intelligence would replace 80% of developers and that software engineering was effectively dead. But a funny thing happened. Companies actually started looking for development teams more aggressively than before.
+At DevTeamsOnDemand, we are not ignoring AI. We are actively using it. However, we do not use it to replace the engineer. We use it to unleash the architect.
+This is our vision of AI in software development. We believe the most productive teams are the ones who know exactly when the AI is right and, more importantly, when it is wrong.
+The Power Tool Philosophy
+There is a misconception that AI is a replacement for the builder. It is not. It is simply a better power drill.
+Think of it this way. A power drill makes a carpenter faster, but it does not tell them how to design a roof that won't collapse. We view AI as the ultimate force multiplier. It crushes repetitive tasks and generates boilerplate code, which helps us move at incredible speeds. But just as you wouldn't hand a heavy-duty tool to someone who doesn't understand the structural integrity of a building, you shouldn't hand AI to a team that doesn't understand deep software architecture.
+The Reliability Trap: Why You Can’t Trust AI with Business Logic
+The most dangerous mistake companies make today is trusting AI with strict business rules.
+A perfect example of this recently emerged involving Vivint Smart Home and their use of Salesforce’s AI agents (“Agentforce”). The goal was incredibly simple: the AI was instructed to send a customer satisfaction survey after every support call. It sounds like an easy task. Yet, the AI frequently failed to send the emails for no explainable reason.
+Why? Because AI is probabilistic. It predicts what might happen next based on patterns. That is great for writing a polite email, but it is terrible for execution.
+Vivint ultimately had to bring in engineers to write “deterministic triggers” to force the emails to go out (which is just a fancy industry term for writing actual code).
+This is where our value lies. We do not just “use AI;” we know exactly when to turn it off. We understand that if a payment must be processed, or a survey sent 100% of the time, you cannot rely on a black box that “guesses.” We act as the architectural safety valve, ensuring that your core business logic is hard-coded and bulletproof, while reserving AI for the creative tasks it actually handles well.
+Where Humans Outperform AI
+Anyone can generate a prototype in minutes. But building production-ready software is not just about typing code syntax — that is the easy part. The hard part lies in the real-world complexity where AI falls short:
+1. The "Context" Problem
+AI tools operate within a limited "context window," meaning they cannot hold your entire legacy codebase in their memory at once. While an AI might write perfect code for a single login screen, it often lacks the global awareness to see how that change ripples through your entire system.
+Imagine asking an AI to modify user permissions. It may successfully update the local function, but it frequently overlooks how that change affects the billing system, security protocols, or the mobile API. We provide the architectural oversight necessary to ensure that new, AI-generated speed does not result in broken features or mounting technical debt later.
+2. The Hidden Requirements
+A client might say, "We need a user dashboard." To an AI, that is a simple request for a page with some graphs. But to a senior engineer, that request is actually a web of 50 different business rules regarding privacy and data access. We know how to ask the questions the AI cannot.
+3. The Decision-Making Gap
+Every line of code is a trade-off between speed, readability, and scalability. AI does not know your budget constraints. We do. We make the judgment calls that ensure the technology serves the business.
+We Are the "Smart Developers" Who Corral the AI
+At DevTeamsOnDemand, we delight in turning tough challenges into triumphs. Today, that often means rescuing projects where someone thought they could rely solely on automation.
+We see ourselves as the "end engineers." We are that super valuable voice that knows how to:
+- Corral the AI: We guide the tools to ensure they adhere to strict security standards.
+- Validate the Output: We catch the "hallucinations" and edge cases that AI misses. This prevents the "code churn" where teams have to constantly fix bad AI code.
+- Switch to Deterministic Logic: We know when to turn the AI off and write the hard-coded logic that ensures your business runs without errors.
+The Future is Hybrid
+The future is not AI versus developers. It is developers who know how to wield AI versus those who don't.
+We are in the business of Application Rescue & Resuscitation and Tech Scaling. To do that effectively, we leverage AI to be 35% more productive and we pass that speed and efficiency on to you. But we back it up with the "human in the loop." This is the architectural expertise that ensures your software is secure, scalable, and built for the real world.
+This post was originally published on the DevTeamsOnDemand blog.

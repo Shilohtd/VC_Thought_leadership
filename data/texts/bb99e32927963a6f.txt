@@ -1,0 +1,2558 @@
+Thomas Kluz joins Jack Crawford on ImpacTV to share insights from his career journey, focusing on his roles at Adams Street and Natera Ventures. The discussion explores investment structure, strategy, and collaboration, with a particular emphasis on digital health, aging technology, and remote monitoring. They examine key performance indicators and methods for measuring startup success, while also discussing the role of AI applications across different sectors and how they influence venture capital decision-making. Thomas offers recommended resources and productivity insights, wrapping up the episode with closing remarks and expressions of gratitude.
+
+
+00:00:00,000 --> 00:00:05,759
+Welcome to Impact TV, a corporate venture video
+series in collaboration with, the Kaufman
+
+
+00:00:05,759 --> 00:00:06,480
+Fellows.
+
+
+00:00:06,559 --> 00:00:10,639
+My name is Jack Crawford, a founding general
+partner at Impact Venture Capital alongside my
+
+
+00:00:10,639 --> 00:00:14,445
+colleagues, Pat Bumpus from Impact Venture
+Capital and and Alessandro Santro from the
+
+
+00:00:14,445 --> 00:00:15,324
+Coffin Fellows.
+
+
+00:00:15,324 --> 00:00:19,484
+We're thrilled to welcome to the program Thomas
+Kluz, managing partner at Netera Ventures.
+
+
+00:00:19,484 --> 00:00:20,524
+Thomas, how are doing?
+
+
+00:00:20,524 --> 00:00:22,285
+I'm doing doing really well.
+
+
+00:00:22,285 --> 00:00:23,724
+Thanks for having me on the show.
+
+
+00:00:23,804 --> 00:00:24,445
+Awesome.
+
+
+00:00:24,684 --> 00:00:24,925
+Hey.
+
+
+00:00:24,925 --> 00:00:28,160
+We did a little bit of research, and it turns
+out you spent a little bit of time earlier in
+
+
+00:00:28,160 --> 00:00:28,960
+your career in Illinois.
+
+
+00:00:28,960 --> 00:00:34,159
+So just out of curiosity, Cubs fan or White
+Sox, or, where do you stand?
+
+
+00:00:34,799 --> 00:00:35,519
+Great question.
+
+
+00:00:35,519 --> 00:00:36,239
+Great question.
+
+
+00:00:36,239 --> 00:00:36,640
+Yeah.
+
+
+00:00:36,879 --> 00:00:38,320
+There's no questions asked.
+
+
+00:00:38,320 --> 00:00:39,199
+I'm a Cubs fan.
+
+
+00:00:40,094 --> 00:00:41,615
+It's, in Chicago.
+
+
+00:00:41,615 --> 00:00:42,815
+It's it's very simple.
+
+
+00:00:42,815 --> 00:00:45,855
+If you're a Northsider, if you're from the
+North Side, you're a Cubs fan.
+
+
+00:00:46,175 --> 00:00:47,855
+If you're a Southsider, you're a Sox fan.
+
+
+00:00:47,855 --> 00:00:50,495
+I grew up on the North Side Of Chicago, so go
+Cubbies.
+
+
+00:00:50,495 --> 00:00:50,975
+Okay.
+
+
+00:00:50,975 --> 00:00:51,695
+That's great news.
+
+
+00:00:51,695 --> 00:00:56,399
+We can continue the interview because my my
+father-in-law my is 87 years old.
+
+
+00:00:56,399 --> 00:00:57,679
+He grew up in Chicago.
+
+
+00:00:57,920 --> 00:01:00,880
+And and so we've been watching the the Cubs
+ever since.
+
+
+00:01:00,880 --> 00:01:05,200
+He's he's he's basically bought hats, jerseys,
+you name it.
+
+
+00:01:05,439 --> 00:01:10,000
+You're probably well aware once once you're
+anywhere close to the Chicago area, you're Cubs
+
+
+00:01:09,495 --> 00:01:10,215
+fan for life.
+
+
+00:01:10,215 --> 00:01:12,615
+So anyway, we can continue the interview.
+
+
+00:01:12,615 --> 00:01:13,094
+That's great.
+
+
+00:01:13,094 --> 00:01:15,015
+I thought we might have to cut it off early.
+
+
+00:01:16,855 --> 00:01:21,174
+Before we dive into kind of your personal
+journey, can you just tell for people who are
+
+
+00:01:21,174 --> 00:01:25,020
+less familiar with Natera Global, can you just
+talk a little bit about sort of the the company
+
+
+00:01:25,020 --> 00:01:28,219
+at a high level just to kind of introduce it
+for people who are less familiar with the
+
+
+00:01:28,219 --> 00:01:28,700
+company?
+
+
+00:01:29,260 --> 00:01:29,659
+Sure.
+
+
+00:01:29,659 --> 00:01:30,060
+Sure.
+
+
+00:01:30,060 --> 00:01:30,299
+Yeah.
+
+
+00:01:30,299 --> 00:01:33,740
+So Natera Global is an eighty eight year old
+company.
+
+
+00:01:34,460 --> 00:01:37,100
+We manufacture components and material science.
+
+
+00:01:38,064 --> 00:01:41,185
+We have deep roots in automotive components and
+ceramics.
+
+
+00:01:41,665 --> 00:01:47,025
+We manufacture components like spark plugs,
+oxygen sensors, and all the other components
+
+
+00:01:47,025 --> 00:01:52,700
+that go into the, the internal combustion
+engine to keep it running efficiently and in a
+
+
+00:01:52,700 --> 00:01:53,740
+sustainable manner.
+
+
+00:01:54,299 --> 00:01:58,060
+What's remarkable is how the company has
+evolved though in in recent years.
+
+
+00:01:58,060 --> 00:02:03,659
+Today, Natera operates across automotive,
+health care, sustainability, and advanced
+
+
+00:02:03,659 --> 00:02:04,140
+materials.
+
+
+00:02:04,424 --> 00:02:08,264
+Some of our moves into healthcare were because
+of our our sensor business.
+
+
+00:02:08,344 --> 00:02:14,185
+Our oxygen sensor that goes into the car also
+plays a role in constant oxygen concentrators
+
+
+00:02:14,185 --> 00:02:16,985
+and ventilators, and so we've been making a
+major push there.
+
+
+00:02:17,550 --> 00:02:22,750
+I think the thread that connects all of what
+Natera does is precision engineering and the
+
+
+00:02:22,750 --> 00:02:25,790
+ability to scale mission critical technologies
+globally.
+
+
+00:02:26,270 --> 00:02:27,550
+Super helpful.
+
+
+00:02:27,550 --> 00:02:27,949
+Okay.
+
+
+00:02:27,949 --> 00:02:32,215
+And and now if we could shift to kind of your
+your personal journey that kind of led you to
+
+
+00:02:32,215 --> 00:02:36,455
+the Terra Ventures, you know, you spent a
+little bit of time at Adam Street Partners,
+
+
+00:02:37,335 --> 00:02:40,055
+learning a little bit about sort of venture in
+the venture ecosystem.
+
+
+00:02:40,455 --> 00:02:46,659
+You worked on digital health initiatives and
+did a joint venture with with some of the team
+
+
+00:02:46,659 --> 00:02:47,780
+at Qualcomm.
+
+
+00:02:48,020 --> 00:02:51,780
+So you've got some visibility to sort of the
+corporate world and the venture world, you
+
+
+00:02:51,780 --> 00:02:55,460
+know, tell us a little bit about your journey
+to the Terra Ventures.
+
+
+00:02:56,275 --> 00:02:56,754
+Yeah.
+
+
+00:02:56,754 --> 00:02:56,995
+Yeah.
+
+
+00:02:56,995 --> 00:02:57,395
+Absolutely.
+
+
+00:02:57,395 --> 00:03:02,275
+So, yeah, Adam Street is how I cut my teeth
+into venture capital growth equity world.
+
+
+00:03:02,754 --> 00:03:07,474
+Grew up in Chicago, and it made sense for me to
+join a fund locally.
+
+
+00:03:07,474 --> 00:03:08,835
+So I worked in the Chicago office.
+
+
+00:03:09,699 --> 00:03:12,419
+It was a foundational part of my life.
+
+
+00:03:12,419 --> 00:03:17,219
+It's where I learned through institutional
+venture capital, disciplined diligence, market
+
+
+00:03:17,219 --> 00:03:19,060
+structure, portfolio construction.
+
+
+00:03:19,860 --> 00:03:22,740
+I after after doing that, I did join a startup.
+
+
+00:03:22,935 --> 00:03:27,254
+So I I ran a startup for a couple years, got
+the operator experience, got an exit under my
+
+
+00:03:27,254 --> 00:03:33,014
+belt, but decided to go back into venture
+capital in a corporate venture capacity.
+
+
+00:03:33,014 --> 00:03:38,010
+I I like building things and I like being an
+operator, but I also love to invest.
+
+
+00:03:38,010 --> 00:03:43,930
+And so I joined Qualcomm Ventures, after my my
+my time at Adam Street and my startup.
+
+
+00:03:44,569 --> 00:03:49,215
+I did fall into the digital health space, just
+because that that was a core competency of
+
+
+00:03:49,215 --> 00:03:49,534
+mine.
+
+
+00:03:49,534 --> 00:03:53,855
+I'm a biomedical engineer by training, so I I
+just I've always loved health care.
+
+
+00:03:54,414 --> 00:04:00,334
+And so, so I started a a joint venture between
+Qualcomm Ventures and Novartis called DRX
+
+
+00:04:00,334 --> 00:04:01,135
+Capital.
+
+
+00:04:01,215 --> 00:04:02,895
+I was a Qualcomm Ventures employee.
+
+
+00:04:03,830 --> 00:04:10,550
+And so we invested at the intersection of
+sensors, AI, and clinical, clinical sciences.
+
+
+00:04:11,270 --> 00:04:18,084
+I think that, kinda jumping towards to where
+I'm at today, my current role is really a
+
+
+00:04:18,084 --> 00:04:20,324
+mixture of operating and investing experience.
+
+
+00:04:20,324 --> 00:04:22,564
+It's kind of a combination of everything I've
+done.
+
+
+00:04:23,045 --> 00:04:28,564
+It's a place where I can blend venture
+discipline and then scale, technical depth
+
+
+00:04:28,564 --> 00:04:33,230
+using, the expertise of a global conglomerate,
+industrial conglomerate.
+
+
+00:04:33,389 --> 00:04:34,589
+So it's it's a lot of fun.
+
+
+00:04:34,589 --> 00:04:37,789
+I feel like I'm really building these
+businesses as well as investing in the
+
+
+00:04:37,789 --> 00:04:38,350
+business.
+
+
+00:04:38,669 --> 00:04:42,669
+When you were at Adams Street, I'm curious,
+were you, primarily focused on the direct
+
+
+00:04:42,669 --> 00:04:44,829
+investment, aspects out of those vehicles?
+
+
+00:04:45,014 --> 00:04:48,935
+Are you making actually primary, commitments
+into VC funds as part of their fund to fund
+
+
+00:04:48,935 --> 00:04:49,655
+activities?
+
+
+00:04:49,895 --> 00:04:50,855
+Great question.
+
+
+00:04:50,855 --> 00:04:52,935
+I I did not do the fund to fund side.
+
+
+00:04:53,175 --> 00:04:56,055
+I was I I believe I can go on record for this.
+
+
+00:04:56,134 --> 00:04:59,975
+I was the first associate hired by the growth
+equity direct investment team.
+
+
+00:05:00,029 --> 00:05:02,430
+So it used to be called the direct investment
+team.
+
+
+00:05:02,430 --> 00:05:04,189
+It's now called the growth capital team.
+
+
+00:05:04,189 --> 00:05:08,189
+So I was making direct investments into
+companies, not into funds.
+
+
+00:05:08,189 --> 00:05:08,589
+Okay.
+
+
+00:05:09,470 --> 00:05:15,805
+And, tell us about, maybe a little bit more
+detail on the Natera Ventures and Natera Lab.
+
+
+00:05:15,805 --> 00:05:19,245
+What what what is this, an incubator, an
+accelerator?
+
+
+00:05:19,245 --> 00:05:22,845
+Tell tell us how that how that works to support
+some of your return objectives and your
+
+
+00:05:22,845 --> 00:05:23,884
+strategic objectives.
+
+
+00:05:24,125 --> 00:05:24,525
+Yeah.
+
+
+00:05:24,525 --> 00:05:24,764
+Yeah.
+
+
+00:05:24,764 --> 00:05:30,649
+So Natera Ventures Company, which I'm, I'm the
+managing partner of, we are an investment
+
+
+00:05:30,649 --> 00:05:35,129
+vehicle that, serves as the corporate venture
+arm of Natera Global.
+
+
+00:05:35,769 --> 00:05:41,785
+The term Venture Lab, which is, which is what
+what people can find about us online, It's
+
+
+00:05:41,785 --> 00:05:46,425
+actually an umbrella term that Natera approved
+for our global venturing activity.
+
+
+00:05:46,985 --> 00:05:48,425
+It's not a separate lab.
+
+
+00:05:48,425 --> 00:05:50,025
+We don't build things anymore.
+
+
+00:05:50,025 --> 00:05:53,944
+We used to build things, call it four years
+ago, three years ago.
+
+
+00:05:54,185 --> 00:05:59,689
+Over the last year and a half, two years, we
+are squarely focused on, investment activity.
+
+
+00:05:59,770 --> 00:06:04,730
+And so we look at VentureLab as an ecosystem
+where we're building to connect our venture
+
+
+00:06:04,730 --> 00:06:09,370
+venture efforts across regions and the business
+units at Natera Global.
+
+
+00:06:09,610 --> 00:06:10,089
+Okay.
+
+
+00:06:10,089 --> 00:06:10,810
+That's that's helpful.
+
+
+00:06:11,214 --> 00:06:15,134
+And and what we're seeing with corporate
+venture groups, work with we work with
+
+
+00:06:15,134 --> 00:06:20,014
+literally hundreds of different corporate
+venture groups, exchanging deal flow, trying to
+
+
+00:06:20,014 --> 00:06:24,014
+gather market insight, candidly trying to
+elevate our own investing IQ.
+
+
+00:06:24,409 --> 00:06:26,250
+We've seen a lot of different structures.
+
+
+00:06:26,329 --> 00:06:30,649
+You've got corporates that are evolving and now
+starting to bring in outside LPs.
+
+
+00:06:30,889 --> 00:06:37,289
+Some of them from a fund management perspective
+are starting to adopt sort of carried interest
+
+
+00:06:37,289 --> 00:06:40,014
+models, a lot of different sort of evolution.
+
+
+00:06:40,014 --> 00:06:44,654
+And now corporate venture, I think, is 40% of
+all venture backed deals are corporates.
+
+
+00:06:44,654 --> 00:06:45,694
+Maybe it's higher now.
+
+
+00:06:45,774 --> 00:06:48,334
+Can you just talk a little bit from a structure
+standpoint?
+
+
+00:06:48,334 --> 00:06:49,774
+Is this solo LP?
+
+
+00:06:49,774 --> 00:06:51,720
+Are bringing in outside LPs?
+
+
+00:06:51,720 --> 00:06:54,839
+And then what's any anything else that you'd
+mentioned with regard to organizational
+
+
+00:06:54,839 --> 00:06:58,199
+structure of Natera Ventures?
+
+
+00:06:58,439 --> 00:06:58,839
+Yeah.
+
+
+00:06:58,839 --> 00:06:59,399
+Great question.
+
+
+00:06:59,399 --> 00:06:59,639
+Yeah.
+
+
+00:06:59,639 --> 00:07:05,795
+So we are we are a sole or single LP fund,
+backed entirely by Natera Global companies.
+
+
+00:07:06,435 --> 00:07:10,194
+Natera Global is a an aggregation of of
+multiple companies.
+
+
+00:07:10,194 --> 00:07:11,955
+So there's a lot of different businesses there.
+
+
+00:07:11,955 --> 00:07:15,235
+There's a health care business, there are
+materials businesses, and then there's the
+
+
+00:07:15,235 --> 00:07:15,875
+sensor business.
+
+
+00:07:16,370 --> 00:07:20,129
+But, the aggregation of all that is our single
+LP structure.
+
+
+00:07:20,610 --> 00:07:23,250
+We don't have outside LPs, no hybrid
+structures.
+
+
+00:07:23,250 --> 00:07:29,730
+We operate with the financial discipline of a
+top tier VC, but our mandate is fundamentally
+
+
+00:07:29,730 --> 00:07:33,625
+about building the next generation of new core
+assets for Natera.
+
+
+00:07:33,625 --> 00:07:38,504
+So that means we're constantly looking beyond
+the company's existing businesses to identify
+
+
+00:07:38,504 --> 00:07:42,345
+and develop opportunities that could shape
+Natera's long term future.
+
+
+00:07:43,040 --> 00:07:47,759
+It's a model that gives us both speed and
+strategic depth and allows us to create long
+
+
+00:07:47,759 --> 00:07:51,120
+term enterprise value, not just generate short
+term results.
+
+
+00:07:51,759 --> 00:07:52,879
+That's awesome.
+
+
+00:07:52,879 --> 00:07:56,240
+So let's let's go one level deeper with regard
+to your investment strategy.
+
+
+00:07:56,675 --> 00:08:01,314
+You may know Impact Venture Capital is
+investing at the seed level, primarily in AI
+
+
+00:08:01,314 --> 00:08:06,115
+companies focused on security, finance, digital
+health, some of these other areas.
+
+
+00:08:06,355 --> 00:08:11,579
+And from a style standpoint, we're we're
+oftentimes leading the early rounds of
+
+
+00:08:11,740 --> 00:08:14,379
+investment and then bringing in corporate co
+investors.
+
+
+00:08:14,379 --> 00:08:18,539
+We have 47 portfolio companies now that we've
+seeded, and they've attracted more than
+
+
+00:08:18,539 --> 00:08:21,259
+$500,000,000 of follow on capital from
+corporate investors.
+
+
+00:08:21,375 --> 00:08:25,375
+So that's from a syndication standpoint, how
+we're we're operating across the portfolio.
+
+
+00:08:25,375 --> 00:08:30,175
+Can you talk a little bit about sort of your
+focus by stage, by industry sector, and let's
+
+
+00:08:30,175 --> 00:08:31,295
+call it by style?
+
+
+00:08:31,295 --> 00:08:32,894
+You know, how how are you how are you engaging?
+
+
+00:08:33,710 --> 00:08:34,190
+Yeah.
+
+
+00:08:34,190 --> 00:08:34,429
+Yeah.
+
+
+00:08:34,429 --> 00:08:34,670
+Yeah.
+
+
+00:08:34,670 --> 00:08:38,509
+So so I think by stage, we're we're classic
+stage agnostic.
+
+
+00:08:39,070 --> 00:08:39,950
+We invest early.
+
+
+00:08:39,950 --> 00:08:41,550
+We invest late.
+
+
+00:08:42,110 --> 00:08:47,070
+We we lead when there's a strong strategic fit
+with, with some of our core competencies.
+
+
+00:08:48,085 --> 00:08:54,325
+And when and we co invest when there's a a a
+broader ecosystem, of syndicates, you know,
+
+
+00:08:54,325 --> 00:08:57,205
+that bring certain levels of expertise to the
+syndicate.
+
+
+00:08:57,605 --> 00:08:59,445
+So again, we can lead, we can co invest.
+
+
+00:09:00,399 --> 00:09:05,120
+Again, we we like to reserve for follow on
+financing when we feel that there's a strong
+
+
+00:09:05,120 --> 00:09:06,879
+strategic link back to the mothership.
+
+
+00:09:07,519 --> 00:09:13,764
+Every investment needs to stand on its own
+financially, but our primary goal is to to to
+
+
+00:09:13,764 --> 00:09:16,804
+invest and and generate strategic returns for
+the mothership.
+
+
+00:09:16,804 --> 00:09:22,565
+So, so we we at the end of the day, we invest
+where strategic and financial value reinforce
+
+
+00:09:22,565 --> 00:09:26,804
+each other as opposed to thinking about it one
+way or the other.
+
+
+00:09:27,284 --> 00:09:32,490
+And from a syndication standpoint, how do you
+think about collaboration with VCs or corporate
+
+
+00:09:32,490 --> 00:09:32,889
+VCs?
+
+
+00:09:32,889 --> 00:09:33,850
+It was interesting.
+
+
+00:09:33,929 --> 00:09:39,450
+About ten years ago, I moderated a panel at
+Plug and Play.
+
+
+00:09:39,450 --> 00:09:44,105
+And there was, I think, four CVCs on the panel
+and 50 in the room.
+
+
+00:09:44,184 --> 00:09:49,865
+And there's a lot of discussion that day about
+going investing earlier by stage instead of
+
+
+00:09:49,865 --> 00:09:54,105
+being passive investors at the Series C or
+Series D going earlier by stage.
+
+
+00:09:54,105 --> 00:09:58,600
+And the other element was, hey, why don't we
+start syndicating deals together?
+
+
+00:09:58,600 --> 00:10:01,720
+Why don't we start building rounds of financing
+together between corporates?
+
+
+00:10:01,720 --> 00:10:07,000
+And I think historically, the view is that
+there was just so much with regard to the
+
+
+00:10:07,000 --> 00:10:08,120
+competitive landscape.
+
+
+00:10:08,120 --> 00:10:11,320
+How could you really co invest with other
+corporates?
+
+
+00:10:11,320 --> 00:10:15,735
+But it seems like more and more syndicates are
+being built with multiple corporates and and
+
+
+00:10:15,815 --> 00:10:19,414
+but but maybe talk a little bit about as you
+think about rounds of financing coming together
+
+
+00:10:19,414 --> 00:10:25,174
+and your collaboration with traditional VCs and
+CVCs, what's your sort of point of view on on
+
+
+00:10:25,174 --> 00:10:26,054
+sort of what's best?
+
+
+00:10:27,389 --> 00:10:27,870
+Yeah.
+
+
+00:10:27,870 --> 00:10:29,950
+I mean, we we love to collaborate.
+
+
+00:10:29,950 --> 00:10:30,190
+Right?
+
+
+00:10:30,190 --> 00:10:33,149
+So collaboration is a constant thing for us.
+
+
+00:10:33,710 --> 00:10:38,350
+We love to co invest with traditional VCs, deep
+tech funds, and other corporates.
+
+
+00:10:38,910 --> 00:10:44,665
+We we try to be mindful of the complementary
+nature of a corporate versus the competitor,
+
+
+00:10:44,665 --> 00:10:46,985
+but we love to co invest with other partners.
+
+
+00:10:46,985 --> 00:10:50,504
+It gives us, you know, capital exposure, but
+also thought leadership.
+
+
+00:10:50,504 --> 00:10:52,904
+That's probably the most important thing for
+us.
+
+
+00:10:53,384 --> 00:10:59,549
+Our unique value is pairing the capital and the
+networks with our engineering depth and
+
+
+00:10:59,549 --> 00:11:00,669
+manufacturing scale.
+
+
+00:11:00,669 --> 00:11:01,949
+So we like to connect the dots.
+
+
+00:11:01,949 --> 00:11:04,190
+We're we're the connective tissue for all of
+that.
+
+
+00:11:04,750 --> 00:11:10,134
+And then in terms of do we invest in in sort of
+other funds?
+
+
+00:11:10,134 --> 00:11:13,014
+We actually that that's something we really
+like to do, actually.
+
+
+00:11:13,014 --> 00:11:15,654
+So we do run a selected fund of funds process.
+
+
+00:11:15,654 --> 00:11:21,174
+So we have a model where we like to get early
+visibility into emerging technologies and stay
+
+
+00:11:21,174 --> 00:11:26,509
+close to firms shaping the next decade for
+themselves and the companies, right, that we
+
+
+00:11:26,509 --> 00:11:26,990
+look at.
+
+
+00:11:26,990 --> 00:11:32,589
+So, it for us, it's not purely a financial
+play, so we're not looking for really good
+
+
+00:11:32,589 --> 00:11:34,990
+financial exposure, although that helps.
+
+
+00:11:35,470 --> 00:11:40,110
+It's really about insight and early signal
+detection in the markets that we care the most
+
+
+00:11:39,735 --> 00:11:40,375
+most about.
+
+
+00:11:40,615 --> 00:11:47,334
+As you look at, potential LP commitments in VC
+managers, are you looking by geography?
+
+
+00:11:47,334 --> 00:11:49,174
+Are you looking by industry sector?
+
+
+00:11:49,174 --> 00:11:53,414
+Are you looking just for people where you have
+a chemistry quotient and have the ability to
+
+
+00:11:53,414 --> 00:11:54,054
+collaborate?
+
+
+00:11:54,054 --> 00:11:55,940
+Are you looking by stage?
+
+
+00:11:56,019 --> 00:12:00,340
+You know, how are you sort of filtering, you
+know, opportunities as you assess making the
+
+
+00:12:00,340 --> 00:12:02,100
+the next wave of LP commitments?
+
+
+00:12:02,500 --> 00:12:02,899
+Yeah.
+
+
+00:12:02,899 --> 00:12:08,340
+So it's it's really about investing in smart,
+smart investors in a particular segment.
+
+
+00:12:08,340 --> 00:12:13,664
+So we'll usually be very thematic about our
+selection process in fund to fund.
+
+
+00:12:13,664 --> 00:12:20,865
+So we'll look at who's the best investor in, in
+AI based materials or who's the best investor
+
+
+00:12:20,865 --> 00:12:22,225
+in industrial IoT.
+
+
+00:12:22,559 --> 00:12:23,120
+Right?
+
+
+00:12:23,120 --> 00:12:27,360
+We believe that some of the best funds and and,
+you know, they'll generally have returns to
+
+
+00:12:27,360 --> 00:12:29,120
+show for how good they are.
+
+
+00:12:29,279 --> 00:12:34,080
+We'll be able to reference that, and then
+obviously, litmus test their expertise in that
+
+
+00:12:34,080 --> 00:12:37,919
+particular area and invest to get some of that
+exposure as I mentioned earlier.
+
+
+00:12:37,919 --> 00:12:41,384
+It's it's it's not just a purely financial
+decision.
+
+
+00:12:41,384 --> 00:12:45,225
+It'll be how do we get the deepest insights
+into a particular market segment.
+
+
+00:12:45,304 --> 00:12:45,945
+Yep.
+
+
+00:12:46,264 --> 00:12:47,065
+Makes sense.
+
+
+00:12:47,465 --> 00:12:50,904
+We've we've had a fair amount of success with
+AI applied to security.
+
+
+00:12:51,500 --> 00:12:56,379
+I have a personal interest and we have a firm
+level interest in AI applied to digital health.
+
+
+00:12:56,379 --> 00:12:59,500
+You seem to know a lot about that space and had
+some success.
+
+
+00:12:59,659 --> 00:13:03,100
+It'd be great to share your insights that you
+know, where should we be?
+
+
+00:13:03,100 --> 00:13:05,100
+Folk within the umbrella of digital health?
+
+
+00:13:05,454 --> 00:13:08,575
+There something that sort of captured your
+attention or something that you think is
+
+
+00:13:08,575 --> 00:13:13,054
+particularly interesting that you would, you
+know, encourage or advise me and our our team
+
+
+00:13:13,054 --> 00:13:15,855
+at at Impact to focus on a little bit within
+digital health?
+
+
+00:13:16,014 --> 00:13:16,735
+Yeah.
+
+
+00:13:16,735 --> 00:13:17,054
+Yeah.
+
+
+00:13:17,054 --> 00:13:21,820
+Look, I think that there's been a lot of froth
+in digital over the years, and there's just
+
+
+00:13:21,820 --> 00:13:25,419
+been a flood of capital into different, into
+different segments.
+
+
+00:13:25,659 --> 00:13:30,779
+And I think we're we're in this kind of like,
+you know, the the trough of disillusionment is
+
+
+00:13:30,779 --> 00:13:33,764
+over, and we're kind of in this path
+productivity, I believe.
+
+
+00:13:33,764 --> 00:13:34,004
+Right?
+
+
+00:13:34,004 --> 00:13:36,485
+And so the froth is is subsiding.
+
+
+00:13:36,565 --> 00:13:41,605
+And so for me, the areas that we're most
+energized about that we're investing capital in
+
+
+00:13:41,605 --> 00:13:48,085
+are diagnostics, and there's certainly a
+digital component to that, sensors, wound care,
+
+
+00:13:48,459 --> 00:13:53,100
+AI driven clinical tools, and what I'd call
+hardware enabled health.
+
+
+00:13:53,580 --> 00:13:59,019
+Places where kind of biology, the physical
+sciences, the material sciences, and machine
+
+
+00:13:59,019 --> 00:14:00,220
+learning converge.
+
+
+00:14:00,459 --> 00:14:01,980
+That's where we're trying to move the needle.
+
+
+00:14:01,980 --> 00:14:08,235
+We're seeing, we're seeing the wearable space
+really take off with, with with, you know,
+
+
+00:14:08,235 --> 00:14:09,914
+advanced sensing capabilities.
+
+
+00:14:10,315 --> 00:14:13,914
+We invested in a company called BioLink, which
+we're very excited about.
+
+
+00:14:13,914 --> 00:14:15,274
+It's a glucose monitor.
+
+
+00:14:15,274 --> 00:14:21,259
+It's a continuous glucose monitor using,
+noninvasive microneedles, and it has the
+
+
+00:14:21,259 --> 00:14:24,620
+ability to sense multiple analytes on the
+patient.
+
+
+00:14:25,100 --> 00:14:30,700
+You know, we think that sensors like that,
+really unlock novel use cases both for
+
+
+00:14:30,700 --> 00:14:35,154
+reimbursement in health care, but also for
+value creation for the consumer and and
+
+
+00:14:35,154 --> 00:14:37,794
+unlocking novel cases of virtual care.
+
+
+00:14:38,274 --> 00:14:42,674
+You know, giving doctors the ability to to to
+asynchronously see a patient.
+
+
+00:14:43,074 --> 00:14:48,759
+I think that's a that's a that's a trend that
+we're closely following and are excited about.
+
+
+00:14:48,839 --> 00:14:51,559
+Is there something else we should be looking at
+in the wearable space?
+
+
+00:14:51,559 --> 00:14:57,079
+I realized just in if I just sort of, look at
+my my my family, we everybody's got either an
+
+
+00:14:57,079 --> 00:15:00,679
+Oura Ring or a Whoop, glucose monitor.
+
+
+00:15:00,679 --> 00:15:05,585
+My my my fault, my 87 year old father-in-law,
+who I mentioned earlier, was wearing sort of a
+
+
+00:15:05,585 --> 00:15:07,504
+fall detection device for a little while.
+
+
+00:15:07,504 --> 00:15:14,304
+Mean, we as humans, I guess, regardless of age,
+regardless of gender, regardless of location,
+
+
+00:15:14,304 --> 00:15:20,740
+seem to be more and more comfortable wearing,
+things getting sort of access to data.
+
+
+00:15:21,299 --> 00:15:23,139
+Anything else we should sort of keep an eye out
+for?
+
+
+00:15:23,139 --> 00:15:25,379
+There's certainly things happening in the
+glassware space.
+
+
+00:15:26,019 --> 00:15:29,634
+I think there's some interesting things in the
+hearing aid space.
+
+
+00:15:29,634 --> 00:15:32,995
+But, but anything else that that you're looking
+at from a wearable standpoint that you'd
+
+
+00:15:32,995 --> 00:15:33,475
+mentioned?
+
+
+00:15:33,795 --> 00:15:34,274
+Yeah.
+
+
+00:15:34,274 --> 00:15:41,259
+I mean, I I I hear you, talking about fall
+detection, and, you know, I think, I think
+
+
+00:15:41,259 --> 00:15:43,500
+wearables are are are sort of taking off.
+
+
+00:15:43,500 --> 00:15:47,259
+I think the the sector to really pay attention
+to is aging tech.
+
+
+00:15:47,339 --> 00:15:50,860
+We really have a a we have a problem in The
+United States.
+
+
+00:15:50,860 --> 00:15:55,419
+Our fertility rates are down and our patient
+population is aging exponentially.
+
+
+00:15:56,184 --> 00:16:02,345
+And I think we need a sustainable way of both
+treating and and and taking care of those
+
+
+00:16:02,345 --> 00:16:02,745
+patients.
+
+
+00:16:02,745 --> 00:16:03,304
+Right?
+
+
+00:16:03,544 --> 00:16:10,899
+It's becoming, economically not viable for a
+senior to retire this day and know, trying to
+
+
+00:16:10,899 --> 00:16:14,580
+move into assisted living or skilled nursing is
+very, very challenging.
+
+
+00:16:14,659 --> 00:16:20,259
+And so I look I love looking at technologies
+that sort of enable, that trend.
+
+
+00:16:20,740 --> 00:16:24,904
+I think fall detection is is one of them, but I
+also think more broadly remote patient
+
+
+00:16:24,904 --> 00:16:27,465
+monitoring and smart living.
+
+
+00:16:27,865 --> 00:16:33,785
+I mentioned before we kicked off this, this
+this, this podcast that I'm at a, kind of a
+
+
+00:16:33,785 --> 00:16:41,509
+smart living mobility conference, where, a
+company that I'm supporting is building, prefab
+
+
+00:16:41,509 --> 00:16:41,910
+homes.
+
+
+00:16:41,910 --> 00:16:42,309
+Right?
+
+
+00:16:42,309 --> 00:16:45,110
+And one of our target markets is the aging
+population.
+
+
+00:16:45,350 --> 00:16:51,830
+And each one of these prefab homes come with a
+whole host of AI based IoT solutions.
+
+
+00:16:52,070 --> 00:16:57,524
+So sensors that can detect falls, that can
+check-in with the patient to see how they're
+
+
+00:16:57,524 --> 00:16:58,004
+doing.
+
+
+00:16:58,485 --> 00:17:03,605
+Again, we we are seeing this exponential growth
+in aging population, but we're not seeing the
+
+
+00:17:03,605 --> 00:17:08,964
+provider provider count increase exponentially
+coinciding with that.
+
+
+00:17:08,964 --> 00:17:14,500
+And so we're running into a very big problem in
+in in in America, and we're seeing that in
+
+
+00:17:14,500 --> 00:17:15,539
+Japan as well.
+
+
+00:17:15,779 --> 00:17:22,179
+And so, so I I very closely monitoring, not so
+much the technology, but the problems that are
+
+
+00:17:22,179 --> 00:17:26,179
+occurring in the health care space and then
+trying to find the technology that helps solve
+
+
+00:17:26,179 --> 00:17:26,660
+those issues.
+
+
+00:17:26,954 --> 00:17:32,075
+I think this remote monitoring, space is is
+extremely interesting, yeah, to your point.
+
+
+00:17:32,154 --> 00:17:36,794
+I can remember with my mother-in-law, we set up
+a a video camera in her living room just so we
+
+
+00:17:36,794 --> 00:17:39,434
+could peek in on her every once in while, make
+sure everything was okay.
+
+
+00:17:39,434 --> 00:17:43,220
+And and, and now, you know, obviously, there's
+other technologies that we're adopting with,
+
+
+00:17:43,220 --> 00:17:44,820
+with my with my father-in-law.
+
+
+00:17:44,820 --> 00:17:46,419
+But yeah, that's a really interesting space.
+
+
+00:17:46,980 --> 00:17:53,015
+Maybe let's switch and, and start talking about
+sort of from, from a performance standpoint, as
+
+
+00:17:53,015 --> 00:17:57,015
+you look at, you know, kind of managing the
+corporate venture activities there, are there
+
+
+00:17:57,015 --> 00:17:59,255
+KPIs that you're paying attention to?
+
+
+00:17:59,255 --> 00:18:00,534
+Is it just about returns?
+
+
+00:18:00,534 --> 00:18:02,694
+Are you measuring strategic value?
+
+
+00:18:02,774 --> 00:18:05,335
+Is it about the number of investments that you
+make each year?
+
+
+00:18:06,049 --> 00:18:08,450
+How many follow ons syndicated routes
+financing?
+
+
+00:18:08,450 --> 00:18:13,970
+Is there something that is a pretty consistent
+KPI for you that tells you, yeah, we had a good
+
+
+00:18:13,970 --> 00:18:14,529
+year?
+
+
+00:18:14,690 --> 00:18:18,529
+Is it just about, you know, am I Mo I see, you
+know, just sort of like how the how the
+
+
+00:18:18,529 --> 00:18:19,569
+investments are performing?
+
+
+00:18:19,569 --> 00:18:23,035
+Are there other things that provide you with
+the signals that tell you you're headed in the
+
+
+00:18:23,035 --> 00:18:23,754
+right direction?
+
+
+00:18:24,315 --> 00:18:25,035
+Yeah.
+
+
+00:18:25,035 --> 00:18:25,914
+Great question.
+
+
+00:18:26,474 --> 00:18:28,554
+So first, it is strategic value.
+
+
+00:18:28,875 --> 00:18:34,359
+I think we're we're in the business of
+identifying or building, companies or new
+
+
+00:18:34,359 --> 00:18:40,039
+business areas that align with Natera's long
+term vision and could become explosive growth
+
+
+00:18:40,039 --> 00:18:41,480
+opportunities for Natera.
+
+
+00:18:41,480 --> 00:18:42,039
+Right?
+
+
+00:18:42,359 --> 00:18:46,200
+We call this new core assets, and that's our
+number one KPI.
+
+
+00:18:46,200 --> 00:18:50,994
+So we are always identifying what is the top of
+the funnel for Nucor assets.
+
+
+00:18:50,994 --> 00:18:51,474
+Right?
+
+
+00:18:51,475 --> 00:18:57,234
+And those generally will, you know, those would
+generally be inspired by companies we invest in
+
+
+00:18:57,234 --> 00:18:59,315
+or they could be the whole company themselves.
+
+
+00:18:59,315 --> 00:18:59,555
+Right?
+
+
+00:18:59,555 --> 00:19:05,039
+So there's a chance we invest in a company, pre
+seed and seed or series a, and then we could
+
+
+00:19:05,039 --> 00:19:07,279
+potentially acquire the whole business if it
+makes sense.
+
+
+00:19:07,279 --> 00:19:12,960
+But that's that's our number one purpose for,
+the the existence of Natera Ventures.
+
+
+00:19:13,519 --> 00:19:15,840
+I think second is financial performance.
+
+
+00:19:16,404 --> 00:19:20,484
+Again, I I I like to think of these two things
+as reinforcing each other, right, as I
+
+
+00:19:20,484 --> 00:19:21,285
+mentioned earlier.
+
+
+00:19:21,285 --> 00:19:25,605
+So I I balance them equally, but, but we do
+measure MOEIC.
+
+
+00:19:25,605 --> 00:19:26,724
+We measure IRR.
+
+
+00:19:26,724 --> 00:19:30,964
+These are all kind of classic venture capital,
+disciplinary metrics.
+
+
+00:19:31,684 --> 00:19:38,029
+This this can this shows the mothership that we
+can create new core assets for Natera while
+
+
+00:19:38,029 --> 00:19:39,869
+generating a cash on cash return.
+
+
+00:19:39,869 --> 00:19:44,909
+And then we can use that cash on cash return to
+invest in more new core assets, and we we
+
+
+00:19:44,909 --> 00:19:50,144
+create this sort of flywheel of strategic value
+for Natera that is fueled by financial
+
+
+00:19:50,144 --> 00:19:50,865
+performance.
+
+
+00:19:51,184 --> 00:19:51,825
+Yep.
+
+
+00:19:52,384 --> 00:19:53,184
+Makes sense.
+
+
+00:19:53,664 --> 00:19:58,225
+From an industry sector standpoint, let's just
+do a little bit of a deeper dive on some of the
+
+
+00:19:58,225 --> 00:20:02,309
+industry sectors that you're focused on as it
+relates to AI applied to them.
+
+
+00:20:02,309 --> 00:20:05,829
+So you do obviously, you're thinking a lot
+about mobility, you're thinking about health,
+
+
+00:20:05,830 --> 00:20:07,430
+there's some sustainability objectives.
+
+
+00:20:07,430 --> 00:20:11,590
+I mean, how are you thinking about sort of AI
+applied to those things?
+
+
+00:20:11,590 --> 00:20:15,654
+We're finding that, you know, there's there's
+AI infrastructure required for certain
+
+
+00:20:15,654 --> 00:20:16,294
+applications.
+
+
+00:20:16,294 --> 00:20:20,294
+And so we've made some investments into some
+chip companies and some networking companies.
+
+
+00:20:20,454 --> 00:20:25,654
+Then, know, sort of the next wave of this feels
+like AI applied by industry vertical or by
+
+
+00:20:25,654 --> 00:20:26,535
+technology type.
+
+
+00:20:26,535 --> 00:20:30,410
+How do you think about sort of artificial
+intelligence as it applies to the sectors that
+
+
+00:20:30,410 --> 00:20:31,289
+you're focused on?
+
+
+00:20:31,610 --> 00:20:32,090
+Yeah.
+
+
+00:20:32,090 --> 00:20:32,330
+Yeah.
+
+
+00:20:32,330 --> 00:20:32,570
+Yeah.
+
+
+00:20:32,570 --> 00:20:32,730
+Yeah.
+
+
+00:20:32,730 --> 00:20:38,009
+So look, I think AI is becoming the operating
+system for every industry that we touch.
+
+
+00:20:38,490 --> 00:20:40,570
+It's it's no longer vertical AI.
+
+
+00:20:41,234 --> 00:20:43,315
+It's a it's horizontal infrastructure.
+
+
+00:20:43,714 --> 00:20:45,634
+So maybe I'll go by by market.
+
+
+00:20:45,634 --> 00:20:48,115
+So we look at three different areas at Netsera
+Ventures.
+
+
+00:20:48,115 --> 00:20:51,234
+We're focused on mobility, sustainability, and
+human health.
+
+
+00:20:51,795 --> 00:20:58,070
+In the mobility space, AI is transforming
+vehicles from hardware first assets to software
+
+
+00:20:58,070 --> 00:20:59,430
+defined ecosystems.
+
+
+00:20:59,430 --> 00:20:59,910
+Right?
+
+
+00:20:59,910 --> 00:21:04,470
+The real innovation will come from companies
+that treat cars like data platforms, not just
+
+
+00:21:04,470 --> 00:21:05,190
+machines.
+
+
+00:21:05,190 --> 00:21:05,750
+Right?
+
+
+00:21:05,830 --> 00:21:09,190
+I think that's a really, really exciting thing
+about the mobility space.
+
+
+00:21:09,505 --> 00:21:16,144
+In sustainability, AI lets us model complex
+systems like energy loading balance, material
+
+
+00:21:16,144 --> 00:21:21,025
+circularity, and next gen manufacturing at a
+level that wasn't possible five years ago.
+
+
+00:21:22,190 --> 00:21:27,869
+In health care, you know, we're entering an era
+where biology becomes computational.
+
+
+00:21:28,670 --> 00:21:33,470
+Domain specific medical models allow clinicians
+to see patterns the human eye could never
+
+
+00:21:33,470 --> 00:21:39,605
+detect, and that candidly is unlocking a myriad
+of other use cases in in the health care space.
+
+
+00:21:39,605 --> 00:21:41,684
+That's that's wildly, wildly exciting.
+
+
+00:21:41,765 --> 00:21:45,845
+We were sort of talking about that a little bit
+earlier with the fall detection.
+
+
+00:21:46,565 --> 00:21:49,285
+This whole notion of I've fallen and I can't
+get up.
+
+
+00:21:49,410 --> 00:21:49,809
+Right?
+
+
+00:21:49,809 --> 00:21:54,849
+Those commercials from, I think, the eighties
+and nineties, there's a whole host of new AI
+
+
+00:21:54,849 --> 00:21:59,090
+based solutions that are entering the market
+that will actually make some of those
+
+
+00:21:59,090 --> 00:22:01,009
+applications really come to fruition.
+
+
+00:22:01,009 --> 00:22:08,815
+So so look, I think AI will compress the time
+between a scientific idea, a product, and a
+
+
+00:22:08,815 --> 00:22:12,654
+scalable business, and that's transformative
+for venture.
+
+
+00:22:12,815 --> 00:22:18,490
+And what's even more transformative is a global
+materials company like Natera can leverage some
+
+
+00:22:18,490 --> 00:22:22,569
+of that for entering novel use cases and new
+business areas.
+
+
+00:22:22,569 --> 00:22:25,769
+So we're, we're really you know, we're a
+ceramics business.
+
+
+00:22:25,769 --> 00:22:28,490
+We have a ceramic pretty large ceramic
+business.
+
+
+00:22:29,015 --> 00:22:34,055
+And, you know, ceramics are kind of ubiquitous
+now, especially with the semi industry.
+
+
+00:22:34,055 --> 00:22:38,535
+And and when you think about ceramics, it's
+actually a very sustainable material.
+
+
+00:22:38,695 --> 00:22:44,880
+So I like the idea of AI kind of unlocking and
+almost being prospective in what application
+
+
+00:22:44,880 --> 00:22:47,440
+ceramics will unlock for us going forward.
+
+
+00:22:47,519 --> 00:22:53,759
+And so I I I sort of I invest along the AI
+spectrum, but always reflect on what what can
+
+
+00:22:53,759 --> 00:22:56,160
+our ceramic unlock in the AI space.
+
+
+00:22:56,160 --> 00:22:58,480
+So, you know, ceramics are very heat
+dissipating.
+
+
+00:22:59,194 --> 00:23:04,474
+They're insulative in a semiconductor, know, in
+the semiconductor industry, and so they do
+
+
+00:23:04,474 --> 00:23:07,515
+allow for very high compute novel use cases.
+
+
+00:23:07,515 --> 00:23:13,970
+So I'm I'm I'm I'm timing the two, in parallel,
+And I think, I think there's a there's a
+
+
+00:23:13,970 --> 00:23:18,450
+there's a very interesting future business for
+Natera, in the AI space.
+
+
+00:23:18,450 --> 00:23:22,289
+But we'll have to, we'll have to we'll have to
+wait and see on this one and continue
+
+
+00:23:22,289 --> 00:23:23,089
+investing.
+
+
+00:23:23,650 --> 00:23:28,674
+That's a a valuable perspective as you look at
+AI externally externally and where you're
+
+
+00:23:28,674 --> 00:23:29,234
+focused.
+
+
+00:23:29,554 --> 00:23:34,514
+Maybe one, almost a self serving question from
+a professional development standpoint.
+
+
+00:23:34,595 --> 00:23:39,794
+As we look internally inside our firm, we're
+also looking at how to apply AI and managing
+
+
+00:23:39,794 --> 00:23:45,309
+the next best, you know, sort of a venture
+firm, trying to become an iconic VC in this
+
+
+00:23:45,309 --> 00:23:45,789
+industry.
+
+
+00:23:46,269 --> 00:23:50,190
+As you look at AI internally, is there anything
+you're doing?
+
+
+00:23:50,190 --> 00:23:54,865
+I mean, we're looking at sort of how to sort of
+manage the deal.
+
+
+00:23:54,865 --> 00:23:58,065
+We try and see 3,000 investment opportunities
+each year.
+
+
+00:23:58,304 --> 00:24:01,744
+Is there something we can use AI to sort of
+filter those in a unique way?
+
+
+00:24:01,744 --> 00:24:06,464
+We're looking at how AI can be applied to our
+portfolio management activities, to reporting,
+
+
+00:24:06,464 --> 00:24:07,025
+to research.
+
+
+00:24:07,025 --> 00:24:11,340
+I mean, there's just so many different
+opportunities inside our investment firm.
+
+
+00:24:11,340 --> 00:24:16,460
+How are you thinking about sort of, you know,
+potentially the use of AI inside Yeah.
+
+
+00:24:16,539 --> 00:24:19,660
+The the corporate venture activities that that
+you're you're managing?
+
+
+00:24:19,900 --> 00:24:20,859
+Very cool question.
+
+
+00:24:20,859 --> 00:24:21,580
+Very cool question.
+
+
+00:24:21,580 --> 00:24:26,554
+We're actually, aggressively evaluating
+something like this internally.
+
+
+00:24:27,194 --> 00:24:29,914
+You know, I think we are at our core.
+
+
+00:24:29,914 --> 00:24:34,554
+One thing I didn't mention earlier in this
+podcast is Natera Global is headquartered in
+
+
+00:24:34,554 --> 00:24:35,194
+Japan.
+
+
+00:24:35,755 --> 00:24:37,194
+We are culturally very Japanese.
+
+
+00:24:37,589 --> 00:24:39,109
+I'm based in Silicon Valley.
+
+
+00:24:39,109 --> 00:24:43,909
+I run a team in Silicon Valley, so we we
+operate at Silicon Valley speed.
+
+
+00:24:44,230 --> 00:24:49,829
+But we are beholden to the Japanese culture,
+which is very, very dependent on, decision
+
+
+00:24:49,829 --> 00:24:51,669
+making in a social construct.
+
+
+00:24:52,244 --> 00:24:56,244
+So, it's not one individual making a decision
+for everybody else.
+
+
+00:24:56,244 --> 00:24:58,565
+It's the collective making a decision.
+
+
+00:24:58,644 --> 00:25:03,605
+And so we are actually looking at ways that AI
+can expedite that.
+
+
+00:25:03,605 --> 00:25:03,845
+Right?
+
+
+00:25:04,019 --> 00:25:06,660
+And and do so in a really transparent manner.
+
+
+00:25:06,660 --> 00:25:12,500
+But nobody likes the decision being made and
+everybody not understanding exactly why that
+
+
+00:25:12,500 --> 00:25:13,299
+decision was made.
+
+
+00:25:13,299 --> 00:25:16,500
+And this applies to making, deal making
+decisions.
+
+
+00:25:16,500 --> 00:25:16,740
+Right?
+
+
+00:25:17,634 --> 00:25:23,555
+Taking the, taking the company from stage zero
+to stage seven in our top of in our funnel.
+
+
+00:25:23,555 --> 00:25:24,035
+Right?
+
+
+00:25:24,035 --> 00:25:31,029
+So we wanna be able to use AI tools, kind of
+workflow productivity tools coupled with AI to
+
+
+00:25:31,029 --> 00:25:32,230
+effectuate some of that.
+
+
+00:25:32,230 --> 00:25:32,549
+Right?
+
+
+00:25:32,549 --> 00:25:34,390
+We you know, we'll use Slack.
+
+
+00:25:34,390 --> 00:25:36,230
+We'll use Teams from time to time.
+
+
+00:25:36,230 --> 00:25:37,750
+We use Google products.
+
+
+00:25:38,069 --> 00:25:40,630
+We use CRM such as Affinity.
+
+
+00:25:41,269 --> 00:25:45,589
+I think I think AI can kinda help us blend all
+of those tools together to make better
+
+
+00:25:45,589 --> 00:25:48,204
+decisions and make better investments.
+
+
+00:25:48,204 --> 00:25:48,444
+Right?
+
+
+00:25:48,444 --> 00:25:52,765
+At the end of the day, I'm a big believer in
+the collective making a better decision than a
+
+
+00:25:52,765 --> 00:25:54,204
+than a than an individual.
+
+
+00:25:54,204 --> 00:25:54,444
+So
+
+
+00:25:55,164 --> 00:25:57,244
+We'll have to continue to share experiences on
+that.
+
+
+00:25:57,244 --> 00:26:01,779
+I just I think it's a fascinating area, I think
+certainly both corporate venture firms and
+
+
+00:26:02,019 --> 00:26:07,220
+traditional VC firms are going to evolve and
+and and likely identify sort of a series of
+
+
+00:26:07,220 --> 00:26:09,220
+best practices for for leveraging AI.
+
+
+00:26:09,220 --> 00:26:11,940
+So I look forward to continuing to share
+experiences on that.
+
+
+00:26:12,214 --> 00:26:16,055
+I'm going to shift to the rapid fire portion of
+the program last two questions for you before
+
+
+00:26:16,055 --> 00:26:16,855
+we wrap up.
+
+
+00:26:17,095 --> 00:26:19,894
+One professional and then one personal
+question, if you don't mind.
+
+
+00:26:19,894 --> 00:26:24,134
+The professional question is just sort of, I'm
+always curious as to favorite podcast or
+
+
+00:26:24,134 --> 00:26:27,529
+industry publications, what are what are people
+reading, you know, sort of, is there anything
+
+
+00:26:27,529 --> 00:26:31,210
+that has really captured your attention and
+you're pretty consistent about reading or
+
+
+00:26:31,210 --> 00:26:33,849
+listening to as it relates to publications or
+podcasts?
+
+
+00:26:34,409 --> 00:26:35,130
+Yeah.
+
+
+00:26:35,130 --> 00:26:40,890
+Look, you know, I I I I question whether I
+should share this or not.
+
+
+00:26:41,085 --> 00:26:43,244
+I'm a big fan of the Joe Rogan podcast.
+
+
+00:26:43,244 --> 00:26:47,085
+I listened to that for kind of the, I'm just
+fascinated.
+
+
+00:26:47,085 --> 00:26:51,244
+I don't necessarily agree with him politically
+or anything like that, but I'm fascinated by
+
+
+00:26:51,244 --> 00:26:52,844
+the types of people he interviews.
+
+
+00:26:53,005 --> 00:26:54,044
+These are thought leaders.
+
+
+00:26:54,044 --> 00:26:58,519
+These are the people that are kinda leading the
+charge in the areas that impact my life, your
+
+
+00:26:58,519 --> 00:26:58,920
+life.
+
+
+00:26:58,920 --> 00:27:02,200
+And so I I just find him to be very
+informational.
+
+
+00:27:02,840 --> 00:27:04,039
+I like all in.
+
+
+00:27:04,039 --> 00:27:05,240
+That's really interesting.
+
+
+00:27:05,799 --> 00:27:08,680
+A 16 z feature content is cool.
+
+
+00:27:08,680 --> 00:27:13,065
+I think, I think they've got this, you know,
+software is eating the world, is a common topic
+
+
+00:27:13,065 --> 00:27:14,025
+for us at Mattera.
+
+
+00:27:14,025 --> 00:27:15,384
+We're a materials company.
+
+
+00:27:15,545 --> 00:27:18,825
+We don't have, we don't have any software
+expertise.
+
+
+00:27:18,985 --> 00:27:22,184
+So, tuning into a 16 z content is always
+helpful.
+
+
+00:27:22,710 --> 00:27:27,989
+And then I I also I I find long form thinkers
+on LinkedIn interesting as well.
+
+
+00:27:27,990 --> 00:27:34,869
+So I, I generally I know LinkedIn's become a
+bit noisy lately, if I may say that, but, but
+
+
+00:27:34,869 --> 00:27:40,255
+I'm I am always interested in in people's posts
+about lessons learned in the venture capital
+
+
+00:27:40,255 --> 00:27:40,575
+world.
+
+
+00:27:40,575 --> 00:27:43,375
+I'm always looking for ways to be more founder
+friendly.
+
+
+00:27:43,855 --> 00:27:45,775
+I am an I was an entrepreneur.
+
+
+00:27:45,775 --> 00:27:50,255
+I continue to be an entrepreneur as I build
+this fund, but, I really wanna make sure
+
+
+00:27:50,255 --> 00:27:55,859
+founders like us, we're good to them, and we we
+can shape the future better if we can learn to
+
+
+00:27:55,859 --> 00:27:57,140
+think the way they do.
+
+
+00:27:57,140 --> 00:27:57,460
+Right?
+
+
+00:27:57,460 --> 00:28:01,380
+So that's that's how we, maintain a tier one,
+CBC program.
+
+
+00:28:01,380 --> 00:28:02,980
+I think that's a valuable point of view.
+
+
+00:28:02,980 --> 00:28:03,140
+Yeah.
+
+
+00:28:03,140 --> 00:28:04,419
+I appreciate you sharing that.
+
+
+00:28:04,500 --> 00:28:08,835
+On the personal front, I'll I'll share with you
+that when I went through the Kaufman Fellows
+
+
+00:28:08,835 --> 00:28:14,195
+program, who the Kaufman Fellows actually, as
+part of this recorded session, distribute it
+
+
+00:28:14,195 --> 00:28:18,434
+out to all the different Kaufman Fellows, of
+which I think there are 900 worldwide or
+
+
+00:28:18,434 --> 00:28:19,555
+something like that now.
+
+
+00:28:19,875 --> 00:28:23,880
+My thesis project, as I went through and
+graduated with the Coffin fellows is on
+
+
+00:28:23,880 --> 00:28:25,559
+strategic planning for life.
+
+
+00:28:25,559 --> 00:28:29,159
+And so was looking at, you know, how do you
+apply business tools to life?
+
+
+00:28:29,159 --> 00:28:34,519
+And as part of that, I found that a morning
+launch routine was something that high
+
+
+00:28:34,519 --> 00:28:36,039
+performers really thought about.
+
+
+00:28:36,535 --> 00:28:41,654
+And so sort of morning routines was something,
+you know, how do you launch each day to sort of
+
+
+00:28:41,654 --> 00:28:45,414
+bring your A game effectively not just to
+business but to life?
+
+
+00:28:45,414 --> 00:28:49,220
+And so if you don't mind me asking, I'd love to
+just is there anything that you do in the
+
+
+00:28:49,220 --> 00:28:54,420
+morning that helps you to sort of seize the day
+and and bring your A game to to to the office
+
+
+00:28:54,420 --> 00:28:57,220
+and and to, to some of the discussions you
+participate in?
+
+
+00:28:57,460 --> 00:28:57,859
+Yeah.
+
+
+00:28:57,859 --> 00:28:58,819
+Great question.
+
+
+00:28:58,820 --> 00:29:06,204
+I I I don't wanna sound cliche, but I think an
+early morning workout is quite frankly the best
+
+
+00:29:06,204 --> 00:29:07,164
+way to start the day.
+
+
+00:29:07,164 --> 00:29:10,124
+It gets the endorphins pumping, gets the
+dopamine going.
+
+
+00:29:10,765 --> 00:29:14,365
+It just I never have a bad day if I get an
+early workout in.
+
+
+00:29:14,365 --> 00:29:15,484
+So I I like to rope.
+
+
+00:29:15,569 --> 00:29:19,009
+I used to row crew in college, so love getting
+on the in the morning.
+
+
+00:29:19,169 --> 00:29:25,250
+Even twenty to thirty minutes is a fantastic
+way to start the day, followed by a very strong
+
+
+00:29:25,250 --> 00:29:26,210
+coffee drink.
+
+
+00:29:26,210 --> 00:29:28,929
+I'm a big cold brew fan, nitro cold brew all
+the way.
+
+
+00:29:29,234 --> 00:29:33,075
+It's packed with caffeine, and then, you know,
+I'm off to the races.
+
+
+00:29:33,075 --> 00:29:33,474
+Right?
+
+
+00:29:33,474 --> 00:29:39,315
+So if I can if I can get this in early enough,
+gives me some time to catch up on emails, the
+
+
+00:29:39,315 --> 00:29:40,755
+day is is clear for me.
+
+
+00:29:40,755 --> 00:29:41,075
+Right?
+
+
+00:29:41,075 --> 00:29:44,829
+So I, this is this is what I try to do on most
+days.
+
+
+00:29:44,829 --> 00:29:46,669
+Not every day, but on most days.
+
+
+00:29:47,630 --> 00:29:48,829
+Thanks for sharing that.
+
+
+00:29:48,829 --> 00:29:49,789
+I appreciate it.
+
+
+00:29:49,869 --> 00:29:54,750
+On behalf of the team at Impact Venture Capital
+and the Coffin Fellows organization, thanks to
+
+
+00:29:54,750 --> 00:29:56,669
+Thomas Clues for spending a little bit of time
+with us.
+
+
+00:29:56,865 --> 00:29:57,825
+Thanks, Thomas.
+
+
+00:29:57,825 --> 00:29:58,545
+Thank you.
+
+
+00:29:58,545 --> 00:29:59,345
+Thanks for having me.
+
+
+00:29:59,345 --> 00:30:00,624
+Really appreciate the time.
+
+
+00:30:01,585 --> 00:30:02,464
+That's a wrap.

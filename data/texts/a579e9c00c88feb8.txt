@@ -1,0 +1,15 @@
+September 10, 2025
+Onapsis Announces New Integration with CrowdStrike Falcon® Next-Gen SIEM
+September 10, 2025 – Onapsis today announced a new integration with CrowdStrike Falcon® Next-Gen SIEM, now available on the CrowdStrike Marketplace. The integration enables customers to ingest Onapsis Research Labs’ SAP-focused threat intelligence into Falcon Next-Gen SIEM, helping security teams accelerate investigation, triage, and response for SAP-related threats.
+SAP applications are among the most critical systems in the enterprise, powering essential business processes and handling highly sensitive data. As organizations continue to modernize and connect these systems to the cloud, ensuring strong visibility and protection against evolving threats is a top priority for security and IT leaders. Falcon Next-Gen SIEM combines native Falcon platform and third-party data with industry-leading threat intelligence and AI-driven automation. By ingesting Onapsis’s SAP security events, proprietary zero-day rules, and SAP-focused threat insights, Falcon Next-Gen SIEM and Onapsis provide organizations with deeper visibility to protect mission-critical SAP systems with confidence, helping to strengthen resilience, maintain business continuity, and deliver peace of mind.
+“We’re excited to partner with CrowdStrike to bring advanced SAP threat detection and unified security operations to our customers,” said Sadik Al-Abdulla, Chief Product Officer of Onapsis. “By integrating our proprietary exploit detection and threat insights from Onapsis Research Labs with Falcon Next-Gen SIEM, we’re providing organizations with powerful tools to gain crucial visibility into their SAP applications, detect more threats, and respond to them faster. With this collaboration, enterprises gain access to the most mature solutions for proactively protecting their business-critical applications.”
+To learn more about the Onapsis and CrowdStrike partnership, visit https://marketplace.crowdstrike.com/listings/onapsis-defend-data-connector/
+About Onapsis
+Onapsis is the global leader in SAP cybersecurity and compliance, trusted by the world’s leading organizations to securely accelerate their SAP cloud digital transformations with confidence. As the SAP-endorsed and most widely used solution to protect SAP, the Onapsis Platform empowers Cybersecurity and SAP teams with automated compliance, vulnerability management, threat detection, and secure development for their RISE with SAP, S/4HANA Cloud and hybrid SAP applications. Powered by threat insights from the Onapsis Research Labs, the world’s leading SAP cybersecurity experts, Onapsis provides unparalleled protection, ease of use, and rapid time to value, empowering SAP customers to innovate faster and securely. Connect with Onapsis on LinkedIn, X, or visit https://www.onapsis.com.
+More News
+November 20, 2026
+- Data + AI
+November 18, 2026
+- Cybersecurity
+November 1, 2026
+- Healthcare

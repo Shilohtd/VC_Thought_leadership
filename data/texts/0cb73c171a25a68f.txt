@@ -1,0 +1,66 @@
+Pre-Seed Funding: What It Means, How Much to Raise and Who Invests
+The first time an investor asks whether you're raising a pre-seed or a seed round, the answer shapes who you pitch and what you ask for. Whatever you agree to at that point stays on your cap table through every later round. This guide covers who invests at pre-seed, how much to raise and how your first convertible instruments affect what you still own at seed.
+What is Pre-Seed Funding
+Pre-seed funding is the first outside capital a startup raises before its seed round, money that pays for turning an idea into a product real customers have validated. In Q2 2026, 93 percent of pre-seed rounds used a simple agreement for future equity (SAFE). SAFEs convert into shares at a later priced round and set no share price at signing. Many founders also close a small round from people who already know them and call the larger raise that follows their pre-seed.
+Pre-Seed vs. Seed Funding
+Seed investors expect product and customer benchmarks before they price a round, a bar that rose sharply after 2021. Pre-seed and seed rounds differ on these points:
+- Company stage: A pre-seed startup has an idea or an early minimum viable product (MVP) and no revenue yet. By seed, investors want a working product with a few paying customers.
+- Round size: Pre-seed rounds are smaller and often spread across several SAFEs. The seed round that follows runs larger, with one lead setting price and key terms.
+- Investors: Pre-seed money comes from your network, angels, accelerators and pre-seed funds. Seed rounds have an institutional lead, with angels filling in around it.
+- Instrument: Most pre-seed capital arrives on a post-money SAFE. At seed, rounds split between SAFEs and priced equity.
+- What the money proves: Pre-seed capital buys evidence that the problem is real and that you can build a product for it. Seed money goes toward showing that customers will pay and keep paying.
+Companies with an early MVP and a few pilot customers can look like either stage on paper. In those cases, investors usually classify the round by what the money is meant to prove.
+Who Invests at the Pre-Seed Stage
+Pre-seed draws on more kinds of investors than any later round. The help and the trade-offs that come with each check vary by source.
+Friends and Family
+People who know you well enough to invest before there's a product to judge write the earliest checks. Not every founder has that network. When it's there, each check still needs a standard SAFE with the same terms an outside investor would get.
+Angel Investors and Syndicates
+Angels write smaller checks than institutional funds and often bring operating experience in your category. Syndicates pool many angels into a single special purpose vehicle, which puts one line on your cap table for the whole group.
+Accelerators and Incubators
+Accelerators invest a standard amount on published terms and pair it with a fixed-length program, a peer cohort and a demo day. Incubators offer similar support over a longer, less structured period. Some accelerator deals split the investment across two SAFEs, one with a most favored nation clause that adopts better terms from any SAFE you sign later. Your dilution model needs both instruments to show what that clause could cost before you sign.
+Pre-Seed Venture Funds
+Dedicated pre-seed funds write the first institutional check and can lead the round. The first meeting is the place to ask whether the fund keeps follow-on reserves for your seed round.
+Equity Crowdfunding
+Regulation Crowdfunding lets a company raise up to $5 million a year from the general public through a funding portal or broker-dealer registered with the Securities and Exchange Commission. Along with many small investors on your cap table, the company takes on ongoing disclosure filings with the commission.
+How Much Pre-Seed Funding to Raise
+The average pre-seed SAFE or note was $276,000 in Q2 2026, up 27 percent from a year earlier. Per-round totals run well above that average because a full round usually stacks several instruments.
+The right raise size works backward from the milestone that makes you fundable at seed, such as 10 paying customers or three months of steady customer retention. Seed rounds tend to close faster for founders who arrive with one milestone cleanly hit. At $60,000 a month in burn and 12 months to the milestone, adding a six-month buffer for the seed raise puts the round near $1.1 million.
+How Pre-Seed Funding Affects Your Ownership
+Your SAFEs sell part of the company the day you sign them, even though no shares change hands until the priced round. That dilution stays off the cap table until conversion, when all your SAFEs turn into shares at once and the seed round's new money dilutes everyone again.
+Valuation Caps and Discounts
+A valuation cap is the highest company value at which your SAFE converts. With a $10 million cap, the SAFE converts at that value even if the seed round prices the company at $25 million. Discounts work differently: the SAFE converts at a set percentage below the price new investors pay. When a SAFE has both, the investor gets whichever produces the lower price, which is the more dilutive outcome for you.
+Post-Money SAFE Math
+Under a post-money SAFE that converts at its cap, the investor's ownership equals the investment divided by the cap, measured immediately before the seed money comes in. For example, $1 million at a $6.7 million cap works out to about 15 percent. The same math in reverse turns a target share into a cap. That percentage stays fixed when you sign more post-money SAFEs, so each new SAFE dilutes the founders and leaves earlier SAFE holders where they were.
+Stacked SAFEs at Conversion
+You sign $250,000 at a $3 million cap, $500,000 at $5 million and $750,000 at $8 million. Those three SAFEs sell 8.3, 10 and 9.4 percent of the company, or 27.7 percent gone before a priced investor arrives. Seed investors often ask for a larger option pool on top of it. One cap for the whole round keeps the conversion math simple, and a second cap with a clear step up is still easy to explain at seed.
+What Pre-Seed Investors Look For
+Institutional investors rank team quality above product and technology when they choose investments, and the weighting tilts further toward the team at pre-seed. The evidence investors look for at this stage falls into these areas:
+- Founder insight from direct experience: Investors want to hear the problem from someone who has lived it, through years inside the industry or the workflow you're fixing.
+- Evidence the problem is real: Discovery conversations that put numbers on the pain, or a waitlist of qualified prospects, show that people besides you want it solved.
+- Tangible progress: A prototype or early MVP shows you can ship, and the bar for idea-only pitches has risen now that prototypes are faster to build.
+- A funded plan to the next milestone: The amount you're asking for should pay for one specific milestone. Round sizes pegged to "18 months of runway" with no milestone attached draw hard questions.
+Investors weigh these points together when there's no revenue to examine, so a pitch can be thin on one and still raise.
+How to Raise a Pre-Seed Round
+Pre-seed raises follow the same arc as seed rounds with less structure, because there's often no lead to set terms and no share price to anchor them. Our seed fundraising guide covers the full seed process, and at pre-seed those lead functions fall to you.
+Company and Cap Table Setup
+Founder stock, founder vesting and the incorporation itself all need to be in place before the first check arrives. Incorporation services can handle the filings, though you still need to know what they filed and what stock the company issued. One cap table model that lists every SAFE and every side promise to an investor saves rework when seed investors rebuild it in diligence.
+Pitch Narrative and Deck
+Investors at this stage want the pitch centered on you and the problem, with enough evidence to show your view of it comes from experience. The deck opens with what you've seen that others missed, then moves through the evidence and a demo to the milestone this money buys.
+Targeted Investor List
+A tight list of investors who write checks at your stage and in your category tends to convert better than a broad one. Founders who contacted more than 80 investors did noticeably worse than those with shorter lists. Other founders one stage ahead of you can point you to the angels and funds that moved quickly.
+First Check and Rolling Close
+The first committed check usually sets the terms for the rest of the round. SAFEs let each investor close as soon as they sign, so you can bank that check without waiting on a single closing date. Later investors move faster once someone has committed. Meetings booked back to back over a few weeks reach the rest of your list while that first commitment is still fresh.
+How Pre-Seed Investors Shape Your Seed Round
+A pro rata right lets a SAFE holder buy enough of the next round to keep their as-converted percentage, and those rights can crowd a seed round before it starts. If pre-seed investors together hold 15 percent and each has that right, the lead gets a smaller allocation or asks you to raise more. Your side letters (short agreements that add rights to a SAFE) are where those promises accumulate, and you want the full total in hand before the first seed meeting.
+Follow-on capacity also affects the seed round, since new investors notice when an insider who knows the company declines the next round. Early investors who can write that next check make a seed round easier to close. CRV led DoorDash's first financing round and backed the company again during its Series A and B.
+How to Turn Pre-Seed Funding Into a Fundable Seed Round
+Founders who size the raise to one milestone and model the full SAFE stack before signing tend to reach seed with a cap table that's quick to price. You keep room to shape the round if you talk with seed investors before the raise size is settled. If you're an early stage founder looking for a seed lead who can commit within 24 hours and keep backing you in later rounds, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions About Pre-Seed Funding
+Can you raise pre-seed funding with only an idea?
+It happens, but rarely, mostly for founders with a strong track record or long experience inside the exact problem they're solving. Most investors at this stage are comparing your pitch against others that already have something working.
+How long does it take to raise a pre-seed round?
+Pre-seed raises often take months from the first meeting to the last signed SAFE. That timeline shortens with a focused investor list and visible progress between meetings.
+Can a solo founder raise pre-seed funding?
+Yes, though investors will ask how you'll cover the work that co-founders split. A plan for early hires or advisors, plus evidence you've already shipped on your own, goes a long way toward answering it.
+What happens to pre-seed SAFEs if another company acquires the startup before its seed round?
+Under the standard post-money SAFE, an acquisition before a priced round counts as a liquidity event. The investor receives the greater of their original investment or the value of the shares the SAFE would have converted into at the cap.

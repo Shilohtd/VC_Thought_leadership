@@ -1,0 +1,62 @@
+Linux didn’t create the Internet, but it created the foundation on which everything else ran. OpenClaw is doing the same thing for agents, and doing it faster than anyone expected. OpenClaw surpassed Linux in GitHub stars in 29 days, making it the fastest-growing open-source project in history.
+If the Linux analogy holds, an OpenClaw stack (what I am calling the “CLAW Stack”) will emerge, similar to the LAMP Stack that powered the web era (Linux, Apache, MySQL, PHP).
+- C → Core Runtime (OpenClaw)
+- L → Language Models (OpenAI, Anthropic, etc.)
+- A → Actions (Skills, APIs, Connectors)
+- W → Workflows (Multi-Step Orchestration)
+OpenClaw has introduced a new class of security risks. There are many startup opportunities needed to fill the security gaps, including:
+– Agent Firewall and Policy Engine
+– Agent IAM and AAA Service
+– Skill Certification and Marketplace Security
+– Prompt Injection Defense
+– Audit and Compliance Platforms
+I believe there will be many opportunities for companies, both big and small, in the OpenClaw ecosystem, including:
+– Kubernetes for OpenClaw: Agent Orchestration Layer
+– Stripe for OpenClaw: Economic & Billing Layer
+– Datadog for OpenClaw: Observability + Debugging
+– Databricks for OpenClaw: Memory & Data Layer
+– Plaid for OpenClaw: Connector Infrastructure
+The vertical layer for agents as AI workers is equally large in many areas, including sales, finance, legal, healthcare, and customer support. Every function with repetitive, multi-step workflows and measurable labor costs is an opportunity for an agent.
+For founders building in the OpenClaw ecosystem: don’t build generic agents. Build control layers. Verticalize early. Own a control point. Secure it.
+The trillions from the Linux era unfolded over 10-20 years. The OpenClaw era should compress that into a few years with multiple vertical adoption curves happening all at once.
+This week’s signals make that shift unmistakable: Cisco launches AI agent security tools and open-source DefenseClaw, Tencent scaling agents to a billion users, Apple opening the assistant layer, Databricks securing agent systems, and new research frameworks like ClawKeeper defining how agents are governed in production.
+Full Weekend Edition below. 👇
+Signals Shaping the Future of AI:
+Infrastructure
+- Arm launched its own AI server chip and moved beyond its traditional licensing model. The new chip pushes Arm further into the AI data center market. Click here
+- Huawei’s 950PR AI chip achieved improved CUDA compatibility, with Alibaba and ByteDance planning major orders in 2026. The chip is part of Huawei’s broader push into domestic AI infrastructure. Click here
+- Meta expands Texas AI data center investment to $10 billion to reach 1GW capacity. The move reflects escalating hyperscaler spending to secure large-scale compute infrastructure amid surging AI demand. Click here
+Enterprise
+- Apple plans to open Siri to third-party AI assistants in iOS 27. The change would allow external AI services to run through Siri via App Store apps, expanding the assistant ecosystem. Click here
+- OpenAI surpassed $100 million in annualized ad revenue from ChatGPT. The company is also preparing to launch self-serve advertiser access. Click here
+- Tencent integrates WeChat with OpenClaw AI agents for 1 billion+ users. The move embeds task-executing agents directly into China’s largest messaging platform, intensifying competition among Chinese tech giants in the emerging agent ecosystem. Click here
+- Cisco launches AI agent security tools and open-source DefenseClaw. The platform adds controls for how agents access tools and data, while DefenseClaw scans for vulnerabilities as enterprises scale agent deployments. Click here
+- OpenAI discontinued its Sora consumer app and related video product features. The move ends the consumer rollout of the product. Click here
+Capital Flows
+- OpenAI raises an additional $10 billion, bringing its total funding round to over $120 billion. The record raise underscores massive investor demand for AI and positions the company for a potential IPO as it scales compute and enterprise growth. Click here
+- Databricks acquires two startups to launch an AI-powered security platform. The new Lakewatch product uses AI agents to detect threats and manage data security, signaling growing demand for agent-native enterprise security tools. Click here
+- NVIDIA-backed Reflection AI seeks $25 billion valuation in new funding round. The startup is reportedly raising $2.5B, signaling continued investor appetite for frontier AI companies at massive scale. Click here
+- Granola raises $125 million at a $1.5 billion valuation to expand into enterprise AI workflows. The company is moving beyond meeting transcription into APIs and team workspaces that integrate notes directly into agent-driven enterprise systems. Click here
+- Shield AI raises $2 billion at a $12.7 billion valuation and acquires simulation firm Aechelon. The company is doubling down on autonomous defense systems, combining AI-powered drones with simulation and training software to scale real-world deployment. Click here
+Research
+- Researchers introduced ClawKeeper, a framework for constraining and monitoring agent behavior at runtime. The system combines controls, monitoring, and external oversight. Click here
+- Google Research introduced TurboQuant, a compression method for reducing model size and inference cost. The method is designed to preserve performance while improving efficiency. Click here
+Policy
+- U.S. lawmakers push to preserve state-level AI regulation amid federal debate. The discussion highlights growing tension between federal oversight and state authority as AI policy rapidly evolves across jurisdictions. Click here
+- China barred the Manus co-founders from leaving the country during the review of Meta’s proposed acquisition. Authorities are restricting founders from leaving the country as Beijing increases scrutiny over strategic AI-related deals. Click here
+- Security leaders call for new policy frameworks for autonomous AI systems. At RSAC 2026, executives warned that agentic AI requires real-time governance and machine-speed security models beyond traditional human-centric approaches. Click here
+Global AI Strategy
+- U.S. proposes $4 trillion “Pax Silica” fund to secure AI and semiconductor supply chains. The initiative aims to align allied capital across chips, energy, and critical minerals, with an initial $250M U.S. commitment. Click here
+- Chinese AI models surpass U.S. rivals in global token usage. Systems like DeepSeek and MiniMax now lead in adoption and usage growth, signaling rising competition in both performance and cost across global AI markets. Click here
+- Huawei’s new AI chip gains traction with Alibaba and ByteDance. The 950PR chip improves compatibility with NVIDIA’s software stack and targets inference workloads, signaling stronger domestic adoption of China-built AI infrastructure. Click here
+Talent Signals
+Each week, we spotlight key roles tied to the themes shaping this week’s AI headlines, connecting talent to the companies driving the news.
+- ReflectionAI is developing open foundation models with a focus on scalable, production-ready deployment. As demand grows for domestically built AI systems and enterprise-grade model infrastructure, Reflection is hiring across research and engineering. Open roles are listed on its careers page. Click here
+- PeriodicLabs builds AI systems for scientific discovery, applying machine learning to areas like materials science and drug development. As AI moves into high-value research workflows, Periodic Labs is growing its research and engineering teams. Open roles are listed on its careers page. Click here
+- Granola builds an AI-native notepad that captures, organizes, and lets users interact with meeting context in real time. The company recently raised $125 million, reflecting strong demand for tools that turn conversations into structured, usable work. As AI becomes a core layer for context and memory inside SaaS workflows, Granola is expanding across engineering, product, and go-to-market roles. Open roles are listed on its careers page. Click here
+You can see all the opportunities at Mayfield-backed AI companies here, and across the broader ecosystem here.
+Social Signals
+The most important conversations in AI are unfolding across social media, where top voices are shaping the next wave of signals and strategy. Here are some of the top social signals and their takes from the past week.
+- Patrick Collison (Click here) — “Building a modern app is a bit like assembling IKEA furniture. There are all these services, docs, API keys, configurations, dev and prod deployments, team and security features, rate limits, and pricing tiers. You have to click around in the browser just to unblock progress.” In a post viewed 1M+ times, Collison introduces Stripe Projects, a new tool that lets developers and AI agents instantly set up services, including accounts, keys, and billing. The launch targets a growing bottleneck in AI-driven development, where setup and integration, not model capability, are slowing down execution.
+- Ethan Mollick (Click here) — “If companies are not failing at all with their AI efforts, it is a sign that they are not being ambitious enough. This is a fundamentally new technology that we do not know how to use fully. Achieving breakthroughs will require experimentation, which also requires failure.” Mollick argues that AI adoption follows a learning curve, where early missteps are necessary to unlock outsized returns. He suggests companies need to invest in experimentation across workflows, teams, and how AI is applied, not just in technology, as staying close to the frontier requires actively testing ideas without knowing the outcome in advance.
+- Clem Delangue (Click here) — “Pinterest, Airbnb, Notion, Cursor, and Intercom are finding it better, cheaper, faster to use and train open models themselves rather than use APIs for many tasks. Hundreds of other companies are doing the same without sharing. I believe the majority of AI workflows will be in-house based on open-source.” In a post viewed 182K+ times and amplified by Yann LeCun, the Hugging Face CEO points to a growing shift toward companies owning their own models and workflows. The trend reflects increasing cost pressure, performance needs, and a desire for control, as more teams move away from external APIs toward in-house, open-source AI stacks.

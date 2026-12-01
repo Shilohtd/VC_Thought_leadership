@@ -1,0 +1,27 @@
+Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, was not the path to general intelligence. Recorded live at the Finals of No Limit, Sequoia’s pokerbot tournament, the OpenAI researcher describes his “crisis of faith”: game theory assumes everyone is rational, and the Diplomacy bots that won were the ones trained on human data to model how people actually behave in the messy real world. That sent him to OpenAI and the work that became o1, at a time when much of the field believed a bigger pre-trained model would solve everything. Noam explains why he asks every new model to build a pokerbot, where GPT-6 Astra still falls short, and why this is the “centaur period” of human plus AI. He argues that human progress has always been one giant recursive self-improvement loop, and shares his most controversial take: promising students should drop out and join the labs now.
+
+
+
+Hosted by Alfred Lin, Sequoia CapitalChapters:
+
+0:00 – Introduction
+
+0:09 – Why poker: a perfect strategy nobody knew
+
+2:12 – How Noam would build a pokerbot in 60 minutes
+
+4:37 – From poker to Diplomacy: where game theory breaks on irrational humans
+
+9:39 – A crisis of faith and the bet on reasoning over bigger pre-training
+
+13:01 – The unlock: models that think before acting
+
+14:59 – The centaur period, and what gamers and AI researchers share
+
+18:13 – Audience Q&A: why models still can't build a great pokerbot alone
+
+22:02 – Is chain of thought the right way to scale test-time compute?
+
+23:42 – RSI and the case for dropping out to join the labs
+
+27:54 – Lightning round: unsolved games and AI at the World Series of Poker

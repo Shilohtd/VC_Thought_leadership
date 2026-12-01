@@ -1,0 +1,7 @@
+data/raw/pages/
+data/raw/press/
+site/items.json
+site/items.json.gz
+__pycache__/
+*.pyc
+adv_raw/

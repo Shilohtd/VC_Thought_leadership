@@ -1,0 +1,30 @@
+Why the most valuable asset in AI won't be the model — it'll be the layer that captures how your business actually makes decisions.
+In this episode of AI Radicals, host Satyen Sangani sits down with Ashu Garg, General Partner at Foundation Capital and an early investor in one decacorn and six unicorns, to unpack where enduring value in AI will actually accrue. Four years ago, Ashu was non-consensus bullish on open source AI models. Today that view is consensus — and he's moved on to the next thesis: context graphs.
+Satyen and Ashu dig into the concept of context graphs — an infrastructure layer that captures the decision traces humans generate as they interact with AI applications, scattered across Slack, email, Salesforce, and a dozen other interfaces. They explore why the gap between open source and closed source models is shrinking to roughly six months, why 75% of tasks no longer need a better model, and what that means for the economics of foundation model providers. 
+"The best AI applications will really need to capture decision traces over time and then figure out how to use those decision traces to improve the decisions they make in the future. That infrastructure layer is the context graph. And our belief is that the most valuable asset over time will be the context graph."
+Listen to this episode to learn:
+What a context graph is and why it can only be built in the context of a real application — not as a theoretical enterprise-wide exerciseWhy the six-month gap between open and closed source models means application developers must have open source in the mix, and why two-thirds of enterprise value will continue to be captured at the application layerWhen to fix problems in the model versus the context layer, and which incumbent application companies Ashu thinks are positioned to survive the AI transition — and which aren't--------
+“ Advancing your automation journey, it's a little bit like the levels of self-driving. As companies go through that journey, they will want to capture many of these decisions in a context graph that's company-wide. Now, the detail you'll have in that will be very different. Think of a company the size of Goldman Sachs or Morgan Stanley, the graph will crash, and it'll actually just be more noise than value. And will those be captured directly? Probably not for the large part. They'll actually be abstracted away from the existing context graph that are application specific. Our goal is to articulate a direction of where do we think value is going to be captured, what's going to be enduring, and what will make AI valuable in a large organization.” – Ashu Garg
+--------
+Time Stamps
+[01:06] Meet Ashu Garg: Foundation Capital partner and early Alation investor
+[06:01] Should AI application companies build on open source or closed models?
+[07:56] What is a context graph?
+[24:48] When should you fix the model and when should you fix the context?
+[31:26] How far behind is open source AI compared with closed models?
+[34:23] Where does value accrue in the AI stack?
+[36:00] Why are OpenAI and Anthropic building their own applications?
+[43:13] What separates an AI app that learns from one that just executes?
+[47:05] Episode recap: where AI value goes when models become interchangeable
+--------
+Sponsor
+This podcast is presented by Alation.
+Learn more:
+* Subscribe to the newsletter: https://caspianstudios71626.activehosted.com/f/73
+* Alation’s LinkedIn Profile: https://www.linkedin.com/company/alation/
+* Satyen’s LinkedIn Profile: https://www.linkedin.com/in/ssangani/
+--------
+Links
+Connect with Ashu Garg on LinkedIn: https://www.linkedin.com/in/ashugargvc/
+
+ Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.

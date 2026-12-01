@@ -1,0 +1,66 @@
+Seed Stage vs. Pre-Seed Funding: Understanding the Stages (2026)
+Stage labels shape how investors view your company, how much you raise and how much dilution you take on. Building a startup from the ground up often involves comparing notes with other founders, calibrating the market and figuring out how investors will view your stage. These labels can feel arbitrary, yet the differences between pre-seed and seed carry real consequences for your dilution, your investor relationships and your runway.
+This guide breaks down how each stage works in 2026, what investors expect at each level and the common mistakes that trip up technical founders.
+What Pre-Seed and Seed Stage Funding Mean in 2026
+The boundary between pre-seed and seed has become clearer over the past few years. What used to be a fuzzy distinction now shows up more clearly across investor type, product expectations, deal instruments and check size.
+The funding stack has shifted upward, and founders now face higher expectations at both stages than they did a few years ago.
+Pre-Seed: Funding the Founder and the Insight
+A pre-seed round funds a thesis, not a business. Investors at this stage place bets on founders and their unique understanding of a problem, with minimal data to evaluate. The typical pre-seed company has one to three founders, a minimum viable product (MVP) or working prototype and early signals of demand, such as waitlists, pilot programs or letters of intent.
+Median pre-seed rounds sit at roughly $500,000, with pre-money valuations landing near $8.3 million, and investors at this stage include angels, friends and family, accelerators and small venture capital (VC) firms, which write checks between $25,000 and $1 million. A pre-seed investor answers these questions: Do I believe in this team and this problem?
+Seed Stage: Funding Evidence of Traction
+A seed round funds the path to product-market fit. Investors at this stage evaluate working products, paying customers and the early shape of a repeatable customer acquisition pattern. At seed, founders have settled the validation question, and investors need proof that customers use the product, pay for it and retain it.
+Seed rounds are materially larger than pre-seed rounds, and institutional seed funds, larger angel syndicates and dedicated seed stage VCs drive this market. At seed, the investor question shifts from belief in the founder to evidence of traction: is there a product people want and can this team build a business around it?
+How Round Sizes and Valuations Compare
+Round sizes at both stages increased in 2025. Pre-seed deal sizes saw the sharpest year-over-year increase of any funding stage, climbing 42.3 percent year over year in Q2 2025. Seed deal sizes also increased year over year in 2025. In practical terms, pre-seed raises still sit well below the size of a standard seed round.
+Valuations tell a similar story. Pre-seed valuations generally come in below seed valuations, and pricing can vary meaningfully by sector and company quality. One caveat: a significant share of seed dollars in 2025 concentrated in larger deals. For founders raising a standard $2 million to $4 million seed round, the median is a better benchmark than any average figure.
+What Investors Expect at Each Stage
+The bar at both stages has risen. Rounds below $5 million fell to under half of all VC deals by early 2025, continuing a steady decline from over 70 percent a decade ago. Investors now write larger checks for companies with stronger fundamentals and clearer execution plans. The shift means founders at both pre-seed and seed face higher expectations than they would have even two years ago.
+Traction and Revenue
+Pre-seed investors accept qualitative proof of demand. Customer discovery interviews, waitlist signups, pilot programs and letters of intent all serve as valid signals that real demand exists. Seed investors need numbers.
+For many business to business (B2B) software as a service (SaaS) and infrastructure companies, clearer revenue evidence has become more important at seed, unless the founder has a strong prior exit or operates in a frontier technology category. Seed-stage diligence covers customer acquisition cost (CAC), lifetime value (LTV), burn rate and CAC payback period, as well as revenue growth and retention.
+Product Development
+The product bar at pre-seed has moved upward. Thirty-five percent of funded pre-seed companies had a live product in market, compared to only nine percent of companies that failed to raise, which means shipping before fundraising has shifted from a nice-to-have to a measurable competitive advantage.
+Seed stage requires a functional product with real user engagement, where retention data, usage patterns and cohort analysis become part of the conversation. Investors evaluate unit economics, including CAC, LTV, burn rate and CAC payback period, before and during first meetings with seed stage founders.
+Investors at seed aren't confirming that the company has reached product-market fit, but they need to see a credible trajectory toward it.
+Team and Market Sizing
+At pre-seed, founder-market fit plays an outsized role in the investment decision: investors want the team slide at the front of the deck because the people are the primary signal. Technical credibility, domain expertise and a compelling reason why this founder will solve this problem carry the conversation.
+The seed stage adds an execution dimension, in which the founding team's experience can shape how investors interpret the traction story. Both stages require a large market with evidence, but seed investors add a specificity requirement. They expect founders to articulate why their approach works now, not five years ago, and to pair market size with a credible go-to-market path.
+Deal Structures and Instruments
+The instruments founders use to raise differ between stages. Understanding these mechanics before signing prevents dilution surprises that compound across every future round. At pre-seed, simple agreements for future equity (SAFEs) dominate for speed and simplicity. At seed, the choice between a SAFE and a priced round depends on round size and who's leading.
+Pre-Seed: SAFEs Dominate
+SAFEs represent roughly 90 percent of all pre-seed rounds. This structure typically keeps legal costs low and enables quick closings.
+Convertible notes at this stage usually include maturity dates and interest. The speed and simplicity of SAFEs match the pre-seed reality: founders need capital fast to build, and extensive legal negotiations at this stage create costs that don't align with the round size.
+Seed: SAFEs Meet Priced Rounds
+Seed deals use multiple instrument types. Introducing priced rounds at seed brings formal governance structures such as liquidation preferences, anti-dilution rights and pro rata rights.
+Choosing between a SAFE and a priced round at seed depends on context: SAFEs still work well when speed and simplicity outweigh the need for formal governance, and priced rounds become the norm as round sizes increase and institutional investors enter the cap table.
+Common Mistakes When Choosing Your Stage
+Technical founders can make predictable errors when positioning themselves between pre-seed and seed. You can avoid these mistakes with the right framing. The errors tend to cluster around three areas: stage positioning, timing and dilution math.
+The Tweener Trap
+Founders who can't clearly articulate which stage they occupy confuse investors and create misaligned expectations from the first conversation. Engineers can be comfortable in ambiguity and often resist committing to a clean stage label, but fundraising investors use stage labels as a fast filter. Nuance reads as confusion.
+Mapping your actual metrics against published benchmarks resolves the ambiguity: if you have minimal revenue and an MVP, you're generally still presenting a pre-seed story, while stronger recurring revenue with a repeatable acquisition pattern places you closer to seed. Committing to a lane and targeting the right investor pool saves months of misaligned conversations.
+Raising Seed Too Early
+The current environment penalizes premature seed raises, and the damage extends beyond thin metrics, making the raise harder to achieve. A prolonged, struggling raise is itself damaging: investors track how long you've been raising, other investors see the signal and you burn runway during the process.
+If you're materially short of the traction expected for a seed round, extending runway through focused execution typically costs less than raising into weak metrics. A well-timed raise with clean numbers will close faster and at better terms than an early raise that drags for six months. The active process at seed typically runs four to 12 weeks from term sheet to close, with lead identification and outreach adding another two to four months on top.
+Stacking SAFEs Without Modeling Dilution
+Technical founders who move quickly on early fundraising frequently sign multiple SAFEs without running the math on what happens at conversion. Two post-money SAFEs of $2 million each, capped at $8 million, would together convert into about 50 percent of the company under standard post-money SAFE math, because each SAFE takes 25 percent of the post-money pool.
+Founders who stack SAFEs without modeling can arrive at Series A already heavily diluted, which makes running conversion scenarios before signing one of the highest-value, lowest-effort actions available at this stage.
+Readiness Signals for Moving from Pre-Seed to Seed
+Five signals suggest you're ready to move from pre-seed to seed, spanning revenue, unit economics, go-to-market traction, investor interest and runway. Founders who hit most of these tend to close faster and on better terms:
+- Repeatable revenue at a meaningful level: The qualifier is repeatable, not a single large contract. Seed investors evaluate whether to fund your customer acquisition approach, not whether the product can find one more customer.
+- Credible unit economics beyond top-line revenue: Founders who can only discuss revenue without explaining the cost structure underneath will consistently struggle to close seed conversations, regardless of the revenue number.
+- A tested acquisition channel: Pre-seed is for experimenting across channels. Seed requires demonstrating that one channel works and funding its expansion. You've acquired customers through at least one channel you can describe mechanically.
+- Unprompted inbound from seed investors: Pre-seed investors who passed are reaching back out. Seed-stage VCs respond to cold outreach with substantive engagement rather than courtesy conversations.
+- Pre-seed milestones hit with six to nine months of runway remaining: Both conditions need to be present. Starting a raise with less than three months of runway creates visible desperation. Nine-plus months of runway paired with thin metrics signals a premature raise.
+Taken together, these signals help founders show consistency across the business rather than strength in only one area. Founders who hit three or four of these benchmarks enter seed conversations from a position of strength, while missing most of these signals suggests that more time at pre-seed will produce better outcomes.
+Choosing Your Stage and Timing Your Raise
+Understanding the differences between pre-seed and seed shapes every fundraising decision you'll make in your company's first years. The founders who raise well tend to be the ones who commit to a clear stage, target the right investor pool and time their raise to match their traction.
+We move fast and back founders with conviction from the first meeting. If you're an early stage founder looking for a seed or Series A partner, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+How long does a pre-seed raise take vs. a seed raise?
+Pre-seed rounds often close faster than seed rounds. Seed rounds often take about four to eight weeks to close once a term sheet is signed, while the full process, including lead identification and outreach, typically runs three to six months. Running a parallel process with multiple investors simultaneously compresses both timelines.
+What deal instrument should I use at each stage?
+Post-money SAFEs with a valuation cap are the default at pre-seed, covering roughly 90 percent of deals. At seed, founders commonly use SAFEs or convertible notes.
+Does building in artificial intelligence (AI) change how much I can raise?
+At seed, the AI premium over non-AI valuations is modest. The premium becomes significant at Series A, where AI companies have recently commanded valuations roughly 30 to 38 percent above those of non-AI peers. For seed stage founders building in AI, evidence of customers using, paying and retaining drives valuation more than the underlying technology.
+How much equity should I expect to give up at seed?
+The median seed dilution for software companies is around 20 percent. The overall dilution trend across stages has been declining slightly. Founders should model their specific SAFE conversion scenarios before signing to avoid ending up with less ownership than expected.

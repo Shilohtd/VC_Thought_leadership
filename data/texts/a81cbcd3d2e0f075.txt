@@ -1,0 +1,3 @@
+Open-source models keep getting better, but training one has usually meant a research team building out the entire training stack.
+
+Ronak Malde, co-founder of Trajectory, on the moment someone who has "no idea what the heck RL is" trains a model with one agent prompt.

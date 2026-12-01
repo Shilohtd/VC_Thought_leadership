@@ -1,0 +1,73 @@
+How to Pitch to Investors and Build Conviction
+You've spent six months building something you can't stop thinking about, and now it's time to help an investor feel what you feel. Knowing how to pitch to investors comes down to closing the gap between your conviction about the product and an investor's willingness to write a check, which is where most fundraises stall.
+This guide explains how to structure your deck for seed versus Series A, the signals that build genuine investor conviction and the process tactics that turn meetings into commitments.
+What Makes Seed and Series A Pitches Different
+The most common structural mistake happens before a founder touches a single slide: treating each fundraise the same way. Seed and Series A decks serve fundamentally different persuasive purposes, and the structure of each should reflect that difference.
+Understanding where the two formats diverge helps you build a deck that meets investors where their actual decision criteria sit.
+What the Seed Pitch Needs to Prove
+A seed pitch argues from team strength and the conviction behind your insight, not from polished financials. Your team slide carries the most weight at this stage because investors are betting on founders, not spreadsheets.
+Investors evaluate founding teams on product and technical ability, as well as a clear point of view on how to reach customers. The problem and product sections should use specific details about how real people experience the pain, not vague macro-level framing about billion-dollar markets. Traction at seed can include qualitative signals like retention patterns and community enthusiasm.
+What the Series A Pitch Needs to Prove
+A Series A pitch argues from demonstrated execution and a clear path to scale. The structural shift is significant: at Series A, many founders lead with their strongest number before introducing the problem and product.
+Investors at this stage want to see what you've accomplished with the time and money already spent. Your traction section can appear twice in the deck: first as a teaser early on, then in depth across multiple slides where the numbers tell a story, starting with the single most important figure.
+How to Structure Your Pitch Deck
+A pitch deck that earns a second meeting follows a clear narrative arc with one idea per slide, where the title states the point and the content proves it. The sequence below covers the structural choices that differ most between seed and Series A.
+Lead with the Right Slide
+At seed stage, most founders open with a cover slide and move into the problem. At Series A, it often helps to put your strongest number near the front of the deck. Investors need a reason to pay attention before you walk them through the backstory.
+From there, the deck usually moves through problem, product, traction, market, competition, team and ask, though the exact ordering depends on where your strongest evidence sits.
+Competition, Traction, Business Model and the "Why now?"
+In practice, investors often pay outsized attention to competition, traction, the business model and the "why now" explanation. These attention patterns reveal where scrutiny often concentrates, and your deck should allocate space accordingly.
+Spending time on slides investors barely glance at while shortchanging the ones they study closely is one of the easiest fixes available before your next meeting.
+The Slide Most Founders Get Wrong
+The ask and use of funds slide is the one that nearly every founder mishandles. Three errors cluster on this slide:
+- Naming a valuation too early: Putting a number on the slide before you have a lead investor means you’ll be negotiating from a weak stance.
+- Vague use of funds: Listing budget categories without tying spend to concrete milestones leaves investors guessing about what the money actually buys in company progress.
+- No buffer for delays: Planning runway around best-case execution ignores that hires, product launches and revenue ramps almost always take longer than expected.
+A useful fix for all three is to map out what you need to prove in order to raise your next round, determine the resources required and add 30 to 70 percent as a safety buffer.
+What Builds Investor Conviction
+Investor conviction is the internal threshold at which a venture capital (VC) investor commits to championing a deal through their partnership, not enthusiasm for an idea. The bar is high because the math is unforgiving in early stage venture: most investments fail entirely, and only one becomes the kind of return that justifies the whole fund. Fund returns concentrate in a tiny share of portfolio companies, which is why investors pass on most opportunities they evaluate.
+Founder Market Fit
+Founder market fit is evidence that you have a deep personal or professional connection to the problem, not intellectual interest, but lived experience. Investors see hundreds of pitches per year, and the odds that you're doing something nobody else has considered are low.
+Investors want to know why you and why now, alongside what unfair advantage you have over anyone else starting this company. Your answer should point to specific advantages: domain expertise from years in the field, proprietary data competitors don't have or direct experience with the problem.
+Tony Xu's hands-on customer discovery at DoorDash is a crisp example. He spent the earliest days personally delivering food and meeting with merchants to understand the friction in restaurant logistics, which gave him the lived insight that decks rarely manufacture. CRV led DoorDash's first financing round on the strength of that founder market fit.
+Non-Consensus Insight
+The second layer of conviction comes from a specific, defensible belief about the market that the consensus hasn't priced in yet. Founders who anchor their pitch to broad market trends rather than their own business story signal that they haven't thought deeply enough about the space they're building in. A strong non-consensus thesis filters out investors who treat your space as a category bet and surfaces the ones who already share your specific view of where it's going.
+Traction That Proves Repeatable Demand
+A pitch full of future promises is the single best reason for an investor to pass. One founder who achieved extraordinary utilization rates at a single property, but couldn't replicate it elsewhere found it impossible to raise a Series A, even with strong headline numbers.
+For artificial intelligence (AI) founders, retention data deserves particular attention. AI-native companies consistently show weaker net revenue retention than typical business-to-business (B2B) software as a service (SaaS) counterparts, even when their top-line growth looks faster. A company can grow quickly at the top line while its cohorts leak at the bottom, which is why pitching on annual recurring revenue (ARR) without addressing retention quality will draw deeper investor scrutiny.
+The "Why Now" Answer
+Every major pitch framework points to the same conclusion: "why now" is one of the highest-value slides in your deck. You need a credible explanation of what has changed in technology, regulation, behavior or infrastructure that creates an opening right now.
+The consumer drone industry offers a clean example: those products became possible only after smartphones drove down the cost of gyroscopes, controllers and compact cameras. That perfect timing is what led CRV to lead Aerodome's Series A in February 2024 and join the board. Aerodome, the maker of advanced drone-as-first-responder (DFR) technology, went on to be acquired by Flock Safety for more than $300 million in October 2024. Directly answering “why now” is one of the most attention-efficient parts of any deck you can build.
+Common Mistakes That Kill Conviction
+Two distinct kinds of mistakes erode investor confidence: content errors inside the deck and process missteps across the fundraise.
+Content Errors in the Deck
+The most damaging content errors fall into three buckets:
+- Claiming no competition: Asserting you have no competitors signals that you haven't looked closely at the market, since every viable problem already has incumbents or workarounds.
+- Skipping bottom-up market sizing: Quoting top-down market figures without modeling who actually buys, at what price and how often makes the addressable opportunity look like a guess.
+- Presenting a parked car: Framing the company as a project waiting for capital rather than a business already in motion that capital accelerates removes the urgency investors fund against.
+Investors want to fund companies already racing toward a finish line that could go faster with more capital. Airbnb included Craigslist as a competitor in their pitch deck, not because Craigslist is in home-sharing, but because it addresses the same underlying problem.
+Process Missteps During the Fundraise
+Founders lose conviction when they treat fundraising as a side project rather than a dedicated sprint. On the other side of the table, the same logic applies. CRV's approach to early stage investing reflects this same urgency: any CRV partner can commit the firm within 24 hours without an investment committee, and the firm aims to deliver a founder's first term sheet rather than waiting for social proof from other investors.
+Batching your meetings closely together and using early conversations with lower-priority investors to sharpen the pitch before compressing high-priority meetings into the tightest window possible will create the momentum you need.
+How to Run an Efficient Fundraising Process
+Process efficiency determines fundraising outcomes more than outreach volume does. In early stage fundraising, how you run the process often carries more weight than how many names sit on your list. Two phases of the process deserve the most attention: preparation before your first meeting and execution inside the room.
+Preparation and Sequencing
+It usually helps when one founder owns the fundraise while co-founders stay focused on building. Before any meeting, write your narrative as a list of 10 to 15 bullet points with the data that directly proves each claim. This structure becomes the backbone of your deck and your verbal pitch. You should research each investor before the first conversation, matching your story to their thesis and stage focus.
+Inside the Meeting
+The goal of a first meeting is to secure a second one, not to close. A strong meeting usually gets the investor engaging and pressure-testing the business with you rather than passively listening the whole time.
+Two opposite failure modes appear when presenting numbers:
+- Too many metrics: Flooding the slide prevents any single figure from landing, and the investor leaves with no number stuck in their head.
+- Too few metrics: At Series A, sparse numbers read as an attempt to hide weakness rather than a focused story.
+The strongest approach is to choose "hero facts," headline numbers that prove a specific point and stick in someone's memory after the meeting ends. You should never leave a meeting without absolute clarity on the next step, including who follows up by when and what information moves the conversation forward.
+What Wins the Term Sheet
+The pattern across hundreds of fundraises is consistent: investors back the pitch that shows them specific evidence, not the deck that looks the most polished. That means real numbers tied to specific milestones, traction that proves the demand will repeat and a "why now" that connects to a real shift in technology, behavior or regulation. Investors notice when the founder pitching has thought harder about the business than they have, and that recognition is most of what conviction is.
+If you're an early stage founder looking for a lead investor who moves with speed and conviction at seed or Series A, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+How long should a pitch deck be?
+Most seed and Series A decks fall between 10 and 15 slides, excluding appendix materials. Each slide should make exactly one point, with the title stating the point and the content proving it. Longer decks aren't necessarily worse, as some funded companies used 18 slides. Every slide should still earn its place.
+What traction do I need before pitching Series A investors?
+The expectation has risen, particularly for AI-first companies. Investors increasingly look for meaningful Series A revenue, often in the low single-digit millions of ARR, paired with strong retention metrics. For pre-revenue companies at seed, traction should outline what you've done to reduce risk, ideally presented as charts that show real progress and growth.
+How many investors should I meet during a fundraise?
+Successful raises at the earliest stages often involve a meaningful number of investor conversations spread across several months. Outreach volume alone won't determine your outcome, so focus on meeting quality and targeted sequencing rather than growing the list.
+Should I name a valuation in my first investor meeting?
+Naming a valuation before you have any committed investors means you’ll be negotiating from a weak stance. If this were your first investor closing, the priority is getting that commitment, not winning a valuation debate. Trying to improve valuation by delaying or collapsing a round carries a far worse expected value than a slightly lower number that closes quickly.

@@ -1,0 +1,71 @@
+Success Metrics: What They Are and How to Choose Them
+Most founders can name every number on their dashboard and still pause when an investor asks which ones decide what happens next. Success metrics answer that question, because they are the numbers a company uses to decide what to do in the coming week.
+This guide covers what a success metric is, which numbers define success for your business model and how to set targets you can hold.
+What Are Success Metrics
+A success metric is one of the few numbers a company selects to judge whether a strategy, product or team is working. It becomes operational once someone attaches a target, a review date and an owner to it.
+Useful ones stay meaningful across more than one review cycle. Founders can connect them to an operating choice this month and a business result later in the year.
+We lead seed and Series A rounds and often work with founders before they have teams or company names. Metrics in a board meeting tend to sort into two piles: the ones that change a decision and the ones someone reads aloud. Numbers belong in the first pile when a drop this week would change what you build, spend or stop next week.
+Success Metrics vs. KPIs vs. OKRs
+When a team uses metric, KPI and OKR interchangeably, the fuzziness shows up the moment someone writes a quarterly goal. Each term belongs to a different layer of measurement:
+- Metric: Any number you can count from one period to the next, with no judgment attached. Trial signups, monthly recurring revenue (MRR) and support tickets are metrics until you decide what they mean.
+- Key performance indicator (KPI): This is the short list of metrics you've told your team and your board to judge you on. You can read a KPI as healthy or at risk, but it says nothing about where you're headed.
+- Objectives and key results (OKR): The objective names where you want to go and the key results set the targets you'd accept as proof you arrived. Key results are numbers with deadlines, not metrics in their raw form.
+How they stack: every KPI is a metric, and every key result is a metric with a target attached. Some key results double as KPIs.
+In practice the mix-up looks like a quarterly goal that reads "improve retention" with no number attached, or a list of tasks filed under key results.
+The Types of Success Metrics
+Metrics differ in how fast they move and how much control you have over them, and those two properties separate the useful from the merely interesting. Founders who sort a dashboard by both often find 12 outcomes and zero inputs.
+Input and Process Metrics
+Your team controls this layer directly: how many outbound sequences it launches and how many customer interviews it runs each week. Process metrics track how that work flows rather than what it produces. Both respond within days of a change in how the team works. Founders often skip them because they do not show whether the business is winning.
+Output and Outcome Metrics
+Outputs dominate most status updates because they are easy to count and almost always go up. Shipping a redesigned onboarding flow counts as what you produced, and the outcome is whether more new signups reach the core action within a week. Only the second number tells you if the redesign did anything.
+Leading and Lagging Indicators
+Demo calls booked and trial signups move before revenue does and give a software as a service (SaaS) company time to intervene. Closed revenue and churn confirm the result after the fact. A company that reports only the second group finds out about problems a quarter late, once the performance drivers have already turned.
+Quantitative and Qualitative Measures
+Feature usage and net promoter score (NPS) results cover anything you can count. What customers tell you in interviews about why they stay or leave fills in the reasons a score compresses away. At seed stage, interviews often expose the pattern first and usage data confirms how widely it holds.
+How to Choose Success Metrics for Your Startup
+Your analytics tool ships with a dashboard of whatever is easiest to count, and founders who begin there end up with 40 charts, none of which has an owner. Decisions you need to make should drive the list instead. The sequence below starts with the decision and ends with the owner:
+- The decision comes first: You should be able to name the call a number will inform before you add it, like hiring a second sales rep or dropping the free tier. Anything that wouldn't change a call belongs in a report.
+- One frozen definition per metric: Each metric gets a written definition covering who counts, what action qualifies, when the measurement window opens and closes and which records don't belong. For active users, define the behavior that represents meaningful use, then keep the counting period and account filters fixed.
+- One customer-value metric and its inputs: Your primary metric should reflect the value customers get and lead revenue, which rules out raw daily active users for most products. Underneath it you need three to five levers you can pull directly: how many people reach the core action, how deeply they use it and how often they come back.
+- A target, a timeframe and an owner: Every metric on the company list needs a specific target, a deadline and one person who answers for it before the quarter begins. Setting the target after the results arrive is grading on a curve.
+Anyone on the team should be able to recite the company list without opening a dashboard. That is the practical test of whether the list is short enough.
+Success Metrics Examples by Business Model
+Published lists of example metrics organize by team function, which tells you what marketing tracks but nothing about what defines success for the company as a whole. Two companies can post identical revenue growth and be in opposite shape underneath, depending on whether they sell subscriptions or run a marketplace. The same divergence separates consumer apps from artificial intelligence (AI) products.
+Subscription Software
+At seed stage the number to watch is customer retention, and by Series A it becomes net revenue retention (NRR) plus a churn rate defined down to the cohort. Crossing 100 percent means expansion revenue is offsetting losses in annual recurring revenue (ARR), though the underlying cohort still determines whether that result is healthy. Median annual revenue churn across private business to business (B2B) SaaS companies runs 12.50 percent, with the top quarter under 5.48 percent. Customer acquisition cost (CAC) payback and lifetime value (LTV) join the list once you have a repeatable channel and a year of churn data.
+Marketplaces
+Liquidity is what a marketplace sells, and the metric that captures it is the share of potential transactions that fill, tracked by category and geography. Everyone reports gross merchandise value (GMV), though a $25 million GMV marketplace at a 10 percent take rate is a $2.5 million revenue company.
+CRV-backed DoorDash discloses total orders and gross order value as its key business metrics, each with a written definition in the annual report. Repeat purchase rate by acquisition cohort separates buyers who return on their own from buyers you keep paying for. Seller activation and the ratio of active buyers to active sellers complete the set.
+Consumer Apps
+In a consumer app, retention answers most questions, and seven-day retention is where to look first. The shape of that curve tells you more than any single threshold. A curve that flattens out points to product-market fit, and one that slides toward zero points to attrition nobody has fixed.
+Artificial Intelligence Products and Agents
+Everything above still applies, plus a layer with no software equivalent: task completion rate, tool-call success rate, hallucination rate and cost per resolution. Resolution rates for AI agents are worth more against the product's own baseline than against an industry benchmark.
+Retention needs segmenting by use case and cohort, since one heavy use case can mask failure everywhere else. For stickiness, compare the ratio of daily active users to monthly active users (DAU/MAU) against products in the same category rather than a general bar. Gross margin belongs on the list too, because inference costs keep AI-native margins below the SaaS norm. Tokens per task is where you find out whether that gap narrows as you scale.
+The Mistakes That Make Success Metrics Misleading
+Misleading metrics usually trace back to a handful of repeatable errors, each with a fix you can apply this quarter:
+- Activity that moves nothing downstream: Downloads, registered users and page views can all climb while retention goes nowhere. You can catch the gap within weeks by checking what share of each week's signups reaches the next lifecycle step.
+- Definitions that shift mid-year: Investors lost the ability to compare quarters after Groupon stopped breaking out billings by region and introduced a new active customers unit. Once a definition changes, you generally need to recast prior periods or the trend line is gone.
+- Targets hard enough to game: Teams whose compensation or status rides on a number may pursue the proxy at the expense of the system the metric should represent. Wells Fargo's cross-selling goals ran from 2009 to 2016 and produced as many as 3.5 million potentially unauthorized accounts.
+- Averages that hide the cohort doing the work: Trends visible inside each cohort can reverse once combined, and blended churn stays flat even as your oldest cohorts shrink. You find the group propping up the total by splitting the headline number by acquisition cohort.
+- Reviews that produce no decision: Two dozen charts in a monthly meeting gives each one about a minute of discussion, and the team walks out with a recap instead of a call. Teams fix this by cutting the standing agenda to the numbers with owners attached.
+In a review, the two questions that catch most of this are what the number counts and which cohort is moving it.
+How to Set Targets and Review Success Metrics
+Teams can track the same metric and get different value from it. The difference comes down to where the target came from, whether anything guards against side effects and how often anyone reviews it.
+Trend Lines and Peer Benchmarks
+Your own history should set the target before any outside benchmark does. With a few quarters of data, next quarter's target is an improvement on your own curve, checked afterward against a peer group. Bracketing works when that history does not exist: you name a floor you would find unacceptable and a ceiling you would find absurd. The team picks a number in between and adjusts after a few weeks of real data.
+Guardrails and Side Effects
+No headline target should stand alone without a guardrail next to it. Without one, the team can hit the number by breaking something nobody was watching, like clearing support tickets by closing them unresolved.
+Cadence and Consistency
+Leading indicators reward a daily or weekly look because they react to product changes within days. MRR and churn belong on a monthly or quarterly cycle. The definitions you froze earlier should apply unchanged in the board deck, the investor update and the data room. A number that shifts between documents costs more credibility than a soft quarter.
+What the Right Success Metrics Do for a Growing Company
+Companies that pick a few numbers early make faster calls, because the weekly review stays focused on what to do next. They also tell a cleaner story when they raise, since a two-year line does more work in a pitch than any single quarter's result. Choosing the numbers that guide a board meeting is easier with an investor who has watched it go wrong.
+If you're an early stage founder looking for a lead investor who takes the first board seat, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions About Success Metrics
+What is the difference between a success metric and a success criterion?
+A success criterion describes the outcome you'll judge the work by, such as new customers calling the product indispensable within 30 days. The success metric is the number you use to test whether that happened, in this case 30-day retention or the DAU/MAU ratio. Projects tend to fail on the criterion side, where nobody wrote down what the work was supposed to change.
+How do you measure success before you have revenue?
+Retention is the signal that counts before revenue exists, ideally a cohort curve that flattens out. Usage frequency and activation rate fill in the picture. Adoption of the core action adds another view, and interviews with your earliest customers carry more weight than any of them. CAC and LTV and NRR can wait until you have a repeatable acquisition channel and enough customer history for the math to mean anything.
+Who should own success metrics at a startup?
+The founder owns the top metric before anyone starts tracking it. Functional leads own the input metrics that feed it, one owner per number, so every miss carries a name. That top number then shows up in all-hands meetings, board decks and investor updates.
+What tools do startups use to track success metrics?
+Amplitude, Mixpanel and PostHog cover product analytics. Baremetrics and ChartMogul track revenue metrics. Seed stage teams usually get further by defining five numbers well in a spreadsheet than by buying a tool first.

@@ -1,0 +1,28 @@
+The Next Frontier: How GenAI is Transforming Direct Procurement
+Early adoption of software across indirect purchasing categories like software, office supplies, marketing services, and travel has demonstrated that productivity increases 70–90% when process is automated.
+Feyza Haskaraman
+Direct procurement, the sourcing of raw materials, components, and goods used to make an organization’s final products, sits at the heart of operational success.
+It connects business strategy with supply base, ensuring cost efficiency, resilience, and product quality. Production schedules, gross margins, and customer delivery performance all depend on procurement. Managing it isn’t an easy job, either: it requires a complex blend of ingesting market intelligence, managing supplier relationships, translating engineering specifications, and managing risk.
+It makes sense, then, that American manufacturers pay handsomely for procurement, at around an estimated $30 to $35 billion just in payroll. Despite its importance, direct procurement is still a heavily manual, fragmented job.
+Traditionally, direct procurement teams spend countless hours navigating siloed data scattered across ERPs, spreadsheets, and email threads.Homegrown and custom instance ERPs that companies adopted or acquired through M&A over time have hardened these data silos and made direct procurement challenging for automation. Companies also invest millions of dollars in external consulting services for analytics, benchmarking, and ongoing negotiation support. Even with all of that, Mckinsey reports show that value leakage in procurement can amount to approximately ~2 % of total spend for large enterprises.
+This imperfect model has been in place for decades. But now, that’s rapidly changing as AI fundamentally transforms how procurement operates.
+Why GenAI is a Game-Changer for Direct Procurement
+Early adoption of software across indirect purchasing categories like software, office supplies, marketing services, and travel has demonstrated that productivity increases 70–90% when process is automated. Companies like Zip (opens in new tab) and Oro (opens in new tab)* that automate intake, approval workflows, and processes have removed unnecessary back and forth between teams and accelerated buying cycles. The next wave of productivity improvement will come from automating direct procurement with AI.
+Areas of Opportunity in Direct Procurement
+1. Unearthing Strategic Sourcing Opportunities
+Direct procurement thrives on cost transparency. GenAI can transform siloed data into holistic spend views broken out by category, and easily modeled into long-term projections. AI benchmarks can give procurement leaders strategic guidance. For example, Tomex (opens in new tab) ingests spend, contract, and supplier data to surface hidden opportunities like cutting spend outside preferred suppliers, maverick purchasing, or supplier consolidation. This helps companies move from reactive cost cutting to proactive sourcing strategy.
+2. RFP & Vendor Selection
+Category managers can automate the most knowledge-intensive tasks like generating RFP documents in minutes and automatically identify best fit suppliers. This shift allows category managers to focus their time on value creation and supplier co-innovation. Lightsource (opens in new tab) takes disparate formats like emails, PDFs, and spreadsheets for supplier quotes and converts them into a standardized comparison.
+3. Negotiating and Contracting
+Using market intelligence and commodity pricing, category managers can identify benchmarks for pricing that help them to negotiate with suppliers. Companies like Pactum (opens in new tab) focus on tail-end spend often under scrutiny. Pactum automates negotiation dialogues with suppliers, offering multiple equivalent simultaneous offers, structured negotiation flows, and continuously optimizes toward a pareto-efficient outcome.
+4. PO Lifecycle Management
+AI Agents can automate exception handling for goods, receipts, and invoices, ensuring supplier collaboration without the hassle of portals. The unstructured data and information transfer that’s on the email threads can be captured, structured and actioned using AI agents. Didero (opens in new tab) automates the supplier communication and tracking around PO lifecycle for industrials.
+5. Performance Management
+AI can also help enforce suppliers to meet their obligations. Here, AI agents reconcile invoices against contract terms, flag overbilling, outdated pricing, and missed rebate clauses, and automatically recommend corrective actions to unlock savings. Magentic (opens in new tab)’s “AI teammates” embed in procurement workflows to hunt savings against contracts, fix value leakage from supplier deviances, and then go and reclaim the money.
+6. Risk Management
+AI driven data vendors can better consolidate and analyze data to assess supplier reliability and suggest alternative suppliers. Take, for example, Altana (opens in new tab)’s dynamic AI-powered map of the global supply chain. This "living model" is built by connecting and analyzing billions of data points across global commerce.
+––
+We believe that GenAI isn’t just helping procurement teams work faster. It's redefining what procurement is. For organizations ready to act, the opportunity is not measured in percentage points of savings, but in how fundamentally they can reshape value creation itself.
+If you are a team building in the intersection of AI and direct procurement, we would love to hear from you.
+Authors
+- Feyza Haskaraman Partner

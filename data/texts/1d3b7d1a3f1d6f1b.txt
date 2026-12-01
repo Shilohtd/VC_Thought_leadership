@@ -1,0 +1,13 @@
+I wrote a SaaSpocalypse survival guide for how SaaS CEOs should respond to AI disruption. Six months later, I wanted to see how the advice held up.
+SaaS multiples have indeed not come back. Median 3-4x ARR vs 30x we saw in 2021 peak.
+The market is positively re-rating SaaS companies that have figured out successful AI playbooks. Above average ARR multiples are being awarded to companies that rebuild around agentic AI and tap into new AI demand.
+Option 1: Re-found around an AI-native outcome. E.g., Intercom -> Fin.ai. Intercom built an AI native support agent, going from $0-$100M in a few years resulting in a $3.6B M&A
+Option 2: Put the company in the path of AI demand. E.g., MongoDB. AI coding agents are making database choices, Mongo has managed to become a default choice.
+Option 3: Turn the system of record into a system of action. E.g., Samsara. As a system of record for physical operations, it’s new Agent Studio let’s customers use context to automate complex operational workflows driving stickiness and growth.
+Much of the advice still stands, but I would emphasize:
+1) If I didn’t convince you before, accept the old multiples aren’t returning
+2) Inventory advantages, choose one of the above success paths.
+3) Build an AI native dev team (it’s probably 30% of your team size)
+4) Build an AI native GTM team (higher quotas, new pricing models, FDEs)
+5) If you can’t stomach 1-4, sell the company
+Good news: six months later, there are options available to each SaaS CEO. Hard news: it’s not easy.

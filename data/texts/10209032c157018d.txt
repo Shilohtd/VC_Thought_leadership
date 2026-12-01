@@ -1,0 +1,28 @@
+How much water does AI really use?
+- It took an estimated ~750 million liters of water to train Grok 4, which is likely the largest pretrained model ever publicly released, with an estimated 5e26 FLOPs of training compute.
+- While 750 million liters sounds like a lot, it’s less than two-thirds the amount of water consumed by a single square mile of farmland–and there are about 1.37 million square miles of farmland in the US alone.
+- The impact of AI on water consumption is basically negligible, at scale.
+“AI consumes all the water” has been a doomer meme for a while now. Most recently, the WSJ wants you to know that “Open AI’s GPT-3 model . . . consumes the equivalent of a 16.9-ounce bottle of water for every 10 to 50 responses it provides.” And sure, when you pick a tiny unit of measurement, that can sound pretty scary–just like if the WSJ said “it takes 2.4 billion bottles of water to irrigate a single square mile of farmland.” The reality is, though, that water is pretty low on the list of AI-related resource constraints.
+Electricity? That’s a different matter, but water isn’t a thing.
+Putting $10B-$100B in perspective (you can’t)
+- Getting to $10B in three years is very fast, but it’s comparable to growth we’ve seen before from companies like Google and Uber, and even an energy company (Cheniere). In fact, the fastest run to $10B belongs to Moderna, whose revenue spiked during the pandemic.
+- The next leg, from $10B to $100B, is truly rarefied air. Of the seven US companies that have gone from $10B-$100B in less than a decade, no company has ever done it in less than ~7-years. ByteDance, the TikTok parentco, did it in 5. OpenAI believes it can do it in 3.
+But, these are unprecedented times, with unprecedented growth, so who’s to say it can’t be done?
+The lesser-known winner of the AI Capex Supercycle
+- Everyone knows that AI has triggered a massive investment cycle in the world of atoms, with ~50% of GDP growth attributable to AI Capex alone.
+- The lion’s share of that investment has flowed to the most likely categories: semis, computers/servers, and of course, data centers themselves, where the cumulative increase in annual investment (relative to 2022) for those categories alone is ~$175B. None of those, however, are the biggest winner of net-new hardware spending.
+- The biggest winner is actually HVAC, where annual spending has increased ~$100B from 2022, the largest increase for any single category of the AI hardware spending spree.
+Nvidia gets all the headlines, but it turns out that cooling and ventilating all that compute is an increasingly important part of the picture. Can’t spend billions on GPUs and have them melt themselves every time sama does a feature launch.
+AI Capex Supercycle, still the short-stack
+- The AI Capex supercycle is big (and getting bigger), but it’s not that big relative to some of the previous “general purpose” builds.
+- At less than 1% of overall GDP, AI investment pales in comparison to say, railroads (which peaked between 3.5%-4.5% of GDP) or even telcos (which ran to ~1.5% of GDP).
+- The key, of course, isn’t the relative size of the investment, but the productivity gains that are expected to follow–and those may take some time. In the cases of electric motors, or the tech investments from the 90’s, it took 4-5 years for the productivity gains to really start popping off.
+Nothing ventured, nothing gained.
+Massive technological shifts require massive investment, which necessarily lead the productivity payoff, often by years. The “GDP impulse” of AI Capex isn’t even that big yet, in the big scheme of GPT cycles, and given that we’ve only been at it for ~2-3 years, we’ve barely scratched the surface of the payoff, by any reasonable timeline.
+Asia discovers food delivery apps
+- Downloads for delivery apps in Asia have exploded since 2024, with quarterly downloads more than doubling in less than two-years (according to SensorTower data).
+- Ultra-fast grocery in India (bigbasket, Blinkit, and Zepto) have led the charge recently, where 1H 2025 downloads were just under 200M.
+- The surge is remarkable given that downloads have been mostly flat-to-down everywhere else in the world (including Asia, at least until recently).
+Just when you thought a category was out, it keeps pulling you back in.
+Network density in India makes it especially well-suited for rapid grocery delivery, but the bigger takeaway here is that there are always new lands to conquer, even when the narrative says the market is fully mature.
+For other site terms of use, please go here. Additional important information about a16z, including our Form ADV Part 2A Brochure, is available at the SEC’s website: http://www.adviserinfo.sec.gov

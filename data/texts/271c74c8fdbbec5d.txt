@@ -1,0 +1,3 @@
+When Mecka started, most robot data came from teleoperation, and it couldn’t scale. Josh Gao bet on egocentric data instead: first-person video of humans doing real tasks. Robots see the world from a POV, humans and humanoids share a form, so turn humans into a fleet the way Tesla turned drivers into one. Josh on why the bet is now spreading across the industry. 
+
+#Robotics #Humanoids #PhysicalAI

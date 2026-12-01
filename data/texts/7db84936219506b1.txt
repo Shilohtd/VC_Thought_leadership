@@ -1,0 +1,4 @@
+Feb 4, 2026 For years, the promise of a truly "self-driving" data platform has been hindered by the manual complexity of data engineering. Traditional ETL jobs, handwritten SQL and rigid orchestration frameworks were designed for a legacy era of static analytics, not the dynamic, high-velocity requirements of the AI era.
+Today, the primary bottleneck for AI initiatives isn't just processing data but the speed at which enterprises can author and maintain the trusted pipelines that feed AI models.
+That's why we're excited to welcome the TensorStax team to Snowflake today. TensorStax has developed an innovative approach to autonomous AI for data engineering.
+As TensorStax joins Snowflake, we're energized by what this team will build next together — applying their talent and perspective to help shape a future where data teams can move beyond the day-to-day burden of manual pipeline work and focus on higher-impact problems.

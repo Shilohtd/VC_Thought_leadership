@@ -1,0 +1,69 @@
+What is a Pitch Deck? What to Include and How to Build One
+There's a version of slide six on your screen right now that finally says what you mean. That moment brings two years of thinking into a few hundred words an investor can skim on a phone. This guide covers the slides that belong in a deck, the versions founders build and the build sequence that ends with an outside reader.
+What a Pitch Deck Is
+A pitch deck is a short slide presentation, usually 10 to 15 slides, that gives an investor enough of the business to decide whether to take a meeting. Meetings lead into due diligence, and a term sheet comes only after that. Founders who treat the deck as a trailer build sharper ones, because a trailer only has to make someone want more.
+Partners, associates and angels all use the deck as a filter, and they move through it quickly. Business plans work differently, running to dozens of written pages that investors reach for late in diligence. If you're raising your first round, our guide to the seed funding pitch deck covers what that stage specifically requires.
+The Slides That Belong in a Pitch Deck
+A deck earns its meeting in 10 sections, and an investor moves through all of them in an average of 3.2 minutes across 3,000 decks. Leaving one out means the reader fills the gap with their own answer, so these are the sections a deck needs:
+- Cover: Company name and a one-line description of what you do.
+- Problem: Who has the problem, how often they hit it and what it costs them. Pre seed decks that establish this clearly earn more patience for the answer that follows.
+- Answer: The benefit a customer gets from your product, ahead of any feature list. Strong versions name the change in your customer's day and leave the mechanics to the product slide.
+- Market size: The arithmetic behind the number, worked up from your own customers instead of down from a giant market. A figure built from customer count times price times a realistic channel holds up under questions.
+- Product: What the product does, shown rather than described. Screenshots and short demos land faster than paragraphs.
+- Business model: Who pays, how much and how often, with the pricing mechanics stated plainly. A reader who has to decipher this slide loses interest before reaching traction.
+- Traction: Numbers an investor can check, starting with monthly revenue and growth rate. Customer retention and early evidence of product-market fit say more than a single good month.
+- Competition: Who else solves this and where you differ. Claiming you have no competitors tells an investor you haven't looked.
+- Team: What this specific group has shipped, and why these people win this market.
+- The ask and use of funds: The amount you're raising and the milestone it buys, stated as what the company will have proved once the money is spent.
+Traction and the ask are the two sections founders most often bury, and both belong where a skimming reader will hit them.
+The Pitch Deck Versions Founders Build
+Your deck gets read without you in the room more often than with you in it. It circulates inside a firm before you meet every reader, and someone who never heard your spoken pitch still has to follow the argument. Live meetings run at their own pace and demo days run on a timer, so most founders build a separate file for each context.
+The Email Deck
+The email deck works with no narrator, so it has to make the whole business case on its own. Complete headlines and labeled charts do the talking you'd do out loud, and cited numbers back the claims.
+This is the wordiest version, long enough to hold an appendix with detailed financials and expanded team bios. Most founders build it first and carve the others from it.
+The Live Meeting Deck
+The live meeting deck supports your spoken story. Text drops to a handful of words per slide, because reading and listening at the same time creates competing cognitive demands. Anything that goes deeper belongs in an appendix you can jump to.
+The Demo Day Deck
+Founders build the demo day deck for a stage and a preset timer at the end of an accelerator program. Slides shrink to a few and text nearly disappears. Visuals do the work, because the founder narrates live and the audience sits too far from the screen for small print. This version leaves out financials and confidential technical detail, and a longer one stays ready for the follow-up conversations the stage pitch exists to start.
+4 Steps to Building a Pitch Deck From Scratch
+Most build advice stops at "tell a story," which helps nobody staring at a blank first slide. Story comes first, then numbers, then cutting, then testing on outsiders. Each step is concrete enough to run this week, and the last one is the one most founders skip.
+1. Write the Story Before the Slides
+Writing the narrative comes before opening any slide software. You start with the conclusions an investor has to reach, then give each one the clearest evidence you have. Slide breaks come last.
+Decks built without that pass come out as a checklist of problems, features, market numbers, team and ask, with nothing connecting them. Building the narrative in contrast gives the same facts a direction, the situation now versus what changes if the company succeeds.
+2. Pull the Numbers You Can Defend
+Which numbers belong depends on the stage you're raising at. At the seed stage, retention and engagement do most of the work. Early revenue strengthens the case, and investors are funding the trajectory more than the current state. Series A raises the bar to customer acquisition cost (CAC) against lifetime value (LTV), retention curves and an LTV that runs several times CAC.
+Every projection needs its assumptions on the slide itself, something as plain as the monthly growth rate and price point that produce the year-three figure. Anything you can't defend in a follow-up call does more harm than the gap it fills. Waitlist numbers, pilot users or customer quotes stand in well when the financials aren't there yet.
+3. Cut Each Slide to One Idea
+Each slide needs one job, and you make the takeaway visible to a skimming reader before any supporting evidence earns its place. Two claims competing for attention on the same slide means the reader remembers the less important one.
+Attention drops off after the cover, to roughly 15 seconds a page. If an investor has to linger on a slide to understand it, choose legibility over density. Every deleted sentence raises the odds the remaining ones get read.
+4. Test the Deck Outside Your Company
+You know your story too well to judge whether it lands, and a cheap version of the test takes an afternoon. Someone unfamiliar gets cards carrying only your slide titles. You explain the company without looking at the deck, then compare the order they heard against the order in your deck.
+Any gap between the two shows where the document's structure and your clearest explanation have drifted apart. Live audiences work the same way, so founders who run the pitch past lower-stakes conversations before approaching their warmest targets leave themselves room to learn.
+What Strong Pitch Decks Do Differently
+Founders still quote a handful of early decks years after the raise. Airbnb, Dropbox and Uber each raised on plain slides, and the content is what carried them.
+Airbnb
+Airbnb raised $600,000 in seed money in April 2009 with a compact deck whose cover read "Book rooms with locals, rather than hotels." Two borrowed numbers carried its market validation slide: 630,000 people on Couchsurfing and 17,000 temporary housing listings on San Francisco and New York Craigslist in one week. Both showed demand before the product reached scale.
+Airbnb's market size math did the same work, narrowing 1.9 billion trips booked worldwide to a serviceable slice of 532 million budget and online trips. Revenue came from a 10 percent commission on each transaction.
+Dropbox
+Dropbox turned an unfinished product into evidence, starting with the three-minute screencast Drew Houston posted. A second video made for the Digg community moved the beta waitlist from 5,000 to 75,000 people overnight. That number was something an investor could check. Traction slides do the same job when the product is not ready to show.
+Uber
+Garrett Camp wrote the original UberCab deck in late 2008, a 25-slide presentation built for the company's first fundraising. Camp treated downside as part of the argument.
+Best case in the potential outcomes was market leadership with more than $1 billion in yearly revenue. A five percent share of the top five United States cities came labeled as the more realistic scenario, producing $20 million to $30 million in yearly profit. Worst case was staying "a 10 car, 100 client service in SF." Progress to date was measured the same way: five recruited advisors, 15 recruited clients, a filed trademark and a February 1 demo date already on the calendar.
+These decks came from different years, markets and stages, and they took the same posture toward the reader:
+- Evidence: Airbnb counted Craigslist listings and Dropbox counted a waitlist. Both let the numbers establish the size of the opportunity.
+- Specifics an investor can verify: Names, dates, listing counts and client numbers appear where most decks put projections.
+- Honesty about risk: Uber's worst-case scenario showed a founder who had already stared at failure. That candor made every other claim in the deck more credible.
+- One legible argument per slide: Business models in one sentence, problems in three bullets, covers in one line. A reader could take one point off each slide without stopping.
+These founders shared a precise sense of what an investor had to believe and a willingness to cut everything that didn't serve it.
+What Separates Pitch Decks That Get Meetings From Ones That Do Not
+A pitch deck is an argument compressed into a form an investor can absorb in a few minutes. Founders who raise well cut everything that doesn't serve that argument. The slide list, the versions and the build steps point the same way, toward fewer words and numbers you can defend. Where founders go wrong is treating the deck as a container for everything they know.
+Reading these documents is most of the work at an early stage venture capital firm that leads seed and Series A rounds. CRV led DoorDash's first financing round and backed the company again during its Series A and B. What belongs in yours depends partly on which round you're raising, and our breakdown of seed versus Series A shows how the evidence bar moves between the two. If you're an early stage founder looking for a lead investor who will read your deck closely and give you a decision quickly, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions About Pitch Decks
+How many slides should a pitch deck have?
+Most decks run 10 to 15 slides. Emailed decks run longer than the one you present, because they have to stand alone without a narrator. One clear point per slide serves you better than squeezing everything into an arbitrary limit.
+What is the difference between a pitch deck and a business plan?
+A business plan is a long written document, often dozens of pages, that investors read in full only late in diligence. Pitch decks are the short version, built to land in minutes and earn a meeting. Early stage investors decide on the clarity of the problem, the quality of the insight and whatever evidence of demand you can show.
+What software do founders use to build a pitch deck?
+Founders use Canva, Figma Slides, Gamma, Google Slides and Pitch, among others. Tool choice barely moves outcomes, since a weak argument looks weak in every editor.
+How much does it cost to have a pitch deck designed?
+Professional design costs vary by provider, scope and the number of revision rounds. Freelancers and independent specialists generally cost less than agency teams, and extra revisions can push the bill past the initial quote. Simple design did not hold back the Airbnb or Uber decks, both of which raised on plain slides.

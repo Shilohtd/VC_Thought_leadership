@@ -1,0 +1,54 @@
+🌟 Highlights
+- Agility Robotics began trading on the Nasdaq on November 5, 2026. Our congratulations to the Agility team and its founders on this milestone! We met the Agility team seven years ago. More here on what drove us to invest, starting in 2020.
+- Congratulations to the entire Eka Robotics team on the Series A financing. We are glad to be a seed investor in the company’s journey. Welcome to Andreessen Horowitz and F-Prime.
+📣 Firm Updates
+- We had an active fall, making new investments across MFV Partners and Harper Court Ventures. They include Verahire, Rise Reforming, Slideflow Labs, PersonaDx and Parasol Medtech. We also saw Thrixel, which we backed early on, come out of stealth.
+- We had a very successful Annual General Meeting on October 20, where we welcomed 60 of our Limited Partners and portfolio founders in Palo Alto. Eleven founders took the stage. Thank you to those who attended. Here is the full event recap.
+- Welcome Alex Estevez to the MFV Partners team as our Chief of Staff. We are looking forward to working with him as we scale our deep tech platform.
+🆕 Portfolio Spotlight
+Eka Robotics
+- Eka Robotics raised a $150M Series A at a reported $1.45B valuation to scale its vision-force-action model and speed customer deployments.
+- Eka’s robot hands learn from force feedback as well as vision, trained with reinforcement learning in simulation. The robots are doing about 1,500 picks an hour on unfamiliar objects, against a human baseline near 600.
+MP Space
+- Congratulations to MP Space on its A$23M (US$16M) seed round, led by Blackbird. MFV Partners invested in their pre-seed and has also participated in this round. The company makes power management solutions for satellite manufacturers and flew its first batteries on SpaceX’s Bandwagon-5 mission in October.
+- The Australian included founders Jay Manley and Sam Paterson in its Top 100 Innovators of 2026 list, as the ex-Tesla engineers building space-proof lithium-ion batteries.
+Thrixel
+- In October, Thrixel came out of stealth and announced its $3M inception round, with MFV Partners and Harper Court Ventures participating alongside Sierra Ventures and Z5 Capital.
+- Thrixel’s technology is an AI 3D model generator for coding agents that creates editable 3D assets for games and simulation.
+Agility Robotics
+- Agility Robotics went public on November 5. A significant milestone - congratulations!
+- Agility expanded its GXO partnership to two additional U.S. e-commerce fulfillment sites, and signed a commercial agreement with AGCO for a Digit pilot at its Kansas plant starting in 2027.
+PsiQuantum
+- PsiQuantum’s $100M CHIPS Act award with the U.S. Department of Commerce was finalized. The Department of War’s Office of Strategic Capital also offered $150M in loan financing to expand its manufacturing in Milpitas, CA, and DARPA signed an expanded $125M agreement, making it one of two companies in this program’s final stage.
+- This month, the company also announced a collaboration with AMD to co-design infrastructure and advance hybrid quantum-classical applications, including a planned AMD equity investment in PsiQuantum.
+- Its Optical Circuit Switch, built on its silicon photonics platform for AI data centers, was announced and is sampling to select customers, with commercial products planned in the coming months. The switch is designed to move data between compute systems more efficiently, enabling AI infrastructure scaling.
+SUN Mobility
+- SUN Mobility named Satish Sundaresan CEO. He was previously CTO at Lumax Auto Technologies. Kamaldeep Singh, formerly CEO of Big Bazaar, became CEO of Indofast Energy, the joint venture with IndianOil.
+- SUN Mobility launched battery swapping in Kenya on August 31 with Vivo Energy. Thirty-five stations now run in Nairobi and Mombasa, with more than 2,500 planned across Africa over five years. We have backed SUN since 2020.
+More from the portfolio
+- Leash Bio launched Minos, a training environment where AI agents practice verifiable scientific reasoning on the company’s own lab data. Co-founder Ian Quigley discussed it on the Latent Space podcast.
+- Volt Harbor showed its software-defined MAC-BESS energy storage platform at The Battery Show North America in Detroit on October 12 to 15. MFV Partners and DTE Energy are backers, with a utility pilot planned for 2027 using second-life EV batteries.
+- NASA awarded Samara Aerospace a $1.3M Phase II SBIR contract to advance its MSAC active noise cancellation technology to flight-ready status in the lab.
+- Ati Robotics received conditional U.S. national security approval exempting five of its platforms, including the Sherpa Mecha humanoid and Sherpa 10K tugger, from the FCC Covered List.
+- Parasol Medtech raised a $2.75M round that included Harper Court Ventures.
+💡 MFV Partners Team Insights
+- The Question That Started MFV Partners. Karthee wrote about the fundamental question MFV asks before any other: does the underlying physics or engineering hold up? This led the firm to its focus areas back in 2018.
+- The Definition of Deep Tech. Our test for what counts as deep tech. The technology is proprietary, hard to replicate, and the reason the company exists.
+- Dexterity: The Problem at Hand. Touch and force make dexterity a different problem from picking, and no internet-scale dataset for touch exists to learn from.
+- Quantum Computing is Not Science Fiction. Quantum is built for problems where classical machines hit a wall, and the infrastructure to get there is being built and tested now.
+- El Segundo. Aaron Pickard writes on why this area is so compelling to deep tech founders.
+- Successful Space Fundraising. Aaron’s analysis of some recent, large equity raises in the space sector.
+- Beyond the Model. Himshika Tummala presents our view on AI infrastructure: the next wave of growth sits in everything built around the model.
+🌍 MFV - From the Field
+- Karthee met builders and investors across the Oxford ecosystem and delivered the keynote at the Oxford M&A Symposium on how venture has evolved.
+- At Global Startup EXPO in Osaka, Karthee joined the “Quantum Readiness Gap” panel on October 7 with leaders from Yaqumo, Elev8.vc, BQP and Alchemist.
+- On October 22 we joined 330+ LPs at The Presidio for the RAISE Global Summit, where Karthee presented the journey with Agility Robotics and the MFV investment thesis.
+- Karthee joined KPMG’s Tech M&A Conference in Menlo Park this month for a panel on The AI Value Equation, with panelists from Mayfield and Offline Ventures.
+- In late July, Karthee, Aaron Pickard and Himshika Tummala traveled to El Segundo, where Aaron hosted a deep tech and defense industrial base happy hour.
+- In mid August, Harper Court Ventures co-hosted a happy hour with InnovateHealth Ventures at MATTER.
+- Ayo Roberts of Harper Court Ventures joined a panel on practical IP strategies for AI startups with Polsky Center and UChicago Science Incubator.
+🎙️ Portfolio Voices in the Wild
+- Chef Robotics founder and CEO Rajat Bhageria joined Brian Heater on the Automated podcast to talk about why Chef walked away from restaurant contracts to focus on high-mix food manufacturing. He also took the stage at RoboBusiness on October 20 with a session titled “Why Food is Physical AI’s Hardest Problem & Most Promising Catalyst.”
+- WIRED covered Ati Robotics on August 4 after U.S. regulators moved to ban new Chinese-made robots. CEO Saurabh Chandra explained how Ati’s 10,000-pound tugger uses very few Chinese parts.
+- PsiQuantum co-founder Terry Rudolph joined Imperial College London Provost Peter Haynes at SF Tech Week to discuss quantum computing and how university research becomes high-value startups.
+- Forbes Australia profiled MP Space after its seed round.

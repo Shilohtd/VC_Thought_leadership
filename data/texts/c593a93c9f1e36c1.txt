@@ -1,0 +1,21 @@
+The evolution of AI SDRs and where it’s working today
+Analysis of AI SDR landscape: evolution from automation to agents and current working applications.
+When the generative AI boom struck in late 2022, the promise of AI SDRs—automated agents trained to execute processes at scale, not just human SDRs prompting in ChatGPT—immediately captured the imagination of GTM teams across B2B SaaS. Dozens of startups promised a tireless digital seller working 24/7, firing off thousands of “personalized” emails each week. For a moment, it seemed like the future had arrived.
+By mid-2024, the cracks showed: email deliverability plummeted, buyers grew resistant to generic outreach, and meetings often came from unqualified prospects, dragging down pipeline conversion. Yet momentum hasn’t disappeared—our June 2025 data shows AI SDR co-pilot adoption rose to 32%, up from just 10% in March, as GTM leaders again look to AI SDRs to improve top-of-funnel efficiency.
+This post explores how AI SDRs have evolved, what’s actually working, and where they fit in the GTM engine today.
+TL;DR
+- High-performing teams are deploying AI SDRs to support inbound lead follow-up, nurturing, and even front-line customer service; essentially, anywhere speed and consistency are critical.
+- AI SDRs work best for high-volume, rules-based tasks like lead enrichment, first touches, routing, and research.
+The rise: Why AI SDRs took off
+The AI SDR movement gained traction because cold outreach at scale is incredibly hard. Traditional sales engagement platforms made it easier to execute more touches, but they didn’t solve a core problem: if the message isn’t compelling, it won’t capture a prospect’s attention, no matter how many times you send it.
+GTM leaders poured time and resources into writing templates and training reps to personalize, but crafting truly targeted, insightful messages takes significant time and effort. With tools like ChatGPT and Claude, organizations suddenly had the ability to generate thousands of persona-specific emails in seconds.
+The reset: What we learned
+AI is great at producing something at scale, but not always the right thing. Many GTM leaders still assumed more messages equaled more meetings, and more automation (with marginally better personalization) would naturally lead to more revenue. It didn’t. Instead of fixing outbound, AI just amplified what was already broken.
+The real problem is that we asked AI SDRs to do the hardest part of selling: figuring out the right message. Yes, AI can generate thousands of emails, tweak messaging based on personas, and even pull in relevant data points. But it doesn’t always know which context actually matters. It can tell you someone just raised a Series B or changed jobs, but it can’t tell you why that matters for your pitch, or whether it’s the most compelling angle to lead with. That’s still a deeply human skill, and today’s AI can’t consistently outperform people at it. Not yet.
+Where AI SDRs make sense today
+Where AI SDRs do excel is in executing workflows, adapting existing messaging, and orchestrating the repetitive, rules-based tasks humans shouldn’t be spending time on. They work best where clearly-defined processes have already shown success and are now ready to scale with efficiency and repeatability.
+Used correctly, AI SDRs are a force multiplier that can handle the repetitive, time-sensitive, or research-heavy parts of outreach that bog down reps, freeing them to focus on what machines can’t yet do: choosing the most compelling narrative, navigating complex buying dynamics, and building trust.
+The question isn’t “can AI do this instead of my team?” It’s “where can AI do this better, faster, or more consistently so my team can do higher-leverage work?”
+Where AI SDRs win: Repetitive, rules-based workflows that demand speed and consistency.
+Where AI SDRs falter: High-complexity, relationship-driven interactions that require real-time judgment or emotional intelligence.
+When used wisely, AI SDRs deliver speed, consistency, and reach across your entire GTM motion. But for now, pipeline still requires people.

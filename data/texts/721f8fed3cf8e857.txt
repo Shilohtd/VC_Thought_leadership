@@ -1,0 +1,3335 @@
+Join Jen Ard and Jack Crawford on ImpacTV as they explore Jen's professional journey and insights from Intel Capital. Discover the intersection of technical expertise and venture capital, Intel Capital's investment approach, and why they remain in-house. They discuss future industry focuses, especially in the AI chip space, and share portfolio highlights like gig.io. The episode covers syndication strategies, venture capital trends, and the role of AI in decision-making. Concluding with a rapid-fire Q&A, this episode offers a deep dive into the dynamics of corporate venture.
+
+
+00:00:00,000 --> 00:00:04,319
+Welcome to Impact TV, a corporate venture video
+series in collaboration with the Kaufman
+
+
+00:00:04,319 --> 00:00:04,799
+Fellows.
+
+
+00:00:04,799 --> 00:00:08,559
+I'm Jack Crawford, a founding general partner
+at Seracap Impact Venture Capital.
+
+
+00:00:09,039 --> 00:00:14,174
+Alongside with my colleague, Pat Bumpas, and my
+Kaufman Fellow co chair, Alessandro Santo,
+
+
+00:00:14,174 --> 00:00:18,015
+we're thrilled to welcome to the show Jen Ard,
+managing director and head of operations at
+
+
+00:00:18,015 --> 00:00:18,814
+Intel Capital.
+
+
+00:00:18,814 --> 00:00:19,214
+Hi, Jen.
+
+
+00:00:19,214 --> 00:00:20,094
+How are you doing today?
+
+
+00:00:20,094 --> 00:00:20,335
+Hey.
+
+
+00:00:20,335 --> 00:00:20,734
+Good.
+
+
+00:00:20,734 --> 00:00:21,855
+Thanks for having me.
+
+
+00:00:22,094 --> 00:00:22,494
+Okay.
+
+
+00:00:22,494 --> 00:00:27,774
+So we did a little bit of background on you and
+and learned a little bit about your
+
+
+00:00:28,179 --> 00:00:32,899
+gallivanting around 50 different countries
+during your professional career during your
+
+
+00:00:32,899 --> 00:00:33,700
+lifetime.
+
+
+00:00:34,179 --> 00:00:38,899
+I've I've had a chance to go with the Kaufman
+Fellows to London and Dubai and even spent some
+
+
+00:00:38,899 --> 00:00:39,539
+time in Tokyo.
+
+
+00:00:39,539 --> 00:00:41,539
+I think those are my top three favorite cities.
+
+
+00:00:41,539 --> 00:00:43,460
+What what's your favorite city after all this
+travel around?
+
+
+00:00:44,045 --> 00:00:44,524
+Yeah.
+
+
+00:00:44,524 --> 00:00:48,284
+I actually, my favorite places are not big
+cities, which is kind of unique.
+
+
+00:00:48,365 --> 00:00:53,564
+I spent luckily, at until we have sabbaticals,
+I spent a month in Africa, and it was hands
+
+
+00:00:53,564 --> 00:00:55,484
+down my favorite trip ever.
+
+
+00:00:55,484 --> 00:00:57,085
+If you ever get a chance to go, go.
+
+
+00:00:58,120 --> 00:01:00,280
+I'm on a board in Zurich, Switzerland.
+
+
+00:01:00,280 --> 00:01:05,000
+And last time I was in Switzerland, I decided
+to spend a couple weeks there and absolutely
+
+
+00:01:05,000 --> 00:01:06,840
+one of the most beautiful countries in the
+world.
+
+
+00:01:07,000 --> 00:01:11,319
+And then I think from a uniqueness perspective,
+I spent a week in the Galapagos Islands on a
+
+
+00:01:11,319 --> 00:01:16,295
+small boat, and it is also from an ecosystem
+perspective just phenomenal.
+
+
+00:01:16,295 --> 00:01:19,734
+Those are top three, but lots more on the list.
+
+
+00:01:20,134 --> 00:01:20,454
+Okay.
+
+
+00:01:20,454 --> 00:01:23,094
+If you need someone to carry your bags on your
+next trip, I'm your manor.
+
+
+00:01:23,094 --> 00:01:23,414
+Right?
+
+
+00:01:23,414 --> 00:01:24,854
+Just just just just give me a call.
+
+
+00:01:24,935 --> 00:01:29,609
+Cheap and and, yeah, it's not luxurious, but
+it's fun for sure.
+
+
+00:01:30,409 --> 00:01:31,450
+Sounds exciting.
+
+
+00:01:31,769 --> 00:01:32,010
+Okay.
+
+
+00:01:32,010 --> 00:01:34,170
+Let's talk a little bit about your professional
+adventure.
+
+
+00:01:34,650 --> 00:01:38,969
+You've had a a bit of a ride at Intel Capital
+starting as a financial analyst and then
+
+
+00:01:38,969 --> 00:01:44,694
+migrating into Intel Capital and and, you know,
+arguably, you look at Intel Capital for most of
+
+
+00:01:44,694 --> 00:01:49,174
+us as sort of the the OG in the industry
+starting in 1991 and and being around for
+
+
+00:01:49,254 --> 00:01:54,180
+forever is, you know, arguably the the most
+active and most successful corporate venture
+
+
+00:01:54,180 --> 00:01:57,540
+group in the world, in the history of the
+world, which is pretty cool.
+
+
+00:01:57,859 --> 00:02:01,939
+Tell us about your journey just at Intel and
+kinda migrating up, over to Intel Capital.
+
+
+00:02:02,180 --> 00:02:02,659
+Yeah.
+
+
+00:02:02,659 --> 00:02:08,275
+So after business school, I joined Intel in a
+finance rotation program, and I spent a few
+
+
+00:02:08,275 --> 00:02:10,275
+different rotations throughout Intel.
+
+
+00:02:10,275 --> 00:02:14,995
+And probably about ten years into my career, I
+worked in a group called the new business
+
+
+00:02:14,995 --> 00:02:18,435
+initiatives group, which I think every
+corporation has one where they're trying to
+
+
+00:02:18,435 --> 00:02:21,955
+figure out innovation inside of the walls of
+the company.
+
+
+00:02:21,955 --> 00:02:26,730
+And as part of that, we were working on
+something where we engaged with a startup
+
+
+00:02:26,730 --> 00:02:30,969
+company outside of Intel, and we got Intel
+Capital involved in that.
+
+
+00:02:30,969 --> 00:02:33,129
+That was actually my very first introduction.
+
+
+00:02:33,129 --> 00:02:39,754
+I kind of always heard about the group, and
+that was my first introduction to the team.
+
+
+00:02:39,754 --> 00:02:43,435
+And I worked really closely with one of the
+managing directors and one of the investment
+
+
+00:02:43,435 --> 00:02:45,995
+directors, and we ended up doing a deal.
+
+
+00:02:45,995 --> 00:02:47,435
+And I was just like, hey.
+
+
+00:02:47,435 --> 00:02:48,875
+That was actually really fun.
+
+
+00:02:48,875 --> 00:02:49,995
+I I enjoyed that.
+
+
+00:02:49,995 --> 00:02:54,639
+And a few months down the road, the finance
+manager actually sent me an email and he was
+
+
+00:02:54,639 --> 00:02:57,519
+like, Hey, we have a finance role available in
+Intel Capital.
+
+
+00:02:57,519 --> 00:02:58,960
+Would you like to rotate through?
+
+
+00:02:59,519 --> 00:03:06,784
+So I made the move over and within a few months
+starting to work there, I started working on a
+
+
+00:03:06,784 --> 00:03:13,585
+deal with our lithography supplier in Amsterdam
+called ASML and ended up working on that deal
+
+
+00:03:13,585 --> 00:03:14,625
+for almost a full year.
+
+
+00:03:14,625 --> 00:03:17,344
+It was a $3,200,000,000 pipe transaction.
+
+
+00:03:17,344 --> 00:03:19,560
+And after that, I just was like, hey.
+
+
+00:03:19,560 --> 00:03:22,120
+I don't really wanna go back to corporate
+finance.
+
+
+00:03:22,280 --> 00:03:24,280
+How about you hire me as an investor?
+
+
+00:03:24,280 --> 00:03:27,319
+So I actually made the move over after I'd been
+in finance for a few years.
+
+
+00:03:27,479 --> 00:03:30,520
+So I've been in Intel Capital, I think, this
+point thirteen years.
+
+
+00:03:31,615 --> 00:03:34,335
+I focus on anything that's silicon related.
+
+
+00:03:34,735 --> 00:03:40,575
+I've done tool companies, materials, all of the
+stuff that historically before AI was actually
+
+
+00:03:40,575 --> 00:03:44,495
+like the least cool thing to invest in, and now
+it's getting a little bit cooler.
+
+
+00:03:45,310 --> 00:03:48,909
+And then about five years ago, I also took over
+the operations role.
+
+
+00:03:48,909 --> 00:03:50,830
+So I kind of split my time.
+
+
+00:03:50,830 --> 00:03:52,830
+I do half investing, half operations.
+
+
+00:03:52,830 --> 00:03:59,230
+So I spend a lot of time with marketing and PR,
+finance, IT, portfolio development, all of
+
+
+00:03:59,230 --> 00:04:02,405
+those teams, and help run of that organization,
+which is fun.
+
+
+00:04:02,405 --> 00:04:03,444
+I attend partner meeting.
+
+
+00:04:03,444 --> 00:04:05,365
+I go to all our investment committee meetings.
+
+
+00:04:05,444 --> 00:04:08,324
+So it's a great way to see both sides of the
+house.
+
+
+00:04:08,564 --> 00:04:12,084
+I tell everybody if I tell an investor they
+have to do something, I have to do it too.
+
+
+00:04:12,084 --> 00:04:14,485
+So it's actually great to see both sides.
+
+
+00:04:15,819 --> 00:04:17,579
+So you got you have to help me with this, Jen.
+
+
+00:04:17,579 --> 00:04:19,579
+I don't I don't know how you do this.
+
+
+00:04:19,579 --> 00:04:24,779
+I have a really difficult time trying to become
+an expert on venture and investing and finance
+
+
+00:04:24,939 --> 00:04:29,339
+and then also trying to keep up with, like, the
+geniuses that I'm surrounded with that really
+
+
+00:04:29,339 --> 00:04:31,615
+know the technology at a deep level.
+
+
+00:04:31,615 --> 00:04:35,935
+Do you have any personal or or professional
+development advice, for me on how to keep up?
+
+
+00:04:35,935 --> 00:04:39,935
+Because I always feel like I'm the least
+technical in the room, and I'm doing my best to
+
+
+00:04:39,935 --> 00:04:45,854
+keep up or or research different different
+areas, but, deep techs can get pretty complex.
+
+
+00:04:46,170 --> 00:04:46,810
+Yeah.
+
+
+00:04:46,810 --> 00:04:50,009
+Well, especially from a finance background,
+that was actually something I was really
+
+
+00:04:50,009 --> 00:04:50,889
+nervous about.
+
+
+00:04:51,129 --> 00:04:56,970
+What I love about working at Intel is, you
+know, we have a 100,000 really smart people
+
+
+00:04:56,970 --> 00:04:57,770
+around us.
+
+
+00:04:57,770 --> 00:05:02,605
+So often during a deal, I find a technical
+mentor, and I go work with them.
+
+
+00:05:02,605 --> 00:05:08,285
+Often, who is in that space, like metrology, I
+very quickly that's one of the spaces
+
+
+00:05:08,444 --> 00:05:13,004
+measurement equipment have so I have somebody
+in the business unit that every time I have a
+
+
+00:05:13,004 --> 00:05:15,949
+metrology company, I go have a conversation
+with them.
+
+
+00:05:15,949 --> 00:05:16,430
+Like, okay.
+
+
+00:05:16,430 --> 00:05:18,110
+Tell me about why this is so interesting.
+
+
+00:05:18,110 --> 00:05:19,949
+Why is this different than what we have?
+
+
+00:05:20,189 --> 00:05:20,509
+You know?
+
+
+00:05:20,509 --> 00:05:22,670
+And eventually, you you get well versed.
+
+
+00:05:22,670 --> 00:05:27,149
+But, yes, every time you're in a new space, new
+company, you need somebody, some way.
+
+
+00:05:27,774 --> 00:05:31,454
+Also, you know, the the AI tools have been
+great too.
+
+
+00:05:31,454 --> 00:05:32,095
+I can say, hey.
+
+
+00:05:32,095 --> 00:05:34,254
+Tell me about this, and why is this different?
+
+
+00:05:34,414 --> 00:05:37,375
+Like, it's it has cut research time pretty
+significantly.
+
+
+00:05:37,375 --> 00:05:40,414
+But those technical mentors are really, really
+valuable.
+
+
+00:05:41,360 --> 00:05:42,079
+That's helpful.
+
+
+00:05:42,079 --> 00:05:42,879
+That's helpful advice.
+
+
+00:05:42,879 --> 00:05:46,399
+And and I I find I get the same level of
+support from from my team.
+
+
+00:05:46,399 --> 00:05:48,959
+There's just so many interesting areas of
+innovation.
+
+
+00:05:49,360 --> 00:05:53,600
+And so you're trying to get smart on, you know,
+deep areas of cybersecurity and the you know,
+
+
+00:05:53,600 --> 00:05:56,495
+try and track down not only the world's
+experts, but but who you have on your team
+
+
+00:05:56,495 --> 00:05:57,694
+that's got some familiarity.
+
+
+00:05:57,694 --> 00:05:59,214
+So, yeah, I appreciate you sharing that.
+
+
+00:05:59,694 --> 00:06:04,175
+Intel, I I it's something like 1,800 companies
+that you've invested in.
+
+
+00:06:04,175 --> 00:06:08,819
+It's something like north of $20,000,000,000
+that has created enterprise value of, like,
+
+
+00:06:08,819 --> 00:06:10,180
+170,000,000,000.
+
+
+00:06:10,180 --> 00:06:12,980
+And, you know, I think my numbers are roughly
+accurate.
+
+
+00:06:13,060 --> 00:06:16,180
+Why do you think why do think Intel has been so
+successful?
+
+
+00:06:16,180 --> 00:06:19,860
+I mean, obviously, there's you know, you've
+endured the test of time.
+
+
+00:06:20,334 --> 00:06:20,735
+Right?
+
+
+00:06:20,974 --> 00:06:25,375
+Oftentimes, they say once a CBC gets through
+ten years, then it's and then it's around for
+
+
+00:06:25,375 --> 00:06:26,574
+the for the long haul.
+
+
+00:06:26,894 --> 00:06:29,134
+You you've been around since 1991.
+
+
+00:06:29,134 --> 00:06:33,854
+I mean, can you can you when you look at sort
+of from the inside why Intel's been so
+
+
+00:06:33,854 --> 00:06:35,214
+successful, what do you attribute that to?
+
+
+00:06:35,889 --> 00:06:36,290
+Yeah.
+
+
+00:06:36,290 --> 00:06:37,889
+I think there's a few things.
+
+
+00:06:37,889 --> 00:06:41,410
+One is I think we've had really, really
+supportive management.
+
+
+00:06:41,410 --> 00:06:45,250
+So, you know, we've had a few CEO changes over
+those thirty five years.
+
+
+00:06:46,050 --> 00:06:48,370
+In fact, thirty five year anniversary this
+year.
+
+
+00:06:48,370 --> 00:06:52,875
+We're kind of looking back and looking at the
+history as we go through this anniversary.
+
+
+00:06:53,194 --> 00:06:55,435
+We've got really supportive management.
+
+
+00:06:55,435 --> 00:06:58,074
+So that has been a huge testament to that.
+
+
+00:06:58,074 --> 00:06:59,914
+But I think there's a few things.
+
+
+00:06:59,914 --> 00:07:01,834
+One is just the longevity of the team.
+
+
+00:07:02,649 --> 00:07:08,410
+I there's a lot of VCs and CVCs who turn over
+people pretty quickly, and we have not done
+
+
+00:07:08,410 --> 00:07:08,730
+that.
+
+
+00:07:08,730 --> 00:07:08,970
+Right?
+
+
+00:07:08,970 --> 00:07:13,689
+We have people who are sitting on boards, who
+have been on boards of, you know, deep tech
+
+
+00:07:13,689 --> 00:07:14,810
+companies for twenty years.
+
+
+00:07:14,810 --> 00:07:19,355
+And I think that our entrepreneurs really find
+a lot of value in that, right?
+
+
+00:07:19,355 --> 00:07:24,074
+Somebody who has been through this through the
+ages and have seen things and have helped
+
+
+00:07:24,074 --> 00:07:26,235
+companies get their pivots and hard times.
+
+
+00:07:26,235 --> 00:07:28,795
+So just longevity of the team, I think is one.
+
+
+00:07:29,115 --> 00:07:33,959
+Also, I think we really have figured out how to
+work with our business unit.
+
+
+00:07:34,039 --> 00:07:37,159
+Again, every CVC evolves over time.
+
+
+00:07:37,159 --> 00:07:42,360
+And I think that's one thing that has kept us
+alive is that, you know, we have really, really
+
+
+00:07:42,360 --> 00:07:45,719
+honed in on how we do things and where we're
+finding value.
+
+
+00:07:45,719 --> 00:07:50,254
+And we're continually looking at our processes
+and how we work with our companies and really
+
+
+00:07:50,254 --> 00:07:52,095
+making changes and improvements.
+
+
+00:07:53,454 --> 00:07:58,814
+So I think just part of that is that we've
+really been able to, you know, double down on
+
+
+00:07:58,814 --> 00:08:02,689
+working with Intel and getting those
+technologists into the companies and helping
+
+
+00:08:02,689 --> 00:08:06,689
+them on problems and making customer
+introductions, you know, really getting that
+
+
+00:08:06,689 --> 00:08:12,290
+down to a science that our company is really,
+really attribute value to and want us to be as
+
+
+00:08:12,290 --> 00:08:12,850
+investors.
+
+
+00:08:12,850 --> 00:08:18,375
+You know, if we were not helpful board members
+and investors, I I, you know, I think we'd be
+
+
+00:08:18,375 --> 00:08:20,134
+having a very different conversation.
+
+
+00:08:20,774 --> 00:08:24,935
+One of the things that I think you're you're
+you're known for, tell me how much you embrace
+
+
+00:08:24,935 --> 00:08:28,935
+this is the ability to add value beyond capital
+through curated introductions.
+
+
+00:08:29,250 --> 00:08:35,409
+It seems as though you've gotten really good
+at, at providing value by introducing the right
+
+
+00:08:35,409 --> 00:08:40,529
+resource, the right information, or the right
+new relationship at the right time.
+
+
+00:08:40,929 --> 00:08:43,250
+Can you talk a little bit about sort of curated
+introductions?
+
+
+00:08:44,154 --> 00:08:44,554
+Yeah.
+
+
+00:08:44,554 --> 00:08:49,195
+So we started this years ago when we started
+people probably have heard about Intel
+
+
+00:08:49,195 --> 00:08:50,475
+Capital's global summits.
+
+
+00:08:50,475 --> 00:08:56,075
+I think we were one of the very first VCs that
+brought our entire portfolio together, and we
+
+
+00:08:56,075 --> 00:09:00,049
+would have thousands of people in the room and
+have curated introductions.
+
+
+00:09:00,289 --> 00:09:05,649
+We found that was really hard when you have
+some semiconductor company from Asia and
+
+
+00:09:05,649 --> 00:09:09,009
+cybersecurity, like finding the right
+customers.
+
+
+00:09:09,009 --> 00:09:14,365
+So we've really tried to hone that in to say,
+okay, we're gonna hold events like we just held
+
+
+00:09:14,365 --> 00:09:19,004
+an AI event in New York City that was really
+focused on financial services.
+
+
+00:09:19,004 --> 00:09:20,845
+And we had a bunch of banks around the table.
+
+
+00:09:20,845 --> 00:09:24,045
+And we treat this like speed dating.
+
+
+00:09:24,045 --> 00:09:27,085
+We move the companies around the table, get the
+right introductions.
+
+
+00:09:27,404 --> 00:09:33,320
+And then just like everything at Intel, we are,
+like, really, really focused on the numbers.
+
+
+00:09:33,320 --> 00:09:34,919
+So that PD team comes back.
+
+
+00:09:34,919 --> 00:09:37,080
+They log all of that in Salesforce.
+
+
+00:09:37,080 --> 00:09:41,399
+They're making sure, you know, every single
+company that met, they are following up on that
+
+
+00:09:41,399 --> 00:09:44,039
+and making sure that those conversations
+continue to happen.
+
+
+00:09:44,654 --> 00:09:48,815
+So I think part of it is just being super
+vigilant of, like, follow-up and making sure
+
+
+00:09:48,815 --> 00:09:49,855
+conversations happen.
+
+
+00:09:49,855 --> 00:09:53,695
+Because you meet someone at a conference, like,
+how often do you come back and really make sure
+
+
+00:09:53,695 --> 00:09:56,414
+that those conversations continue to happen?
+
+
+00:09:56,495 --> 00:09:58,574
+So our PD team has a chance at that.
+
+
+00:09:58,574 --> 00:09:59,054
+They come back.
+
+
+00:09:59,450 --> 00:10:01,370
+Our Salesforce metrics look awesome.
+
+
+00:10:01,370 --> 00:10:05,769
+They have charts and, like, reminders and but I
+I think that's part of it.
+
+
+00:10:05,769 --> 00:10:10,250
+It's just one is we're able to facilitate those
+relationships partly through Intel, partly
+
+
+00:10:10,250 --> 00:10:14,169
+through Intel Capital, partly through, you
+know, all of our network, but we've really
+
+
+00:10:14,169 --> 00:10:18,784
+honed those relationship over time and then
+have gotten our event strategy down to a
+
+
+00:10:18,784 --> 00:10:19,264
+science.
+
+
+00:10:19,264 --> 00:10:22,304
+So that is just part of how we've done this
+over the years.
+
+
+00:10:23,105 --> 00:10:24,225
+That's super helpful.
+
+
+00:10:24,225 --> 00:10:28,559
+Outside of being around for a long time,
+getting really good at sort of sourcing and
+
+
+00:10:28,559 --> 00:10:32,960
+screening opportunities and then adding value
+beyond capital through curated networking and
+
+
+00:10:32,960 --> 00:10:36,559
+some of the other things you do, is there
+anything else that that you would highlight
+
+
+00:10:36,559 --> 00:10:42,674
+that differentiates Intel Capital from, you
+know, other traditional sort of CVCs in the
+
+
+00:10:42,674 --> 00:10:46,274
+marketplace that maybe have been around for for
+some time, not thirty five years, but but but
+
+
+00:10:46,274 --> 00:10:47,394
+maybe have been around for a while.
+
+
+00:10:47,394 --> 00:10:50,035
+Anything else that you'd highlight that
+differentiates Intel Capital?
+
+
+00:10:50,355 --> 00:10:50,674
+Yeah.
+
+
+00:10:50,674 --> 00:10:51,794
+You know, it's interesting.
+
+
+00:10:51,794 --> 00:10:55,909
+About eight years ago, we went through a
+transition where, you know, we were really
+
+
+00:10:55,909 --> 00:11:00,709
+looking at investments and making I think one
+year we made something between seventy and
+
+
+00:11:00,709 --> 00:11:05,350
+eighty investments in a given year, which is a
+lot, a lot for a CVC, even a lot for a VC.
+
+
+00:11:05,795 --> 00:11:11,795
+And we were putting $12,000,000 into those
+companies, and we were kind of doing a, hey,
+
+
+00:11:11,795 --> 00:11:14,595
+there's an area, and we'd put investments into
+a few companies.
+
+
+00:11:14,595 --> 00:11:20,355
+And we really started looking at that strategy
+saying, hey, is that really, really successful?
+
+
+00:11:21,019 --> 00:11:22,700
+Is this gonna get us good returns?
+
+
+00:11:22,700 --> 00:11:24,460
+Is this gonna get us strategic value?
+
+
+00:11:24,460 --> 00:11:29,419
+And we really stepped back from that model and
+said, hey, we wanna put meaningful capital into
+
+
+00:11:29,419 --> 00:11:29,980
+companies.
+
+
+00:11:29,980 --> 00:11:35,259
+We wanna have meaningful ownership just like a
+lot of VCs, financial VCs, and we wanna take
+
+
+00:11:35,259 --> 00:11:35,740
+board seats.
+
+
+00:11:36,445 --> 00:11:41,325
+So, you know, it took a little bit of time to
+like hone the team into that and really get
+
+
+00:11:41,325 --> 00:11:43,004
+people versed at leading deals.
+
+
+00:11:43,004 --> 00:11:47,085
+Because if you're gonna put meaningful capital,
+you're leading deals, you're setting valuation,
+
+
+00:11:47,085 --> 00:11:48,044
+you're setting terms.
+
+
+00:11:48,559 --> 00:11:53,600
+And a lot of our team needed training to be
+able to do that and really flex those muscles.
+
+
+00:11:53,919 --> 00:11:59,360
+But that was we were one of the first, if not
+the first, CBC that actually took board seats.
+
+
+00:11:59,360 --> 00:12:04,095
+And, you know, it's process going through your
+legal department saying, hey, we want to take
+
+
+00:12:04,095 --> 00:12:06,095
+the liability of being a board member.
+
+
+00:12:06,575 --> 00:12:11,455
+And we've had lots of CVCs come to us since
+then saying, hey, we'd love to explore that
+
+
+00:12:11,455 --> 00:12:12,014
+idea.
+
+
+00:12:12,014 --> 00:12:16,290
+How did you And so that's just one of the
+things that we've been at the forefront of.
+
+
+00:12:16,290 --> 00:12:19,570
+And it has made a huge difference, both
+financially and strategically.
+
+
+00:12:19,570 --> 00:12:24,529
+We're really honing in on thesis and picking
+the winner and sticking with them and creating
+
+
+00:12:24,529 --> 00:12:27,730
+winners and really helping grow through board.
+
+
+00:12:27,730 --> 00:12:33,225
+Like back in the day, somebody could have a
+portfolio of 20 companies, and it's it's just
+
+
+00:12:33,225 --> 00:12:35,144
+not sustainable to be able to have impact.
+
+
+00:12:35,144 --> 00:12:38,105
+You need to pick your companies and then help
+them grow.
+
+
+00:12:38,904 --> 00:12:43,464
+Did you change the compensation model too, or
+has Intel done anything from a compensations
+
+
+00:12:43,320 --> 00:12:48,519
+phantom carry or, bonuses that align with with
+enterprise value or anything else that would
+
+
+00:12:48,519 --> 00:12:52,919
+mirror the traditional VC community to support
+your longevity goals?
+
+
+00:12:52,919 --> 00:12:57,815
+Because you haven't had huge turnover like a
+lot of the other corporate VCs who are it seems
+
+
+00:12:57,815 --> 00:13:01,654
+like they're constantly in transition bringing
+new people in and and and other people going
+
+
+00:13:01,654 --> 00:13:02,134
+out.
+
+
+00:13:02,375 --> 00:13:05,575
+What's your what's your view on sort of the
+compensation model that's been put in place for
+
+
+00:13:05,575 --> 00:13:06,455
+the team there?
+
+
+00:13:06,855 --> 00:13:07,254
+Yeah.
+
+
+00:13:07,254 --> 00:13:12,410
+I mean, just like every CVC, we've gone through
+iterations of this as, you know, different HR
+
+
+00:13:12,410 --> 00:13:13,850
+and comp and then people have come in.
+
+
+00:13:13,850 --> 00:13:18,009
+But, yeah, we feel like it is very important to
+be compensated based on the performance of your
+
+
+00:13:18,009 --> 00:13:18,730
+portfolio.
+
+
+00:13:18,730 --> 00:13:25,529
+And, you know, so, yes, we have a phantom carry
+program where we are incentivized by, financial
+
+
+00:13:25,325 --> 00:13:30,044
+performance, but a big part of that is also
+being able to work with our business units and
+
+
+00:13:30,044 --> 00:13:32,605
+being an a team member and and things like
+that.
+
+
+00:13:32,605 --> 00:13:32,845
+Right?
+
+
+00:13:32,845 --> 00:13:36,524
+But, yes, we, by and large, are compensated
+based on performance.
+
+
+00:13:37,164 --> 00:13:37,565
+Yep.
+
+
+00:13:38,769 --> 00:13:42,529
+Let's talk a little bit about, some
+announcements that happened in 2025 and sort of
+
+
+00:13:42,529 --> 00:13:44,929
+the the reversal of some of those some of those
+things.
+
+
+00:13:44,929 --> 00:13:50,945
+I mean, there's there's groups out there like,
+Samsung, that started bringing in independent
+
+
+00:13:50,945 --> 00:13:51,745
+capital.
+
+
+00:13:52,144 --> 00:13:57,345
+There's other groups that have gone through
+kind of a rebrand, and, or or sort of establish
+
+
+00:13:57,345 --> 00:14:01,425
+some independence with a branding strategy,
+whether it's Microsoft m 12 or SAP with
+
+
+00:14:01,425 --> 00:14:02,225
+Sapphire.
+
+
+00:14:02,625 --> 00:14:07,669
+I think what I what I thought I saw was Intel
+announcing that it was gonna spin out and
+
+
+00:14:07,669 --> 00:14:13,110
+become basically a complete standalone
+investment and then, a change in in in course
+
+
+00:14:13,110 --> 00:14:13,590
+correction.
+
+
+00:14:13,590 --> 00:14:18,065
+Can you sort of walk us through what happened
+in 2025 for those who weren't paying attention
+
+
+00:14:18,065 --> 00:14:19,745
+or weren't as close to it as you were?
+
+
+00:14:19,904 --> 00:14:20,384
+Yeah.
+
+
+00:14:20,384 --> 00:14:23,585
+So beginning of last year, we announced the
+spin out.
+
+
+00:14:23,825 --> 00:14:27,105
+I was not involved in a significant amount of
+those conversations.
+
+
+00:14:27,105 --> 00:14:33,460
+You know, I the discussion was around Intel as
+an LP and bringing in additional capital to
+
+
+00:14:33,620 --> 00:14:34,980
+expand the fund.
+
+
+00:14:35,139 --> 00:14:38,740
+We brought in Bu as our CEO very shortly after
+that.
+
+
+00:14:38,740 --> 00:14:44,820
+Those of you who know Lip Bu, he is an industry
+expert when it comes to venture capital through
+
+
+00:14:44,820 --> 00:14:49,884
+Walling Catalyst, through A and E, and through
+his other venture funds, he got to Intel and
+
+
+00:14:49,884 --> 00:14:53,004
+said, no way, this is a great resource for me.
+
+
+00:14:53,004 --> 00:14:55,404
+Why would I let this thing spin out?
+
+
+00:14:55,404 --> 00:15:00,445
+And really felt like having the strategic value
+required keeping it in house.
+
+
+00:15:00,445 --> 00:15:04,929
+So he pretty quickly made the decision that he
+wanted to keep the the group in house, and, you
+
+
+00:15:04,929 --> 00:15:06,129
+know, it's great to have him here.
+
+
+00:15:06,129 --> 00:15:10,450
+He has a very well well connected network and
+is excited about venture.
+
+
+00:15:10,450 --> 00:15:13,330
+And if there's anybody who loves startups out
+there, it is Laboo.
+
+
+00:15:13,330 --> 00:15:14,210
+So it's been great.
+
+
+00:15:15,055 --> 00:15:18,575
+So business as usual rolling along into 2026.
+
+
+00:15:18,575 --> 00:15:23,695
+As you think about sort of the industry sector
+focus, I mean, historically, it it appeared
+
+
+00:15:23,695 --> 00:15:31,190
+that most of the strategic investments were
+basically driven by how can we increase the
+
+
+00:15:31,190 --> 00:15:34,070
+demand for Intel's microprocessors.
+
+
+00:15:34,230 --> 00:15:37,910
+And so, you know, complementary hardware and
+software, investments.
+
+
+00:15:37,990 --> 00:15:43,904
+Now we've got sort of probably that same level
+of strategy going forward, but this AI boom
+
+
+00:15:43,904 --> 00:15:44,625
+happening.
+
+
+00:15:44,784 --> 00:15:48,784
+Can you just talk a little bit about sort of
+how you're thinking about sort of industry
+
+
+00:15:48,784 --> 00:15:53,985
+sector focus going into 2026 for any,
+coinvestors that wanna invest alongside of
+
+
+00:15:53,985 --> 00:15:58,129
+Intel Capital or any entrepreneurs that are
+watching this and and wanna know sort of what
+
+
+00:15:58,129 --> 00:15:59,649
+what what's the priority this year?
+
+
+00:16:00,049 --> 00:16:00,370
+Yeah.
+
+
+00:16:00,370 --> 00:16:01,009
+Absolutely.
+
+
+00:16:01,009 --> 00:16:02,290
+So you you're absolutely right.
+
+
+00:16:02,290 --> 00:16:04,610
+I mean, we have been watching the market.
+
+
+00:16:04,610 --> 00:16:08,929
+That's part of the value that we bring to
+Intel, right, and to any, you know, VC that any
+
+
+00:16:08,929 --> 00:16:12,715
+CVC brings to their parent corporation is being
+out there eyes and ears.
+
+
+00:16:13,195 --> 00:16:16,955
+Along with that, you know, Intel has gone
+through some changes and really focused.
+
+
+00:16:16,955 --> 00:16:21,514
+So we have been looking at how do we make sure
+that we are focusing on the things where we
+
+
+00:16:21,514 --> 00:16:27,195
+think there's market opportunity as well as,
+you know, in the intersection of where it's
+
+
+00:16:26,330 --> 00:16:28,169
+strategically relevant for Intel.
+
+
+00:16:28,250 --> 00:16:32,570
+Again, we don't have to have business unit
+collaborations or agreements or anything like
+
+
+00:16:32,570 --> 00:16:35,450
+that, but we wanna be helpful investors.
+
+
+00:16:35,450 --> 00:16:41,129
+So we're really looking at spaces where we feel
+like we can bring in help and knowledge and all
+
+
+00:16:41,129 --> 00:16:41,450
+of that.
+
+
+00:16:41,504 --> 00:16:45,985
+So 2026, I'd say there's really three areas
+that we're focused on.
+
+
+00:16:45,985 --> 00:16:47,184
+One is data center.
+
+
+00:16:47,184 --> 00:16:52,625
+They're all things AI infrastructure, data
+center cooling, power management,
+
+
+00:16:52,785 --> 00:16:54,465
+interconnects, all that.
+
+
+00:16:54,465 --> 00:16:55,105
+So that's one.
+
+
+00:16:55,659 --> 00:17:00,220
+The second one is silicon, which will always be
+near and dear to our heart where I invest,
+
+
+00:17:00,220 --> 00:17:03,259
+which is really around how do you make sure our
+factories are running.
+
+
+00:17:03,740 --> 00:17:06,539
+It could be anything like architecture, chips.
+
+
+00:17:06,539 --> 00:17:08,940
+We have things like Salmanova in the the
+portfolio.
+
+
+00:17:10,684 --> 00:17:12,684
+And then build so let's see.
+
+
+00:17:12,684 --> 00:17:16,044
+Data center, Silicon, and AI, obviously.
+
+
+00:17:16,044 --> 00:17:17,565
+So we have a team that's focused.
+
+
+00:17:17,565 --> 00:17:19,565
+We're really more focused on infrastructure.
+
+
+00:17:19,565 --> 00:17:24,365
+We have done some vertical software kind of AI
+focused, but a lot of that is really
+
+
+00:17:24,365 --> 00:17:26,204
+infrastructure focused in AI space.
+
+
+00:17:27,380 --> 00:17:32,099
+So with your focus on, with with the investment
+in Sabanova and and your you're probably paying
+
+
+00:17:32,099 --> 00:17:36,019
+attention to the AI chip space as we are,
+there's some interesting things happening in
+
+
+00:17:36,019 --> 00:17:37,619
+the cybersecurity space.
+
+
+00:17:38,179 --> 00:17:41,394
+So we're not only looking at high performance
+computing, but we're looking at low power
+
+
+00:17:41,394 --> 00:17:43,634
+consumption and higher levels of security.
+
+
+00:17:44,034 --> 00:17:46,514
+Today, I'm not at the the, the home office.
+
+
+00:17:46,514 --> 00:17:50,994
+I'm at, world headquarters for Kornami, one of
+our portfolio companies that you may be,
+
+
+00:17:51,315 --> 00:17:52,274
+familiar with.
+
+
+00:17:52,274 --> 00:17:57,610
+They are spending a lot of time on, basically,
+encryption models and fully homomorphic
+
+
+00:17:57,610 --> 00:17:58,329
+encryption.
+
+
+00:17:58,410 --> 00:18:02,250
+I'm wondering, can you talk a little bit more
+about I mean, obviously, we're all buzzing a
+
+
+00:18:02,250 --> 00:18:05,369
+bit from NVIDIA's $20,000,000,000 acquisition
+of Grok.
+
+
+00:18:05,369 --> 00:18:05,690
+Okay.
+
+
+00:18:05,690 --> 00:18:07,369
+What does that mean for their next acquisition?
+
+
+00:18:07,369 --> 00:18:08,410
+What does that mean for Intel?
+
+
+00:18:08,410 --> 00:18:09,529
+You know, the world would like to know.
+
+
+00:18:10,125 --> 00:18:14,924
+And and so can you give us any visibility into
+how you're thinking about sort of the the AI
+
+
+00:18:14,924 --> 00:18:19,164
+chip space as it relates to sort of high
+performance computing, lower power consumption,
+
+
+00:18:19,164 --> 00:18:19,964
+and security?
+
+
+00:18:20,445 --> 00:18:23,005
+How are you thinking about, you know, that that
+as an industry sector?
+
+
+00:18:23,650 --> 00:18:24,049
+Yeah.
+
+
+00:18:24,049 --> 00:18:28,849
+I mean, we are focused on all of those and do
+not my focus areas, so I can't speak super
+
+
+00:18:28,849 --> 00:18:30,609
+intelligently to thesis.
+
+
+00:18:30,849 --> 00:18:34,130
+But, yes, we have made investments in AI
+hardware.
+
+
+00:18:34,130 --> 00:18:36,130
+We've made investments in AI infrastructure.
+
+
+00:18:36,575 --> 00:18:40,734
+We have an entire security team and investor
+focused on security.
+
+
+00:18:40,734 --> 00:18:45,775
+We've done several investments, even ones that
+have not been announced yet this year in the
+
+
+00:18:45,775 --> 00:18:46,894
+the security space.
+
+
+00:18:46,894 --> 00:18:49,855
+So all those high high priority for us moving
+forward.
+
+
+00:18:50,599 --> 00:18:51,160
+Awesome.
+
+
+00:18:51,160 --> 00:18:51,480
+Okay.
+
+
+00:18:51,480 --> 00:18:55,320
+So I see my my colleague, Jan Gelmacher, is is
+on the line with us.
+
+
+00:18:55,320 --> 00:18:59,080
+I know that he and I will be having a sidebar
+with you, after this call to figure out who
+
+
+00:18:59,080 --> 00:18:59,960
+best to talk to.
+
+
+00:18:59,960 --> 00:19:00,279
+Yeah.
+
+
+00:19:00,279 --> 00:19:00,599
+Sounds good.
+
+
+00:19:00,599 --> 00:19:01,880
+That'll be interesting.
+
+
+00:19:01,880 --> 00:19:05,744
+But, yeah, that that acquisition announcement
+of Grok obviously has implications for San
+
+
+00:19:05,744 --> 00:19:06,144
+Benova.
+
+
+00:19:06,144 --> 00:19:07,904
+It has implications for for Kornami.
+
+
+00:19:07,904 --> 00:19:11,505
+And so it's it's a it's a space that I think
+we're all gonna be paying close attention to
+
+
+00:19:11,505 --> 00:19:12,544
+over the next quarter.
+
+
+00:19:12,865 --> 00:19:15,345
+Any other portfolio companies that you wanted
+to highlight?
+
+
+00:19:15,345 --> 00:19:20,230
+I saw Impact Nano and had some other very
+interesting, companies in in your LinkedIn
+
+
+00:19:20,230 --> 00:19:21,029
+profile.
+
+
+00:19:21,109 --> 00:19:24,710
+Any other portfolio companies that you wanted
+to highlight that sort of validate your
+
+
+00:19:24,710 --> 00:19:27,029
+enthusiasm for a particular industry sector?
+
+
+00:19:27,269 --> 00:19:27,670
+Yeah.
+
+
+00:19:27,670 --> 00:19:28,150
+Absolutely.
+
+
+00:19:28,150 --> 00:19:28,309
+Yeah.
+
+
+00:19:28,309 --> 00:19:30,174
+So maybe I'll start with Impact Nano.
+
+
+00:19:30,174 --> 00:19:33,375
+So we have been focused on the material space
+for a long time.
+
+
+00:19:34,095 --> 00:19:35,215
+Know, it's interesting.
+
+
+00:19:35,215 --> 00:19:39,695
+You go visit a materials plant and you walk in,
+and generally, of them are on the East Coast
+
+
+00:19:39,695 --> 00:19:41,215
+right near the Delaware River.
+
+
+00:19:41,215 --> 00:19:44,099
+And, you know, you walk in and there's reactors
+everywhere.
+
+
+00:19:44,099 --> 00:19:46,339
+It's kind of a a an interesting space.
+
+
+00:19:46,740 --> 00:19:48,579
+Historically, nobody would have ever touched
+that.
+
+
+00:19:48,579 --> 00:19:53,859
+Now, you know, materials are becoming really,
+really important for being able to move forward
+
+
+00:19:53,859 --> 00:19:57,595
+with AI with, you know, really any
+manufacturing.
+
+
+00:19:57,595 --> 00:20:02,714
+And being able to synthesize materials really
+quickly, new novel materials is really
+
+
+00:20:02,714 --> 00:20:03,194
+important.
+
+
+00:20:03,194 --> 00:20:06,154
+And Impact Nano really has a capability.
+
+
+00:20:06,154 --> 00:20:11,220
+They have great PhDs, a huge amount of PhDs on
+on board, and they will work directly with
+
+
+00:20:11,220 --> 00:20:16,820
+people like Intel, like Samsung, like others to
+synthesize very specific materials to use.
+
+
+00:20:16,820 --> 00:20:20,634
+And then generally, somebody else would bring
+that up to volume, but they really do have a
+
+
+00:20:20,634 --> 00:20:25,515
+really interesting capability of being able to
+synthesize really, really complicated
+
+
+00:20:25,515 --> 00:20:27,355
+materials, which is super exciting.
+
+
+00:20:28,075 --> 00:20:30,154
+Maybe just one other, Fabricate Labs.
+
+
+00:20:30,154 --> 00:20:32,795
+We made the investment in Fabricate three or
+four years ago.
+
+
+00:20:32,795 --> 00:20:39,000
+They're an additive manufacturing company that
+is really using liquid copper at a pixel scale,
+
+
+00:20:39,000 --> 00:20:42,920
+really, or at a nanoscale to be able to build
+structures.
+
+
+00:20:42,920 --> 00:20:45,799
+We co invested in the very last round with NEA.
+
+
+00:20:45,799 --> 00:20:48,359
+We're both, you know, inside investors and led
+the round.
+
+
+00:20:48,359 --> 00:20:52,255
+We really are excited about that company
+creating custom cold plates.
+
+
+00:20:52,255 --> 00:20:57,855
+They're working with most of the the all of the
+AI manufacturers to look at how do we make sure
+
+
+00:20:57,855 --> 00:21:01,134
+we keep these structures really cool as they go
+into the data center.
+
+
+00:21:01,134 --> 00:21:03,695
+So really exciting stuff coming out of them as
+well.
+
+
+00:21:04,639 --> 00:21:07,519
+You mentioned, data center infrastructure.
+
+
+00:21:07,519 --> 00:21:09,039
+You mentioned advanced materials.
+
+
+00:21:09,200 --> 00:21:11,599
+I think you also mentioned inter interconnect
+technology.
+
+
+00:21:11,599 --> 00:21:14,799
+Are you looking at sort of, have you made
+investments in that space?
+
+
+00:21:14,799 --> 00:21:15,999
+Is there anything in particular?
+
+
+00:21:16,159 --> 00:21:16,559
+Yeah.
+
+
+00:21:16,639 --> 00:21:17,200
+We made a bet.
+
+
+00:21:17,234 --> 00:21:19,394
+Astera Labs was one of our portfolio companies.
+
+
+00:21:19,394 --> 00:21:20,595
+They went public last year.
+
+
+00:21:20,595 --> 00:21:22,514
+We have Ellion in the portfolio.
+
+
+00:21:22,674 --> 00:21:28,755
+We do we have I'm trying to remember if we've
+announced the other one, but we do have one
+
+
+00:21:28,755 --> 00:21:30,289
+other kind of more recent one.
+
+
+00:21:30,289 --> 00:21:35,250
+So, yes, we've looked at that both optical
+interconnects, pretty much the entire space.
+
+
+00:21:35,250 --> 00:21:37,889
+We it's all within our our purview.
+
+
+00:21:38,210 --> 00:21:38,609
+Okay.
+
+
+00:21:38,609 --> 00:21:41,970
+We might we might need to follow-up separately
+on gig.io because it's another portfolio
+
+
+00:21:41,970 --> 00:21:45,704
+company that there may be some synergy, and I'd
+love to just to hear about your experiences so
+
+
+00:21:45,704 --> 00:21:45,945
+far.
+
+
+00:21:45,945 --> 00:21:47,464
+So thanks for mentioning that.
+
+
+00:21:47,625 --> 00:21:54,664
+Let's shift to syndication and how the VC
+community and the traditional corporate, VC
+
+
+00:21:54,664 --> 00:21:57,384
+community can best work with Intel Capital.
+
+
+00:21:57,384 --> 00:22:02,710
+How are you thinking about is this, you're
+looking for co investors at all stages as
+
+
+00:22:02,710 --> 00:22:06,309
+corporate venture groups sort of move earlier
+in the financing food chain?
+
+
+00:22:06,390 --> 00:22:10,150
+Are you are you leading these deals and sort of
+going it alone in the early days and then
+
+
+00:22:10,150 --> 00:22:12,309
+bringing in, you know, partners later on?
+
+
+00:22:12,309 --> 00:22:18,414
+Are you engaging with the VC community as an LP
+to to broaden your your access to particular
+
+
+00:22:18,414 --> 00:22:19,934
+industry sectors or geography?
+
+
+00:22:19,934 --> 00:22:23,454
+Just talk a little bit about how you think
+about sort of the deployment of capital and who
+
+
+00:22:23,454 --> 00:22:24,414
+you're working with.
+
+
+00:22:24,894 --> 00:22:25,294
+Yeah.
+
+
+00:22:25,294 --> 00:22:29,599
+I mean, we have great relationships with
+significant amount of financial VCs.
+
+
+00:22:29,599 --> 00:22:31,279
+We've co led rounds.
+
+
+00:22:31,279 --> 00:22:32,240
+We've followed rounds.
+
+
+00:22:32,240 --> 00:22:34,240
+We've led rounds that they participated in.
+
+
+00:22:34,240 --> 00:22:36,799
+So we really are not picky about the model.
+
+
+00:22:36,799 --> 00:22:42,639
+We I think we really are focused on getting the
+right amount of capital and good capital around
+
+
+00:22:42,639 --> 00:22:43,679
+the table for our companies.
+
+
+00:22:43,724 --> 00:22:50,444
+And luckily, we're flexible enough that and we
+have a very, very flexible LP that is able to
+
+
+00:22:50,765 --> 00:22:52,765
+say, hey, do the right thing for the company.
+
+
+00:22:52,765 --> 00:22:54,765
+So we've we've operated a lot of models.
+
+
+00:22:54,765 --> 00:23:00,039
+We have recently led a significant amount of
+the deals that we've done and generally later
+
+
+00:23:00,039 --> 00:23:05,000
+financial VCs will come in because we are we're
+series a, series b investor, but have made some
+
+
+00:23:05,000 --> 00:23:06,679
+earlier seed bets as well.
+
+
+00:23:07,079 --> 00:23:11,799
+So but at all of those stages, we work very
+closely with financial VCs.
+
+
+00:23:11,799 --> 00:23:13,079
+We love financial VCs.
+
+
+00:23:13,079 --> 00:23:19,014
+There's a lot of really great people, and, you
+know, I'm on boards with several who I it's
+
+
+00:23:19,014 --> 00:23:19,335
+great.
+
+
+00:23:19,335 --> 00:23:22,694
+I learn a lot of a lot from them as we sit on
+boards together.
+
+
+00:23:22,694 --> 00:23:26,214
+And I think they really see a ton of value now
+in CVCs.
+
+
+00:23:26,214 --> 00:23:29,950
+You know, ten, fifteen years ago, a lot of the
+financial VCs were like, oh, they're bringing a
+
+
+00:23:29,950 --> 00:23:35,630
+CVC, they'll ask for weird terms, they're gonna
+ask for rophans, they're gonna wanna see all
+
+
+00:23:35,630 --> 00:23:36,589
+your technology.
+
+
+00:23:36,589 --> 00:23:38,909
+And that is really not the case anymore.
+
+
+00:23:38,909 --> 00:23:44,194
+CVCs have really come to understand they need
+to be very plain vanilla terms.
+
+
+00:23:44,194 --> 00:23:47,075
+They need to not ask for anything outside the
+norm.
+
+
+00:23:47,075 --> 00:23:50,194
+They're, you know, they're getting equity in
+return just like a financial VC.
+
+
+00:23:50,194 --> 00:23:56,470
+And so I think we're seeing more and more of
+that synergy between financial and CVCs just
+
+
+00:23:56,470 --> 00:23:59,669
+working really, really well and complementing
+each other.
+
+
+00:23:59,669 --> 00:24:02,230
+And we have not done fund to fund.
+
+
+00:24:02,230 --> 00:24:05,990
+We're not we have a couple times in the history
+of Intel.
+
+
+00:24:05,990 --> 00:24:07,349
+We're not great at it.
+
+
+00:24:07,349 --> 00:24:09,190
+We don't have that core competency.
+
+
+00:24:09,964 --> 00:24:16,125
+You know, we really see direct investments as
+kind of the way that we have been successful.
+
+
+00:24:16,845 --> 00:24:20,924
+But with that said, we have relationships with
+a lot of the really early stage investors.
+
+
+00:24:20,924 --> 00:24:25,240
+So, you know, see deal flow through that, but
+we have not made a significant amount of LP
+
+
+00:24:25,240 --> 00:24:25,959
+investments.
+
+
+00:24:26,519 --> 00:24:26,919
+Yep.
+
+
+00:24:26,919 --> 00:24:27,480
+That's helpful.
+
+
+00:24:27,480 --> 00:24:27,639
+Yeah.
+
+
+00:24:27,639 --> 00:24:31,960
+To your point about the rules of engagement,
+I've I've been impressed with the National
+
+
+00:24:31,960 --> 00:24:36,865
+Venture Capital Association, with the Kaufman
+Fellows, and with Global Corporate Venturing in
+
+
+00:24:36,865 --> 00:24:41,345
+the way they've shared information on sort of
+acceptable behavior in the venture ecosystem.
+
+
+00:24:41,345 --> 00:24:46,224
+And I think they've done a good job of kind of
+training us all on how to collaborate together
+
+
+00:24:46,224 --> 00:24:50,329
+in an effective way and not ask for sort of
+things that are just not in the best interest
+
+
+00:24:50,329 --> 00:24:52,009
+of the company or the syndicate.
+
+
+00:24:52,409 --> 00:24:57,450
+And I think that's that's helped, VCs and
+corporate VCs work together in a little bit
+
+
+00:24:57,450 --> 00:24:58,649
+more of a cohesive way.
+
+
+00:24:58,649 --> 00:25:00,329
+Would you would you agree, or do you see it
+differently?
+
+
+00:25:00,805 --> 00:25:01,205
+No.
+
+
+00:25:01,205 --> 00:25:07,285
+I absolutely I have seen very few companies
+over the last five years even that are being
+
+
+00:25:07,285 --> 00:25:12,404
+led by a CVC where that term sheet is not a
+MVCA standard term sheets.
+
+
+00:25:12,404 --> 00:25:14,059
+So you know?
+
+
+00:25:14,059 --> 00:25:19,019
+And we that's exactly our attorneys see a term
+sheet, and they know right off the bat if it's
+
+
+00:25:19,019 --> 00:25:20,940
+an MVCA, which is fantastic.
+
+
+00:25:20,940 --> 00:25:25,819
+I'm so glad they've done that and have those
+forms out and have, you know, language to start
+
+
+00:25:25,819 --> 00:25:32,154
+from, but very rarely do we see something that
+doesn't start with an MVCA standard in there.
+
+
+00:25:32,474 --> 00:25:33,114
+Yep.
+
+
+00:25:33,914 --> 00:25:39,194
+Let's talk a little bit about any other trends
+that you're seeing with regard to corporate
+
+
+00:25:39,194 --> 00:25:40,075
+investor groups.
+
+
+00:25:40,159 --> 00:25:45,359
+What what, we talked a little bit about
+corporate venture groups going, sort of, you
+
+
+00:25:45,359 --> 00:25:47,599
+know, participating earlier in the financing
+food chain.
+
+
+00:25:47,599 --> 00:25:47,839
+Right?
+
+
+00:25:47,839 --> 00:25:53,934
+No longer just a passive role at the series d
+or series e if the syndicate can't be filled
+
+
+00:25:53,934 --> 00:25:54,174
+out.
+
+
+00:25:54,174 --> 00:25:54,575
+Right?
+
+
+00:25:54,575 --> 00:25:58,815
+You know, now a more active role and and sort
+of a valued part of the syndicate at the series
+
+
+00:25:58,815 --> 00:25:59,775
+a and series b.
+
+
+00:25:59,775 --> 00:26:00,015
+Yeah.
+
+
+00:26:00,015 --> 00:26:03,934
+You talked about Intel leading the way and sort
+of really, I think, breaking the mold a bit
+
+
+00:26:03,934 --> 00:26:05,390
+with regard to taking board seats.
+
+
+00:26:05,390 --> 00:26:05,789
+Right?
+
+
+00:26:05,950 --> 00:26:08,029
+Because that it was always a board observer.
+
+
+00:26:08,029 --> 00:26:09,230
+It was never a board seat.
+
+
+00:26:09,230 --> 00:26:11,710
+Now, you know, these these corporates are
+stepping in.
+
+
+00:26:11,710 --> 00:26:17,230
+And I'd say the other consistent thing that
+I've seen is that instead of corporates, sort
+
+
+00:26:17,470 --> 00:26:23,105
+of disengaging if their strategy changes
+significantly or that they seem to be finding
+
+
+00:26:23,105 --> 00:26:27,105
+ways to participate in follow on rounds of
+financing and keeping their credibility intact
+
+
+00:26:27,105 --> 00:26:29,104
+as a quality syndicate player.
+
+
+00:26:29,184 --> 00:26:30,704
+Those are some of the things that I've seen.
+
+
+00:26:30,704 --> 00:26:33,904
+Anything else that you'd highlight with regard
+to kind of corporate venture trends?
+
+
+00:26:34,619 --> 00:26:34,940
+No.
+
+
+00:26:34,940 --> 00:26:36,140
+I mean, I think you're right on.
+
+
+00:26:36,140 --> 00:26:41,019
+What's been interesting is, historically, I
+think CVCs have gotten kind of the reputation
+
+
+00:26:41,019 --> 00:26:41,980
+for being later.
+
+
+00:26:41,980 --> 00:26:46,619
+Like, they require business units to come in
+and work with that is not the case.
+
+
+00:26:46,619 --> 00:26:51,484
+I've seen a couple seed stage deals where it's
+only CVCs in recently.
+
+
+00:26:51,485 --> 00:26:57,965
+And I think just the scope and ability, and I
+think it's just because now CVCs are a lot more
+
+
+00:26:57,965 --> 00:27:02,950
+ubiquitous and people understand and senior
+leadership knows why they're important and what
+
+
+00:27:02,950 --> 00:27:04,069
+value they can add.
+
+
+00:27:04,309 --> 00:27:05,109
+But there yes.
+
+
+00:27:05,109 --> 00:27:09,669
+The mandates are expanding, taking more board
+seats, being more active investors.
+
+
+00:27:09,750 --> 00:27:11,509
+It's actually been great.
+
+
+00:27:12,309 --> 00:27:16,230
+For the portfolio companies, it's signal value
+once you have a corporate involved.
+
+
+00:27:16,230 --> 00:27:16,549
+Right?
+
+
+00:27:16,549 --> 00:27:20,835
+Because oftentimes, the investment community
+wants to see some level of industry endorsement
+
+
+00:27:20,835 --> 00:27:22,274
+around product market fit.
+
+
+00:27:22,355 --> 00:27:25,394
+And once you have a once you have a corporate
+in there, then it sort of it validates,
+
+
+00:27:25,554 --> 00:27:28,755
+effectively the the market demand in that
+particular industry sector.
+
+
+00:27:28,755 --> 00:27:31,714
+So, I think it's it's it's it's been
+interesting to see that evolve.
+
+
+00:27:31,980 --> 00:27:36,380
+Let's talk a little bit about, sort of KPIs as
+you think about them.
+
+
+00:27:36,380 --> 00:27:41,819
+And and I realize that, you know, much you and
+and your team are tied to performance, but, so
+
+
+00:27:41,819 --> 00:27:47,420
+part of this obviously has to be around,
+financial value back to Intel Capital.
+
+
+00:27:47,704 --> 00:27:50,025
+Are you also thinking about strategic value?
+
+
+00:27:50,025 --> 00:27:55,785
+Are you also thinking about, you know, the the
+the sustainable development goals out there and
+
+
+00:27:55,785 --> 00:28:00,264
+some of the impact aspects, you know, of being
+a good corporate citizen?
+
+
+00:28:00,265 --> 00:28:03,059
+Or is this, you know, really more of a pure
+financial model?
+
+
+00:28:03,059 --> 00:28:06,579
+Maybe just talk about strategy, returns impact.
+
+
+00:28:06,579 --> 00:28:08,099
+How are you thinking about those things?
+
+
+00:28:08,339 --> 00:28:08,980
+Yeah.
+
+
+00:28:08,980 --> 00:28:13,059
+You know, I think financial returns by and
+large are really important.
+
+
+00:28:13,059 --> 00:28:18,025
+I think CVCs who say, oh, we're not at all, you
+know, focused on financial returns.
+
+
+00:28:18,025 --> 00:28:19,945
+It maybe has a harsh reality coming.
+
+
+00:28:19,945 --> 00:28:26,744
+We we use the saying inside of Intel Capital
+that there's no, you know, financially or
+
+
+00:28:26,744 --> 00:28:29,420
+company that's not financially sound, that's
+strategically sound.
+
+
+00:28:29,420 --> 00:28:29,660
+Right?
+
+
+00:28:29,660 --> 00:28:33,579
+You need those companies to be the good
+companies to be strategically interesting to
+
+
+00:28:33,579 --> 00:28:34,220
+the company.
+
+
+00:28:34,380 --> 00:28:37,500
+So that's part of our jobs as CVCs is vetting
+those out.
+
+
+00:28:38,380 --> 00:28:44,164
+We could probably spend two hours talking about
+KPIs, about the journeys we've been through
+
+
+00:28:44,325 --> 00:28:47,444
+looking at KPIs because this is hard.
+
+
+00:28:47,444 --> 00:28:48,404
+It's really hard.
+
+
+00:28:48,404 --> 00:28:49,845
+And maybe just a few examples.
+
+
+00:28:49,845 --> 00:28:54,740
+One, thinking about working directly with the
+business unit, like, do you have a business
+
+
+00:28:54,740 --> 00:28:55,859
+unit grade you?
+
+
+00:28:55,859 --> 00:28:58,980
+Do you measure yourself by business unit
+contracts?
+
+
+00:28:58,980 --> 00:29:06,065
+And in that case, you know, every business unit
+has its own priorities and looking at our intel
+
+
+00:29:06,065 --> 00:29:09,345
+capital startups maybe isn't their top priority
+right at the moment.
+
+
+00:29:09,345 --> 00:29:12,304
+So does that impact how you look at a strategic
+deal?
+
+
+00:29:12,705 --> 00:29:17,345
+You know, executive eyes on companies, we've
+also tried to figure out like, how are we
+
+
+00:29:17,345 --> 00:29:22,339
+getting companies in front of executive staff
+and making sure that they're well informed.
+
+
+00:29:22,660 --> 00:29:27,619
+You know, again, executives are really busy,
+and one of one quarter, they like, the meetings
+
+
+00:29:27,619 --> 00:29:28,500
+had to push.
+
+
+00:29:28,660 --> 00:29:30,019
+So this is really hard.
+
+
+00:29:30,339 --> 00:29:34,740
+I think everybody in the industry would say it
+is really hard to measure these things.
+
+
+00:29:35,275 --> 00:29:40,875
+Where we've really landed is that we really see
+our value as being industry experts and eyes
+
+
+00:29:40,875 --> 00:29:41,994
+and ears for the company.
+
+
+00:29:41,994 --> 00:29:47,434
+So we've really tried to hone in on getting
+newsletters in front of ET, where it talks
+
+
+00:29:47,434 --> 00:29:52,430
+about who's getting funded, what are we seeing,
+what trends, what news, what companies have
+
+
+00:29:52,430 --> 00:29:57,390
+done what with who, like who signed
+partnerships, getting that information in front
+
+
+00:29:57,390 --> 00:30:02,045
+of them so that it really is kind of eyes and
+ears, as well as just coming in and saying,
+
+
+00:30:02,045 --> 00:30:05,644
+hey, here's all the companies that are out
+there getting funded and here's what they're
+
+
+00:30:05,644 --> 00:30:07,644
+doing and here's who's funding them.
+
+
+00:30:07,884 --> 00:30:13,085
+Those are really the areas where I feel like
+we've had the most success kind of measuring
+
+
+00:30:13,085 --> 00:30:15,404
+that we're getting that information in front of
+people.
+
+
+00:30:15,404 --> 00:30:20,569
+And you know, that then generates those
+conversations that are really important.
+
+
+00:30:20,569 --> 00:30:25,529
+But I think when you start trying to grade
+things that are dependent on business units, it
+
+
+00:30:25,529 --> 00:30:27,129
+it gets it gets really tricky.
+
+
+00:30:28,964 --> 00:30:30,164
+It's helpful in KPIs.
+
+
+00:30:30,164 --> 00:30:33,365
+And I know your your comment about research and
+kind of understanding what's going on in the
+
+
+00:30:33,365 --> 00:30:34,484
+ecosystem resonates with me.
+
+
+00:30:34,484 --> 00:30:38,724
+I think it was Ray Dalio who was talking about
+how he's he's get keeping smart on what was
+
+
+00:30:38,724 --> 00:30:41,924
+going on in the industry by forcing himself to
+write and publish on certain things.
+
+
+00:30:41,924 --> 00:30:46,049
+And I I find that with LinkedIn posts, you you
+sort of, like, dive in and go a little deeper,
+
+
+00:30:46,049 --> 00:30:49,490
+and and it keeps you up to speed on on what's
+going on in the industry.
+
+
+00:30:49,490 --> 00:30:53,650
+I wanna ask a question about sort of internal
+operations, though, as it relates to sort of
+
+
+00:30:53,650 --> 00:30:57,345
+artificial intelligence and how you're
+leveraging it inside.
+
+
+00:30:57,345 --> 00:31:01,505
+Because I think you made a comment earlier that
+it it sort of made me think, know, are you are
+
+
+00:31:01,505 --> 00:31:07,105
+you you're not only using AI for research to
+get smart on a on an area that may be beyond
+
+
+00:31:07,105 --> 00:31:11,105
+certainly my technical depth and probably right
+in line with yours, but you're getting sort of
+
+
+00:31:10,740 --> 00:31:12,179
+and sharpened on on that.
+
+
+00:31:12,179 --> 00:31:14,019
+But, are you using it for other things?
+
+
+00:31:14,019 --> 00:31:16,259
+Are you using it for sourcing or for screening
+investments?
+
+
+00:31:16,259 --> 00:31:21,059
+Are there other ways in which you're you're
+thinking about embracing AI, for your venture
+
+
+00:31:21,059 --> 00:31:21,779
+platform?
+
+
+00:31:21,940 --> 00:31:22,259
+Yeah.
+
+
+00:31:22,259 --> 00:31:22,740
+Insight.
+
+
+00:31:22,740 --> 00:31:22,900
+Yeah.
+
+
+00:31:23,345 --> 00:31:23,825
+Yep.
+
+
+00:31:23,825 --> 00:31:24,144
+Yeah.
+
+
+00:31:24,144 --> 00:31:27,025
+Given I you know, that I work closely with our
+IT team.
+
+
+00:31:27,025 --> 00:31:32,305
+We have over the last two years, we've really
+been diligent in looking for tools that are out
+
+
+00:31:32,305 --> 00:31:33,904
+there, and they are slowly emerging.
+
+
+00:31:33,904 --> 00:31:36,305
+Like, we are starting to see some really
+interesting things.
+
+
+00:31:36,305 --> 00:31:40,880
+We're doing a beta test for a certain AI
+platform that hopefully comes to market soon.
+
+
+00:31:41,119 --> 00:31:43,039
+But yeah, sourcing is a huge one.
+
+
+00:31:43,039 --> 00:31:45,679
+Like, how do you actually maintain those lists?
+
+
+00:31:45,759 --> 00:31:52,174
+It's so hard to keep in front of it, but the
+signals of what company has started hiring, you
+
+
+00:31:52,174 --> 00:31:56,894
+know, what company has hired a CMO to kind of
+make you know that they're ready to go to
+
+
+00:31:56,894 --> 00:31:57,454
+market.
+
+
+00:31:57,535 --> 00:32:00,815
+That is one where, like I said, we're starting
+to see some tools.
+
+
+00:32:00,815 --> 00:32:05,589
+We actually have some homegrown tools that
+we've kind of been cobbling together for that,
+
+
+00:32:05,589 --> 00:32:09,509
+but that is one area that I feel like right for
+opportunity.
+
+
+00:32:09,909 --> 00:32:14,869
+Productivity just in general, right, you know,
+investment memos, it would be great if you can
+
+
+00:32:14,869 --> 00:32:19,109
+just upload all of the company documents and
+then say, here's the comps I wanna run.
+
+
+00:32:19,654 --> 00:32:24,375
+We're starting to see more and more being able
+to pull that all out of AI instead of spending
+
+
+00:32:24,375 --> 00:32:31,575
+a lot of time on that deal documents, reading,
+summarizing, comparing to NBCA, like spending
+
+
+00:32:31,789 --> 00:32:34,589
+less legal time going through and reviewing
+documents.
+
+
+00:32:34,589 --> 00:32:38,669
+I think, you know, just analysis, being able to
+say, Hey, here's all my board decks.
+
+
+00:32:38,669 --> 00:32:40,509
+Like, tell me how this company is performing.
+
+
+00:32:40,509 --> 00:32:41,950
+What should I be asking in the board meetings?
+
+
+00:32:41,950 --> 00:32:43,950
+I think so many opportunities.
+
+
+00:32:43,950 --> 00:32:49,174
+I think peep like, systems vendors are starting
+to really integrate those things in.
+
+
+00:32:49,174 --> 00:32:53,894
+And, man, it would be great at some point if
+there were a really robust VC platform that had
+
+
+00:32:53,894 --> 00:32:55,174
+all of these capabilities.
+
+
+00:32:55,255 --> 00:32:56,214
+So I'm Yeah.
+
+
+00:32:56,214 --> 00:32:57,095
+Still looking for that.
+
+
+00:32:57,960 --> 00:33:01,880
+It's gonna be interesting to see how it all
+evolves because, yeah, the more you you embrace
+
+
+00:33:01,880 --> 00:33:05,319
+it, you feel like you've you've gone from kind
+of the the hammer to the nail gun.
+
+
+00:33:05,319 --> 00:33:08,679
+Everything just starts happening faster in in
+in more robust way.
+
+
+00:33:08,919 --> 00:33:12,894
+From a from a a a sourcing standpoint, I think
+it was Sony who said they're saying some
+
+
+00:33:13,054 --> 00:33:16,414
+somewhere between eight and ten thousand
+opportunities a year, they're just not getting
+
+
+00:33:16,414 --> 00:33:17,454
+through them all.
+
+
+00:33:17,694 --> 00:33:18,254
+Yeah.
+
+
+00:33:18,254 --> 00:33:20,414
+Is is that is that an issue for Intel?
+
+
+00:33:20,414 --> 00:33:25,809
+If you were if were to highlight sort of one
+issue as it relates to sourcing or screening
+
+
+00:33:25,809 --> 00:33:31,409
+opportunities that that needs more attention in
+2026 and 2027, is there anything that you would
+
+
+00:33:31,409 --> 00:33:32,049
+highlight?
+
+
+00:33:32,210 --> 00:33:32,609
+Yeah.
+
+
+00:33:32,609 --> 00:33:35,009
+I mean, I think we're all good at putting lists
+together.
+
+
+00:33:35,009 --> 00:33:38,805
+I think the real question is where do you spend
+your time?
+
+
+00:33:38,805 --> 00:33:43,045
+Like, where is there a strong enough signal
+that you should spend your time talking to the
+
+
+00:33:43,045 --> 00:33:43,444
+company?
+
+
+00:33:43,444 --> 00:33:48,805
+I think I think that is where we're sourcing
+and, you know, AI systems are really gonna be
+
+
+00:33:48,805 --> 00:33:53,630
+helpful is where, like, what's that one company
+you need to, like, go after because, you know,
+
+
+00:33:53,630 --> 00:33:57,789
+it's revenue growth or it's hiring or whatever
+is signaling that they're doing really well.
+
+
+00:33:57,789 --> 00:34:00,990
+I think it's prioritizing time, getting things
+onto a list.
+
+
+00:34:00,990 --> 00:34:02,029
+You know, you can run PitchBook.
+
+
+00:34:02,029 --> 00:34:04,109
+You can run Affinity Lists, all of that.
+
+
+00:34:04,109 --> 00:34:07,505
+But it's like, where do I where do I actually
+spend some time here?
+
+
+00:34:07,904 --> 00:34:08,545
+Yeah.
+
+
+00:34:08,864 --> 00:34:10,545
+Let me ask you to forecast the future.
+
+
+00:34:10,545 --> 00:34:16,704
+And if you look a quarter or two out, at sort
+of a technology area that is highly investable
+
+
+00:34:16,704 --> 00:34:22,809
+that you're excited about, likely to make an
+investment in, in the next two quarters, for
+
+
+00:34:22,809 --> 00:34:25,690
+the, you know, for the benefit of the
+entrepreneurs and the other senior early stage
+
+
+00:34:25,690 --> 00:34:27,450
+VC firms that wanna work with you?
+
+
+00:34:27,450 --> 00:34:31,050
+Where where would you where would you guide us,
+to to look and spend time?
+
+
+00:34:31,445 --> 00:34:31,764
+Yeah.
+
+
+00:34:31,764 --> 00:34:34,885
+As a deep tech semiconductor investor, I would
+say advanced packaging.
+
+
+00:34:34,885 --> 00:34:38,965
+I think we're used to be you know, we would
+look at packaging and we're like, yeah.
+
+
+00:34:38,965 --> 00:34:40,804
+Whatever is the cheap stuff on the back end.
+
+
+00:34:40,804 --> 00:34:42,644
+And now it's not the cheap end on the back.
+
+
+00:34:42,644 --> 00:34:43,844
+It's expensive.
+
+
+00:34:43,844 --> 00:34:46,565
+It looks just like the front end of a
+manufacturing process.
+
+
+00:34:46,565 --> 00:34:48,539
+There's so that's interconnect space.
+
+
+00:34:48,539 --> 00:34:53,980
+It's, you know, being able to get materials and
+stacking and all of that integrated.
+
+
+00:34:53,980 --> 00:34:56,460
+I think we're seeing a ton of opportunities in
+that space.
+
+
+00:34:56,460 --> 00:34:57,740
+It's super exciting.
+
+
+00:34:58,619 --> 00:34:59,180
+Awesome.
+
+
+00:34:59,180 --> 00:34:59,660
+Thanks for that.
+
+
+00:34:59,660 --> 00:34:59,900
+Okay.
+
+
+00:34:59,900 --> 00:35:03,885
+We're gonna shift to the last portion of the
+program, the rapid fire q and a.
+
+
+00:35:04,445 --> 00:35:05,965
+You don't know this, I don't think.
+
+
+00:35:05,965 --> 00:35:14,445
+I was as part of my effort within the Kaufman
+Fellows, I, I actually did research projects on
+
+
+00:35:14,445 --> 00:35:18,460
+sort of professional development and how people
+are sort of not only operating in business, but
+
+
+00:35:18,460 --> 00:35:22,300
+how they're operating in life and how so I have
+one business question for you and one life
+
+
+00:35:22,300 --> 00:35:23,659
+question, if that's okay.
+
+
+00:35:23,980 --> 00:35:29,264
+The business question is, sort of from a from
+an, a research standpoint, is there something
+
+
+00:35:29,264 --> 00:35:33,585
+that you're listening to or reading on a
+regular basis that just has has just captured
+
+
+00:35:33,585 --> 00:35:33,905
+you?
+
+
+00:35:33,905 --> 00:35:35,664
+You don't miss it because it's so good.
+
+
+00:35:37,025 --> 00:35:41,264
+Or or podcast or or, some some newsletter that
+you always pay attention to.
+
+
+00:35:41,739 --> 00:35:42,140
+Yeah.
+
+
+00:35:42,140 --> 00:35:45,579
+I'm much more of a read it to internalize it.
+
+
+00:35:45,579 --> 00:35:51,739
+So I my Axios pro rata, strictly VC, you know,
+Wall Street Journal, those are the ones I'm
+
+
+00:35:51,739 --> 00:35:52,780
+definitely reading.
+
+
+00:35:53,340 --> 00:35:58,195
+Luckily, I run PR and marketing for Intel
+Capital alongside a colleague, and so I have
+
+
+00:35:58,195 --> 00:36:03,394
+lots of resources at my hands and our PR firm's
+sending me things on a very regular basis.
+
+
+00:36:03,394 --> 00:36:07,715
+So I live and die by, you know, reading through
+a bunch of that every single day.
+
+
+00:36:08,355 --> 00:36:08,994
+That's awesome.
+
+
+00:36:08,994 --> 00:36:12,500
+I think and what I'm finding is that the the
+content's out there, to your point about
+
+
+00:36:12,500 --> 00:36:16,900
+finding signal on the stuff that's relevant, I
+almost need an AI engine there to to sort of
+
+
+00:36:16,900 --> 00:36:18,579
+screen the the waves of content.
+
+
+00:36:18,980 --> 00:36:19,380
+Yeah.
+
+
+00:36:19,380 --> 00:36:23,139
+Well, in the in the operation space, I am
+reading about our portfolio companies really
+
+
+00:36:23,139 --> 00:36:27,295
+regularly, what what's being said, who's where,
+what like, what's happening, making sure we
+
+
+00:36:27,295 --> 00:36:28,734
+have the pulse on all of that.
+
+
+00:36:30,094 --> 00:36:32,335
+The last question on the on the personal front.
+
+
+00:36:32,335 --> 00:36:37,389
+So part of, the the thought leadership project
+that I did in Kaufman was applying business
+
+
+00:36:37,389 --> 00:36:39,469
+tools, to life.
+
+
+00:36:39,469 --> 00:36:46,429
+And so I ended up, basically presenting, for
+Kaufman in in not only Silicon Valley, but
+
+
+00:36:46,429 --> 00:36:53,065
+Dubai, Mexico City, and recently in London on
+this idea of sort of how you kick start your
+
+
+00:36:53,065 --> 00:36:58,184
+day, how you track your progress, how you sort
+of strategically plan your life.
+
+
+00:36:58,184 --> 00:37:01,305
+And and so I'm curious, is there anything that
+you do to kick start the day?
+
+
+00:37:01,305 --> 00:37:05,150
+What you know, just sort of, you know, put
+yourself I'm I'm envisioning you, you know,
+
+
+00:37:05,309 --> 00:37:09,710
+pouring through the Wall Street Journal and
+and, you know, 10 other articles that have been
+
+
+00:37:09,710 --> 00:37:13,070
+sent over from your PR team, but but maybe
+there's something else in your No.
+
+
+00:37:13,070 --> 00:37:15,710
+I'm a morning person.
+
+
+00:37:15,710 --> 00:37:17,230
+I actually hate mornings.
+
+
+00:37:17,230 --> 00:37:22,734
+And I developed this habit about twenty years
+ago that if I don't get up and get a workout
+
+
+00:37:22,734 --> 00:37:24,014
+in, it's never gonna happen.
+
+
+00:37:24,014 --> 00:37:30,174
+So I literally roll out of bed, go workout, and
+after about thirty minutes, then I can actually
+
+
+00:37:30,174 --> 00:37:32,329
+start processing information.
+
+
+00:37:32,329 --> 00:37:36,489
+So if I don't get you can probably tell from
+talking to me if I didn't get a workout in that
+
+
+00:37:36,489 --> 00:37:36,809
+morning.
+
+
+00:37:36,809 --> 00:37:39,690
+So that's how I that's how my brain gets going
+in the morning.
+
+
+00:37:39,849 --> 00:37:40,170
+Yeah.
+
+
+00:37:40,170 --> 00:37:41,369
+We're very similar that way.
+
+
+00:37:41,369 --> 00:37:44,394
+I start off a little cloudy for these morning
+meetings.
+
+
+00:37:44,394 --> 00:37:48,394
+So if you don't get if if I don't get a workout
+in and clear out the clouds, I just find that
+
+
+00:37:48,394 --> 00:37:51,835
+you can sort of if your body is in shape, your
+brain seems to work a little bit better.
+
+
+00:37:51,835 --> 00:37:52,474
+Awesome.
+
+
+00:37:52,954 --> 00:37:53,275
+Yeah.
+
+
+00:37:53,275 --> 00:37:58,880
+Well, on behalf of the team at SerraCap Impact
+Venture Capital and the Kaufman fellows, thanks
+
+
+00:37:58,880 --> 00:38:01,200
+to Jen Ard for spending a little bit of time
+with us today.
+
+
+00:38:01,200 --> 00:38:01,840
+Thanks, Jen.
+
+
+00:38:01,840 --> 00:38:02,240
+Yeah.
+
+
+00:38:02,240 --> 00:38:02,800
+My pleasure.
+
+
+00:38:02,800 --> 00:38:03,519
+Thanks for having me.

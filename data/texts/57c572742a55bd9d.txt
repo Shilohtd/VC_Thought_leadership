@@ -1,0 +1,52 @@
+Interview by Madeleine Ferrara, Content Marketing Manager
+Welcome to IQT’s Founder Files, where we profile some of the brilliant founders and innovators whose companies make up our portfolio. Recently, we welcomed one of our international founders to the chair: James Patrick-Evans, founder of British company RevEng.AI, to talk about his company’s origins, how his background in cybersecurity research shaped its technology, and the lessons he’s learned about building and leading a team.
+In about ten words, describe RevEng.AI.
+AI that analyzes production software to stop malicious code or security vulnerabilities.
+What’s one thing people would be surprised to learn about you?
+I think people are surprised to learn I have a captain’s license and try to go sailing at least once a year.
+What’s a technology (besides your own) that you’re currently fascinated by?
+What I’m most fascinated by right now is quantum mechanics. I think it’s amazing that we don’t have a clear picture of how the universe works, and that there are so many strange inconsistencies when you go down to a super small micron level. It’s something I’d love to do more research into. I’ve even got a few experiments I’d like to try.
+What’s a belief you hold that others consider unconventional?
+Smarter isn’t always safer. I’ve considered going back to a basic phone rather than having a smartphone loaded with features. Every new feature opens up an attack surface, and that might not necessarily be what you want.
+I like purpose-built things that do one thing, do it well, and are reliable. That comes from my background in security, I guess. I value things that are dependable and secure over something with all the latest gadgets.
+Tell me about the origin story of RevEng.AI.
+It goes back to when I was getting my PhD. I had a fantastic opportunity to spend four years researching and developing new ways of breaking software. But in addition to that, I was also developing ways of analyzing it. I continued that research in a postdoc, where I started working on ways to use AI for software analysis.
+I found two zero-day vulnerabilities in quite a big piece of software called the Linux kernel that drives all of the Android phones and cloud servers out there, and these were previously unreported bugs.
+Once I’d finished the postdoc, I could see this was such a large problem facing the world, with existing defenses out there rather rudimentary and every large hack costing companies millions of dollars. So, I’ve been on both sides of the fence in terms of trying to break systems as well as defend them.
+From an attacker’s perspective, a lot of systems are relatively easy to try and break, and I saw the potential in AI to revolutionize this.
+Tell me about the first time you saw a customer have an “aha moment” with your product.
+A customer reached out completely unprompted with feedback for the team saying how much they loved the product. They’d been using our platform and spotted some software that contained extra functionality that shouldn’t have been there.
+That’s exactly what our tool is designed to do: spot hidden backdoors that would otherwise be very difficult to find. These weren’t exposed when the software was running. You’d otherwise have to go through and look manually.
+How did you find your earliest team members and what made you realize they were the right people?
+I found our earliest team members by trying to look for people in a similar situation to me. People who’d been through a rigorous path, who had very strong technical abilities and the grit required to build a startup.
+For many of the first hires I looked to academia. They were doing research or had PhDs and were at the top of their field, but they also understood the hard work, dedication, and persistence that something like a PhD requires.
+Tell me about a hard-fought lesson you learned.
+When building a company, make sure the people you bring into the business have the right culture fit. Not focusing on that early on is a mistake.
+At the start, I valued talent above all. But now I think that actually you need to prioritize someone who’s the right fit for the culture over someone who might be more talented. The wrong culture can really hurt things in the long run.
+What’s something you wish someone had warned you about in year one?
+Again, how critical it is to build the right team. A wrong hire is going to cost you a lot more than not having anyone in that seat. You need to be absolutely critical when hiring that initial team.
+What’s something you’ve had to unlearn during your founder journey?
+I’ve definitely had to learn to let go of important parts of the business, especially as we’ve scaled. In the early days, when you’re 10 to 15 people, you can have visibility into all the different operations and activities. But as you grow beyond that, it quickly becomes impossible.
+So, you will need to either break that operating model or learn to step back, trust the people in your organization, and empower them.
+Thank you very much, James! Now let’s get into the rapid-fire questions.
+Morning or night?
+Night.
+Risk-taker or planner?
+Risk-taker.
+Five-month plan or five-year plan?
+Both.
+Which is more important: vision or execution?
+Execution.
+Rank these communication methods: text, email, phone call, Slack, Signal.
+Signal first (because that can be a phone call or a text), then Slack, email, phone call, and text message. Signal is also more secure. You’re talking to a security person!
+Your leadership style in one word?
+Firm.
+Biggest strength?
+A fighter.
+Biggest weakness?
+I don’t give up.
+One word for the future of your industry?
+Uncertainty.
+One word for the future of your company?
+Exciting.
+To learn more about RevEng.AI, visit www.reveng.ai. And for more content on IQT’s portfolio companies and its work in emerging technology areas, visit the Knowledge Hub on our website at www.iqt.org.

@@ -1,0 +1,56 @@
+Every large enterprise is about to build an AI factory.
+Once AI runs inside every workflow, intelligence becomes productive capacity. Companies will want control over their economics, reliability, security, and roadmap. They will manage the infrastructure that powers intelligence the way they manage a factory, a distribution center, or a cloud platform.
+Every enterprise will have to decide which AI infrastructure to own, which to rent, and how to make the entire system productive.
+The value will move beyond raw compute to the layers that route, secure, govern, and optimize intelligence. For founders, that opens the door for a new generation of companies that help enterprises build, operate, and optimize these AI factories, and turn intelligence into productive work.
+The more a company depends on AI, the more consequential its infrastructure decisions become.
+Consider an enterprise running thousands of AI agents across engineering, customer support, finance, HR, and security. It must protect proprietary information, keep performance predictable, and control the cost of inference that runs around the clock. Running those agents becomes a permanent operating expense.
+Most enterprises will begin by renting intelligence through model APIs and public clouds. Those services will remain the fastest way to experiment, access frontier models, and absorb unpredictable demand.
+As workloads become larger, steadier, and more predictable, the economics change. Dedicated capacity becomes attractive once utilization is high enough, provided the savings justify the full cost of ownership and operation.
+The defining question becomes: How much useful work does our AI infrastructure produce for every dollar we spend?
+This is why I believe “Return on Intelligence” will become a defining enterprise metric. Companies will measure cost per completed workflow, resolution quality, time saved, risk reduced, and revenue created.
+Five forces will push large enterprises toward private AI infrastructure:
+- Economics improve dramatically at scale. Owning GPUs makes sense once utilization is consistently high. Over the next five years, infrastructure economics will become a dominant factor in enterprise AI strategy.
+- Data sovereignty and governance. Enterprises need control over sensitive data and intellectual property. Private environments support customer data isolation, regulatory compliance, IP protection, auditability, and custom security controls.
+- Performance optimization. Enterprises can tune deployments around their own models, domain knowledge, latency targets, specialized hardware, and predictable throughput. That flexibility matters once AI becomes part of real-time operations.
+- Reliability. Rate limits, provider changes, model deprecations, and service disruptions become business risks the moment critical workflows depend on AI. Operating the inference layer gives companies greater control and greater responsibility.
+- Strategic importance. As AI powers more of the business, control over its infrastructure and roadmap becomes part of a competitive strategy.
+Bottom line: When AI runs the business, infrastructure decisions become strategy decisions.
+Private AI does not mean walking away from public cloud AI services or from frontier model providers. The future will be hybrid: proprietary and open, private and public, owned and rented.
+Enterprises will continue to use cloud providers and model APIs for frontier capabilities, burst capacity, rapid experimentation, managed services, and global deployment. Many will also operate private capacity for predictable workloads, sensitive data, and applications with demanding performance requirements.
+I expect the market to develop along three paths:
+- The largest enterprises with substantial AI demand will build dedicated infrastructure and internal AI platforms
+- Other large enterprises will operate selected private inference, data, and agent capabilities while relying heavily on cloud services
+- Most companies will consume AI primarily through third-party providers, with a limited private footprint
+Across all three, workload placement will become an ongoing decision based on cost, latency, data sensitivity, and model capabilities. As infrastructure becomes more diverse, coordination becomes more valuable.
+Over time, AI workload routing will look like query optimization in a database. Developers specify what they need, and the system determines how to execute it efficiently. Eventually, enterprise AI factories will select the model, accelerator, and environment for each task, in line with defined quality and policy requirements.
+The strategic capability is consistently assigning every workload to the right intelligence, at the right cost, and with the right level of control.
+Bottom line: Own the capacity where sustained demand and strategic control justify it. Rent where flexibility creates more value.
+As enterprise AI spreads across models, providers, and environments, the software coordinating that system becomes a strategic control point. It determines how infrastructure gets used, how policies are enforced, and how reliably intelligence turns into completed work.
+Infrastructure transitions create new control points and new enduring companies. Virtualization, cloud, mobile, and security gave us VMware, Palo Alto Networks, ServiceNow, Datadog, and Snowflake. The next generation of enterprise software will help provision, operate, secure, and govern their AI factories.
+Three opportunities stand out:
+1. The enterprise AI control plane. Software that decides which model handles a request, where the workload runs, what policies apply, and how resources get allocated. The winning control plane will span private infrastructure, public clouds, frontier models, open-weight models, and specialized models. It will continuously optimize across capability, cost, latency, security, and reliability.
+2. AI economics and optimization. Tools that increase productive output through better scheduling, routing, caching, model selection, and utilization. This is where Return on Intelligence gets measured and improved, connecting infrastructure efficiency to reliable business outcomes.
+3. Agent operations and security. Platforms that manage agents through deployment, monitoring, updates, and recovery. Once agents have access to enterprise systems, identity, permissions, evaluation, and auditability become operating requirements.
+Bottom line: Enterprises will need software that coordinates models and agents, governs data, secures actions, monitors quality, and improves inference economics. The control plane determines how much useful work it produces, and that is where the next generation of enduring enterprise infrastructure companies will be built. What this means for founders
+My advice to founders: assume enterprise AI will be heterogeneous and hybrid across models, providers, and environments. Build a company that becomes more valuable as intelligence gets cheaper and more abundant.
+Eight principles follow:
+- Build hybrid-first. Enterprises will operate across private capacity, public clouds, proprietary models, open-weight models, and specialized models. Make deployment flexibility an architectural principle from day one.
+- Own a control point. Routing, context, evaluations, security, agent identity, and workflow orchestration are more defensible in the enterprise infrastructure stack.
+- Optimize for completed work. Connect technical metrics such as tokens, latency, utilization, and model quality to business metrics such as cost per resolution, time saved, revenue generated, and risk reduced.
+- Treat agents as digital workers. Agents performing recurring responsibilities require identity, permissions, budgets, evaluations, monitoring, escalation, and rollback.
+- Make integration part of the moat. The product must work within the customer’s data architecture, identity systems, security policies, workflows, and operating model.
+- Create a data and evaluation flywheel. Every completed workflow should generate context and outcomes that improve routing, quality, and reliability.
+- Sell Return on Intelligence. Customers need software that makes purchased capacity productive. Show how your product improves utilization, reliability, security, or operating efficiency.
+- Be model- and infrastructure-agnostic, but not indifferent. Give customers portability while helping them understand which models and environments perform best for each job.
+For enterprises building an AI platform, my advice is to own the parts that drive strategic differentiation while preserving flexibility in the rest.
+Six principles matter:
+- Start with workflows and prove demand. Establish volume, quality requirements, and the current cost of the workflows you want AI to perform. Use that baseline to size capacity and measure your Return on Intelligence.
+- Build a shared AI utility. Make capacity available across the enterprise through a common platform, with clear rules for what runs private and what runs in the cloud.
+- Design for portability. Maintain the ability to move workloads across models, infrastructure, and cloud providers as economics and capabilities change.
+- Improve existing capacity before expanding. Before buying more GPUs, find out what actually limits output. Better scheduling, routing, caching, and model selection often deliver more than additional hardware.
+- Put a platform team and governance in place early. Give one team accountability for reliability, security, cost, and adoption. Establish identity, permissions, data policies, and audit trails before you scale access.
+- Measure Return on Intelligence. Track the cost per successfully completed task and the value of the outcome. Use infrastructure metrics to understand and improve those results.
+Enterprises will still need to decide what to build and what to rent. But the larger question is how to turn intelligence into productive work.
+The winners will connect infrastructure to workflows, workflows to outcomes, and outcomes to continuous improvement. They will own what differentiates them, rent what does not, and continuously optimize the system in between.
+Every enterprise will become an AI factory. The winners will achieve the highest Return on Intelligence.
+Is your company building its own AI factory, or buying intelligence?

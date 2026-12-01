@@ -1,0 +1,39 @@
+In every gold rush, the miners get the headlines. But the enduring fortunes are built by the people selling the picks, shovels, railroads, and power systems.
+We are living through the AI gold rush.
+While the world debates which AI app will win, the biggest market value creation so far has accrued to the AI infrastructure layer: NVIDIA and AMD on compute, Micron on memory, Broadcom and Arista on networking, Microsoft, Amazon, and Google on cloud, and OpenAI, Anthropic, and Google DeepMind on foundation models.
+AI is demanding a full-stack infrastructure reset of the digital economy.
+AI is like electrification. Before appliances flourished, the grid had to be built. Before the grid, someone had to solve generators, transformers, cooling systems, and transmission lines. That’s where we are now.
+Modern AI requires:
+- Massive accelerated compute
+- High-bandwidth memory
+- Ultra-low latency networking
+- AI-optimized data centers
+- Foundation models as cognitive platforms
+None of the above is incremental. It’s rebuilding the digital economy’s infrastructure from the ground up.
+Look at the stack. Each layer tells the same story.
+Compute is the power plant. NVIDIA and AMD supply the core energy source of AI. Compute was the first constraint, and the first place market value exploded. When something is scarce, capital-intensive, and performance-differentiated, it commands a big premium.
+Memory is the fuel line. AI systems are memory-hungry, and high-bandwidth memory is no longer a commodity. Without memory throughput, compute stalls. Micron, SK Hynix, and Samsung Electronics are sitting on a strategic bottleneck.
+Networking is the nervous system. AI clusters behave like distributed supercomputers, with tens of thousands of GPUs communicating in real time. Networking performance directly affects training speed, reliability, and cost. Arista and Broadcom sit at the center of that.
+Cloud is the utility grid. Most enterprises will never build their own AI data centers. They’ll consume AI through the cloud. Microsoft Azure, AWS, and Google Cloud are becoming the utilities of the AI era.
+Foundation models are the cognitive layer. OpenAI, Anthropic, and DeepMind are becoming the operating systems for intelligence. Developers standardize on their APIs, enterprises embed them into workflows, and ecosystems form. Once embedded, switching costs rise fast.
+Three structural forces explain why value concentrates at the infrastructure layer first.
+Everyone sees the GPUs. Fewer people see the secondary infrastructure boom forming underneath them.
+As AI scales, the bottlenecks are shifting from chips to physics. AI data centers are becoming constrained by power availability, cooling efficiency, interconnect bandwidth, energy density, and grid stability. Every new bottleneck creates a new wave of companies.
+As clusters scale to tens of thousands of GPUs, entirely new categories open up:
+- Advanced liquid cooling: air cooling is hitting its limits. AI factories need liquid cooling, immersion cooling, and entirely new thermal architectures, such as cold plating, to keep running at scale.
+- Power infrastructure: AI data centers require power density that the existing grid wasn’t designed for. Intelligent power management, grid integration, on-site generation, SMRs, new voltage regulators to reduce power loss, and advanced battery backup systems are all becoming strategic, not optional.
+- Optical and next gen interconnects: copper doesn’t scale to the distances and densities AI requires. Moving data at AI scale requires optical interconnects for both scale-up and scale-out based on next-gen silicon photonics and high-performance lasers. At the same time, we have to be on the lookout for disruptive technologies like THz radio over wire. Data movement is becoming as important as compute.
+- Scale-up switching: connecting GPUs within a rack is fundamentally different from connecting racks across a cluster. Startups focused on scale-up switching architectures can unlock step-function performance gains.
+- Disaggregated and pooled memory: memory is a constraint. Architectures that separate memory from compute while preserving latency could redefine data center design.
+Bottom line: This wave of opportunity looks like advanced engineering, deep tech, hardware and software integration, energy systems, memory, and photonics companies. The AI gold rush is not just digital. It is physical.
+The consolidation of the AI infrastructure layer isn’t a threat. It’s a signal.
+Concentrated infrastructure creates a stable platform for massive application innovation. Every great platform shift works this way: infrastructure consolidates first, then entrepreneurial creativity explodes on top of it. We are still early. The stack is forming. The workflows are not yet reinvented.
+If you’re building today:
+- Don’t fight the hyperscalers and neoclouds horizontally. They will dominate core infrastructure. That’s not a debate worth having.
+- Solve the bottlenecks they create. Power, cooling, cost, interconnect, data gravity. The constraints NVIDIA and the hyperscalers generate are where startups win.
+- Go vertical where defensibility exists. Domain expertise, proprietary data, and regulatory complexity create real moats. Depth beats breadth when the platform layer keeps getting stronger.
+- Understand your position in the stack. Are you building something durable, or are you dependent on someone else’s infrastructure leverage? That question determines your margin structure more than anything else.
+- Own workflow and customer relationships. APIs commoditize. Trust compounds.
+During the California Gold Rush, miners searched for gold. Levi Strauss sold durable goods. Railroads transported supplies. Banks financed expansion. The steady fortunes were built by those who enabled the ecosystem.
+Today, NVIDIA supplies the compute. The hyperscalers operate the distribution layer. Foundation models supply the intelligence. And a new generation of startups is emerging to solve the power, cooling, and connectivity constraints that scale creates.
+The first wave of value accrues to those controlling the AI infrastructure layer. The second wave will accrue to those solving the physical constraints of scaling it.

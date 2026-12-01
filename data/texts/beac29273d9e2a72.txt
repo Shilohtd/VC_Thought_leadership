@@ -1,0 +1,78 @@
+Founder vs. Co-Founder: Key Differences in Roles, Equity and Responsibilities
+Whether you're going solo or bringing on a co-founder, the decisions you make at formation about equity, roles and legal structure carry through every funding round and hiring milestone. Getting these decisions wrong is expensive to fix later, often requiring new legal agreements, difficult equity renegotiations and strained co-founder relationships.
+This guide covers the key differences between founders and co-founders, how to structure equity fairly and what investors look for in founding teams.
+What Is a Founder
+A founder is one of the original owners of a company who took the initiative to organize, incorporate and build the business. The title has no independent legal meaning under US law, which means a founder's actual rights come from the stock purchase agreements, vesting schedules and governance documents signed at formation, not from the title itself.
+In practice, founders are the people who were there before there was a team, a product or outside capital, making the early decisions and taking on personal risk to get the company off the ground.
+What Founders Are Responsible For
+In a company's early days, the founder sets direction and does the work across every function. What that looks like varies, but founders at the earliest stages are typically responsible for:
+- Product vision and development: Defining what to build, who to build it for and how the product solves the problem, often writing code or designing the first prototype themselves.
+- Fundraising and financial decisions: Pitching investors, negotiating term sheets, managing burn rate and making the tradeoffs that keep the company alive long enough to find product-market fit.
+- First hires and culture: Recruiting the earliest team members and setting the working norms and expectations that carry forward as the company grows.
+- Customer development: Talking directly to users, validating assumptions about the market and iterating based on real feedback rather than theory.
+This workload is why most founders eventually look for someone to build with, which is where the co-founder role comes in.
+What Is a Co-Founder
+A co-founder is someone who helped create and build the company from the start. They join at or near the beginning, make a long-term commitment and receive founder-level equity. Co-founders commonly hold governance rights such as board seats, voting authority and access to company finances, though exact rights vary by agreement.
+What Co-Founders Are Responsible For
+While founders tend to wear every hat at once, co-founders typically own a specific area based on their expertise. The responsibilities look different from company to company, but common areas of ownership include:
+- Running a major area of the business: Owning engineering, product, go-to-market or operations with real decision-making authority over it.
+- Governance and investor relations: Holding board seats, signing authority and full visibility into the capitalization table (cap table), which tracks every stakeholder's ownership in the company.
+- Voice in major decisions: Participating directly in fundraising negotiations, pricing strategy, hiring priorities and other choices that steer where the company goes.
+- Day-to-day building: Handling the work of building the company alongside the founder, especially in the pre-revenue stage when there's no team to delegate to.
+These governance rights, combined with founder-level equity, typically separate the co-founder role from other early positions.
+When Co-Founders Typically Join
+Co-founders don't always start on the same day. Airbnb's Brian Chesky and Joe Gebbia originated the idea in late 2007, and Nathan Blecharczyk joined about four months later as the third co-founder and chief technology officer (CTO), bringing the technical expertise the team needed. What qualified him as a co-founder rather than a founding member was his commitment level, equity structure and influence over the company's direction.
+The easiest time to bring on a co-founder is before outside investment introduces cap table complexity and stakeholder approval requirements.
+How the Founder and Co-Founder Roles Differ in Practice
+The titles describe different relationships to the company's origin, but the practical differences show up across four areas.
+Day-to-Day Involvement
+As the company grows past the first few hires, both roles become more specialized. Co-founders typically own a defined area of the business and make independent decisions there, whether that's engineering, operations or go-to-market. The founder usually stays involved in the widest range of decisions, but the early "do everything" phase gives way to clearer lanes once there's a team to build around.
+Equity and Ownership
+Most founding teams use unequal equity splits, though equal splits have grown more common in recent years. Among two-person teams in 2024, the median split landed around 51 to 49. After raising a seed round, the median founding team collectively owns about 56.2 percent of their company's equity.
+Decision-Making Authority
+The structure you set up in stock purchase agreements, shareholder agreements and co-founder agreements determines who actually calls the shots, including how voting rights, board seats and decision authority are divided. An equal equity split without clear decision-making provisions creates a stalemate when co-founders disagree, since neither person can break the tie.
+How founding teams divide ownership shapes every decision that follows. Across our companies at CRV, the founders who get this right from the start tend to make better decisions under pressure.
+Solo Founders vs. Founding Teams
+Deciding whether to go solo or bring on a co-founder is one of the first big calls you'll make, and the data on both paths is surprisingly mixed. Solo founders are 54 percent less likely to dissolve or suspend their business compared to three-person teams, though they're less likely to raise venture capital funding. That tension says more about investor preferences than founder viability. Investors tend to look for teams where co-founders bring different strengths and reduce single-point-of-failure risk.
+The share of solo-founded startups has been climbing steadily, with roughly 35 percent of new startups in 2024 having a solo founder, up from 17 percent in 2017. If you're going solo, you'll want to show how your skills and network cover the ground a co-founder would, whether through early hires or advisors who fill the gaps. Vercel is a wonderful example of a solo entrepreneur founded company that CRV has backed while 7AI, CodeRabbit, DoorDash, Encord, Mercury and Protege are all CRV companies that have multiple founders.
+How to Find the Right Co-Founder
+Your co-founder choice affects your equity structure, your fundraising story and who you can recruit, so the process starts before you ever look at candidates.
+Identify the Skills You Need
+The most effective co-founder relationships pair people with genuinely different capabilities. If you're a technical founder who can build the product but hasn't sold anything before, you need someone who understands go-to-market. A useful exercise is listing every function the company needs in its first 18 months and identifying where you have no experience or network to draw from.
+Where to Look for Co-Founders
+Online co-founder matching platforms have grown rapidly in recent years, using filtering based on skills, location and what you want to build. The strongest co-founder relationships often come from existing professional networks, including former colleagues, classmates from technical programs and connections through accelerators.
+Red Flags to Watch for Early
+The wrong co-founder pairing can unravel a company faster than a bad market or a weak product. People problems within founding teams account for roughly 65 percent of high-potential startup failures, and the warning signs usually show up well before things fall apart:
+- Misaligned commitment levels: One co-founder treats the company as a side project while the other is all in, creating resentment that grows as the stakes rise.
+- Avoiding hard conversations: Co-founders who can't talk openly about equity, roles and long-term expectations during the easy times won't navigate disagreements well when fundraising pressure or hiring decisions force the issue.
+- No financial skin in the game: A co-founder who won't invest personal time, savings or opportunity cost into the company is telling you something about how they'll show up when early stage building gets hard.
+- Vague long-term plans: Founders who can't articulate where they see themselves in three to five years often discover mid-build that their visions for the company don't actually align.
+These patterns are worth watching for early, long before you formalize anything in a legal agreement.
+How to Split Equity Between Founders and Co-Founders
+Equity splits are one of the highest-stakes decisions you'll make before raising a dollar. Three things tend to trip founders up: choosing between equal and unequal splits, structuring vesting and keeping the cap table clean through early rounds.
+Decide Between Equal and Unequal Splits
+Going close to equal is one approach that emphasizes co-founder motivation over aggressive negotiation, and equal splits have grown more common in recent years. Most founding teams still choose unequal splits in practice, and investors may view an equal split as a signal that founders avoided the harder conversation about roles and contributions.Your split should come from a real conversation about roles, contributions and commitment rather than a default assumption.
+Decide on a Vesting Schedule
+All founder equity should vest over time. The standard structure is a four-year vesting schedule with a one-year cliff (no equity vests until the first anniversary, then 25 percent vests at once), with the remainder vesting monthly over the following three years. Venture capital investors almost always require this structure before they'll close a round.
+Without vesting, a co-founder who leaves after six months can walk away with their full equity stake while contributing nothing further. No qualified candidate will accept a senior position at a company where a departed founder still holds a massive ownership stake, and the absence of a vesting schedule during due diligence is an immediate red flag.
+Avoid Common Equity Mistakes
+Founding teams often lock in their equity split within the first few weeks, well before roles and contributions are truly understood. Those early decisions tend to surface later as fundraising friction, hiring problems or founder resentment:
+- Splitting equity too early: Founders who divide ownership before clarifying who does what end up with incentives that break under stress, especially when investors pressure-test roles during diligence.
+- Skipping vesting entirely: Without vesting, early departures create dead equity (shares held by someone no longer contributing to the company) on the cap table that dilutes everyone who stays.
+- Ignoring cap table hygiene: Untracked options, undocumented early grants and messy convertible instruments create problems that delay or derail funding rounds.
+- Stacking too many Simple Agreements for Future Equity (SAFEs): Multiple SAFEs before a Series A can create unexpected dilution and cap table complexity that complicates investor negotiations.
+Investors doing diligence will find every one of these problems, and fixing them mid-round means legal fees, renegotiation delays and distracted founders.
+Your Co-Founder Decision Shapes Every Round After
+Choosing your co-founder (or deciding to go solo) happens before any investor writes a check, and the decisions you make at formation follow you through every round after. Founders who skip the hard conversations early tend to revisit them under pressure when the options are narrower.
+At CRV, we've seen this play out across decades of leading seed and Series A rounds. If you're an early stage founder looking for investors who understand founding team dynamics and back technical founders from day one, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions About Founders and Co-Founders
+Can a company have more than one founder?
+Yes. Many venture-backed companies have two or three co-founders who all hold the founder title. The key requirement is that each person joined at or near the company's formation, took on genuine risk, committed long term and received founder-level equity, often alongside governance rights such as board seats or voting authority.
+Can you add a co-founder after the company is incorporated?
+Yes, at virtually any stage, though the process is simplest before any outside investment. Adding a co-founder after a funding round introduces cap table complexity, requires stakeholder approval and typically means a smaller equity stake because the company already has an established valuation. Standard vesting schedules apply regardless of timing.
+What's the difference between a co-founder and a founding member?
+A co-founder joins at or near the company's formation, receives founder-level common stock and commonly holds governance rights like board seats, signing authority and participation in investor negotiations. A founding member (sometimes called a founding employee) is an early hire who joins within the first few months. The work can feel identical, but founding members hold options from the employee option pool rather than common stock, have no board representation and don't participate in governance decisions like fundraising terms or executive hiring.
+How do investors view solo founders vs. co-founding teams?
+Most investors prefer co-founding teams because co-founders cover each other's gaps and reduce single-point-of-failure risk. Solo founders are 55 percent less likely to dissolve or suspend their business compared to three-person teams. If you're a solo founder, demonstrating how you'll fill skill gaps through early hires or advisors can help address investor concerns.
+Does a co-founder always get equity?
+In practice, equity is a defining characteristic of the co-founder role. Someone involved at the founding stage who doesn't receive founder-level equity is more accurately classified as an early employee or advisor. Co-founders typically receive a significant equity stake depending on the number of founders and their respective contributions, with data showing the median two-person team splitting around 51 to 49 in 2024.

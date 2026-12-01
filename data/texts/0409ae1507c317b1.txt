@@ -1,0 +1,64 @@
+What Investors Look For in Your Pitch Deck
+Investors typically give pitch decks only a few minutes of attention before deciding whether to engage further, so a deck needs to land its strongest evidence on the first pass. Team and traction consistently carry the most weight in early stage investor decisions, while the evidentiary bar shifts meaningfully between seed and Series A.
+This guide walks you through how investors evaluate decks today and what your slides need to prove at each stage.
+How Investors Interpret Your Seed Funding Pitch Deck
+Your pitch deck enters a more competitive environment than most founders realize. More founders are sending decks as investor attention tightens, so your first impression needs to land fast. Understanding where investor attention actually goes can help you structure a deck that survives that compressed window.
+Time Is Shorter Than You Think
+Investors typically spend only a few minutes on a first read of a seed stage pitch deck, and review times have compressed in recent years. The first read carries disproportionate weight, so your deck needs to communicate its core story in a single pass.
+Where Attention Goes Slide by Slide
+Investors do not distribute their attention evenly across your deck. Traction and team consistently attract outsized attention; your cover slide does more work than you might expect. The cover slide helps investors quickly determine whether your startup fits their thesis before they reach slide two. A problem slide also appears consistently in decks that raise capital.
+The Pitch Deck Slides That Shape Seed Funding Investor Decisions
+Each slide in your deck carries a specific function in the investor's decision-making process. The areas below consistently separate funded decks from passed ones. Getting these right will not guarantee a term sheet, but getting them wrong almost always leads to a pass.
+Your Team Slide Carries the Most Weight
+Team quality consistently ranks as the single most important factor in early stage investment decisions, ahead of product or market signals. Investors look for execution ability over credentials and authentic problem insight over market timing.
+Leading with relevant experience and quantifying what you have shipped will carry more weight than a polished product demo. For early stage decks, the team slide is also where founders most commonly lose investor confidence by signaling that key roles are still unfilled. If you are building a technical product without a technical co-founder, the team slide will immediately surface that gap.
+Traction Belongs Early, Not Buried
+Where you place your traction data changes how investors receive it. Strong numbers grab attention and clarify the opportunity before investor interest fades. At Series A, traction often appears early and then returns in a deeper section later in the deck.
+The goal is to establish credibility before investors work through the rest of your story. Founders with strong metrics who bury them late are leaving their most compelling evidence where investors may never reach it.
+The Ask and Use of Funds
+Your closing slide needs to tell investors exactly how much you are raising and what it gets them. Framing your use of funds as specific, measurable goals rather than vague categories makes the difference between a slide that generates follow-up questions and one that generates skepticism.
+Instead of "product development," specify the milestone: what you will build by a given date and how that maps to a business outcome. At Series A, this slide works best alongside an appendix that prepares you for deeper diligence with projections and a more detailed use of funds.
+What Seed Decks versus Series A Decks Need to Prove
+The difference between a seed deck and a Series A deck is not slide order. What separates them is the evidentiary standard investors apply at each stage. Below, we break down what each stage demands, from the early execution signals seed investors want to the hard metrics and scaling plans required at Series A.
+Seed: Early Signals With Real Execution
+Seed investors evaluate team quality and market opportunity alongside early signals of product-market fit, but the bar has risen meaningfully in recent years and investors are less willing to fund an idea and a pitch deck alone.
+A seed deck typically covers the problem, product, traction (if you have it), unique insight, business model, market size, team and the ask. The team slide carries the highest weight at this stage. Nobody reviewing your seed deck cares about your advisors; they care about what makes you and your co-founders specifically suited to solve this problem. For more on stage-specific expectations, see what seed investors look for.
+Series A: Hard Data and a Scaling Plan
+At Series A, investors expect to see what you have accomplished with the time and money you already have, along with the path from your current state to your stated vision.
+Mercury's trajectory illustrates the kind of arc Series A investors want to see: CRV led Mercury's Series A and participated in its Series B and C, reflecting growing conviction and demonstrated execution at each stage.
+Your Series A deck needs to show the same arc, with real traction and a credible plan to scale what is already working. The metrics Series A investors expect at this stage have shifted in recent years and now include hard revenue thresholds in addition to growth rate.
+Metrics That Move Investors in 2026
+The numbers in your deck need to meet specific thresholds that have shifted over the past few years. Knowing what investors expect at your stage helps you decide whether your metrics are ready for the conversation. Investors look most closely at two categories in that assessment: retention as a proof point for product-market fit and growth rates paired with unit economics.
+Retention as a Product-Market Fit Signal
+Retention is the clearest quantitative indicator of product-market fit, and investors read it closely at every stage. Strong gross retention signals that customers are sticking with your product, while weak retention raises churn concerns. Net revenue retention (NRR), which accounts for expansion revenue from existing customers, tells investors whether your product grows within accounts over time.
+At seed, the NRR range across companies runs wide because companies are still searching for product-market fit. By Series A, investors expect that range to tighten meaningfully because the product-market fit search should be largely resolved.
+Growth Rates and Unit Economics
+Series A investors today expect materially more revenue than they did a few years ago. They look for clear unit economics, with lifetime value comfortably exceeding customer acquisition cost (CAC) on a reasonable payback horizon.
+More companies now take three or more years to reach their A round than they did in earlier cohorts. Your seed deck should reflect a credible multi-year operating plan, not an 18-month sprint. Founders building toward a Series A also benefit from understanding annual recurring revenue (ARR) thresholds at the stage they are targeting.
+Common Mistakes That Lead to a Pass
+Most pass decisions happen within the same compressed review window described earlier in this guide. When investors are spending only a few minutes on your entire deck, small structural errors add up quickly. The two most common categories of avoidable mistakes fall into slide-level information overload and team slide missteps.
+Overloaded Slides
+Overloading slides with multiple points is a common structural error. Each slide should communicate one clear idea, with a title and supporting evidence beneath it.
+The same principle applies to the deck overall: technical founders tend to include too much, and excessive information works against you when investors spend only a few minutes on the deck. Complex product details, patent information and detailed financial models belong in separate supporting materials rather than the core deck.
+Team Slide Pitfalls
+The team slide creates its own category of mistakes. Including anyone outside the leadership team can raise additional questions and create mental detours. Listing advisors can also weaken the slide by distracting from the core founding story.
+We have seen that founders who say they need to raise capital to hire a technical co-founder rarely make it past the first conversation. If you are building a technical product, a technical co-founder is a prerequisite, not a line item in your funding plan.
+The 2026 Fundraising Environment
+The venture market in 2025 was the third-largest year in history by invested capital, and that strength has carried into 2026. That headline number masks a significant concentration, though. A large share of all invested capital went to a relatively small group of mega-rounds. For early stage founders, the relevant signal is more specific to your stage.
+Capital Is Flowing but Concentrating
+Early stage funding grew meaningfully in 2025, with seed deal sizes hitting record highs even as deal counts compressed. Founders preparing a deck in this environment need to recognize that conviction-level evidence in your slides earns disproportionate rewards. Building a focused investor target list before you start sending the deck also matters more in a concentrated market.
+Artificial Intelligence Premiums Come With Conditions
+Artificial intelligence (AI) startups can command valuation premiums at seed and Series A compared to non-AI companies, and AI has captured a much larger share of overall venture investment since the release of ChatGPT in late 2022.
+These premiums come with heightened scrutiny, though, as investors probe whether reported revenue figures represent genuine commercial traction or inflated experimentation budgets. The best AI decks explain technical architecture clearly without relying on jargon. They also show enterprise customers on multi-year contracts and demonstrate NRR that indicates expansion rather than experimentation.
+AI-focused startups also tend to move from seed to Series A faster than non-AI sectors, a timeline that rewards founders who can demonstrate durable retention alongside rapid growth. The best pitch decks make a founder's clearest evidence stand out, even in a short read.
+They strip away everything that does not serve the core argument and put the strongest proof points where investors will actually see them. We look for founders who show us what they have built and stay honest about what they have not yet figured out.
+If you're an early stage founder looking for an investor who moves with conviction at seed or Series A, reach out to us to see if we'd be a good fit.
+Frequently Asked Questions
+How long should a pitch deck be?
+Most successful early stage decks run around 10 to 15 slides for the core presentation. At seed, this typically covers problem, solution, traction, unique insight, business model, market size, team and the ask. Series A decks stay in the same slide range for the core deck, but add an extensive appendix with financial projections and a more detailed use of funds.
+What do investors look at first in a pitch deck?
+The cover slide and early traction data receive outsized attention. Your cover slide helps investors determine whether your startup fits their thesis before they read anything else. Successful decks often include a traction teaser on the first 2 or 3 slides to establish credibility immediately, then expand on the numbers later in the deck.
+How much traction do you need for a Series A?
+By Series A, investors expect annual recurring revenue (ARR) to be materially higher than it was a few years ago. They also expect clear, sustained growth, strong gross retention and healthy unit economics. Some categories, like cybersecurity and AI, can raise earlier than broad software as a service (SaaS) benchmarks would suggest.
+Does deck design affect fundraising outcomes?
+Deck design affects whether your core message registers in the time investors give it. With average review times compressed, visual clarity and information hierarchy determine which points stick. Each slide should communicate a single idea with a clear title. Detailed technical explanations, financial models and supporting data belong in the appendix or data room, not the core presentation.

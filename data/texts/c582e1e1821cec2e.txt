@@ -1,0 +1,41 @@
+Note — this is a summary of a bunch of conversations and is not investment advice. We cover a lot of ground here and wide open for feedback, other perspectives, clarifications, etc.
+***PROLOGUE***
+Welp, it had been at least six months since our last run of apocalyptic headlines, so I guess we were just about due!
+Not to oversimplify, but this is just math… and honestly, we knew this test was coming for legacy software regardless of business model:
+- How durable is revenue over the mid/long-term in the AI era? (Now less certain if new entrants and/or do-it-yourself options take share)
+- Where could margin trend? (Now less certain if incumbents have to cut prices to protect share)
+- If revenue and margin are less certain, what multiple gets applied? (As always, margin expansion is exhilarating and compression sucks…)
+As you play out Questions #1-3, you can see a material draw-down in a sector like we’ve seen in software (primarily SaaS) since the beginning of the year.
+‘What happens next’ in the public markets is (perhaps) predictable as CEOs work to triage on the spectrum of the classic SaaS ‘Rule of 40’ whether and to what degree they can both walk (grow revenue) and chew gum (grow margin):
+- Focus on walking (revenue). Clear AI TAM opportunity; price insensitive in certain segments to gain share and repel incumbents; exchange duration for margin in core markets; invest in new features/modules; acquire competitors; etc... Datadog, Snowflake, and Cloudflare all pop to mind.
+- Focus on chewing gum (margin). Margin-sensitive investor base; cut a ton of costs including R&D/innovation; renegotiate everything with suppliers; adopt AI for efficiency; take every extra dime of price possible; make churn really hard; etc... Salesforce, ServiceNow, and Workday all pop to mind.
+All of this is relevant to Front Porch in that software multiples are less certain, which affects valuations. The impact is moderated as you go earlier and earlier in a company’s life and size, and further away from the perpetually-marked public markets, it is nonetheless real and does reverberate back.
+In some sense, this is cause for alarm... (read this if you haven’t yet). 
+EXCEPT, if you believe that the other side of this dust-up is a MASSIVE shake-up in what used to be called software and SaaS, driven by AI. 
+***PRE-PRELOGUE***
+Stepping waaaaaaaayyyyyyyyy back...
+Let’s talk about what we know about revolutionary emerging technology like AI. Going back to electricity and ever since, you see roughly three ‘categories’ of investment in rough sequence (reminder on our POV):
+- System layer. Foundational items like servers, turbines, backbones, etc.
+- Utility layer. Tools and/or methods built to facilitate smooth, safe, and fast interaction between the system layer and the application (user) layer.
+- Application layer. Things people or agents (!) use to get things done.
+Over many, many tech cycles, each of these layers in prior technology shifts often plays an important role in the development of the next.
+Software-as-a-service (SaaS) could never have emerged as a business model without prior and concurrent advances in electricity, connectivity, and cloud infrastructure, and probably also not without the protocols of the Internet. And it would have been useless had prior software business models not demonstrated the value in capturing, tagging, storing, and referencing data.
+Here’s a simple chart:
+A few other things tend to happen. First, what was once viewed as an Application or a Utility in the prior cycle often tends to get smushed DOWN in the next one and looks more like a foundational item at the System Layer. As price, value, cost, and retention also normalize, we begin to get clarity on winners and losers, and although winners generate ENORMOUS returns, the sum of losses from the losers is not immaterial.
+(For one example of many — think about how magical it seemed to have a cell phone. The application/user end of the second testament in the Connectivity hype cycle. We paid like crazy for a long time for this luxury. We debated Palm Pilots and Blackberries, and then eventually were blown away by the iPhone, but now even the capabilities of the iPhone, things like cameras and compute and storage and touch screens seem like table stakes, the smart end point of a ‘dumb’ pipe that combined to be the foundation for the Social/Apps cycle).
+***LOGUE***
+Many (if not, most, I think?) of these cycles have had some unit of expansion that entered the vernacular. Industry standards helped move us from the frenzy of first movers deeper into the adoption curve.
+And a whole bunch of tooling (and often services / onboarding / forward-deployed engineers / etc) help ensure that users beyond the hacker and ham radio crowd — AND/OR — users who already have an incumbent solution that seems IMPOSSIBLE to replace are able to adopt the new tech.
+Some examples for Web, Mobile and AI:
+Similar to the Web and Mobile, but seemingly at a level even more frenetic than either of those, anybody in tech feels like they’re drinking from a few different fire hoses of new terms and tools, at times super hydrated and at times waterboarded.
+When we feel like this, and we periodically do, we dust off our old patterns.
+***POSTLOGUE*** (ALSO PROLOGUE)
+Here is our system/utility/application layer sketch of the AI era (is Expertise at the System Layer now if Foundational LLMs train on the full Internet...?):
+You’ll hopefully remember in our prior posts and see in the commentary above that we are most compelled to put capital to work at the Application Layer, and only in setups that are deeply vertical (i.e., AI-native Systems of Record built for a FRACTION of what they used to cost very specifically for industries or sub-industries that either strongly dislike the incumbents, or don’t have any incumbents at all). We’ll leave the bigger horizontal and consumer tech plays to New York and the Bay Area.
+We see a ton of promising startups in the early days of building moats in fairly narrow verticals because their ‘eval’ (i.e., the value that their customers place on the output of the product) is wildly better than anything else on the market, and in a lot of cases, building for industries that haven’t really yet adopted software and easing adoption by combining purpose-built ERP/CRM/HRIS features in one platform. And often these small teams are going to market with a results and/or usage versus a “seat-based” model.
+We also like startups at the Application Layer that are taking the other angle on the problem by taking a System of Action to market that gathers enough new data to either feed a System or Record or perhaps even become its own one — typically in historically smaller, more fragmented, and less digitized markets.
+Here is a rough chart that breaks industries down by size and digitization:
+(We tend to like ‘low and small’ here as well as AI-native, vertically-oriented enablers — think of how many industries on these lists are served by antiquated incumbent systems of record — or perhaps just pen, paper, and Excel — and have workflow action with a well-defined rules set that could eventually be automated. Except for childcare! :)
+As always, over time, whatever ACTUALLY drives the best mix of value — great results, quickly, easily, at a reasonable and performance-oriented cost — will win over time. We believe that an army of deeply vertically-oriented new entrants building more efficiently than ever are going to take share from a lot of bloated, dated, slow incumbents who have historically paid little attention to the bottom part of this chart, and will focus most of their energy (if they can overcome the innovator’s dilemma) on pulling through AI features to existing large customers.
+BUT — the aging of these incumbents will, in most cases, look more like thousands of small chinks in the armor and not some grand toppling of Goliath with one rock.
+Just imagine when all of this stuff gets small enough to reasonably inform robots in dangerous environments… or finally drives a results-orientation into healthcare… or… (another story for another day, but we’re glad to be playing in these sectors, too, as building efficiency through autonomy for the ‘Operational Beasts’ continues to be a major trend…)

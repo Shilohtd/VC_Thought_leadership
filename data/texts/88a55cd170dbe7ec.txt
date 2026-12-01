@@ -1,0 +1,58 @@
+The Future of Sales and Role of the CRO – Issue #25
+Spotlight: The Future of Sales and Role of the CRO
+This week’s Spotlight is: The Future of Sales and Role of the CRO
+The CRO role is being redesigned. For decades, revenue leadership meant managing pipelines, arguing over forecast math, judgment calls, and carrying a number into a board meeting. The CRO was the overall quota owner and enforcer.
+AI agents change that entirely. When agents absorb the invisible work of selling, the Orchestrator role emerges: designing an intelligent revenue system where humans and agents co-own outcomes.
+The future CRO becomes the Chief Revenue Orchestrator. In the agentic era, the CRO becomes the orchestrator of the revenue system and owns these 4 roles:
+1. Chief Growth Systems Designer
+2. Chief Forecast Intelligence Officer
+3. Chief Agent Governor
+4. Chief Revenue Connector
+AI restructures today’s B2B sales work around strategy, orchestration, and trust. The meta-pattern: AI handles sense-making and analysis. New roles are emerging:
+– Sales AI Operator / Sales Ops AI Lead
+– Buyer Signal Analyst
+– Deal Strategy Orchestrator
+– Trust & Compliance Sales Specialist
+The Revenue Orchestrator’s role is intense, but controlled. They have earlier visibility, fewer surprises, and authority rooted in evidence. I’m optimistic about the future of SaaS in the AI era. The revenue teams that lean into this transition gain a structural advantage: faster learning cycles, better decisions, and more predictable outcomes.
+Full Weekend Edition below. 👇
+Signals Shaping the Future of AI:
+Infrastructure
+- Anthropic expanded its partnership with Google and Broadcom to secure multi-gigawatt TPU capacity. The agreement covers next-generation compute expected to come online starting in 2027. Click here
+- Meta committed an additional $21 billion to CoreWeave for AI cloud capacity. The deal secures multi-year access to GPU infrastructure through a third-party provider. Click here
+- CoreWeave signed a multi-year agreement with Anthropic to provide cloud infrastructure for training and deploying Claude models. The partnership will bring additional compute capacity online starting in 2026 to support production-scale AI workloads. Click here
+- Intel joined Elon Musk’s Terafab project to scale AI chip manufacturing capacity. The initiative targets large-scale fabrication and supply chain expansion for next-generation compute.Click here
+Enterprise
+- Atlassian launched visual AI tools and third-party agents inside Confluence. The update allows users to generate assets and connect workflows across external AI tools. Click here
+- Meta launched Muse Spark and plans to offer paid API access. The release introduces a new model with a commercial distribution layer. Click here
+- Uber expanded the use of AWS AI chips and began testing Trainium3. The move adds alternative compute infrastructure to production workloads. Click here
+- Anthropic made Claude Cowork generally available and launched Managed Agents in beta. The release adds enterprise controls for deploying and managing AI agents.Click here
+Capital Flows
+- Firmus raised $505 million at a $5.5 billion valuation to build AI data centers. The company focuses on large-scale infrastructure development. Click here
+- Anthropic explores $200 million investment in AI-focused private equity venture. The initiative aims to bring AI tools into portfolio companies at scale, signaling a new distribution model through financial sponsors. Click here
+- Hermeus raises $350 million at a $1 billion valuation to build hypersonic unmanned aircraft. The funding reflects rising investment in AI-enabled defense systems and autonomous military platforms. Click here
+- Xoople raised $130 million in Series B and partnered with L3Harris on spacecraft sensors. The funding supports the development of geospatial AI and data infrastructure. Click here
+- Patlytics raises $40 million Series B to scale AI for patent workflows. The platform automates the full IP lifecycle, from drafting to litigation, as law firms adopt domain-specific AI for high-stakes legal work. Click here
+Research
+- Anthropic previewed Mythos under a limited-access cybersecurity initiative. The model is being tested with select partners rather than broadly released. Click here
+- OpenAI is developing a restricted-release cybersecurity AI product for select partners. Access is being limited to controlled deployments. Click here
+- OpenAI launched a Safety Fellowship to fund external research on AI safety and alignment. The program supports independent work on advanced system risks.Click here
+Policy
+- OpenAI published “Industrial Policy for the Intelligence Age.” The proposal outlines frameworks, including public investment funds and taxation approaches. Click here
+- China proposes new rules targeting AI “virtual humans” and biometric deepfakes. The draft mandates consent and labeling for AI-generated personas and bans the use of synthetic identities to bypass facial or voice recognition systems. Click here
+- OpenAI released a Child Safety Blueprint to prevent AI-enabled abuse. The framework includes detection, reporting, and system design guidelines. Click here
+- White House pressures GOP states to weaken AI regulation efforts. The administration is intervening in state-level AI bills, signaling growing federal influence over how AI rules are shaped across the U.S. Click here
+Global AI Strategy
+- Japan is deploying physical AI systems to address labor shortages. The rollout moves robotics and automation into real-world operations. Click here
+- OpenAI pauses UK “Stargate” data center project citing energy costs and regulation. The delay raises concerns around sovereign compute ambitions and highlights infrastructure constraints slowing AI deployment in Europe. Click here
+- TikTok is building a €1 billion AI data center in Finland as part of a broader European infrastructure expansion. The facility will add up to 128MW of capacity and support local storage of European user data. Click here
+Talent Signals
+Each week, we spotlight key roles tied to the themes shaping this week’s AI headlines, connecting talent to the companies driving the news.
+- @Clay builds an AI-powered platform that helps teams find, enrich, and act on data to drive outbound sales and growth workflows. As go-to-market teams adopt AI to automate research and personalization at scale, Clay is expanding across engineering, product, and go-to-market roles. Open roles are listed on its careers page. Click here
+- @Numeral builds AI-powered finance infrastructure that helps companies automate accounts receivable, cash collection, and revenue workflows. As finance teams move from manual processes to AI-driven operations, Numeral is expanding across engineering, product, and go-to-market roles. Open roles are listed on its careers page. Click here
+- @Exaforce builds AI-driven security systems designed to detect, investigate, and respond to threats across complex enterprise environments. As organizations adopt AI and expand their attack surface, Exaforce focuses on automating security operations and improving signals across large-scale data. Open roles are listed on its careers page. Click here
+You can see all the opportunities at Mayfield-backed AI companies here, and across the broader ecosystem here.
+Social Signals
+The most important conversations in AI are unfolding across social media, where top voices are shaping the next wave of signals and strategy. Here are some of the top social signals and their takes from the past week.
+- Alexandr Wang (Click here) — “Muse Spark is a natively multimodal reasoning model with support for tool use, visual chain of thought, and multi-agent orchestration. We’re also releasing contemplating mode, which orchestrates multiple agents that reason in parallel. Meta AI now handles quick answers and deep reasoning with instant and thinking modes.” Wang outlines several key components behind Meta’s new model, including multimodal reasoning, parallel agent orchestration, and distinct modes for speed versus depth.
+- Oguz Erkan (Click here) — “AWS CEO said all Anthropic models out today were trained on Trainium. Trainium 2 has been sold out, Trainium 3 is almost completely subscribed, and a part of Trainium 4 is already reserved. Chip division is now at a $20bn annual run rate.” Erkan surfaces comments from Amazon leadership pointing to surging demand for its in-house AI chips and deep integration with major model providers like Anthropic. The takeaway is that custom silicon is becoming a core strategic layer, with capacity constraints and supply commitments emerging as key drivers of competitive advantage in AI infrastructure.
+- Andrej Karpathy (Click here) — “There is a growing gap in the understanding of AI capability. A lot of people tried the free tier and allowed it to inform their views, but these don’t reflect the latest state-of-the-art models. Even with the best models, capabilities are very ‘peaky’ in highly technical areas. You can watch them melt programming problems that would normally take days or weeks.” In a post viewed 2.8M+ times, Karpathy explains why perceptions of AI are diverging, with casual users seeing limited progress while technical users are experiencing dramatic gains in coding, math, and research. He attributes this to where models are improving fastest, in domains with clear feedback loops and strong economic value, creating a widening gap between everyday use and frontier capability.

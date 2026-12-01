@@ -1,0 +1,49 @@
+How to Use HubSpot + ChatGPT to Automate Outreach
+July 29, 2025
+If you're looking to turn conversations into customers without adding headcount, this guide shows exactly how to use this stack to build intelligent outreach, prospect smarter, and convert faster.
+By Vourneen Taylor, founder of aboutinbound.com, & Caragh Kennedy, Head of East Coast Partnerships at HubSpot for Startups
+For Techstars Founders & Early-Stage Teams
+In today’s fast-moving startup world, founders don’t just need to move fast — they need to move smart. The most effective founders are streamlining sales, automating outreach, and personalizing at scale. That’s where the HubSpot + ChatGPT integration becomes a serious competitive edge.
+If you're looking to turn conversations into customers without adding headcount, this guide shows exactly how to use this stack to build intelligent outreach, prospect smarter, and convert faster.
+Why HubSpot + ChatGPT?
+This is more than a cool integration — it’s a performance engine.
+What you can do:
+- CRM-Aware Prompting: Pull live contact and deal data from HubSpot into ChatGPT to generate personalized, contextual messaging.
+- No-Code Automation: Export contacts and launch campaigns without Zapier — use Sheets or CSV to start fast.
+- Performance Feedback Loops: Analyze open/click/reply rates to continuously improve your messaging.
+- Personalization at Scale: Tailor by title, pain point, last touch — and track behavior with smart tagging.
+- Safe & Secure: The ChatGPT plugin is read-only, so your CRM stays clean and protected.
+Real-World Use Case: Techstars SaaS Startup
+Campaign: Post-Demo Day Outreach
+Stack: HubSpot CRM + ChatGPT + Google Sheets
+Target: 87 investor contacts
+Steps Taken:
+- Exported contacts from HubSpot to Google Sheets
+- Used ChatGPT with dynamic prompts to generate 3-part email sequence
+- Loaded emails into HubSpot Sequences
+- Tagged contacts: TechstarsDemoDay2025
+- Triggered automated follow-up workflows
+Results:
+- 52% open rate
+- 21% reply rate
+- 14% call booking rate
+No SDRs. Just a smarter, faster outreach engine.
+Prompt Library Highlights
+Use these templates to generate effective outreach instantly:
+- Cold Outreach “Write a first-touch email to {{firstName}}, a {{jobTitle}} at {{company}}. Focus on how our product helps {{industry}} teams move faster.”
+- Follow-Up “Write a follow-up email referencing our last message. Include a case study that addresses {{commonPainPoint}}.”
+- Post-Event Nurture “Draft an email for someone we met at Techstars Demo Day. Mention the event and invite them to a tailored demo.”
+Advanced Workflows You Can Build in HubSpot
+- Add ChatGPT-generated content into HubSpot Sequences
+- Trigger actions based on email activity (clicks, opens, replies)
+- Re-score leads based on engagement
+- Use tags like TechstarsChicago2025, InterestedInDemo, HighEngagementLead to segment and route automatically
+Get Started — Built for Founders
+You don’t need to hire a team of SDRs. You need a system that scales.
+✅ Launch outbound with less effort
+✅ Personalize without spending hours
+✅ Improve performance with real data
+✅ Build trust, faster
+→ Sign up for HubSpot for Startups
+Connect ChatGPT to your outreach
+Let your 21% reply rate be the floor — not the ceiling.

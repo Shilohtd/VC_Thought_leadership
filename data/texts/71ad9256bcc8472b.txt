@@ -1,0 +1,112 @@
+6 Trends Redefining GTM Teams: How organizations are rethinking roles, workflows, and leadership in the age of AI
+AI isn’t just changing sales and marketing tools – it’s reshaping GTM teams from the inside out. At Sapphire Ventures, we’ve spoken with dozens of founders, operators and AI-native companies. Here are six key themes we believe are shaping the future of GTM:
+1. Rise of Strategic Generalists: Hybrid Thinkers Win
+- Yesterday’s “best-in-class”: Specialized roles dominated hiring.
+- Today’s new standard: Versatile leaders who blend strategic thinking, technical AI fluency, and curiosity with urgency and thoughtfulness are pulling ahead. Rapidly experimenting with AI to fill capability gaps, automate repetitive tasks, and free up teams for higher-order problem-solving isn’t just valuable, it’s essential.
+- What this means for you: Roles like GTM Engineers, AI Strategy Leads, and Workflow Architects are sometimes replacing traditional specialist roles like SDRs and growth marketers. Teams must proactively recruit and cultivate these versatile profiles to maintain competitiveness.
+So how exactly do companies leverage these strategic generalists effectively? It all starts with intentional organizational design. 
+                            
+                        
+                                                            
+                                    2. Flatter = Faster: AI Breaks Org Boundaries & Hierarchies
+- Yesterday: Rigid, static org structures with clearly defined roles was the norm.
+- Today: Flexible, experiment-driven teams empowered by AI thrive.
+- What this means for you: Organizations that create cross-functional units – think GTM Ops Pods or AI Deployment Squads – will outpace traditional hierarchies. Empowering hybrid teams with the autonomy to experiment quickly and fail responsibly (as needed) is essential. As Davide Grieco, Head of Growth at Clay calls out “Orgs with siloes (sales vs. marketing, for example) will be unable to move as fast as others.” But clarifies that “I don’t think the split between sales, SDR, marketing, PMM, etc. will disappear…. This is because real enterprise sales is and will remain relationship-based (you can’t automate going to dinner with a CFO).” So true, although, I am terrified for the day that this might happen… 😳
+                            
+                        
+                                                            
+                                    
+                                        Marketing Ops and Engineering roles must evolve from ticket-takers to technical GTM Engineers, or risk being automated. Data teams must shift from pulling dashboards to delivering insights, or get replaced by AI that does it faster. Any role whose moat is simply “knowing how to code” is at risk. AI is democratizing technical skills — and the future belongs to those who can pair coding fluency with real business acumen.                                    
+                                            
+                                                                                                    
+                                                
+                                                
+                                                                                                            
+                                                            Davide Grieco                                                        
+                                                    
+                                                                                                             Head of Growth, Clay                                                                                                    
+                                                                                            
+                                                                                    
+                                                                    
+                                
+                            
+                        
+                                                            
+                                    Of course, every team needs its power players and right now, research/engineering and sales are top of mind in this AI era.
+3. Engineering & Sales: Ground Zero for AI Transformation
+- Yesterday: Engineering and Sales were separate worlds.
+- Today: Tools like Clay uniquely bridge these worlds, empowering GTM Engineers to blend prospecting with workflow automation seamlessly. A few leading AI tools for prospecting include Clay, Qualified, Jeeva, Nooks, Smartlead, and RelevanceAI. Beyond prospecting: Attention automates CRM updates and follow-ups using AI agents. AI-native CRMs like Attio, Day.ai, and Clarify can take the prospecting functionality and orchestrate complex workflows entirely. Teams are getting creative and showcasing their innovation – using Clay with workflow automation (n8n) and app builders (Lovable) to instantly create tailored experiences for prospects.
+- What this means for you: Companies optimizing these functions for AI-first workflows gain a significant lead. Future org designs will prioritize these core areas and let innovation ripple outward.
+To keep your teams sharp and ahead of the curve, constant learning and adaptability is key. 
+                            
+                        
+                                                            
+                                    4. Skills over Experience, Intangibles over Pedigree
+- Yesterday: Pedigree and past experience dictated hiring and promotions.
+- Today: Ongoing learning infrastructure and adaptability matter more. Transferable skillsets are vital. And Davide adds “the right transferable skillset (e.g. problem solving, data analysis) will increasingly become more appealing vs. just “having done the same job before”. 
+- What this means for you: Cohort-based AI training programs (like GTM Engineering Schools) will become essential leadership development pipelines. Companies investing in continuous, project-based learning tools might just nurture the most adaptive and effective teams.
+But what good is learning without execution? This is where mastering your workflows comes in.
+                            
+                        
+                                                            
+                                    
+                                        Yesterday’s hard-wired workflows were fragile and hard to implement. With new AI-based workflows and Agents, Marketing teams can simply describe what they want Agents to do and let the models figure out the logic. This leads to much higher velocity in experimentation, and opens the door to mass personalization of campaigns.                                    
+                                            
+                                                                                                    
+                                                
+                                                
+                                                                                                            
+                                                            Matt Kixmoeller                                                        
+                                                    
+                                                                                                            CMO, Glean                                                                                                    
+                                                                                            
+                                                                                    
+                                                                    
+                                
+                            
+                        
+                                                            
+                                    5. Workflow Mastery is the New Strategic Advantage
+- Yesterday: Teams focused on mastering individual tools.
+- Today: Orchestration of integrated workflows across teams delivers exponential AI leverage.
+- What this means for you: Top GTM teams prioritize stack fluency. They quickly build internal tools with Retool, gain instant insights with Glean, automate workflows with Clay, optimize deal insights via Clari, and accelerate training with AI-powered platforms like FullyRamped. These teams aren’t just tool users – they are masters of integration. Tools like Clay, Relevance AI, and Zapier are becoming the standard toolkit. Comfortability learning and understanding how these tools, working together, can 10x output will be a game changer. 
+Still, not all companies are embracing AI equally, and this divide is growing. 
+6. The AI Execution Gap is Widening
+- Yesterday: Incremental integration of AI was sufficient.
+- Today: There is a stark divergence between AI-native companies and those retrofitting AI into legacy frameworks.
+- What this means for you: Talent, capital, and customers increasingly favor companies demonstrating AI operational leverage – not merely using AI tools, but structured specifically to scale and leverage AI capabilities, natively.
+- The Caveat is some companies are over-indexing on AI just to show they are “AI-first”. We’ve seen too many companies start with a product and force a workflow; instead, perhaps start with a defined problem/pain point and figure out which tools directly and specifically address the needs that will move the needle forward and truly impact your business.
+                            
+                        
+                                                            
+                                    Why are some teams pulling ahead?
+Everyone has access to the same AI tools at roughly the same time. So, the question our team asks is, why are some teams surging ahead?
+Our conversations revealed a critical differentiator: proactive leadership. The teams excelling in AI adoption are guided by CEOs, managers, and leaders who incentivize experimentation, embed tool adoption into KPIs, and encourage a culture of curiosity. This management-driven approach significantly accelerates team readiness and effectiveness.
+Encourage curiosity, celebrate experimentation, and create an environment where teams feel safe testing new AI-driven ideas – even when they fail fast, but responsibly.
+                            
+                        
+                                                            
+                                    
+                                
+                                    Looking Ahead
+At Sapphire Ventures, our goal isn’t to boil the ocean. Instead, we strive to help our CEOs and leadership teams move decisively through uncertainty, arming them with practical insights and frameworks that foster a defensible competitive edge.
+We believe AI is reshaping the GTM “playbook” (if we can even say that anymore…🙈). Leaders who embrace strategic generalists, prioritize adaptive learning, redesign organizations for agility, and master workflow orchestration will be poised to win.
+One final note we’ll leave off on is that while the AI landscape will continue evolving rapidly, one thing remains constant: genuine human connection and relationships are irreplaceable. At the heart of every technological advancement, it’s ultimately people who drive success.
+And with that, we’d love to hear from you – how is your organization preparing your teams for the AI-first future?
+Note: We’re explorers, not fortune-tellers, learning alongside you 🙂 The insights here are reflections and ideas based on our ongoing conversations and experiences. While we don’t claim certainty about where the AI wave will take us, we find these trends fascinating and thought you might too.
+                            
+                        
+                                                            
+                                                                            
+                                            
+                                                Sign up for our newsletter                                            
+                                        
+                                    
+                            
+                                            
+                    
+                                            
+                            
+                                Legal disclaimer
+                            
+                                This article is for informational purposes only. Nothing presented within this article is intended to constitute investment advice, and under no circumstances should any information provided herein be used or considered as an offer to sell or a solicitation of an offer to buy an interest in any investment fund managed by Sapphire Ventures, LLC (“Sapphire”). Information provided reflects Sapphires’ views as of a time, whereby such views are subject to change at any point and Sapphire shall not be obligated to provide notice of any change. Nothing contained in this article may be relied upon as a guarantee or assurance as to the future success of any particular company. Past performance is not indicative of future results.

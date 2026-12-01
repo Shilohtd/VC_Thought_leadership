@@ -1,0 +1,5 @@
+TFX Capital is thrilled to announce that SkyFi unveiled an artificial intelligence navigator Aug. 26 for its geospatial and analytics software.
+With the AI navigator, called Rowan, users can search among the datasets of SkyFi partners by saying, “Find optical imagery of the Detour Lake mining operation from the past five years” or “Show me the progress of the Texas Gigafactory over the past three months.”
+“Our customers measure success in how fast they get to an answer,” SkyFi CEO Luke Fischer said in the news release. “Rowan takes the question and returns an answer grounded in Earth observation data, in the time it takes to ask it.”
+In July, SkyFi announced the release of a model context protocol to enable customers to use Claude, ChatGPT and other AI agents to search its geospatial imagery archives, task satellites, place recurring orders and run analytics.
+Rather than operating its own constellation, SkyFi’s aggregates data from more than 300 imagery and analytic sources. Partners include Vantor, Planet, Iceye and Synspective.
