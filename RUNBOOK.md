@@ -21,7 +21,7 @@ Window: from the previous run's end date (newest `built` in site/meta.json) to t
 - data/sources.json: each member's channels (feeds, sitemaps, Substack, Medium, beehiiv, YouTube, podcast links), from collect/discover.py.
 - data/raw/*.jsonl: raw items per channel. data/raw/pages/: page cache. data/texts/<id>.txt: extracted text.
 - data/corpus.jsonl: merged, categorized items (classify.py). data/reviews.jsonl: stance and market-call judgments (step 5). data/review_queue.jsonl: items still needing one.
-- config/nvca_positions.json: NVCA's positions by issue (from nvca.org issue pages) with matching patterns, plus market-call patterns. config/aliases.csv, exclude.csv, corporate.csv, press_queries.csv: name handling.
+- config/nvca_positions.json: NVCA's positions by issue (from nvca.org issue pages) with matching patterns, plus market-call patterns. config/aliases.csv, exclude.csv, corporate.csv (corporate parents: keep only venture-arm items), press_queries.csv (search phrases for ambiguous names), policy_names.csv (exact organization names required before a comment or testimony counts for an ambiguous name): name handling. Every new namesake you find goes into one of these.
 - x_intake/: CSVs of posts on X gathered outside the pipeline (collect/x_import.py documents the columns).
 - site/: index.html (the page), items.json and meta.json (built by build_site.py).
 
@@ -32,7 +32,8 @@ Window: from the previous run's end date (newest `built` in site/meta.json) to t
    - `python3 collect/firm_content.py START END --max-per-firm 150`
    - `python3 collect/press.py START END`
    - `python3 collect/podcasts.py START END`
-   - `python3 collect/policy.py START END` (set DATA_GOV_KEY to include regulations.gov comments and congressional testimony)
+   - `python3 collect/policy.py START END --sec-only` (SEC comment files)
+   - with DATA_GOV_KEY set: `python3 collect/policy.py START END --federal-only regs` and `... --federal-only hearings` (regulations.gov comments; congressional witnesses for the current Congress, 119th through 2026: change the Congress number in hearings() in January 2027)
    - `python3 collect/x_import.py` (if x_intake/ has new files)
    Press takes about 20 minutes per month of window; run collectors in parallel.
 4. `python3 classify.py`, then `python3 collect/pickup.py`, then `python3 classify.py` again.

@@ -111,6 +111,7 @@ def regs_gov(ws, we, pats):
     out = []
     for firm, rx in pats:
         name = re.sub(r"\s*\(.*?\)", "", firm)
+        print("regs.gov", firm, len(out), flush=True) if pats.index((firm, rx)) % 50 == 0 else None
         q = urllib.parse.urlencode({"filter[searchTerm]": f'"{name}"', "filter[postedDate][ge]": str(ws), "filter[postedDate][le]": str(we), "page[size]": 50, "api_key": KEY})
         try:
             _, body = get("https://api.regulations.gov/v4/comments?" + q, min_gap=4.0)
@@ -142,12 +143,18 @@ def hearings(ws, we, pats):
             ms = json.loads(body).get("committeeMeetings", [])
             if not ms:
                 break
-            for m in ms:
+            from concurrent.futures import ThreadPoolExecutor
+
+            def detail(m):
                 try:
-                    _, b2 = get(m["url"] + ("&" if "?" in m["url"] else "?") + f"api_key={KEY}&format=json", min_gap=1.0)
-                    mt = json.loads(b2).get("committeeMeeting", {})
+                    _, b2 = get(m["url"] + ("&" if "?" in m["url"] else "?") + f"api_key={KEY}&format=json", min_gap=1.0, lane=str(hash(m["url"]) % 3))
+                    return json.loads(b2).get("committeeMeeting", {})
                 except Exception:
-                    continue
+                    return None
+            with ThreadPoolExecutor(3) as ex:
+                details = [x for x in ex.map(detail, ms) if x]
+            print(f"{chamber} meetings {offset}+{len(ms)}: {len(out)} member witnesses so far", flush=True)
+            for mt in details:
                 d = to_date(mt.get("date"))
                 if not d or not (ws <= d <= we):
                     continue
@@ -167,7 +174,11 @@ def main():
     if "--federal-only" in sys.argv:
         out2 = os.path.join(RAW, "policy_federal_items.jsonl")
         rows = {r["id"]: r for r in load_jsonl(out2)}
-        for c in regs_gov(ws, we, pats) + hearings(ws, we, pats):
+        part = sys.argv[sys.argv.index("--federal-only") + 1] if len(sys.argv) > sys.argv.index("--federal-only") + 1 else "both"
+        out2 = os.path.join(RAW, f"policy_federal_{part}_items.jsonl")
+        rows = {r["id"]: r for r in load_jsonl(out2)}
+        found = (regs_gov(ws, we, pats) if part in ("regs", "both") else []) + (hearings(ws, we, pats) if part in ("hearings", "both") else [])
+        for c in found:
             iid = item_id(c["url"] + c["firm"])
             rows.setdefault(iid, {"id": iid, "firm": c["firm"], "channel": "policy", "subtype": c["type"], "url": c["url"], "date": str(c["date"]),
                                   "title": c.get("title") or c["name"], "author": c["name"], "outlet": c.get("agency") or c.get("committee", ""), "words": 0,
@@ -194,7 +205,11 @@ def main():
                 hits += 1
         print(f"{f['file']}: {len(cs)} comments in window, {hits} member letters", flush=True)
     if KEY and "--sec-only" not in sys.argv:
-        for c in regs_gov(ws, we, pats) + hearings(ws, we, pats):
+        part = sys.argv[sys.argv.index("--federal-only") + 1] if len(sys.argv) > sys.argv.index("--federal-only") + 1 else "both"
+        out2 = os.path.join(RAW, f"policy_federal_{part}_items.jsonl")
+        rows = {r["id"]: r for r in load_jsonl(out2)}
+        found = (regs_gov(ws, we, pats) if part in ("regs", "both") else []) + (hearings(ws, we, pats) if part in ("hearings", "both") else [])
+        for c in found:
             iid = item_id(c["url"] + c["firm"])
             rows.setdefault(iid, {"id": iid, "firm": c["firm"], "channel": "policy", "subtype": c["type"], "url": c["url"], "date": str(c["date"]),
                                   "title": c.get("title") or c["name"], "author": c["name"], "outlet": c.get("agency") or c.get("committee", ""), "words": 0})

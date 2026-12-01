@@ -1,0 +1,17 @@
+firm,required
+Paradigm,"Paradigm Operations|DEF, Paradigm|Paradigm, Solana|Jump Crypto, Paradigm"
+Revolution,Revolution LLC
+Wing,Wing Venture|Wing VC
+Foundry,Foundry Group|Foundry VC
+Matrix,Matrix Partners|Matrix VC
+PROOF,PROOF\.vc|Proof Ventures
+Benchmark,Benchmark Capital
+ZEA,ZEA Capital
+Kickstart,Kickstart Fund
+Headline,Headline VC
+GV,Google Ventures|\bGV\b
+CRV,Charles River Ventures|\bCRV\b(?! RPO)
+Cancer Fund,^(?:Comment from )?Cancer Fund
+WARF,\bWARF\b|Wisconsin Alumni Research Foundation
+Everest Group,Everest CPI|EverestCPI
+Redwood Collective,(?!x)x

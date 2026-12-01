@@ -120,7 +120,7 @@ for _n, _fs in PEOPLE.items():
 def main():
     tier = {m["firm"]: ("Top 25%" if m.get("top25") == "Y" else "Other") for m in members()}
     raw = []
-    for f in ("firm_items", "press_items", "podcast_items", "policy_items", "policy_federal_items", "x_items"):
+    for f in ("firm_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items"):
         raw += load_jsonl(os.path.join(RAW, f + ".jsonl"))
     reviews = {r["id"]: r for r in load_jsonl(os.path.join(DATA, "reviews.jsonl"))}
     pk_path = os.path.join(RAW, "pickup.json")
@@ -146,8 +146,15 @@ def main():
 
     import csv
     corp = {x["firm"]: re.compile(x["keep_pattern"], re.I) for x in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config", "corporate.csv")))}
+    pnames = {x["firm"]: re.compile(x["required"]) for x in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config", "policy_names.csv")))}
     out, queue = [], []
     for r in by_id.values():
+        if r["channel"] == "policy":
+            f0, who = r["firms"][0], (r.get("author", "") + " " + r.get("title", ""))
+            if f0 in pnames and not pnames[f0].search(who):
+                continue  # namesake (a person or company sharing the name)
+            if corp.get(f0) and not corp[f0].search(who):
+                continue  # the corporate parent, not its venture arm
         if r["channel"] == "podcast" and r.get("subtype") in ("firm show", "video") and corp.get(r["firms"][0]) and \
                 not corp[r["firms"][0]].search(r.get("show", "") + " " + r.get("title", "")):
             continue  # shows that merely mention a corporate parent are not its venture arm's
@@ -221,7 +228,7 @@ def main():
         rev = reviews.get(r["id"], {})
         pickup = len(story.get(norm(title)[:120], ())) if r["channel"] == "press" else pickups.get(r["id"], {}).get("n", 0)
         stance = rev.get("stance", {})  # {issue_id: "supports NVCA" | "breaks with NVCA" | "mixed" | "neutral"}
-        policy_relevant = bool(issues) and voice == "Member"
+        policy_relevant = (bool(issues) and voice == "Member") or r["channel"] == "policy"
         highlights = []
         if any(v == "supports NVCA" for v in stance.values()):
             highlights.append("Supports NVCA position")

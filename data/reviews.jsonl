@@ -173,3 +173,7 @@
 {"id": "391bbf8fecb05d4f", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
 {"id": "4a905f4f53710879", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
 {"id": "ca07ca4c2dc44b29", "stance": {}, "reviewed": "2026-12-01", "market_call": false}
+{"id": "36564e8dec6cfd73", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "a6a9835eda23042a", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
+{"id": "545bbef78b6052df", "stance": {"ai_preempt": "not assessed"}, "market_call": null, "reviewed": "2026-12-01", "summary": "a16z response to the FTC and DOJ request for comment on updated guidance for business collaborations among competitors (attachment not readable from here)."}
+{"id": "68f9ae57c73f40c3", "stance": {"ai_preempt": "not assessed"}, "market_call": null, "reviewed": "2026-12-01", "summary": "General Catalyst's Marc Bhargava testified to House Energy and Commerce at its May 2025 hearing on AI regulation and U.S. leadership."}

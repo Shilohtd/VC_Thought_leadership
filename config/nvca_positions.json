@@ -121,7 +121,7 @@
     "(semi-?annual|semiannual) reporting",
     "IPO (reform|on-ramp)",
     "(?-i:JOBS Act)",
-    "SEC.{0,40}(rule|reform|proposal|rulemaking)",
+    "(?-i:\\bSEC\\b)('s)? .{0,40}(rule|reform|proposal|rulemaking)",
     "going public (is|has become) (too )?(costly|expensive|hard|burdensome)"
    ]
   },

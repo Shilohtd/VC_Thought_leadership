@@ -20,7 +20,8 @@ OUT = os.path.join(RAW, "pickup.json")
 def count(item, own):
     t = re.sub(r"[\"“”]", "", item["title"]).strip()
     d = date.fromisoformat(item["date"])
-    q = f'"{t}" after:{d - timedelta(days=1)} before:{min(d + timedelta(days=120), date.today() + timedelta(days=1))}'
+    firm = re.sub(r"\s*\(.*?\)", "", item["firms"][0]).strip()
+    q = f'"{t}" "{firm}" after:{d - timedelta(days=1)} before:{min(d + timedelta(days=120), date.today() + timedelta(days=1))}'
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
     _, body = get(url, min_gap=2.0, lane=str(hash(item["id"]) % 3))
     outlets = set()
@@ -46,7 +47,9 @@ def main():
             continue
         prev = done.get(r["id"])
         age = (date.today() - date.fromisoformat(r["date"])).days
-        if prev and (age > 120 or (date.today() - date.fromisoformat(prev["checked"])).days < recheck):
+        if prev and prev.get("q") != 2:
+            pass  # recheck items counted before the firm name was added to the query
+        elif prev and (age > 120 or (date.today() - date.fromisoformat(prev["checked"])).days < recheck):
             continue
         todo.append(r)
     print(len(todo), "pieces to check", flush=True)
@@ -60,7 +63,7 @@ def main():
     with ThreadPoolExecutor(3) as ex:
         for i, (iid, outlets) in enumerate(ex.map(one, todo)):
             if outlets is not None:
-                done[iid] = {"n": len(outlets), "outlets": outlets[:20], "checked": str(date.today())}
+                done[iid] = {"n": len(outlets), "outlets": outlets[:20], "checked": str(date.today()), "q": 2}
             if i % 100 == 0:
                 json.dump(done, open(OUT, "w"))
                 print(i, flush=True)
