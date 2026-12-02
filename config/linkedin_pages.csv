@@ -1,101 +1,189 @@
 firm,linkedin_url,note,per_page
-500 Global,https://www.linkedin.com/company/500global,,150
-5AM Ventures,https://www.linkedin.com/company/5amventures,,
-Accel,https://www.linkedin.com/company/accel-vc,,
-Adams Street Partners,https://www.linkedin.com/company/adams-street-partners,,
+1st Course Capital,,no company page found,
+500 Global,https://www.linkedin.com/company/500global,,75
+5AM Ventures,https://www.linkedin.com/company/5amventures,,10
+82VS,https://www.linkedin.com/company/82vs,,10
+Acario Innovation,https://www.linkedin.com/company/acario,,10
+Accel,https://www.linkedin.com/company/accel-vc,,20
+Activate Venture Partners,,no company page found,
+Adams Street Partners,https://www.linkedin.com/company/adams-street-partners,,15
+Akkadian Ventures,https://www.linkedin.com/company/akkadian-ventures,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+All Seasons Capital Management,https://www.linkedin.com/company/all-seasons-capital-management,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+AlleyCorp,https://www.linkedin.com/company/alleycorp,"page matched by name, not linked from the firm site",15
+Alphaket Capital,,no company page found,
 Amazon,,parent page only; skipped,
-Amplify Partners,https://www.linkedin.com/company/amplify-partners,,
-Andreessen Horowitz,https://www.linkedin.com/company/a16z,,150
-ARCH Venture Partners,https://www.linkedin.com/company/arch-venture-partners,,
-Atlas Venture,https://www.linkedin.com/company/atlas-venture,,
-B Capital,https://www.linkedin.com/company/b-capital-group,,
-Bain Capital Ventures,https://www.linkedin.com/company/bain-capital-ventures,,
-Battery Ventures,https://www.linkedin.com/company/battery-ventures,,
-Benchmark,https://www.linkedin.com/company/benchmark-capital,,
-Bessemer Venture Partners,https://www.linkedin.com/company/bessemer-venture-partners,,150
-Breakthrough Energy Ventures,https://www.linkedin.com/company/breakthrough-energy,shared Breakthrough Energy page,
-Canaan Partners,https://www.linkedin.com/company/canaan-partners,,
-CapitalG,https://www.linkedin.com/company/capitalg,,
+Amplify Partners,https://www.linkedin.com/company/amplify-partners,,15
+Andreessen Horowitz,https://www.linkedin.com/company/a16z,,75
+Arboretum Ventures,https://www.linkedin.com/company/arboretum-ventures,,10
+ARCH Venture Partners,https://www.linkedin.com/company/arch-venture-partners,,10
+Asset Management Company,,name-only match is ambiguous; needs a page URL,
+Atlas Venture,https://www.linkedin.com/company/atlas-venture,,10
+B Capital,https://www.linkedin.com/company/b-capital-group,,10
+Bain Capital Ventures,https://www.linkedin.com/company/bain-capital-ventures,,10
+Ballistic Ventures,https://www.linkedin.com/company/ballistic-ventures,,15
+Battery Ventures,https://www.linkedin.com/company/battery-ventures,,15
+BayMed Venture Partners,,no company page found,
+Ben Franklin Technology Partners,https://www.linkedin.com/company/ben-franklin-technology-partners,,15
+Benchmark,https://www.linkedin.com/company/benchmark-capital,,10
+Bessemer Venture Partners,https://www.linkedin.com/company/bessemer-venture-partners,,75
+Black Opal Ventures,https://www.linkedin.com/company/black-opal-ventures,,15
+Breakthrough Energy Ventures,https://www.linkedin.com/company/breakthrough-energy,shared Breakthrough Energy page,15
+Canaan Partners,https://www.linkedin.com/company/canaan-partners,,10
+Cancer Fund,,no company page found,
+Capital Eleven,https://www.linkedin.com/company/capital-eleven,,10
+CapitalG,https://www.linkedin.com/company/capitalg,,10
+CareQuest Innovation Partners,https://www.linkedin.com/company/carequest-innovation-partners,,15
+Catalyst Health Ventures,https://www.linkedin.com/company/catalyst-health-ventures,,15
+CatchLight Capital Partners,,no company page found,
+Centana Growth Partners,https://www.linkedin.com/company/centana-growth-partners,,15
 Citi Ventures,,no company page found,
-Comcast Ventures,https://www.linkedin.com/company/comcast-ventures,,
-Costanoa Ventures,https://www.linkedin.com/company/costanoa-ventures,,
-Craft Ventures,https://www.linkedin.com/company/craft-ventures,,
-CRV,https://www.linkedin.com/company/crvvc,,
-CVS Health Ventures,https://www.linkedin.com/company/cvs-health-ventures,,
-DCVC,https://www.linkedin.com/company/data-collective,,
-Deerfield Management Company,https://www.linkedin.com/company/deerfield-management,,
-Dell Technologies Capital,https://www.linkedin.com/company/delltechcapital,,
-Drive Capital,https://www.linkedin.com/company/drivecapital,,
-Emergence Capital Partners,https://www.linkedin.com/company/emergence-capital-partners,,
-F-Prime Capital Partners,https://www.linkedin.com/company/f-prime-capital-partners,,
-Felicis Ventures,https://www.linkedin.com/company/felicis-ventures,,
+Clarevia Ventures,https://www.linkedin.com/company/clarevia,,15
+Columbia Capital,https://www.linkedin.com/company/columbia-capital,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+Comcast Ventures,https://www.linkedin.com/company/comcast-ventures,,15
+Connecticut Innovations,https://www.linkedin.com/company/connecticut-innovations,,15
+Context Ventures,https://www.linkedin.com/company/context-ventures,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+Copper Sky Capital,,no company page found,
+Costanoa Ventures,https://www.linkedin.com/company/costanoa-ventures,,15
+Craft Ventures,https://www.linkedin.com/company/craft-ventures,,15
+Cross Creek Advisors,,no company page found,
+CRV,https://www.linkedin.com/company/crvvc,,15
+CVS Health Ventures,https://www.linkedin.com/company/cvs-health-ventures,,10
+DCVC,https://www.linkedin.com/company/data-collective,,30
+Deerfield Management Company,https://www.linkedin.com/company/deerfield-management,,30
+Dell Technologies Capital,https://www.linkedin.com/company/delltechcapital,,15
+Detroit Venture Partners,https://www.linkedin.com/company/detroit-venture-partners,"page matched by name, not linked from the firm site",10
+DigitalDx Ventures,,no company page found,
+Drive Capital,https://www.linkedin.com/company/drivecapital,,10
+Echo Health Ventures,https://www.linkedin.com/company/echo-health-ventures,no public activity on the page as of 2026-12-02,10
+Elm Street Ventures,https://www.linkedin.com/company/elm-street-ventures,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+Emergence Capital Partners,https://www.linkedin.com/company/emergence-capital-partners,,25
+Epidarex Capital,https://www.linkedin.com/company/epidarex-capital,,10
+Eudemian Ventures,https://www.linkedin.com/company/eudemian-ventures-llc,no public activity on the page as of 2026-12-02,10
+Evans Capital,,no company page found,
+Everest Group,,name-only match is ambiguous; needs a page URL,
+F-Prime Capital Partners,https://www.linkedin.com/company/f-prime-capital-partners,,15
+Felicis Ventures,https://www.linkedin.com/company/felicis-ventures,,30
 Fidelity Investments,,parent page only; skipped,
-First Round Capital,https://www.linkedin.com/company/first-round-capital,,
-Flare Capital Partners,https://www.linkedin.com/company/flare-capital-partners,,
-Forerunner Ventures,https://www.linkedin.com/company/forerunner-ventures,,
-Foundation Capital,https://www.linkedin.com/company/foundation-capital,,
-General Catalyst,https://www.linkedin.com/company/general-catalyst,,
-Greycroft,https://www.linkedin.com/company/greycroft-partners,,
-GV,https://www.linkedin.com/company/gvteam,,
-Headline,https://www.linkedin.com/company/headlinevc,,
-ICONIQ,https://www.linkedin.com/company/iconiq-capital-llc,,
-Illumina Ventures,https://www.linkedin.com/company/illumina-ventures,,
-In-Q-Tel Inc.,https://www.linkedin.com/company/in-q-tel,,
-Initialized Capital,https://www.linkedin.com/company/initialized-capital,,
-Insight Partners,https://www.linkedin.com/company/insight--partners,,
-Intel Capital,https://www.linkedin.com/company/intelcapital,,
-IVP,https://www.linkedin.com/company/ivpvc,,
-JMI Equity,https://www.linkedin.com/company/jmi-equity,,
-Johnson & Johnson Innovation – JJDC,https://www.linkedin.com/company/jnjinnovation,,
-Kleiner Perkins,https://www.linkedin.com/company/kleinerperkins,,
-Lerer Hippeau Ventures,https://www.linkedin.com/company/lerer-hippeau-ventures,,
-Lightspeed Venture Partners,https://www.linkedin.com/company/lightspeed-venture-partners,,150
+First Round Capital,https://www.linkedin.com/company/first-round-capital,,20
+Flare Capital Partners,https://www.linkedin.com/company/flare-capital-partners,,15
+Forerunner Ventures,https://www.linkedin.com/company/forerunner-ventures,,10
+Foundation Capital,https://www.linkedin.com/company/foundation-capital,,30
+FOVC,https://www.linkedin.com/company/fovc,,10
+Frist Cressey Ventures,https://www.linkedin.com/company/frist-cressey-ventures,"page matched by name, not linked from the firm site",15
+Front Porch Venture Partners,https://www.linkedin.com/company/front-porch-venture-partners,,15
+General Catalyst,https://www.linkedin.com/company/general-catalyst,,10
+Glynn Capital Management,https://www.linkedin.com/company/glynn-capital-management,"page matched by name, not linked from the firm site",10
+Golub Growth,https://www.linkedin.com/company/golub-growth,,10
+Greycroft,https://www.linkedin.com/company/greycroft-partners,,10
+GroveStreet,https://www.linkedin.com/company/grovestreet,"page matched by name, not linked from the firm site",10
+GV,https://www.linkedin.com/company/gvteam,,15
+Headline,https://www.linkedin.com/company/headlinevc,,10
+Health Velocity Capital,https://www.linkedin.com/company/health-velocity-capital,,10
+Heinz Ventures,https://www.linkedin.com/company/heinz-ventures-llc,,10
+ICONIQ,https://www.linkedin.com/company/iconiq-capital-llc,,15
+Illumina Ventures,https://www.linkedin.com/company/illumina-ventures,,10
+In-Q-Tel Inc.,https://www.linkedin.com/company/in-q-tel,,30
+Initialized Capital,https://www.linkedin.com/company/initialized-capital,,25
+Insight Partners,https://www.linkedin.com/company/insight--partners,,30
+Intel Capital,https://www.linkedin.com/company/intelcapital,,30
+IVP,https://www.linkedin.com/company/ivpvc,,10
+JAZZ Venture Partners,https://www.linkedin.com/company/jazz-venture-partners,,10
+JMI Equity,https://www.linkedin.com/company/jmi-equity,,10
+JobsOhio Ventures,https://www.linkedin.com/company/jobsohio-ventures,,15
+Johnson & Johnson Innovation – JJDC,https://www.linkedin.com/company/jnjinnovation,,10
+Juvo Ventures,https://www.linkedin.com/company/juvo-ventures,"page matched by name, not linked from the firm site",10
+Kirenaga Partners,https://www.linkedin.com/company/kirenaga-partners,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+Kleiner Perkins,https://www.linkedin.com/company/kleinerperkins,,15
+Kline Hill Partners,,no company page found,
+Lerer Hippeau Ventures,https://www.linkedin.com/company/lerer-hippeau-ventures,,15
+Lightspeed Venture Partners,https://www.linkedin.com/company/lightspeed-venture-partners,,75
+Little Bristol Partners,,no company page found,
 Lockheed Martin Ventures,,parent page only; skipped,
-Longitude Capital,https://www.linkedin.com/company/longitude-capital,,
-Lux Capital,https://www.linkedin.com/company/lux-capital,,
-Matrix,https://www.linkedin.com/company/matrix-vc,,
-Mayfield Fund,https://www.linkedin.com/company/mayfield-fund,,
-Menlo Ventures,https://www.linkedin.com/company/menlo-ventures,,150
-Meritech Capital Partners,https://www.linkedin.com/company/meritech-capital-partners,,
-MPM BioImpact,https://www.linkedin.com/company/mpm-capital,,
-New Enterprise Associates,https://www.linkedin.com/company/new-enterprise-associates,,
+Longitude Capital,https://www.linkedin.com/company/longitude-capital,,15
+Lux Capital,https://www.linkedin.com/company/lux-capital,,10
+Mairs & Power VC,https://www.linkedin.com/company/76975618,,10
+Martinson Ventures,,no company page found,
+Matrix,https://www.linkedin.com/company/matrix-vc,,10
+Mayfield Fund,https://www.linkedin.com/company/mayfield-fund,,15
+Medical Excellence Capital,https://www.linkedin.com/company/medexcelcap,,10
+MedMountain Ventures,,no company page found,
+Menlo Ventures,https://www.linkedin.com/company/menlo-ventures,,75
+Meritech Capital Partners,https://www.linkedin.com/company/meritech-capital-partners,,10
+MGV.VC,https://www.linkedin.com/company/mgv-seed,no public activity on the page as of 2026-12-02,10
+Morgenthaler Ventures,https://www.linkedin.com/company/morgenthaler,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+MPM BioImpact,https://www.linkedin.com/company/mpm-capital,,10
+New Enterprise Associates,https://www.linkedin.com/company/new-enterprise-associates,,30
+NewBuild.VC,https://www.linkedin.com/company/newbuild-vc,,10
 NewView Capital,,no company page found,
-Norwest Venture Partners,https://www.linkedin.com/company/norwest-venture-partners,,
-Notable Capital,https://www.linkedin.com/company/notablecapital,,
+Northpond Ventures,https://www.linkedin.com/company/northpond-ventures,no public activity on the page as of 2026-12-02,10
+Norwest Venture Partners,https://www.linkedin.com/company/norwest-venture-partners,,15
+Notable Capital,https://www.linkedin.com/company/notablecapital,,20
 Novartis Venture Fund,,no company page found,
-Novo Holdings,https://www.linkedin.com/company/novo-a-s,,
+Novo Holdings,https://www.linkedin.com/company/novo-a-s,,15
 NVIDIA,,parent page only; skipped,
-Oak HC/FT,https://www.linkedin.com/company/oak-hc-ft-partners,,
-Omega Funds,https://www.linkedin.com/company/omegafunds,,
-Owl Ventures,https://www.linkedin.com/company/owl-ventures-lp,,
-Polaris Partners,https://www.linkedin.com/company/polaris-partners,,
-Qualcomm Ventures,https://www.linkedin.com/company/qualcomm-ventures,,
-Redpoint Ventures,https://www.linkedin.com/company/redpointventures,,
-Revolution,https://www.linkedin.com/company/revolution-llc,,
-Salesforce Ventures,https://www.linkedin.com/company/salesforce-ventures,,
-Samsung Catalyst Fund,https://www.linkedin.com/company/samsungcatalystfund,,
-Sapphire Partners,https://www.linkedin.com/company/sapphirevc,,
-Scale Venture Partners,https://www.linkedin.com/company/scale-venture-partners,,
-Sequoia Capital,https://www.linkedin.com/company/sequoia,,
-Sofinnova Investments,https://www.linkedin.com/company/sofinnova-ventures,,
-SOSV,https://www.linkedin.com/company/sosv,,
-Spectrum Equity,https://www.linkedin.com/company/spectrum-equity,,
-SR One Capital Management,https://www.linkedin.com/company/sr-one,,
-Stepstone Group,https://www.linkedin.com/company/stepstone-group,,
-Summit Partners,https://www.linkedin.com/company/summit-partners,,
-Susquehanna Growth Equity,https://www.linkedin.com/company/sgep,,
-Sutter Hill Ventures,https://www.linkedin.com/company/sutterhillventures,,
-TCV,https://www.linkedin.com/company/technology-crossover-ventures,,
-TechStars,https://www.linkedin.com/company/techstars,,150
-Third Rock Ventures,https://www.linkedin.com/company/third-rock-ventures,,
-Threshold Ventures,https://www.linkedin.com/company/threshold-ventures,,
-Top Tier Capital Partners,https://www.linkedin.com/company/top-tier-capital-partners,,
-Toyota Ventures,https://www.linkedin.com/company/toyota-ventures,,
-True Ventures,https://www.linkedin.com/company/true-ventures,,
-U.S. Venture Partners,https://www.linkedin.com/company/u.s.-venture-partners,,
-Upfront Ventures,https://www.linkedin.com/company/upfront-ventures,,
-Venrock,https://www.linkedin.com/company/venrock,,
-Versant Ventures,https://www.linkedin.com/company/versant-ventures,,
-Vida Ventures,https://www.linkedin.com/company/vida-ventures-llc,,
-Warburg Pincus,https://www.linkedin.com/company/warburg-pincus,,
-Westlake Village BioPartners,https://www.linkedin.com/company/westlake-village-biopartners,,
+NVNG Investment Advisors,https://www.linkedin.com/company/nothingventurednothinggained,,10
+Oak HC/FT,https://www.linkedin.com/company/oak-hc-ft-partners,,10
+Oak Investment Partners,https://www.linkedin.com/company/oak-investment-partners,no public activity on the page as of 2026-12-02,10
+Omega Funds,https://www.linkedin.com/company/omegafunds,,10
+OVNI Capital,https://www.linkedin.com/company/ovnicap,,10
+Owl Ventures,https://www.linkedin.com/company/owl-ventures-lp,,10
+Pachamama Ventures,https://www.linkedin.com/company/pachamamaventures,,15
+Pappas Capital,https://www.linkedin.com/company/pappas-capital,,15
+Parallel 18,https://www.linkedin.com/company/parallel18,,15
+Parkway Venture Capital,https://www.linkedin.com/company/parkway-venture-capital-llc,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+Pathway to Cures,https://www.linkedin.com/company/pathway-to-cures,,15
+Playground Global,https://www.linkedin.com/company/playground-global,,15
+Plum Alley Investments,https://www.linkedin.com/company/plum-alley,"page matched by name, not linked from the firm site",10
+Polaris Partners,https://www.linkedin.com/company/polaris-partners,,10
+Presidio Ventures,https://www.linkedin.com/company/presidio-ventures,"page matched by name, not linked from the firm site",10
+Quadri Ventures,https://www.linkedin.com/company/quadrivc,,10
+Qualcomm Ventures,https://www.linkedin.com/company/qualcomm-ventures,,15
+Questa Capital,https://www.linkedin.com/company/questa-capital-management,,15
+Redpoint Ventures,https://www.linkedin.com/company/redpointventures,,20
+Redwood Collective,,no company page found,
+Research Corporation Technologies,https://www.linkedin.com/company/research-corporation-technologies,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+RET Ventures,,no company page found,
+Revolution,https://www.linkedin.com/company/revolution-llc,,10
+RiverVest Venture Partners,https://www.linkedin.com/company/rivervest-venture-partners,,15
+Salesforce Ventures,https://www.linkedin.com/company/salesforce-ventures,,15
+Samsung Catalyst Fund,https://www.linkedin.com/company/samsungcatalystfund,,10
+Sanderling Ventures,https://www.linkedin.com/company/sanderling-ventures,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+Sapphire Partners,https://www.linkedin.com/company/sapphirevc,,15
+Sazze Partners,https://www.linkedin.com/company/sazze-partners,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+Scale Venture Partners,https://www.linkedin.com/company/scale-venture-partners,,10
+Sequoia Capital,https://www.linkedin.com/company/sequoia,,30
+Sofinnova Investments,https://www.linkedin.com/company/sofinnova-ventures,,10
+SOSV,https://www.linkedin.com/company/sosv,,30
+Spectrum Equity,https://www.linkedin.com/company/spectrum-equity,,10
+SR One Capital Management,https://www.linkedin.com/company/sr-one,,10
+Starship Ventures,https://www.linkedin.com/company/starship-ventures,,10
+Stepstone Group,https://www.linkedin.com/company/stepstone-group,,15
+Sugati Ventures,https://www.linkedin.com/company/sugati-ventures,"page matched by name, not linked from the firm site",10
+Summit Partners,https://www.linkedin.com/company/summit-partners,,10
+Susquehanna Growth Equity,https://www.linkedin.com/company/sgep,,10
+Sutter Hill Ventures,https://www.linkedin.com/company/sutterhillventures,,15
+Switch Ventures,,no company page found,
+TCV,https://www.linkedin.com/company/technology-crossover-ventures,,10
+TDF Ventures,https://www.linkedin.com/company/tdf-ventures,"page matched by name, not linked from the firm site; no public activity on the page as of 2026-12-02",10
+TechStars,https://www.linkedin.com/company/techstars,,75
+Temper Venture Capital,https://www.linkedin.com/company/temper-vc,"page matched by name, not linked from the firm site",10
+The Innovation Space,https://www.linkedin.com/company/theinnovationspace,,15
+The Vertical Group,https://www.linkedin.com/company/the-vertical-group,no public activity on the page as of 2026-12-02,10
+Third Rock Ventures,https://www.linkedin.com/company/third-rock-ventures,,10
+Threshold Ventures,https://www.linkedin.com/company/threshold-ventures,,10
+Top Tier Capital Partners,https://www.linkedin.com/company/top-tier-capital-partners,,10
+Toyota Ventures,https://www.linkedin.com/company/toyota-ventures,,10
+Treeo VC,https://www.linkedin.com/company/treeo-vc,,15
+True Ventures,https://www.linkedin.com/company/true-ventures,,30
+U.S. Venture Partners,https://www.linkedin.com/company/u.s.-venture-partners,,10
+Upfront Ventures,https://www.linkedin.com/company/upfront-ventures,,15
+Vantage Partners,https://www.linkedin.com/company/vantage-partners,,15
+Venrock,https://www.linkedin.com/company/venrock,,10
+Versant Ventures,https://www.linkedin.com/company/versant-ventures,,10
+Vida Ventures,https://www.linkedin.com/company/vida-ventures-llc,,10
+Warburg Pincus,https://www.linkedin.com/company/warburg-pincus,,15
+West Virginia Jobs Investment Trust,,no company page found,
+Westlake Village BioPartners,https://www.linkedin.com/company/westlake-village-biopartners,,10
+WYVC,,only the parent Wyoming Business Council page; skipped,
+Yellow Ventures,https://www.linkedin.com/company/yellow-ventures,,10
+ZEA,https://www.linkedin.com/company/zeainc,,10

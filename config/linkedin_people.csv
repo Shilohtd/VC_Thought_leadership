@@ -1,51 +1,51 @@
-person,firm,member,linkedin_url,per_page,note
-David Goldschmidt,Samsung Catalyst Fund,Y,https://www.linkedin.com/in/david-dede-goldschmidt-21244,10,
-Navin Chaddha,Mayfield Fund,Y,https://www.linkedin.com/in/navinchaddha,,
-Aaron Cort,Craft Ventures,Y,https://www.linkedin.com/in/aaroncort,,
-Konstantine Buhler,Sequoia Capital,Y,https://www.linkedin.com/in/konstantinebuhler,,
-Steve Case,Revolution,Y,https://www.linkedin.com/in/steve-case-0973524,,
-Ashu Garg,Foundation Capital,Y,https://www.linkedin.com/in/ashugargvc,,
-Jacob Effron,Redpoint Ventures,Y,https://www.linkedin.com/in/jacobeffron,,
-Cathy Gao,Sapphire Partners,Y,https://www.linkedin.com/in/cathylgao,,
-Simeon George,SR One Capital Management,Y,https://www.linkedin.com/in/simeon-george-b2707985,10,
-Glenn Solomon,Notable Capital,Y,https://www.linkedin.com/in/glennsolomon,,
-Byron Deeter,Bessemer Venture Partners,Y,https://www.linkedin.com/in/byrondeeter,,
-Shalini Rao,Headline,Y,https://www.linkedin.com/in/shalinikrao,,
-Greg Sands,Costanoa Ventures,Y,https://www.linkedin.com/in/gregsands,,
-Somesh Dash,IVP,Y,https://www.linkedin.com/in/someshdash,10,
-Jessica Verrilli,Forerunner Ventures,Y,https://www.linkedin.com/in/jessicaverrilli,10,
-Grace Isford,Lux Capital,Y,https://www.linkedin.com/in/graceisford,,
-Albert Wang,Qualcomm Ventures,Y,https://www.linkedin.com/in/albertwang,10,
-Hemant Taneja,General Catalyst,Y,https://www.linkedin.com/in/hemanttaneja,,
-Jason Pontin,DCVC,Y,https://www.linkedin.com/in/jasonpontin,,
-Amit Patel,Owl Ventures,Y,https://www.linkedin.com/in/amitashwinpatel,,
-Eric Fitzgerald,Top Tier Capital Partners,Y,https://www.linkedin.com/in/ericfitzgerald,,
-Lauri Moore,Bessemer Venture Partners,Y,https://www.linkedin.com/in/laurijmoore,,
-Jake Saper,Emergence Capital Partners,Y,https://www.linkedin.com/in/jakesaper,,
-Deedy Das,Menlo Ventures,Y,https://www.linkedin.com/in/debarghyadas,,
-Andrew Chen,Andreessen Horowitz,Y,https://www.linkedin.com/in/andrewchen,,
-Garry Tan,Y Combinator,N,https://www.linkedin.com/in/garrytan,,
-Peter Walker,Carta,N,,,"moved to OpenRouter, mostly posts on AI model spend now"
-Jason Lemkin,SaaStr,N,https://www.linkedin.com/in/jasonmlemkin,,
-Ilya Strebulaev,Stanford GSB,N,https://www.linkedin.com/in/ilyavcandpe,,
-Harry Stebbings,20VC,N,https://www.linkedin.com/in/harrystebbings,,
-Chamath Palihapitiya,Social Capital,N,https://www.linkedin.com/in/chamath,,
-Sarah Guo,Conviction,N,,,profile address not found
-Dalton Caldwell,Standard Capital,N,https://www.linkedin.com/in/daltoncaldwell,,
-Jason Calacanis,LAUNCH,N,https://www.linkedin.com/in/jasoncalacanis,,
-Tim Draper,Draper Associates,N,,,profile address not found
-Bilal Zuberi,Red Glass,N,https://www.linkedin.com/in/bzuberi,,
-Kate McAndrew,Baukunst,N,,,profile address not found
-Adeo Ressi,Decile Group,N,https://www.linkedin.com/in/adeoressi,,
-Seb Johnson,Scaling Europe,N,https://www.linkedin.com/in/seb-johnson,,
-Benedict Evans,Independent analyst,N,https://www.linkedin.com/in/benedictevans,,
-Reid Hoffman,Greylock,N,https://www.linkedin.com/in/reidhoffman,,
-Beezer Clarkson,Sapphire Partners,Y,https://www.linkedin.com/in/elizabethclarkson,,
-Samir Kaji,Allocate,N,https://www.linkedin.com/in/samirkaji,,
-David Clark,VenCap,N,,,profile address not found
-Chris Harvey,Fund lawyer,N,,,profile address not found
-Elizabeth Yin,Hustle Fund,N,https://www.linkedin.com/in/elizabethyin,,
-Tomasz Tunguz,Theory Ventures,N,https://www.linkedin.com/in/tomasztunguz,,
-Jenny Fielding,Everywhere Ventures,N,,,profile address not found
-Michael Jackson,"VC commentator, Paris",N,,,profile address not found
-Mark Suster,Upfront,N,,,profile address not found
+person,firm,member,linkedin_url,per_page,cadence,note
+David Goldschmidt,Samsung Catalyst Fund,Y,https://www.linkedin.com/in/david-dede-goldschmidt-21244,10,monthly,
+Navin Chaddha,Mayfield Fund,Y,https://www.linkedin.com/in/navinchaddha,,monthly,
+Aaron Cort,Craft Ventures,Y,https://www.linkedin.com/in/aaroncort,,monthly,
+Konstantine Buhler,Sequoia Capital,Y,https://www.linkedin.com/in/konstantinebuhler,,weekly,
+Steve Case,Revolution,Y,https://www.linkedin.com/in/steve-case-0973524,,monthly,
+Ashu Garg,Foundation Capital,Y,https://www.linkedin.com/in/ashugargvc,,weekly,
+Jacob Effron,Redpoint Ventures,Y,https://www.linkedin.com/in/jacobeffron,,monthly,
+Cathy Gao,Sapphire Partners,Y,https://www.linkedin.com/in/cathylgao,,monthly,
+Simeon George,SR One Capital Management,Y,https://www.linkedin.com/in/simeon-george-b2707985,10,monthly,
+Glenn Solomon,Notable Capital,Y,https://www.linkedin.com/in/glennsolomon,,weekly,
+Byron Deeter,Bessemer Venture Partners,Y,https://www.linkedin.com/in/byrondeeter,,weekly,
+Shalini Rao,Headline,Y,https://www.linkedin.com/in/shalinikrao,,monthly,
+Greg Sands,Costanoa Ventures,Y,https://www.linkedin.com/in/gregsands,,monthly,
+Somesh Dash,IVP,Y,https://www.linkedin.com/in/someshdash,10,monthly,
+Jessica Verrilli,Forerunner Ventures,Y,https://www.linkedin.com/in/jessicaverrilli,10,monthly,
+Grace Isford,Lux Capital,Y,https://www.linkedin.com/in/graceisford,,monthly,
+Albert Wang,Qualcomm Ventures,Y,https://www.linkedin.com/in/albertwang,10,monthly,
+Hemant Taneja,General Catalyst,Y,https://www.linkedin.com/in/hemanttaneja,,monthly,
+Jason Pontin,DCVC,Y,https://www.linkedin.com/in/jasonpontin,,monthly,
+Amit Patel,Owl Ventures,Y,https://www.linkedin.com/in/amitashwinpatel,,monthly,
+Eric Fitzgerald,Top Tier Capital Partners,Y,https://www.linkedin.com/in/ericfitzgerald,,weekly,
+Lauri Moore,Bessemer Venture Partners,Y,https://www.linkedin.com/in/laurijmoore,,monthly,
+Jake Saper,Emergence Capital Partners,Y,https://www.linkedin.com/in/jakesaper,,monthly,
+Deedy Das,Menlo Ventures,Y,https://www.linkedin.com/in/debarghyadas,,weekly,
+Andrew Chen,Andreessen Horowitz,Y,https://www.linkedin.com/in/andrewchen,,monthly,
+Garry Tan,Y Combinator,N,https://www.linkedin.com/in/garrytan,,monthly,
+Peter Walker,Carta,N,,,,"moved to OpenRouter, mostly posts on AI model spend now"
+Jason Lemkin,SaaStr,N,https://www.linkedin.com/in/jasonmlemkin,,weekly,
+Ilya Strebulaev,Stanford GSB,N,https://www.linkedin.com/in/ilyavcandpe,,weekly,
+Harry Stebbings,20VC,N,https://www.linkedin.com/in/harrystebbings,,weekly,
+Chamath Palihapitiya,Social Capital,N,https://www.linkedin.com/in/chamath,,weekly,
+Sarah Guo,Conviction,N,,,,profile address not found
+Dalton Caldwell,Standard Capital,N,https://www.linkedin.com/in/daltoncaldwell,,weekly,
+Jason Calacanis,LAUNCH,N,https://www.linkedin.com/in/jasoncalacanis,,weekly,
+Tim Draper,Draper Associates,N,,,,profile address not found
+Bilal Zuberi,Red Glass,N,https://www.linkedin.com/in/bzuberi,,weekly,
+Kate McAndrew,Baukunst,N,,,,profile address not found
+Adeo Ressi,Decile Group,N,https://www.linkedin.com/in/adeoressi,,weekly,
+Seb Johnson,Scaling Europe,N,https://www.linkedin.com/in/seb-johnson,,weekly,
+Benedict Evans,Independent analyst,N,https://www.linkedin.com/in/benedictevans,,weekly,
+Reid Hoffman,Greylock,N,https://www.linkedin.com/in/reidhoffman,,weekly,
+Beezer Clarkson,Sapphire Partners,Y,https://www.linkedin.com/in/elizabethclarkson,,monthly,
+Samir Kaji,Allocate,N,https://www.linkedin.com/in/samirkaji,,monthly,
+David Clark,VenCap,N,,,,profile address not found
+Chris Harvey,Fund lawyer,N,,,,profile address not found
+Elizabeth Yin,Hustle Fund,N,https://www.linkedin.com/in/elizabethyin,,weekly,
+Tomasz Tunguz,Theory Ventures,N,https://www.linkedin.com/in/tomasztunguz,,weekly,
+Jenny Fielding,Everywhere Ventures,N,,,,profile address not found
+Michael Jackson,"VC commentator, Paris",N,,,,profile address not found
+Mark Suster,Upfront,N,,,,profile address not found

@@ -5,8 +5,9 @@ public company feed and returns one record per post (dataset gd_lyy3tktm25m4avu7
 Records are billed per post; the free tier covers 5,000 a month, so keep pages x PER_PAGE under that.
 
 Pages come from config/linkedin_pages.csv (firm, linkedin_url, note, per_page). Rows with no linkedin_url are skipped.
-`firm` must match a name in data/members.csv. per_page, when filled, replaces --per-page for that firm: use it
-for pages that post more than 30 times a month.
+`firm` must match a name in data/members.csv. per_page, when filled, replaces --per-page for that firm. Each page's
+per_page is fitted to what it posts (about 1.5 times a normal month, at least 10): a page asked for more than it
+posted simply returns older posts, which are billed and add nothing. Refit a page when its count for a month reaches its cap.
 
 People: with --people the same run reads config/linkedin_people.csv (person, firm, member, linkedin_url, per_page, note)
 and pulls each person's profile feed. A profile feed mixes in posts the person only reacted to, so only posts the
@@ -24,6 +25,7 @@ Writes data/raw/linkedin_items.jsonl (merged with what is already there, keyed b
 which classify.py picks up as channel "linkedin". The API key is read from the environment only; never commit it.
 """
 import argparse, csv, json, os, sys, time, urllib.request
+from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
 from common import DATA, RAW, ROOT, SINCE, item_id, load_jsonl, members, to_date, write_jsonl
 
@@ -54,13 +56,16 @@ def pages(only=None):
     return out
 
 
-def people(only=None):
-    """profile url -> (person, firm, is_member)"""
+def people(only=None, everyone=False):
+    """profile url -> (person, firm, is_member). cadence = monthly rows are pulled only in the first week of a month
+    (the monthly run); they post 10 times a month or less, so one pull covers them."""
     names = {m["firm"] for m in members()}
     out = {}
     for r in csv.DictReader(open(PEOPLE, newline="", encoding="utf-8-sig")):
         u = (r.get("linkedin_url") or "").strip().rstrip("/").lower()
         if not u or (only and r["person"] not in only):
+            continue
+        if (r.get("cadence") or "").strip().lower() == "monthly" and date.today().day > 7 and not everyone and not only:
             continue
         mem = (r.get("member") or "").strip().upper() == "Y"
         if mem and r["firm"] not in names:
@@ -113,8 +118,13 @@ def main():
     ap.add_argument("--from-file")
     ap.add_argument("--people", action="store_true")
     ap.add_argument("--save-raw")
+    ap.add_argument("--everyone", action="store_true", help="with --people: include monthly-cadence people on any day")
+    ap.add_argument("--only-file", help="a text file of firm or person names, one per line")
+    ap.add_argument("--max-cap", type=int, help="clamp every page's cap to this for one run")
     a = ap.parse_args()
-    ppl = people(a.only) if a.people else {}
+    if a.only_file:
+        a.only = (a.only or []) + [l.strip() for l in open(a.only_file) if l.strip()]
+    ppl = people(a.only, a.everyone) if a.people else {}
     pg = {u: v[1] for u, v in ppl.items()} if a.people else pages(a.only)
     if a.from_file:
         recs = json.load(open(a.from_file))
@@ -124,7 +134,8 @@ def main():
             sys.exit("set BRIGHTDATA_API_KEY")
         groups = {}
         for u in sorted(pg):
-            groups.setdefault(CAPS.get(u, a.per_page), []).append(u)
+            cap = CAPS.get(u, a.per_page)
+            groups.setdefault(min(cap, a.max_cap) if a.max_cap else cap, []).append(u)
         print("at most", sum(c * len(us) for c, us in groups.items()), "records")
         recs = fetch(groups, key, "profile_url" if a.people else "company_url")
         if a.save_raw:
