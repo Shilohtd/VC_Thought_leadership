@@ -1,0 +1,3 @@
+Duolingo CEO @LuisvonAhn on the costs of their AI video call feature:
+
+"When we first launched it was costing about $0.30 per call, just generally on AI inference. We've managed to reduce that cost to well under $0.01 per call, and that's mainly by moving to open-source models or open-weight models."

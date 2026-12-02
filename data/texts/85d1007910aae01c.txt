@@ -1,0 +1,54 @@
+The content contained in this post is based on a presentation by M.G. Thibaut and Ryan Azus, from the Exec-in-Residence Team at Scale Venture Partners.
+2027 is about to roll in, which means it’s time for the Q4 board meeting. It’s likely that preparations in your organization have already begun, and a rough draft of the board deck is making the rounds.
+With everyone adding their two cents, it’s easy for the deck to become a running account of everything that’s happened in the business. But that’s not what your board needs.
+As Ryan Azus (CRO Executive-in-Residence, Scale) put it during a Scale Finance Council we hosted on building better board decks, “It’s important to remember, this is your board deck.” Ask what level of information your particular board needs to help make better decisions, or to truly understand your business in a way that they don’t today.
+Here’s everything you need to build a board deck that does exactly that:
+1. Think of the Board Deck as a Layer Cake
+M.G. Thibaut, (CFO Executive in Residence, Scale) If you want to maintain distinct sections for each function without losing track of what’s important, the Layer Cake is what you need.
+The bottom layer is the “WHAT?” What are the numbers? What actually happened?
+The middle layer is the “WHY?” It’s the analysis layer, where you break down what’s driving the results.
+The top layer is the INSIGHTS you want the board to take away. Here, you answer, “What are we as a team going to actually do about it?”
+Here’s how I’d go about it:
+“What happened last quarter?” Well, ARR declined.
+“Okay, why?” We unpacked it and found that churn in the SMB segment had ticked up.
+“Okay, well, now what?” We’re refocusing GTM efforts toward mid-market accounts, where retention is better and expansion potential is higher.
+Once you get a hang of it, every section inside your board deck can follow this format.
+I’ve seen companies spend a disproportionate amount of time on the bottom layer, and only some make it to the middle. But the top layer is the most important one. This is where the real progress is made.
+2. Start with the CEO update
+The CEO should kick off the meeting with a couple of slides that give a rundown of what went well, where challenges lie, and where the organization will be focusing over the coming months.
+They should also pick a handful of key metrics that tell the most interesting story about the business.
+I use highlights, lowlights, and focus areas to categorize them. Some people also label them as headwinds and tailwinds. What matters is that you’re able to give a summary of the recent quarter.
+This is also where you flag if you need the board’s help with something. Whether that’s a strategic decision you need their input on or customer introductions, be explicit about it right out of the gate.
+3. Identify the financial levers
+The finance section, IMO, is the foundation of a good board conversation. Keep it tight, though. You don’t need 15 or 20 finance slides. Aim for 5 to 6 in the main deck. If there’s something else you want to squeeze in, the appendix is the place for it.
+Pick a handful of areas that drove the biggest financial results. Talk about what happened, why it happened, and, in that same rhythm, what you’re going to do about it.
+A basic P&L goes in the summary. I’ll add a few points on cash: ending cash and runway.
+Do an ARR waterfall and unpack the elements of ARR. As in, show your new logo ARR, expansion, churn, and contraction. If there’s a churn uptick, is it concentrated in a particular segment or with a particular customer?
+Next, show a comparison between what happened and what was planned, AKA expectations.
+You can also use this section if you’re doing a re-forecast: “Hey, this is what happened this quarter, and this is how we’re thinking about the quarter to come or the balance of the year.”
+4. Share GTM highlights
+Start this section with the trended funnel, a view that comes from Rory O’Driscoll (Partner, Scale Venture Partners). I bet every board member would appreciate seeing this.
+Pull together leads, MQLs, funnel metrics, pipeline measures, how your sales team is doing against quota, and finally, ARR.
+Besides the trended funnel, I also recommend adding these four slides:
+Top Wins: Include a logo slide showing new customers and perhaps some meaningful expansions. It’s a great opportunity to show the board the type of customers you’re bringing in.
+Pipeline: This is a view of your high-priority opportunities. It gives the board a sense of what’s coming, but also creates an opportunity to tap into their introductions and relationships.
+Notable losses: Show notable churns and contractions. Be upfront about those losses. What happened? And, very importantly, what are you learning from the customers who are leaving?
+Top 10 customers: Give the board a running view of your biggest relationships. You can show their initial ARR, current ARR if they’ve expanded, renewal dates, and perhaps something about the health of the relationship.
+It’s a great way to ask: Are we focused on our most important customers? Do we know what’s happening with them? Reporting this out to the board helped keep those questions front and center.
+5. Report on AI progress
+It’s always a good idea to spend time in the board meeting going deep on a particular topic. Right now, the topic du jour is AI. We’ve added a new slide to our board deck template that splits AI into two buckets.
+AI internal use: How are you using AI to run the company? Include anywhere you’re deploying it to improve efficiency or productivity. Talk about the initiatives and investments you’ve made in terms of software and model costs, implementation, training, and people’s time.
+Then show what you’re seeing in terms of ROI. Maybe you can directly measure hours saved, time to close the books, or the number of support tickets handled.
+On the flip side, the early evidence may be more anecdotal, and I think that’s also fine because folks are still getting their arms around how to measure the impact. But be clear about what’s measured and what may be estimated or, like I said, anecdotal.
+AI in the product: How is AI integrated into your product? Are you launching AI features or agents? And is that changing customer value, adoption, differentiation, et cetera?
+Start with feature adoption and actual usage, but remember that usage alone isn’t value. You can also include customer feedback, new revenue or upsell, and competitive differentiation. You can talk about the cost, too, especially inference and infrastructure, and what they may mean for your gross margin. Rather than forcing one company-wide AI ROI number, pick two or three initiatives and show what each one costs and what you’re learning from it.
+This is also where material risks belong. Things like reliability, data security, governance, and the controls you’ve put in place.
+And if you’re asking the board to weigh in on a major AI investment or strategic direction, make that very explicit within the slides.
+Bonus takeaways:
+1. Let your key metrics evolve, but stay transparent. In my experience, the three numbers you use to tell the story of your business can change from quarter to quarter as priorities shift. You might highlight runway when fundraising is approaching, product progress after a raise, or hiring when that’s the big push. But as Ryan Azus cautioned, make sure you’re not dropping metrics because they’re suddenly looking bad.
+2. When it comes to reporting on GTM, the best practice is to start where you are. Tracking metrics can be messy, especially early on. Definitions and data sources change often. Track and report them anyway. Even imperfect data can help you identify patterns and build more credible projections. For instance, if the pipeline grew but bookings didn’t, what happened? Is there lower conversion because the pipeline itself was of lower quality, even though it grew? Or are sales cycles stretching out? Is there a change in deal mix?
+It’s a nice way to surface the drivers and leading indicators of revenue, and ultimately help you start developing a more grounded forecast.
+3. Make your headlines do the talking. As Ryan pointed out, board members read the deck before the meeting, so a slide titled “Pipeline by stage” wastes its headline. Write the takeaway instead, like “Close rates are increasing,” so anyone can flip to a slide and see the good news or the bad news right away.
+4. “Can you smell it three ways?” This is another Rory-ism. If you’re forecasting a certain level of new ARR, does your history support it? Does the pipeline and conversion math support it? Does your AE quota capacity support it? If they tell roughly the same story, then, “Oh, great, you’re in good shape.” But if not, you may have some more work to do.
+Catch the full council here:
+Kristina McMillan is an Executive-in-Residence at Scale Venture Partners, where she works with portfolio companies on integrating AI in GTM strategy and execution. She is a long-time GTM thought leader, early-stage founder advisor, and advocate for female founders. Her work can be found at Hopelessly Ambitious.

@@ -1,0 +1,33 @@
+WHY DOES EVERYTHING KEEP BREAKING? SHOULD WE BE PREPPING? (it might not be hackers...)
+
+It's probably because of AI, but not in the way you might think. 
+
+AI can help teams find vulnerabilities and change code faster, making it easier to revisit legacy systems that may have gone years without much attention. But fixing one piece can break something elsewhere...
+
+@Microsoft fixed about 1,400 security flaws in a single monthly update last month (a record), according to the @WSJ. A year earlier, the figure was about 170.
+
+@Machiz @lightspeedvp [Chase, United, Apple and the NSA’s network all had outages in the same week.
+
+@clairejyz and @Machiz examine why updates appear to be breaking the services we depend on, and how AI is accelerating the work of finding and fixing flaws in old code.
+
+This week on Lightwork:
+
+→ Agents Get Insurance: A law firm secured a $5M policy covering its AI agents’ work. As agents take on more decisions, who should bear the risk when they get something wrong?
+
+→ Identity Check: An agent acting for you shouldn’t have to pretend to be you. Claire and Josh explore how agents could identify themselves and operate within rules set by the business.
+
+→ SpaceX’s Historic First: SpaceX caught Starship’s upper stage for the first time. If reuse brings launch costs down, the next opportunity could be factories and data centers in orbit.
+
+Full video below.
+
+0:00 Welcome to Lightwork
+1:00 The Recent Wave of Major Outages
+4:12 Why AI Is Driving More System Updates
+6:02 Why Companies Are Blocking AI Agents
+8:17 The Risks of Letting AI Agents Act for You
+11:01 Insurance and Payment Solutions for AI Agents
+13:16 Poppy's Emerging Agent Identity Protocol
+16:31 SpaceX's First-Ever Starship Catch
+18:07 Starship Reusability and the Challenges of Catching It
+20:31 The Economics of Reusable Rockets
+22:00 The Future of Manufacturing in Space]

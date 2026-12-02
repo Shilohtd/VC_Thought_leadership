@@ -1,0 +1,5 @@
+Meta has put an explicit "price" on agent trajectories.
+
+Muse Spark's standard pricing is $1.25/M input and $4.25/M output. The contributor tier, where Meta has permission to train on users prompts and completions, is $0.10 and $0.20.
+
+Roughly 95% cheaper.

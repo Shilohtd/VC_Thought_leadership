@@ -1,0 +1,1 @@
+unpopular opinion, I don’t get most custom agent SDKs, eg “new Agent(…)” - my view is you just want to spawn codex/claude/amp/.. and pipe stdin/stdout, best way to stay “long lab without having to over engineer everything yourself

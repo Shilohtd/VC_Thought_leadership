@@ -1,0 +1,1 @@
+Diffusion is probably the most advanced generative technique in the textbook, yet autoregression — the simplest, most inefficient approach — underlies basically every SOTA LLM today. @_inception_ai is finally closing the gap with Mercury 2: https://t.co/wNHGeRVKA9

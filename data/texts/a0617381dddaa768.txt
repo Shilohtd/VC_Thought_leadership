@@ -1,0 +1,15 @@
+@nirzuk  founded Palo Alto Networks on the belief that security had become too fragmented. Over twenty years, he collapsed single-purpose security appliances into one platform that helped define the industry. Now he's making a similar bet, this time at the data layer, with @CylakeAI . 
+
+I didn’t get to partner with Nir on Palo Alto Networks, but today @lightspeedvp is announcing that we’re the lead on Cylake’s $245M financing.
+
+Right now, large organizations can run well over 30 security vendors, each covering one function with its own data silo, dashboard, and bill. The landscape is often worse for regulated industries that can’t use cloud platforms because of air-gapping and data sovereignty requirements, leaving them with outdated, clunky tools.
+
+Cylake's answer lives inside the organization's own walls: a complete, appliance-based cybersecurity stack that provides all security functions. It comprises CPUs, GPUs, memory, and storage, and functions like a private cloud in the customer's data center, or in facilities managed by a managed service provider (MSP), where every stream of data flows into a single data lake, with functions switched on as needed.
+
+For the first time, many organizations can control their security landscape end to end and use AI efficiently and cost-effectively to ensure maximum results.
+
+We believe that few founding teams could take this on. @nirzuk  is joined by Wilson Xu, who ran engineering at Palo Alto Networks for nearly a decade, and Udi Shamir, who co-founded SentinelOne. It’s a team dedicated to innovation and impact.
+
+Read more: https://t.co/NyGJ7i64Ce
+
+CC:@guruchahal

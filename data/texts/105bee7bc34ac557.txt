@@ -1,0 +1,21 @@
+There is a big opportunity in formal verification.
+
+Cetus ⇒ $223M stolen through a code bug
+Balancer ⇒ $128M stolen through a rounding error
+GMX ⇒ $42M stolen through a code flaw
+
+In each case, hackers exploited a flaw in the code that testing failed to catch. 
+
+The default answer for the last two years has been to use non-deterministic agents to verify the work written by non-deterministic agents. 
+
+But agents can hallucinate, and produce different code from the same prompt. They're also getting better at reward hacking: finding ways to pass a test without solving the problem. Which is what happened in the Hugging Face Attack. 
+
+We need a more fail proof way to verify this work. 
+
+Formal verification offers that.
+
+Say you want to check that a calculator program works. Instead of trying a few numbers and hoping it adds up, you write down exactly what it should do: "the answer is always the true sum." Then you build a formal proof, a chain of logical math steps, that proves the code follows that rule no matter what inputs you give it. A software program checks every step of the proof, and it either passes or fails.
+
+Before AI, writing proofs was tedious, pattern-heavy work. One famous proof took 20 person-years. Now AI can help mathematicians write proofs much faster, and the software program confirms they're right.
+
+The opportunity is large. Every product that uses AI will need this verification layer. At @FoundationCap , we’ve already backed @arettaai. If you’re building something like this. Reach out.

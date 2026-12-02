@@ -1,0 +1,44 @@
+"NOT ALL TOKENS ARE CRITICAL TO BUSINESS SUCCESS" 
+
+When should you not train your own model?
+
+1. Start with the harness, then move to the weights. In practice, improving prompts, retrieval and workflows is cheaper and faster to change. Move to training the weights once you know what “good” looks like and have the traffic to learn from.
+
+2. The bar for “critical” keeps dropping. Training used to require GPUs, ML engineers and weeks writing evals. As tools like serverless training and auto-generated evals cut that cost, more workflows clear the bar. Something not worth training for today might be worth it in a year.
+
+3. Does model quality show up in your P&L? If a better or cheaper model would change your margins, retention or conversion, it’s core. If nobody would notice, it isn’t.
+
+4. The edge is the loop, not the model. Anyone can eventually fine-tune an open model. What’s hard to copy is a team that knows how to evaluate, retrain and ship improvements over and over. 
+
+Lightwork Live at @FireworksAI_HQ Forge 2026 [@the_bunny_chen (CO-FOUNDER @ @FireworksAI_HQ) ON TRAINING WITHOUT EVALS, GPUS OR A RESEARCH TEAM
+
+Training is now an economics play for app companies
+- For AI apps, sustained usage costs, not acquisition costs, are what limit scale, and a custom model fixes that. 
+- Contrast this to Web 2.0, where the main cost was user acquisition (Facebook/Instagram ads) and serving each extra user cost almost nothing.
+
+Cheaper models are a growth enabler, not just a cost saving
+- Cheaper models -> more users -> more data and better evals -> faster scaling.
+- Founders care most about wall-clock time. They'll choose a slightly more expensive training run if it gets a better result sooner.
+- Fireworks reuses training recipes across customers, so startups don't repeat each other's mistakes.
+
+"No Eval": teams can start training without writing offline evals. Your traffic is the training signal
+- Writing evals by hand is the biggest blocker to training your own model. Benny said “we don’t have evals” comes up in ~90% of his customer conversations.
+- No Eval turns production traces and user signals (thumbs up/down, picking A vs. B, accepted suggestions) into task-specific evals → shows where the model falls short → measures whether training closed the gap.
+- Now in private preview.
+
+Serverless RL: train and serve custom models with no GPUs, paid per token
+- Until now, doing RL meant managing GPU quotas, choosing hardware and getting configs right, or the run would “go haywire.”
+- Fireworks now handles all of that: serverless trainers, plus serverless samplers for the RL loop, billed per token.
+
+Fireworks Lab: Fireworks researchers embedded in your team, paid on outcomes
+- For companies that aren’t ready to self-serve. Benny called it a “graduation process” that leads onto the platform.
+- Pricing is tied to outcomes, not training spend, so customers don’t worry Fireworks just wants their compute budget.
+
+When not to train? If the tokens aren’t core to your business, don’t bother
+- Low-stakes, everyday use doesn’t need a custom model. Use an off-the-shelf option like Nexus, which picks a model for you (note: self-serving 😅)
+- Train if model quality drives your unit economics or how happy your customers are. That’s your “alpha,” and you need to build it into the model, through the weights or the harness around it.
+
+2027 prediction: open models close the gap as they get more compute
+
+LIGHTWORK LIVE @ FIREWORKS FORGE 2026
+@lightspeedvp @FireworksAI_HQ @sophiamyang @ryancrowe @lqiao]

@@ -1,0 +1,6 @@
+First impressions on the new generalist open-weight model Inkling by Thinking Machines
+
+- performance seems pretty good across the board; strong synergy with Tinker 
+- GLM 5.2 is impressive as an open-weight model, amazes me every time i see the benchmarks 
+- helpful visualization for benchmarks 
+- what’s this audio benchmark they are trying to highlight? I need to read it

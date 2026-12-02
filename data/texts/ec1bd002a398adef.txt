@@ -1,0 +1,9 @@
+We're seeing incredible progress in robotics every single week.
+
+Skild's S1 can be taught 10 minute long tasks that are out of distribution through in-context demonstrations.
+
+One in-context demonstration is the equivalent of post-training a VLA model on ~380 demonstrations and https://t.co/KLmvHH2MA4 https://t.co/m14O5SIoDm [Introducing S1, our new foundation model that learns from one example.
+
+It can be taught 10-minute long tasks that it has never seen before, from one video prompt without any fine-tuning.
+
+Watch S1 operate in real-time via in-context learning: https://t.co/wmF3Byv179]

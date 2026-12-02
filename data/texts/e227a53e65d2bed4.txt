@@ -1,0 +1,9 @@
+Microsoft just committed $2.5B to launching a company to help enterprises move AI from pilots to production.
+
+That tracks with what we're hearing from both sides of the table: pilots are everywhere right now. The problem is that getting started is easy, but getting into production is not.
+
+Pilots are tested in clean conditions with curated data, a narrow use case, a controlled environment. Production is a cross-section of real life, and real life is messy. Data is incomplete, workflows don’t match the diagram, and edge cases show up on day one.
+
+So a pilot that “works” often hasn’t actually been tested against the thing that determines whether it survives contact with production. 
+
+For founders, the takeaway is to show outcomes. Enterprise buyers aren’t asking if your product works in a demo. They’re asking if it works in their business, on their data, with a measurable result they can point to.

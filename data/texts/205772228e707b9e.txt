@@ -1,0 +1,6 @@
+The first one is what’s stalling so many enterprise apps.  Old system of record -> data lake + agents.  In theory “easy” - but no one trusts the access controls…. https://t.co/1Kahzka7wC [hardest problems in agents rn:
+
+- multiplayer access and authorization controls
+- good ol’ search retrieval
+- proactive actions
+- orchestration & human attention]

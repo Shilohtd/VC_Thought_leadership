@@ -1,0 +1,37 @@
+The humanoid cost curve has a big bottleneck: actuators.
+
+Lightspeed Partner Amber Yang on why the hardware side of robotics may not commoditize as quickly as people expect:
+
+"40-60% of a humanoid's build is actually spent on actuators."
+
+"Today, we are almost completely relying on China for actuator supply chain."
+
+"All these actuators are built with rare earth magnets that we're also completely dependent on China's supply chain for."
+
+"It's not necessarily a fair claim to say that humanoids as a hardware embodiment will become commoditized."
+
+@theamberyang, Partner at Lightspeed, on Lightwork: [How do you know which robots are ready for the job?
+
+Robotics companies test their models on different tasks and datasets. Lightspeed Partner @theamberyang sees a need for better ways to compare them, especially when customers are making decisions about safety.
+
+She maps the robotics market by how general or specialized companies’ models and hardware are.
+
+As models become more adaptable, Amber sees an opportunity for companies that specialize in deployment.
+
+She calls them “DeployCos”: businesses that could pair existing models with different kinds of embodiments to handle work in places like factories or restaurants.
+
+0:00 Why Older Robotics Companies Struggled
+0:40 Mapping The Robotics Landscape Across Two Axes
+1:16 Model Layer Breakthroughs From VLAs To World Action Models
+4:20 One Brain Many Bodies And The Value Of Specific Models
+5:27 In-Context Learning And How Robotics Companies Collect Training Data
+7:40 Hardware Developments And Dependence On China
+9:24 Specific Model Specific Embodiment Quadrant
+13:05 The Deploy Co Angle And Open Router For Robotics
+13:55 General Model Multiple Bodies Quadrant
+15:50 General Model Specific Embodiment Quadrant
+17:24 Where Things May Be Commoditized And Infrastructure Opportunities
+20:45 Robotics Observability And Evaluation
+22:33 Learning From Autonomous Vehicles
+
+@clairejyz]

@@ -1,0 +1,5 @@
+SVP of Deepmind @koraykv on where recursive self-improvement stands today:
+
+DeepMind already lets agents run parts of its ~6 month training cycles, proposing experiments and hypotheses under human supervision. Full end-to-end self-training is not here yet. 
+
+(via @theinformation podcast)

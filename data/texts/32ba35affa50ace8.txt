@@ -1,0 +1,41 @@
+fal's Gorkem Yurtseven on the Blender, Astra, and H3 Max workflow professionals are using to get exactly the shot they wanted:
+
+"Using Blender with one of these AI models together is an extremely popular workflow for professional work."
+
+"You render a low resolution of your scene, what you want to do, using Blender, previous non-AI technology. And once you add that video as a reference to an AI model, you basically get close to 100% controllability."
+
+"This is an incredibly popular workflow for VFX artists, people who are doing this professionally, because they want to get exactly what they put into the model."
+
+"A week after we launched H3 Max, people started generating these beautiful scenes using an LLM, Astra, in Blender, and all of a sudden it unlocked a whole new pipeline. Using an LLM to create a Blender scene and then passing that to the H3 Max model."
+
+"It works very well with H3 Max because it's extremely fast and you can try many things all at once in parallel."
+
+@gorkem @isidentical @fal @JenniferHli [.@fal's Gorkem Yurtseven and Batuhan Taskaya on making an open source video model 35x faster, and what Hollywood wanted after they built it:
+
+Last month, MiniMax released H3, an open source video model. fal rebuilt it - they cut down the steps the model takes to make a video, rewrote the code under each stage, and got the GPUs to 70-80% of their theoretical ceiling instead of their usual 30-40%. No quality loss.
+
+Video now generates faster than you can film it. The models have gotten so cheap and fast that end users aren't even asking for improvements in either category anymore. The gap has moved to quality, or how closely the model follows the prompt.
+
+Hollywood wasn't a customer a year ago and is now fal's fastest growing segment. Studios love it for the little things - extending a shot, moving the camera, changing the lighting. Those edits land 80-90% of the time. fal is chasing 99.9%.
+
+In this conversation with a16z's Jennifer Li:
+
+00:00 Intro
+01:45 The first open model worth rebuilding
+03:45 The industry ran out of compute in April
+06:25 35x faster without losing quality
+11:05 5s of video generated in 1.5s
+14:25 The weekend fal dropped everything
+16:15 3 viral projects nobody planned
+18:20 Teaching a video model to remember
+20:25 An hour of video that's consistent
+23:30 2x the usage of other models in 3 weeks
+26:35 The case for giving video away for free
+29:00 Blender sketch in, finished shot out
+30:40 Chasing 99.9% reliability
+34:15 Hollywood, fal's fastest-growing customer
+36:50 Why studios wouldn't touch it until now
+
+YouTube: https://t.co/gY1OotPW4j
+
+@gorkem @isidentical @fal @JenniferHli]

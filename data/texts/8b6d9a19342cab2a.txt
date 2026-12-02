@@ -1,0 +1,7 @@
+Welcome back to Tech Term of the Week! 🥳
+
+This week's term → agentic coding - /əˈdʒɛn.tɪk ˈkoʊ.dɪŋ/
+
+Definition → AI systems that combine reasoning capabilities from LLMs with access to coding tools and execution environments. 
+
+Why it matters → Unlike simple chat interfaces, coding agents operate across multiple layers of the development stack. This helps them test, debug, iterate and deploy solutions autonomously.

@@ -1,0 +1,3 @@
+Last week, @SambaNovaAI’s Vansanth Mohan (@v_mohan_) joined @EvanKirstel to discuss the economics of #AgenticAI. Request count isn’t what breaks agent budgets. Output tokens per task, multiplied by generation speed, is. Because agents make serial calls, latency and cost compound together, which is why SN50 is built around decode.
+
+Watch the full conversation below: [The request count isn’t what breaks agent budgets. It’s output tokens per task, times how fast you can generate them. Serial calls mean latency and cost compound together, which is why SN50 is built around decode. @v_mohan_  walks through the math with @EvanKirstel in their conversation. Check it out! ⬇️]

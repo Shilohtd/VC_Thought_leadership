@@ -1,0 +1,1 @@
+anyone tried hooking on apply_patch / edit tool calls and running a very fast LLM scanner on it? (i know ppl run LSPs and stuff already)

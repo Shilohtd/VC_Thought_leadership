@@ -1,0 +1,19 @@
+Model and harness co-design and Nanocodex
+
+Nanocodex starts from a simple thesis: the model and its harness are one system - and it could be that OpenAI or any other lab is polishing their model to match their harness behavior (this was also hinted by Mitsuhiko's recent blogpost). If you change the harness, it's like a different model.
+
+That is why Nanocodex begins with how Codex actually works:
+* same model lifecycle
+* same context management & compaction
+* same prompt caching behavior
+* same tool shapes
+
+Nanocodex adapts Codex as follows:
+* Websocket API-only with store: true option for efficient back and forths with the model and ~instant conversation forking (not ZDR friendly)
+* GPT 5.6-Sol only
+* Code Mode tool calling only
+* No SKILL.md support (too much context rot, sorry - I'll instead try building a converter of skills to subagents and make it require evals)
+
+This results in a reshaped product that's library-first, headless, embeddable in any 3p software, that matches Codex's intelligence and should outperform it in everything around the model (which will matter more over time as tok/s goes up w/ specialized hardware).
+
+`cargo add nanocodex` (see reply for examples)

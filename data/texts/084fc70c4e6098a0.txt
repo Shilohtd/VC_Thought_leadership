@@ -1,0 +1,7 @@
+agents obviously shouldn't ever have access to their secrets
+
+check out iron-proxy by @mslipper which powers Centaur, and was recently merged in Hermes Agent
+
+Hermes Agent support in Centaur this week btw
+
+https://t.co/sBhPS9a61X

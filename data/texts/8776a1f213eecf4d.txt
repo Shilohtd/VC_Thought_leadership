@@ -1,0 +1,7 @@
+Every child’s heart is different. The way doctors plan their care should account for that.
+
+At @ChildrensPhila, open source AI turns existing CT scans, MRIs and 3D ultrasounds into precise models of a child’s heart. A process that once required 6+ hours of manual modeling can now be completed in seconds.
+
+Built on MONAI, an open source medical imaging framework cofounded by NVIDIA, the models help doctors compare how different devices could fit and plan around each child’s unique anatomy before a procedure.
+
+Read more: https://t.co/xXCrb0dWFP

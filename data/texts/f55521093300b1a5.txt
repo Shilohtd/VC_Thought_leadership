@@ -1,0 +1,41 @@
+Originally published in Bessemer’s Atlas; co-authored by David Cowan, Janelle Teng, and Sameer Dholakia.
+AI agents are all the rage. And yet, while there’s constant bandying about the term “agent,” there doesn’t seem to be a clear consensus from those in the AI ecosystem on what this term actually means. We’ve seen everything from prompt-driven chatbots to workflow orchestrators referred to as agentic systems.
+Technical builders gravitate toward Sutton and Barto’s proposed definition where agents are systems that “have explicit goals, can sense aspects of their environments, and can choose actions to influence their environments.” But this classic reinforcement learning definition often feels unsatisfactory to applied AI practitioners since it doesn’t fully capture the nuances that are fundamental for an AI agent to be useful in a real-world setting— including reliability, safety, observability, and efficiency.
+What is Bessemer’s definition of an agent?
+At Bessemer, we believe an agent is defined by these five criteria:
+AI Agent: “Software application of foundation model that can execute chain-of-thought reasoning to take action on sequenced workflows accurately.”
+- Agents have a state or a tangible configuration, which can take the form of a foundation model or software application. Embedded here is also the concept of perception where the agent understands and observes its environment.
+- Agents can demonstrate intelligence or logic. They display chain-of-thought reasoning for tasks like planning, reflection, learning, self-review, memory, etc.
+- Agents can execute actions, such as deploying AI-generated code into production, or crafting and sending an email response. Bessemer portfolio company Anthropic’s Model Context Protocol has unlocked a new standard for agents to complete actions and leverage tool use in the real world.
+- Agents are able to exhibit their agency on complex tasks that can form a dynamic or sequenced workflow.
+- Agents can complete actions with strong guarantees of reliability and entitlements. (We use the term “entitlements” in a similar way to how it’s used in cybersecurity—having identity defined by access privileges. The agent knows very clearly who it’s acting on behalf of and has the corresponding credentials to take action.)
+Our autonomy scale for the AI agent workforce
+As investors, we’re often asked to provide a perspective on which industries or functions have already deployed or soon will deploy AI agents at scale. This led us to develop a framework—inspired by methods from the self-driving car industry—to help us compare the state of AI agent readiness across industries as well as within a vertical by looking at the maturity of use cases.
+L0: No agency
+We don’t believe manually-controlled AI systems (such as prompting, rules-based interfaces, or low-code no-code automations) demonstrate the criteria to be considered agents.
+For example: A developer prompts an LLM to generate code using a chat interface.
+L1: Chain-of-thought reasoning
+Agents need to display intelligence in order to truly provide guarantees of reliability. Chain-of-thought reasoning unlocks this, allowing agents to reason over context and self-review, just as a human would review their own work before submitting. Furthermore, from an applied AI standpoint, chain-of-thought provides visibility and traceability for humans to monitor “correctness.”
+We expect that foundation models will increasingly subsume the chain-of-thought reasoning we see today in agentic applications. However, we expect that chain-of-thought will still be required at the application level to provide more control and visibility of the intermediate steps, especially in regulated industries.
+For example: AI has a sense of contextual cues so that it can provide better code suggestions with logic traceability. It also critiques itself to improve its coding ability over time.
+L2: Conditional agency as co-pilot
+The distinction at this level is that the AI can not only provide relevant information, but it can also digest information accurately and perceive its environment to propose actions. However, a human-in-the-loop is still the pilot and the agent requires manual review of its proposal and/or need authorization from a human to operationalize actions.
+For example: Code co-pilot can generate code completion suggestions within the integrated development environment (IDE), but the developer needs to deploy the code and/or a human manager needs to approve the code agent to push changes directly into the repository.
+L3: High autonomy to act on tasks
+AI agent has authority and entitlement to operational systems so that it can complete tasks autonomously with strong guarantees of reliability.
+For example: Code agents can generate code and make changes directly and correctly to a code base without a human manager to review.
+L4: Perform job
+Fully autonomous AI employees can set and meet goals by understanding their environment and navigating complex, sequenced workflows. They can complete tasks they’ve never seen before.
+For example: AI agents fully act as software engineers.
+L5: Teams of agents
+Agents can interact and collaborate successfully by sharing context and executing tasks in concert to achieve a common goal.
+For example: AI agents perform like a software engineer SWAT team.
+L6: Manage teams of agents
+Agents not just collaborate successfully, but now agents can recruit and assess other AIs, direct them, give feedback, and even replace them when necessary.
+For example: AI engineering manager or AI product manager coordinating and critiquing other AIs for a feature launch.
+Agentic workforces are coming
+The potential for AI to function as full employees and even teams of employees is vast. But it doesn’t end there. Beyond the L6 frontier, we like to draw upon Marvin Minsky’s ’society of mind’ theory to understand the unlimited potential for economically viable work to be transformed as AI agents transcend individuals or teams, and begin organizing themselves into scaled hives and even full companies:
+“The mind is not a single, unified entity, but rather a ‘society’ of simpler processes—called ‘agents’—working together to create what we experience as thought, consciousness, and intelligence.”
+In time, we believe that AI will improve and even automate every information job done by human beings, including ours as investors. This will bring massive transformation both on the enterprise and customer side, not just fulfilling AI’s productivity promise by enabling humans to be more efficient at work, but possibly causing an evolution of the workforce toward an agentic majority.
+If you’re not sold on the imminent possibilities of artificial intelligence, we’d invite you to consider that this might be an illusion.
+While it’s natural for humans to feel a level of resistance or fear with the possible risks that new AI technologies pose, we often underestimate the positive impact AI agents may have on people’s lives and the economy. The aim is to not be “intelusional,” but rather intentional on how we leverage the potential of AI.

@@ -1,0 +1,1 @@
+What if retrieval and memory updates were something a model did to itself, not an external system it called out to? Deepseek’s Engram splits where memory is stored from where reasoning happens — an underexplored path that could help scale foundational agents:  https://t.co/AyXMmXOGw5

@@ -1,0 +1,3 @@
+Engineers no longer just write code. They direct AI agents. As agents run for hours on their own, the obvious next move is running several at once. Enter @herdrdev, an open-source terminal runtime for managing fleets of coding agents. 
+
+A single small Rust binary installs in one https://t.co/cej8eJLhs3

@@ -1,0 +1,7 @@
+Met with two Fortune 500 management teams this week on AI adoption and it's striking how closely their questions rhymed despite being in totally different industries. The biggest questions were about how all these AI products will work together, and with the systems and people they already have, plus, a worry that AI products have "too many tentacles." A few interesting sound bites:
+
+- "The ERPs already have agents built in and now I've got another agent outside optimizing the agent inside... my head's spinning."
+- "These vendors are data hungry, and we don't know what we get in return in concrete terms."
+- "We built our own cash-collection agent, painfully, and found the contextual data was missing or low quality. You record the conversations, then realize most of the recordings aren't usable."
+- "We want to take human beings out of the loop wherever we can. 'We'll make you more productive' doesn't seem to do much."
+- "Can't we just vibe-code on top of our system of record with Claude/OpenAI + MCP connectors?"

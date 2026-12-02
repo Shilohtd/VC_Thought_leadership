@@ -1,0 +1,3 @@
+AI is moving from generating answers to taking action. That changes what we need from the data layer.
+
+An agent can reason perfectly and still make the wrong decision if it’s working with stale data. And as agents become more autonomous, those mistakes can happen at machine

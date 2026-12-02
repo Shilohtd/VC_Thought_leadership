@@ -1,0 +1,5 @@
+Some numbers on AWS's AI business from theeir earnings call:
+
+- Bedrock token volume up nearly 17x y/y
+- Fortune 500 spend on Bedrock up nearly 7x y/y
+- Inference is well over half of AWS's AI revenue

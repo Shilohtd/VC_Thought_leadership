@@ -1,0 +1,17 @@
+The internet has never been a safe place. 
+
+It turns out it's particularly dangerous for agents, as web search results can poison their context, and compel them to do malicious things.
+
+@air__security  has created a benchmark for security of web search APIs. https://t.co/3fAtvXc1ra [𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗶𝗻𝗴 𝘁𝗵𝗲 𝗔𝗜𝗥 𝗪𝗲𝗯𝗦𝗲𝗰 𝗕𝗲𝗻𝗰𝗵𝗺𝗮𝗿𝗸 𝟮𝟬𝟮𝟲, 𝘁𝗵𝗲 𝗳𝗶𝗿𝘀𝘁 𝗯𝗲𝗻𝗰𝗵𝗺𝗮𝗿𝗸 𝗺𝗲𝗮𝘀𝘂𝗿𝗶𝗻𝗴 𝘁𝗵𝗲 𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗼𝗳 𝘁𝗵𝗲 𝘄𝗲𝗯 𝘀𝗲𝗮𝗿𝗰𝗵 𝗔𝗣𝗜𝘀 𝗔𝗜 𝗮𝗴𝗲𝗻𝘁𝘀 𝗿𝗲𝗹𝘆 𝗼𝗻.
+
+Most conversations about agent security focus on models, permissions and guardrails. Web search rarely comes up, even though it’s one of the main ways untrusted content from the internet enters an agent’s context.
+
+The open web is full of malware, lookalike sites and pages with hidden instructions written for AI agents. A routine search can put that content directly in an agent’s path, and once the agent acts on it, it does so with access to your data, credentials and environment.
+
+AIR Research Lab evaluated eight search APIs using 4,719 ordinary queries. None of them named anything malicious, yet every API returned known-malicious content. Exposure varied across providers. None was risk-free.
+
+With WebSec, we’re making that exposure visible and comparable. Builders get evidence to scrutinize their search providers, and providers get a security benchmark to improve against.
+
+A big shoutout to our top three performers on the WebSec Index: @Firecrawl, @tavilyai and @perplexity_ai 🏆
+
+Explore the rankings, findings and methodology: https://t.co/xuv9uxDdfj]

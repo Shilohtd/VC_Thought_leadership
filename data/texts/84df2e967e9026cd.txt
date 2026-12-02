@@ -1,0 +1,7 @@
+Spun up a fun interior design app to test some new models ✨ 
+
+It ingests a Zillow listing, pulls photos of every room, and lets you change all the finishes. 
+
+Segmentation is SAM 3.1 and edits are @ideogram_ai 4.5.
+
+It can set up a full house for $1.50 and each edit is $0.06 🤯 https://t.co/FCFn7sBBvJ

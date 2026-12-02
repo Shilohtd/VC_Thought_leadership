@@ -1,0 +1,7 @@
+even more surprised people aren't talking about codex/gpt 5.6-sol uses code mode given the RLM discourse of the last couple days
+
+it's in hindsight obvious that all tool calling is going to firstly go behind a REPL because it's strictly better for context management, and as models get RLed on this pattern they're going to become amazing at filtering out the parts of context they need
+
+whether the REPL gets also used with subagents as toolcalls, and whether these do recursive patterns etc. is a different topic
+
+but my expectation is that the subagent RL is going to include that - in order to give the model taste on when to do subagents vs not, given some tasks you can probably do better by splitting etc. (but not always!) [surprised more ppl aren't talking about how codex/gpt 5.6-sol uses code mode]

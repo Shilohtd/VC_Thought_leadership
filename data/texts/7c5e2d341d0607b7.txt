@@ -1,0 +1,5 @@
+Where Microsoft's in-house MAI models are already running inside its own products:
+
+• Dragon Copilot: 100% of doctor-patient transcriptions, 10M encounters a month   
+• MDASH security scanning: MAI Cyber accounts for almost 40% of scans
+• M365 and Fabric IQ: a single model,

@@ -1,0 +1,5 @@
+Replacing LLM calls with deterministic code is a no brainer and also results in better code that better matches what users want https://t.co/jzOeeoHFMO [We built a new harness using @typesafeai's Jev that cuts the cost of repetitive work by 90%. The harness learns the job as it runs, moving steps from LLM calls to code. 
+
+Running 100,000 compliance alerts costs >$290K on Opus 5. 
+
+With agentrun() we got it down to <$26K. https://t.co/utpdKSYZoz https://t.co/PKz4OyfKs8]

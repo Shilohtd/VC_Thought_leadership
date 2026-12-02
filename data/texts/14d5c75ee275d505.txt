@@ -1,0 +1,7 @@
+Coding models that run on your MacBook Pro have never been this powerful. Big props to @Recursive_SI on Flint, pushing the Pareto frontier with a model largely built by their own Eureka Machine. Go @RichardSocher https://t.co/x0QZau6k4Y [Introducing Flint, @Recursive_SI’s first model: a fast local coding model built with our automated research system, the Eureka Machine.
+
+• Best-in-class fast local coding
+• Up to 2x faster than comparable models: 125+ tokens/sec on a MacBook Pro, 150+ on RTX Spark
+• Built from scratch in under 4 months
+
+Private, unmetered intelligence on your own machine. Open weights available now on @huggingface, run it locally on your favorite framework or try it for free on @opencode or @pidotdev.]

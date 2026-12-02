@@ -1,0 +1,15 @@
+Vectorware is quietly making rapid progress towards commoditizing GPU development.
+
+Anytime I read a GPU optimization blog, I wonder "wow this wasn't thought of before?" - because many times these things are "standard" things that you see in CPU programming. 
+
+Megakernels/fusions, effective usage of warps, disaggregated prefill from decode and more -- all of these things are not things that people don't think about, they are things that are hard to implement when the programming model for the platform sucks.
+
+But what if you could just write standard safe Rust?
+
+You might say "blah blah LLMs can codegen anything we need"...but 1) who will test and 2) who will maintain your vibecoded inference pipeline?
+
+Expect great things from this team. [We are excited to announce that we can successfully use Rust's portable SIMD on the GPU. This has never been done before.
+
+https://t.co/GEsbgOhbFS
+
+Supporting Rust's `core::simd` enables existing Rust code to work on the GPU and makes GPU programming more ergonomic.]

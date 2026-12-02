@@ -1,0 +1,5 @@
+In May 2026, Google processed 3.2 quadrillion tokens in one month.
+
+Almost none of it was training. It was inference — the cost of answering.
+
+So I traced one prompt through a data center, literally. 15 stops from your keyboard to the GPU and back. Here's the whole trip:

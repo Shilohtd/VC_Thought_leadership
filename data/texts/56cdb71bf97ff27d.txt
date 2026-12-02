@@ -1,0 +1,5 @@
+@nvidia is out of proven ways to scale Rubin Ultra past a single rack: Kyber delayed to 2028, NVL72x2 dead. The compute-density arms race just hit a manufacturability wall
+
+@MajesticLabsAI made a different bet from day one: memory-first, not silicon-density-first. 
+
+Stay tuned for Silicon coming soon! [MASSIVE DELAY: Just 3 months after Jensen demoed Kyber NVL144 at GTC, it has faced major setbacks and has been delayed by more than 12 months, pushing it back to 2028. Below, we explain why Kyber has faced massive delays and why NVIDIA’s NVL72x2 back-to-back rack architecture was also cancelled, leaving Rubin Ultra with a limited scale-up domain. 👇️ 1/6🧵]

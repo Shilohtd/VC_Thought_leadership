@@ -1,0 +1,5 @@
+Greg Brockman of @OpenAI on the new security loop: point every model release at your own systems, find the vulnerabilities, automate it.
+
+"We took 25% of our production engineers and said, 'Sorry, all your projects are on hold. You are now defending. You are now up-leveling our https://t.co/nYwdZVT9Qq https://t.co/GhtYwJ4H95 [Kevin Mandia on why companies need an agent swarm polling their network like a heartbeat, because the window to catch a new security hole keeps shrinking:
+
+"We do a thing called a hyperattack. That's just a fancy word for we throw a drone swarm of agents at you, and we map your https://t.co/JC8HoloJpD https://t.co/TDq9NFGngv]

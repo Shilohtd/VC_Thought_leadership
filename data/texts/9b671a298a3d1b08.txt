@@ -1,0 +1,5 @@
+💗💗💗 this work + creativity. A glimpse of what multi-agent systems could look like when we stop constraining them to human communication primitives https://t.co/Kql7f8b077 [Imagine first, build second. I imagine agents that communicate efficiently, stay auditable, and work as one swarm rather than individual actors.
+
+Building on Latent Briefing and PorTAL, we created speculative encoding, a System 3 model of sorts that translates hidden states between any models. Across 7 models, it keeps 96.9% of accuracy and cuts prefill latency by up to 7.5×. One model, universal translation.
+
+🗣️ Shoutout to @thomasvillix for being my partner in crime here -- happy building !]

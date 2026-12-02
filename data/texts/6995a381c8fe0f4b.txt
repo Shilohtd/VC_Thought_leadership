@@ -1,0 +1,15 @@
+I am still looking for more AI infra supply side that wants to get paid by agents.
+
+Last week we integrated @BoundlessHQ for unstoppable inference & @e2b for unstoppable sandboxes.
+
+We are missing other critical infra such as model routers or cloud platforms like Cloudflare and Vercel. Of course the dream would be to get an EC2 box or an EKS cluster with a single API call from your agent.
+
+The missing component that we hear from larger providers many time is identity, so it's a good thing we just added identity support to the Machine Payments Protocol.
+
+Normally your agent would call a paid API, get a 402 back, and then need to re-submit its call with a signed payment in the header.
+
+For identity, we simply introduce an additional roundtrip, where the API can say "I also need you to prove ownership of this email", or "I need to find your wallet in my database first", or "I need to check this 3p API whether you're a good or bad person".
+
+We are looking for early "heavy hitter" partners who want to unlock getting paid with agents for their most critical products.
+
+Please DM me if you want early access and want to collaborate on shaping not just payments but also identity for agents.

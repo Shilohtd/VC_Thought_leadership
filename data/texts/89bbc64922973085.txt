@@ -1,0 +1,3 @@
+As organizations move from AI pilots to production, infrastructure decisions have shifted from peak chip specs to cost per token: how many useful tokens they can deliver per dollar, per watt, and within required latency targets. 
+
+NVIDIA's full-stack inference software https://t.co/H8pJ8g7OCH

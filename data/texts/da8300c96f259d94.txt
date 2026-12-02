@@ -1,0 +1,15 @@
+Early stage founders: fine-tuning models can wait.
+At pre-seed, it’s not the time to debate Michelin vs McDonald’s.
+You’re tight on capital. Eat your nuggets and enjoy.
+
+As an early stage founder, your sole job is to identify a customer pain point and solve it. But you have limited runway, and you’re on a ramen budget. So you need to be thinking about the lowest cost per gram of protein: the most efficient path to solving that customer’s problem.
+
+That’s not fine-tuning open models.
+
+The benefit of building on open-source models is that you can customize them to your exact requirements instead of taking what comes out of the box from a frontier lab.
+
+But fine-tuning takes money and time. You also have to host and run the model yourself. And most of the time, an off-the-shelf model gets you 90% of the way. That’s usually all you need to start. 
+
+The rare exceptions are cases like medical diagnosis, where a small accuracy gap can mean missing a real condition. So fine-tuning model accuracy by a couple percentage points matters.
+
+But for most other early stage founders, you should not be fine tuning until much further along.

@@ -1,0 +1,9 @@
+@reflection_ai's first model, Beam, is out. It's an open agentic model with 501B total parameters and only 23B active, which makes it remarkably efficient. It was also trained end to end from scratch in the United States, advancing the Western open frontier for developers, enterprises, and government. [Introducing Beam: a highly efficient agentic open model with 501B total parameters and 23B active.
+
+- Frontier reasoning efficiency
+- Advances the Western open frontier on coding & agentic tasks
+- Trained end-to-end from scratch
+
+Full weights release this month.
+
+Learn more about Beam: https://t.co/c3Qx2cpM8G]

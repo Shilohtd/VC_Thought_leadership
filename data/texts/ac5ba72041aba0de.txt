@@ -1,0 +1,27 @@
+How are SaaS companies valued?
+
+An LP asked this question at our annual meeting - this was my response: 20x forward FCF. 
+
+In the public markets, the median SaaS multiple is 20x forward FCF.  When you look at the ~65 cos in the BVP Cloud Index and the ~120 cos in the S&P Software/Services Index, it is the same median: 20x forward FCF.
+
+The median public company is a Rule of 25 company in both indexes: in one index it's 18% revenue growth and 7% EBITDA margins, in another index it's 15% revenue growth and 10% EBITDA margins. 
+
+The top quartile multiple is 30x-40x forward FCF.  The key determiner of a higher multiple is not a financial metric, it's software sub-sector. Security software and infrastructure software companies get higher multiples, and vertical and horizontal software get the lowest multiples - given like-for-like financial performance.
+
+Within the financial metrics, revenue growth is a greater driver of multiple than EBITDA %, but FCF % sits in between in terms of strength of correlation.
+
+The public markets do not value SaaS companies on a revenue multiple as many say. That's like saying Coca Cola trades on a revenue multiple. Yes, if you divide Coca Cola's market cap/revenue, you'll get 7x.  But, that's not what it trades at - it's trading at 20x FCF as well. Same as the median SaaS company and same as the historical median of the Nasdaq. 
+
+The early private markets value SaaS companies on revenue because there typically aren't earnings. So the key question is between the early private markets paying revenue multiples and the public markets paying FCF multiples, which asset class in the supply of capital along the way will take the multiple compression of paying a revenue multiple at entry and get an earnings/FCF multiple on exit?
+
+I do not think it will be the public markets any longer. That's by virtue of the fact that over half of the SaaS companies in each index are have declined in market cap over the last 5-6 years. 
+
+I'm not sure that's apparent to everyone so it bears repeating: more than half of publicly traded SaaS companies have declined in market cap over the last 5+ years. Blue chip names: Salesforce, Servicenow, Atlassian, Hubspot, Adobe, Docusign, etc. among many others have declined over the last half decade+.  
+
+That's a re-rating from a revenue multiple to a FCF multiple in plain view in the public markets. I doubt public investors will do that again.
+
+I suspect most private SaaS companies are being valued at a healthy revenue multiple by their existing investors in their respective NAV processes. I expect a high majority of them will exit at a worse multiple than what they are being carried at. That's why TVPI declines towards DPI rather than the other way around.
+
+Which tier of capital is most likely to take the multiple compression of investing a revenue multiple and exiting at an earnings/FCF multiple?  That depends on the performance of the company - whichever capital source is holding the company when it goes from >50%+ topline growth to <50% is likely the one that will face multiple compression.
+
+Of course, being valued on a FCF multiple doesn't mean it becomes a bad investment. Most of the economy is valued on an earnings multiple so there can still be big winners of companies that generate real profits. There will definitely be sticky and entrenched SaaS companies for whom AI is a tailwind that can generate meaningful profits and be great outcomes for their investors even if valued on a FCF multiple.

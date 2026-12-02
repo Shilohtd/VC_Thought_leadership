@@ -1,0 +1,11 @@
+Diego Rivas (@drivascos), product lead for Genie and world models at Google DeepMind, discusses Genie 4 and the potential of a “dream engine” for robotics:
+
+“You almost have a world where you can dream all these scenarios and you can practice them.”
+
+“And then you can come back and see the things that worked, the things that didn’t.”
+
+“You can all of a sudden simulate the edge cases, but also you can simulate things that maybe are just very expensive to actually set up in a real space.”
+
+One example from the team’s earlier work with Waymo using Genie 3: an elephant walking into the road.
+
+From Lightwork.

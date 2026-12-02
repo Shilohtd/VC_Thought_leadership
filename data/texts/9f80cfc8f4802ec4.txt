@@ -1,0 +1,7 @@
+Code review doesn't always mean better code. Catching real bugs is what matters.  
+
+On High Bit, @Greptile's @dakshgup explains why he calls human code review "security theater" and why checking code isn't the same as finding what's broken.  
+
+Learn more about Greptile's AI Code Reviewer and how its AI agents review and test pull requests with full context of the codebase: https://t.co/gyXTJPH7ow 
+
+Watch the full episode: https://t.co/ueJA8JMbXH

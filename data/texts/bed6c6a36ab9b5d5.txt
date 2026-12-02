@@ -1,0 +1,75 @@
+Anthropic recently published a paper attempting to measure the labor market impact of AI using a new metric they call “observed exposure.” The idea is straightforward: compare what large language models could theoretically do with how people are actually using them in real work contexts.
+The paper quickly spread across social media, venture circles, and policy discussions. The radar chart showing the gap between theoretical capability and current usage has become a kind of shorthand for “AI is coming for your job.”
+But the reaction says more about how people interpret technology than about what the paper actually shows.
+The report has three fundamental problems. It is weaker than the discourse around it suggests, it frames the question incorrectly, and the way the findings are being interpreted has fueled unnecessary hysteria.
+None of this means the authors did poor work. It means the conclusions people are drawing from the work are misguided.
+And more importantly, it means the debate about AI and labor is happening on the wrong axis.
+First: The Data Is Far Less Dramatic Than the Narrative
+The first issue is simple: the paper does not show meaningful labor disruption.
+The authors themselves say this directly. Looking at unemployment data across occupations with the highest levels of AI exposure, they find no statistically meaningful change in employment outcomes since the release of ChatGPT.
+The one signal people frequently cite is a slowdown in hiring among workers aged 22–25 entering highly exposed professions. Even there, the paper is careful to note the effect is “just barely statistically significant.”
+In other words, the evidence of labor disruption is weak.
+That should not be surprising. Labor markets are slow-moving systems. Organizations do not instantly restructure around new technology. They adjust hiring, workflows, and capital investment over time.
+If anything, the paper is a reminder that the labor market impact of AI has barely begun to show up in the data.
+Yet the public reaction has been to treat the findings as proof of imminent mass displacement.
+That interpretation simply isn’t supported by the evidence.
+Second: The Radar Chart Is Persuasive but Misleading
+The second issue is the way the report visualizes its core finding.
+The widely shared radar chart compares theoretical AI capability with actual usage across occupations. In many fields, the share of tasks AI could theoretically perform is dramatically larger than the share currently being automated.
+Visually, this creates a striking image: large swaths of economic activity appear to be sitting on the edge of rapid automation.
+But that interpretation misunderstands what the chart actually represents.
+The gap between capability and deployment does not mean automation is about to sweep through those sectors. It simply means organizations have not yet integrated the technology into their workflows.
+That gap is not evidence of imminent labor displacement. It is evidence that we are still early in the adoption cycle.
+Most general-purpose technologies show exactly this pattern. Capability arrives first. Integration follows slowly as institutions, software systems, and professional norms adapt.
+The chart is not a forecast of job loss. It is a map of where deployment has not yet happened.
+Third: The Real Problem Is the Framing
+The deeper issue is that the report frames the problem in a way that does not match how labor markets actually work.
+The analysis treats occupations as collections of tasks. It asks what percentage of those tasks AI could theoretically perform.
+That may be a useful technical question, but it is not the right economic one.
+Jobs are not priced by tasks.
+They are priced by time or outcomes.
+This distinction matters enormously.
+If a job sells hours or throughput, automation reduces the value of the worker. But if a job sells judgment, responsibility, or results, automation can make the worker more powerful rather than less.
+Once you look at the labor market through that lens, the impact of AI becomes much easier to understand.
+Where AI Replaces Labor
+Some types of work are fundamentally priced by time or volume of output.
+Administrative operations, customer support, routine analysis, QA testing, market research, and many forms of entry-level knowledge work fall into this category.
+In these roles, firms are essentially purchasing throughput. If the same work can be produced faster or cheaper with AI, the economic incentive is straightforward: automate.
+This is where AI will compress labor demand.
+But even here the transition is unlikely to appear as dramatic layoffs. More often it shows up as slower hiring and shrinking entry-level pipelines.
+Companies stop expanding teams that perform routine cognitive work. Over time the workforce contracts through attrition rather than mass displacement.
+Routine knowledge work becomes commoditized.
+Where AI Becomes a Superpower
+At the other end of the spectrum are professions where value is tied to outcomes rather than time.
+Executives allocating capital. Engineers designing systems. Doctors diagnosing patients. Lawyers crafting legal strategies. Investors evaluating opportunities. Creatives determining taste and direction.
+These jobs are not paid by the hour of work required to reach a conclusion. They are paid for the quality of the decision.
+In these contexts, AI does not replace the worker. It increases their leverage.
+The value of the work comes from judgment, synthesis, and accountability. AI simply expands the information and analytical capacity available to the decision-maker.
+The best practitioners in these fields will become dramatically more productive.
+Historically, technological progress tends to increase the returns to top performers. AI will likely accelerate that dynamic.
+The Compression of the Professional Services Pyramid
+Between these two extremes lies a large category of professional knowledge work. A post I’ve previously written about in The Great Legacy Extinction: AI's $20T Takeover of Professional Services.
+Lawyers, consultants, analysts, and engineers combine judgment with a substantial amount of routine analytical work.
+AI will likely reshape these professions in a different way.
+Much of the work historically performed by junior employees—research, drafting, documentation, preliminary analysis—can now be done by machines.
+The result is not the disappearance of the profession. It is the compression of the pyramid.
+Firms will need fewer junior workers while senior professionals operate with greater leverage.
+Over time, this may fundamentally change how expertise is developed. The traditional apprenticeship pipeline that trains future experts may shrink or evolve.
+The Jobs AI Barely Touches
+Finally, there are large parts of the labor market where AI has limited direct impact.
+Work that depends on physical presence—construction, repair, agriculture, transportation, hospitality—remains constrained by the real world.
+AI may improve planning, logistics, and coordination in these sectors, but the worker remains essential.
+Ironically, many of the jobs economists once expected automation to eliminate may prove to be among the most resilient.
+The Real Opportunity
+Seen through this lens, the Anthropic report becomes much more interesting.
+The most important insight is not which jobs AI can perform tasks in. It is how large the gap still is between AI capability and real economic deployment.
+Across many professions, models could theoretically perform a majority of tasks, yet actual usage remains far smaller.
+Closing that gap will require far more than better models.It will require new software, new workflows, new institutional norms, and new organizational structures.
+In other words, the next wave of AI companies will not simply build smarter models. They will redesign how work itself gets done.
+The Real Divide
+The debate about AI and jobs is currently focused on the wrong question.
+The question is not how many tasks AI can perform.
+The question is how different types of work are economically structured.
+Some jobs sell time.Some jobs sell outcomes.
+AI compresses the first category and superpowers the second.
+Understanding that distinction will matter far more than any radar chart.

@@ -1,0 +1,6 @@
+It’s so funny. I’ve run into this a lot too. So then I run an OOB loop to check and re-ping the agents. But those need to be throttled, so you implement back off. And often you need sequencing with multiple tasks. 
+
+It’s all converging on agent TCP 😭 https://t.co/u2NuVQXMQm [we run a bunch of agents on schedules for our own gtm work
+the model was never the problem
+the problem was runs that just didnt happen and nothing noticed
+now every run has to leave a receipt and a dumb check outside the agent looks for it https://t.co/6B3X1EsaMC]

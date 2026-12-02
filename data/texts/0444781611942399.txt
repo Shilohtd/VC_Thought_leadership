@@ -1,0 +1,5 @@
+“don’t bet against AI models improving dramatically over time” used to be something you’d say in support of the frontier labs winning it all
+
+Equally interesting is this phrase applied to local / open weight models. They are getting better and faster dramatically too, just months behind the frontier
+
+It might be that frontier models won’t be needed for 90%+ of consumer/prosumer use cases. The arms race is for the remaining high-value 10% - coding, science, math, robotics. But by volume, everyone else will run on cheap open models

@@ -1,0 +1,3 @@
+everybody who's not shooting for AGI is building the same thing:
+* an interface that sits as close as possible to a user's workflow: slack, email, terminal, standalone app, other existing app
+* infra that can run long-running agents on schedule or on demand that progressively

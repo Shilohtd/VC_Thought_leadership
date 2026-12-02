@@ -1,0 +1,3 @@
+Interesting to see how various companies are handling token budgets. 
+
+Match Group's AI costs doubled from $5M to >$10m this year. They give engineers $1K/mo in tokens and everyone else $250/mo, with manager sign-offs to go past that cap.

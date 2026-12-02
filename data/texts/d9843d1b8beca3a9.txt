@@ -1,0 +1,1 @@
+Today, @LightbitsLabs unveiled Inferra, an intelligent KV cache orchestration engine, at the AI Infra Summit. By virtualizing #GPU memory across memory and storage tiers, Inferra extends KV cache beyond limited GPU memory, enabling up to 16x more concurrent inference sessions on

@@ -1,0 +1,3 @@
+RL tasks and verifiers should be relevant (correlated with the outcomes end users care about) AND difficult (to keep the agent at the learnable frontier) AND robust (including to reward hacking).
+
+Achieving all 3 goals will require iteration. https://t.co/aqGf7i4P4P [Xiaomi open-sourced the RL environments behind MiMo v2.6. In two-thirds of the coding tasks, the answer is still in the task's Git history, and MiMo finds it. https://t.co/IaDmsup38N]

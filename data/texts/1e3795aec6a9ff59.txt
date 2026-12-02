@@ -1,0 +1,5 @@
+GBrain actually works with any AI Harness (Grok Bot, Claude Code, Codex, Hermes Agent, OpenClaw, OpenCode, all work) and any Postgres with pgvector hosted service
+
+This is what it means to truly own your own AI agent's memory and skills. https://t.co/raQhcH1ta9 [@Fresno_Famous @NebulaAI @Replit @polygres GBrain bootstraps in Codex or Claude Code: open a new empty folder, paste the bootstrap block from https://t.co/9vta8PH1PY. It interviews you, builds SOUL.md + 70 skills, and spins a local PGLite brain.
+
+Wire it to your stack by pointing GBrain at Polygres (any Postgres+pgvector]

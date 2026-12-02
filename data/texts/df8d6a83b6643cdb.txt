@@ -1,0 +1,15 @@
+For AI to “do the work” of many desk jobs, it needs to be able to 1) ingest all the same documents that humans traditionally have read through as part of the job to be automated, and 2) put this data into somewhat standardized, structured formats. That’s easier when the data is in, say, a Word doc or email — and much harder when it’s in a scanned, multipage PDF.
+Reducto offers the toolkit for product/eng people at tech native companies (eg Legora, Harvey, Rogo) for whom such high accuracy “document processing” on top of messy unstructured data is a key workflow, but not necessarily a core competency they want to build from the ground up. (Hint: no one does.)
+More on Reducto…
+Fast facts
+- HQ in SF
+- $120M rasied to date, from first including Benchmark, a16z, and FRC
+- Founded in 2023
+Why now?
+Reducto’s “why now” centers on the exploding need to make unstructured enterprise data—PDFs, contracts, spreadsheets—usable for LLM and agent workflows. As companies rush to deploy AI internally, document ingestion has become a key bottleneck: 80% of enterprise data is unstructured and existing tools (AWS Textract, Google Document AI) struggle with messy formats.
+With hundreds of millions of pages processed and major enterprise traction, it’s positioned as core infrastructure for the next wave of AI adoption—though its success will hinge on defensibility against cloud incumbents, cost efficiency at scale, and proof of sticky enterprise demand.
+Links
+- Max on LinkedIn
+- Adit on LinkedIn
+- Reducto at Reducto.ai
+- Reducto’s Job Board

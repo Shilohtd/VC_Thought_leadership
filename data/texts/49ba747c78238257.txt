@@ -1,0 +1,4 @@
+OpenAI and Broadcom unveiled Jalapeño, OpenAI's first custom chip, an inference ASIC built for LLMs last week.
+
+- Design to tape-out in 9 months, which Broadcom calls the fastest ASIC cycle ever
+- OpenAI used its own models to help design it (they served as a "virtual chip

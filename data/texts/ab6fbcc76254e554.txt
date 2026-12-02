@@ -1,0 +1,51 @@
+As you dig into Thanksgiving dinner, join Menlo’s @mmurph, @HarryStebbings and @jasonlk on @20vcFund’s Weekly News as they dig into a wild week in tech: 
+- going behind the scenes of Anthropic’s historic IPO
+-  reacting to Jensen Huang’s return to Nvidia
+- dissecting the latest AI mega-deals,
+-  debating the future of enterprise software in an agentic world
+
+Links in comments [Anthropic was the single largest IPO ever.
+
+So we thought we would add a special guest to the only show you have to listen to every week....
+
+Welcoming, Matt Murphy at Menlo.
+
+AGENDA:
+
+- Jensen Huang's $1TRN Return: What Happens Now
+- Anthropic Goes Public: Largest IPO Of All Time & How It Changes Venture
+- Applied Compute, https://t.co/2iPprmgVXR and Mailchimp Acquisitions Broken Down
+
+My notes below with @jasonlk and @mmurph
+
+-------------------------------------------------
+
+1. Do Companies Have to Be a Top One or Two to Make Real Venture Returns?
+
+Investing in the fifth or sixth player in a category feels easy when the numbers are this strong, with growth as high as 92% a month. Jason worries that being comfortable backing the number six player is the biggest sign of a bubble of all.
+
+2. How Can You Justify That Any Investment Not Growing Top Quartile Is Worth More Than 2x?
+
+Mailchimp went at 2.9x and Miro and Airtable sit in the twos, and those businesses are at scale. A B2B company held on the books since 2021 at $150M and growing 18% has no comp that justifies a value above 2x.
+
+3. Why CRMs Are Dead and Horizontal Agents Like Muse Will Win
+
+Horizontal apps won through 2021, and horizontal agents will win next year. With Muse, a user says what they want and it becomes a set of workflows. An agent can build a founder list from five years of email, rank it and run the outreach, which leaves SMBs asking what they need a CRM for.
+
+4. Why You Cannot Trust Vibe-Coded Apps or SaaS Apps in This Cyber Environment
+
+2027 will bring the death of many SaaS players and of vibe coding because buyers cannot trust these apps. Optimizely had 170 leaks, Gainsight was offline for a month and the Shopify ecosystem was hacked through tokens that never expired. Most classic B2B companies will fail security audits, with no one defending against a swarm of 1,000 agents.
+
+5. Why Is It Better for Jensen That He Was Let Go and Came Back Than Investigated Without Leaving?
+
+Stepping down and returning has a cleansing effect compared with staying on through a board investigation, congressional hearings and gossip in the halls. Now around 90% of it cannot be discussed and the company moves on, much as no one talks about Sam Altman's seven days away.
+
+6. How Does Jensen Change From This: More Aggressive, Less Aggressive?
+
+Nvidia is likely to triple down on product and build the next Super Blackwell better and faster. External moves such as data centers in Malaysia may be clipped as Jensen focuses on the core. That is likely negative for venture at the margin, but having him there is still better.
+
+7. Should We Have Model Disclosures?
+
+Large enterprises do not want the underlying model technology to be opaque, even if they never cared which cloud ran their infrastructure. Disclosure will increasingly be demanded, though some customers will be fine without it. That should accelerate open source models from other players and make the market more competitive.
+
+(links in comments)]

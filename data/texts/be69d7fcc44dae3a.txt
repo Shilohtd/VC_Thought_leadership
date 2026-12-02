@@ -1,0 +1,10 @@
+The last few weeks of AI provider breaches have everyone asking who can actually read their prompts.
+
+This is the best fix I’ve seen: run models in TEEs and encrypt each prompt to the enclave. 
+
+You can tell how deep the @TryNitoAI team has gone on this. https://t.co/qCb5TdUnZ1 [The Comprehensive Guide to Encrypted Inference with TEEs.
+
+How do you keep everything you send to AI verifiably private? We've spent months building the answer into Nito. 
+
+Here's how it works:
+https://t.co/rTIgwrtniP]

@@ -1,0 +1,3 @@
+Speech-to-speech models are the talk of the town. But in reality, most production audio pipelines are still cascaded systems. And while the ecosystem and tooling around LLMs has matured tremendously, far less attention has gone toward evaluating S2S systems well.
+
+Models are

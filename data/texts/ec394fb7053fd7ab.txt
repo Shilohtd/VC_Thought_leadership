@@ -1,0 +1,8 @@
+It's probably the only frontier video model from a quality and output and adherence perspective that can generate videos in real time. https://t.co/GqaAZzhVnN [fal head of engineering @isidentical reveals how reinforcement learning turned H3 Max into a frontier video model that generates 5 seconds of video in under 3 seconds, down from nearly 2 minutes:
+
+"It's probably the only frontier video model from a quality and output and adherence perspective that can generate videos in real time."
+
+"We took this open source base MiniMax H3 video model, what we wanted to do was not just make it faster, but improve its quality ahead of anything else by implementing reinforcement learning for verifiable concepts like video editing and prompt adherence."
+
+"We were able to get the model from 120 seconds for a 5-second video generation, almost 2 minutes, to under 3 seconds for a 5-second video generation. Almost double real time, while improving its quality ahead of the open source version and ahead of many frontier closed source models."
+@fal]

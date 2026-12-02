@@ -1,0 +1,5 @@
+Finding an RCE in the Linux TCP stack is some 1990's shit. Wow. 
+
+Spelunking through kernel code just stopped being worth the effort with all the other attack vectors up the stack. But with AI, it's basically free. 
+
+So we're dredging up monsters lurking in the deep.

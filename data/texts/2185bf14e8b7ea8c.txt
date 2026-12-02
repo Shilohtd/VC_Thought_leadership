@@ -1,0 +1,5 @@
+.@trufflesec co-founder and CEO Dylan Ayrey on the danger of exposed credentials and the Hugging Face incident:
+
+"We partnered with Hugging Face to clean up credentials that had been exposed in training sets people hosted on their platform."
+
+"There were about a quarter million https://t.co/afnFQqmvfM https://t.co/xNJowFnCq0 [needless to say but if you have any API keys, eth wallet keys, user credentials, etc hanging out on the open internet in pastebins, GitHubs, etc now is the time to take it down before the tireless eagle eyes of a million models come looking]

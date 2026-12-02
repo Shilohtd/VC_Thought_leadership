@@ -1,0 +1,5 @@
+Labs will increasingly intermediate access to the best models and deliver the intelligence as a service / outcome vs API
+
+Also interesting to see the first steps towards labs internalizing routing - you just use “Anthropic” and it internally routes to Mythos / Sonnet / Opus etc https://t.co/7eCBBDndMB [Claude Security scans now run on Claude Mythos 5, available today in public beta for all Claude Enterprise customers.
+
+Put our most capable security model to work on your codebase, no separate model access needed. https://t.co/zJSUgGjtZF]

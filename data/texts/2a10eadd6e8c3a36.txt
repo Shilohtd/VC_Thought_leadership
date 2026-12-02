@@ -1,0 +1,19 @@
+Nish and David are building the AI agent platform for every function inside a health system: clinical, operational, and administrative.
+
+The problem is personal for them. As Stanford grad students, they helped build an algorithm that could estimate cardiovascular risk from a routine chest scan. It got published in Nature Digital Medicine. It also sat unused, right as Nish's own father had a heart attack carrying the exact signal it was built to catch.
+
+That gap between what's proven and what reaches a patient is what Bunkerhill set out to close. Their platform Carebricks lets health systems turn their own data into AI agents instead of stitching together one-off vendor tools. They're working with great early partners like Cleveland Clinic, the University of Texas Medical Branch, and Intermountain Health.
+
+Kudos to Nish, David, and the @joinBunkerhill team on the public launch. And more importantly, for freeing up clinicians to spend more time on what they do best: caring for patients. [Today, I am excited to share that @joinBunkerhill has raised $55 million from @vkhosla at @khoslaventures, @Alfred_Lin from @sequoia, @ycombinator, and other amazing investors. Over the past year, we have partnered with more than a dozen health systems and grown revenue 20x. Today, I’m also excited to formally share what we’ve been building.
+
+Our mission is to make it radically easy for health systems to turn their ideas into reality through AI agents—improving patient outcomes, bending the cost curve, and making healthcare operations dramatically more efficient.
+
+@utmbhealth is running 20+ AI agents - live - across the enterprise on Bunkerhill. One of those agents - in its first month - flagged a patient at imminent risk of heart attack, leading to a life-saving open heart surgery. Another one, a nephrology triage agent, cut wait times for appointments by >50%. Yet another one, a lung nodule agent, addressed urgent cases 80% faster and doubled guideline-concordant follow-ups. That is what Dr. Peter McCaffrey calls Bunkerhill: “a shared brain” for the health system.
+
+That’s the promise of AI finally being realized in healthcare.
+
+Making it possible requires two things: (1) a shared layer of intelligence for the entire health system, and (2) an operating model to enable rapid development of AI agents for the problems they understand best.
+
+Together, these dramatically reduce the cost and time required to turn an idea into a working solution. As that cost approaches zero, the limiting factor is no longer technology. It is imagination—and the conviction to act.
+
+The health systems we work with have both. Our job is to make sure nothing else stands in their way.]

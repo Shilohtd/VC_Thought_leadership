@@ -1,0 +1,7 @@
+1/ "We won't use AI in our codebase" is no longer a defensible security posture.
+
+The attacker is using AI against you regardless, so opting out doesn't lower your risk. It just means you find your vulnerabilities second.
+
+CISOs and engineering teams must cover the attack surface area in new ways. 
+
+That’s why we’re introducing the Ten Commandments for Agentic Security. 🧵

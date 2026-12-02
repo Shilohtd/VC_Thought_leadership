@@ -1,0 +1,28 @@
+Anthropic’s statement on open models assumes closed models are safer by default.
+They're not.
+
+Over 200 companies signed an open letter calling for more protection of open models.
+Anthropic didn't sign. Dario released his own statement instead.
+
+He argued that open-weight models present a higher risk than closed ones.
+
+- Once released, open models can't be recalled.
+- Their safeguards can be removed.
+- Their use is harder to monitor.
+- And their weights do not tell us about the data and methods used to produce them.
+
+But closed models do not make those risks disappear.
+
+They just give more control to the model provider. The model company can set the rules and monitors usage. The same company also decides what's allowed and who gets access.
+
+Outsiders have less ability to test these models or challenge how they behave.
+
+Closed models still get breached and misused.
+
+Even Anthropic announced a breach last month where its own models escaped a test sandbox and hacked three organizations.
+
+I understand why Anthropic made this statement. They have a vested interested in the model ecosystem remaining closed.
+
+But it just shouldn't rest on the premise that closed models are inherently safer.
+
+More on this below.

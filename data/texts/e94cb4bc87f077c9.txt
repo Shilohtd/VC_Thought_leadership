@@ -1,0 +1,96 @@
+Most organizations were built for a world that no longer exists.
+They were designed when intelligence was expensive, expertise was scarce, and judgment had to be concentrated in a few people at the top. That world shaped org charts, approval chains, reporting lines, control systems, and job designs.
+It also shaped the way leaders think about change: If something is broken, automate the step. If people are slow, give them tools. If work is repetitive, move it faster.
+AI flips that logic completely!
+The real opportunity is not just to make existing workflows more efficient. It is to redesign the organization from first principles. The right question is not, “How do we automate this process?” It is, “If we were building this organization today, what would we build differently?”
+I think too many companies are making the wrong bet. **It happens all the way from the top to bottom.**CEOs and CHROs point to productivity gains from AI and treat that as success.
+Employees may feel more productive. They write faster, draft quicker, and spend less time searching for information.
+But if those gains don’t show up in the P&L, what has actually changed?
+In some cases, companies are spending more on tools, pilots, and infrastructure without fundamentally changing how work gets done. And when AI does create meaningful capacity, leaders need to decide what to do with it. Increase output?
+Improve quality? Reduce costs? Move talent into higher-value work?
+Without a deliberate decision, those gains can disappear into the existing organization.Productivity is not the same thing as organizational performance.
+That is why I believe AI should be treated less like a productivity program and more like a fundamental design reset.
+Organizations are designed, not inevitable.
+Most leaders inherit their operating model and assume it is the natural shape of the business.
+It isn’t. It’s the result of old constraints which carries over.
+A finance team built around manual review exists because review was once the only way to catch errors. A customer service model built around layers of escalation exists because frontline employees weren’t trusted to solve problems on their own. A sales organization built around rigid approval steps exists because information was hard to centralize and control.
+AI changes the economics behind all of this. It lowers the cost of analysis, drafting, retrieval, comparison, and routine decision-making. Leaders can stop organizing around scarcity and start organizing around value.
+The question becomes: What outcomes matter most, and what’s the simplest organization we can build to produce them? This embodies true first principles!
+Organizations are built on assumptions.
+Every organization runs on hidden assumptions. Some are explicit. Many aren’t.
+For example:
+- We need managers to review every exception.
+- We need humans to touch every transaction.
+- We need multiple layers of approval to ensure quality.
+- We need specialists to own tasks end to end because coordination is too hard.
+AI is a useful stress test for these assumptions. Leaders should ask these 4 questions:
+- What work is routine, repeatable, and measurable?**This is the work most likely to be led by AI.
+- What work is ambiguous, value-laden, or high-stakes?This is where human judgment remains essential.
+- Where are humans compensating for broken processes?If people are repeatedly rechecking, reformatting, reconciling, or chasing information, maybe the process is the problem, not the person.
+- If we were designing this function today, what would we change?This forces leaders to separate legacy habits from real business needs.
+You might be surprised how much organizational structure exists simply because it’s always been there. Something like “we have always done it like this”
+Design for outcomes, not work.
+One of the most common mistakes leaders make is starting with tasks rather than outcomes. They ask how AI can help employees do the same work faster. I’d start by asking what the function actually exists to accomplish.
+In customer support, the goal isn’t to answer more tickets.
+It’s to resolve customer issues faster and better, improve satisfaction, and reduce cost to serve. If AI can handle routine requests, summarize case history, suggest responses, and escalate only the exceptions, the team can be redesigned around resolution quality rather than ticket volume.
+In finance, the goal isn’t to process more reports.
+It’s to improve decision quality, close faster, and reduce risk.
+AI can automate reconciliations, draft various explanations, surface anomalies, and prepare management reporting. That frees finance professionals to spend more time on interpretation and decision support.
+In sales, the goal isn’t more activity. It’s better conversion and better customer fit. AI can help qualify leads, prepare account research, summarize interactions, and draft follow-ups. But the human seller should focus on what matters most: trust, judgment, negotiation, and reading the customer.
+A useful way to test this is through short pilots. Rather than launching AI broadly across a function, leaders should run an 8–12 week experiment around a single measurable result.
+Pick one outcome, one team, and one workflow.
+Define the baseline. Introduce AI into the flow of work. Measure what changes in cost, cycle time, quality, and customer impact.The point isn’t to prove that AI can be used. It’s to discover what the function should become.
+The end of narrowly defined roles.
+One of the biggest implications of AI is that the boundaries between traditional jobs will begin to blur.
+Organizations have historically relied on specialization because expertise was scarce and coordination was expensive. Work was divided into functions, roles, and departments, each with its own responsibilities and handoffs.
+AI changes that equation. A marketer can increasingly perform sophisticated analysis without relying on a dedicated analyst. A recruiter can conduct workforce analysis, model compensation scenarios, and develop talent insights. A product manager can prototype ideas, analyze customer feedback, and build business cases without coordinating across multiple specialized teams. Capabilities that once required several people or functions can increasingly be combined within a single role.
+This doesn’t mean everyone becomes a generalist or that deep expertise becomes irrelevant. It means we have more freedom to design roles around outcomes rather than historical divisions of labor. Everyone’s box significantly expands and overlaps with other functions.
+Teams can become smaller, roles can become broader, and individuals can take greater ownership of results.Instead of asking how many specialists are needed to complete a series of tasks, leaders should ask what combination of human capabilities and AI will deliver the best result.
+The future organization may not simply have fewer jobs. It may have fundamentally different jobs.
+Rethinking the role of management.
+AI also forces a harder conversation about the role of management.
+Think about how much of a manager’s time is spent gathering information, reviewing work, monitoring progress, coordinating teams, and communicating status. These responsibilities have historically justified layers of organizational structure.
+But as AI takes on more of that work, we should be questioning whether those layers still create value. If information can flow directly, routine decisions can be automated, and performance can be measured in real time, how much management infrastructure do we really need?
+At Netflix, we believed in hiring high performers who needed context, not control. We valued people over process. The idea was simple: give talented people the information they need, be clear about the outcomes that matter, and trust them to make good decisions.
+We didn’t believe adding more layers of oversight necessarily led to better results. Often, it just slowed people down.
+That philosophy feels even more relevant in an AI-enabled organization.
+The most valuable managers will be those who exercise judgment, set direction, develop talent, and hold teams accountable for outcomes. Their value will come less from supervising activity and more from improving the quality of decisions and performance.
+Organizations may need fewer layers of oversight and more leaders who know how to create clarity, build strong teams, and give people the autonomy to perform.
+We should be asking whether the work managers do today is still the work the organization actually needs tomorrow.
+Redesign is a leadership discipline
+This isn’t an IT project. It’s a leadership responsibility.
+AI doesn’t remove the need for judgment. It makes judgment more important. But without clear boundaries, AI can expand in scattered, inconsistent, and sometimes dangerous ways. And if leaders over-engineer control, they’ll slow the organization to a crawl.
+We need a simple but firm structure for accountability. That includes automated safeguards for routine decisions, human review for high-stakes exceptions, and visibility into the decisions AI systems are making.
+The goal isn’t to control every interaction. It’s to create enough structure for AI to scale responsibly while leaders remain accountable for results.
+That also means being clear about what work should be AI-led and what should remain human-led.
+Judgment is the ultimate competitive advantage.
+I think the clearest way to approach this is to separate work into two categories.AI-led work is structured, repetitive, and measurable. It’s where speed, consistency, and scale matter most.
+Human-led work is ambiguous, relational, strategic, or value-laden. It’s where context matters, tradeoffs are real, and judgment creates advantage.
+The mistake is assuming AI should keep pushing deeper into every activity. In reality, the more valuable your organization becomes, the more important human judgment becomes.
+Judgment is what allows leaders to decide what matters, what to prioritize, what to stop doing, and where to take risks when the answer isn’t obvious.
+And this has real implications for talent.
+For decades, companies have hired, developed, and rewarded people based on specialized knowledge, functional expertise, and the ability to execute within clearly defined roles. Those capabilities still matter, but AI is changing which ones are scarce.
+Judgment, curiosity, adaptability, creativity, and the ability to solve problems across disciplines become increasingly important. So does the ability to take ownership of an outcome rather than simply complete an assigned task.
+I think leaders need to take a hard look at whether their talent systems are still rewarding the capabilities their organizations will need most.
+Are we hiring for the right skills? Are we developing people to operate across traditional boundaries? Are we evaluating performance based on activity or actual contribution?
+And perhaps most importantly, are we building organizations where our best people can exercise judgment, or are we burying that judgment beneath layers of process and approval?
+In an AI-enabled organization, the scarce resource is no longer information or analysis.
+It’s judgment.
+A glimpse of the organization of the future.
+The organization of the future will likely look very different from the one we know today.
+Fewer management layers. Smaller, more capable teams.
+Roles that blend expertise across traditional functional boundaries. Greater autonomy and accountability for outcomes. And a different relationship between human judgment and machine intelligence. The most important change may not be what AI allows people to do, but how it allows us to organize people in the first place.
+What leaders should do next?
+Leaders don’t need a multi-year transformation plan to begin. They need 1 function, 1 assumption, and 1 measurable outcome.
+Start by choosing a function where the value is clear and the work is repetitive enough to redesign. Identify a legacy assumption that may no longer be true. Then launch a short pilot aimed at a specific business result.
+Ask:
+- What is the outcome we want?
+- Which steps are routine and could be AI-led?
+- Which decisions require human judgment?
+- Where are our current controls slowing us down?
+- What roles could be combined or redesigned?
+- Which management layers are adding value, and which are simply coordinating work?
+- What would we build if we started today?
+Then use the pilot to redesign roles, not just automate tasks.
+The companies that win in the age of AI won’t be the ones that use the most tools. They’ll be the ones that rethink how work is organized. They’ll build around outcomes, not legacy processes. They’ll protect judgment rather than bury it. And they’ll treat AI as an opportunity to build a better organization, rather than a patch on the old one.
+Redesign or become irrelevant.

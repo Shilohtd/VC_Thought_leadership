@@ -1,0 +1,15 @@
+(This is part of a series of specific AI use cases for ambitious women to develop their competitive edge. If you missed the intro, start here: AI is the Equalizer for Women at Work)
+Use case: Running a pre-mortem before a major decision or discussion
+Best for: Any decision where the stakes are high enough to warrant stress-testing your strategy or approach (e.g., career pivots, pitches, negotiations)
+Time investment: 45–60 minutes
+A few weeks ago, I was stuck on my book pitch. Not stuck in the “I don’t know what to say” way, stuck in the “I’ve revised this twelve times, and I genuinely can’t tell if it’s getting better or just different” way. I’d been circling the same document for weeks, trying to guess at what a discerning agent or publisher might think, with no way to actually find out.
+So I tried something. I pulled up the voice feature in ChatGPT, delivered my pitch out loud, and asked it to respond as a highly skeptical agent/publisher — someone with high standards and no patience for vague value props. Then I told it to grill me.
+The feedback was uncomfortable in exactly the right way. It found the places where I was leading with what I wanted to say rather than with what might be most compelling to my reader. I went back, revised it, then ran it again and again.
+That loop—pitch, interrogate, revise—compressed weeks of uncertainty into a focused 45-minute conversation. I came out of it with a clearer sense of what I was trying to communicate all along.
+What a Pre-Mortem Actually Is
+A pre-mortem is a proactive exercise in which you assume a project has failed and then work backward to understand why. This is essentially what I was trying to do in asking AI to tear my pitch to shreds, just like a skeptical agent/publisher might.
+Behavioral research has long shown that this kind of scenario analysis reduces overconfidence and improves planning accuracy. When you start from failure, you access risk awareness without the defensiveness that comes from trying to protect a plan you’re already emotionally attached to.
+The problem is that running a real pre-mortem alone is hard. You need someone who will push back, ask the uncomfortable questions, and not soften the feedback to protect your feelings. AI can do this. Bonus: unlike most thought partners, AI has no political stake in your decision. (At least, not yet.)
+Note: AI is trained to be nice to you. Too nice.
+Left to its own devices, it will tell you your pitch is stronger than it is, your plan is more solid than it is, and your timeline is more realistic than it is.
+So you need to specify the level of candor you want. I usually say something like: “Don’t tell me it’s good if it’s not. Be harsh but constructive, delivering critique in the spirit of making <whatever you are working on> as strong as it can be.” This matters more than almost any other part of the prompt.

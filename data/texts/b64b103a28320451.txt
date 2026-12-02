@@ -1,0 +1,17 @@
+@pydantic  just launched agent sandboxes. But it's not just another garden-variety sandbox! Instead of firing a full VM or container to run agent-written code, Pydantic Agent Sandboxes uses a minimal interpreter with milliseconds start time, and the ability to snapshot, pause and resume any time. 
+
+Many companies have started building their own sandboxes based on Pydantic Monty. No need to DIY anymore! 
+
+Go straight to the source! [🚀 Today we're launching Agent Sandboxes in @pydantic Logfire: a profoundly different kind of sandbox.  
+
+"The world doesn't need another sandbox" they say. Maybe. Or maybe the world doesn't need another firecracker/gVisor/VM infra-fest.
+
+Our Agent Sandboxes are different. They're just an isolated interpreter with cold start times measured in milliseconds, where the code can only call the tools you give it and use the directories you mount.
+
+A massive bonus is you can snapshot and resume a REPL weeks later, with the snapshots costing virtually nothing.
+
+Programmatic tool calling, solved.
+
+Start free, $1000 of free credit to try it in the first month 👇
+
+https://t.co/yTjo0DAg0m]

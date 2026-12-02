@@ -1,0 +1,85 @@
+"Foundation models are Einstein 95% of the time, and Mr. Bean 5%. That 5% prevents the wholesale reinvention of software." 😂🫛
+
+@CompleteSkeptic's passionate, witty, out of the box takes are a must listen.
+
+Proud to be Team Jev 4jever🩷 with this one of a kind founder. https://t.co/FCha3IyqHz [So Diogo Almeida is one of the most fascinating CEOs I have ever interviewed.
+
+born in the Philippines
+
+2008: wins bronze for the Philippines at the International Mathematical Olympiad
+
+2013: starts his career as a software engineer at Amazon
+
+2017: joins Google Brain, working on cutting-edge deep learning research
+
+2018: leaves Google Brain and takes roughly 18 months off to figure out what makes him happy
+
+travels the world, experiments with improv, art and meditation
+
+becomes a top-30 League of Legends player
+
+discovers that none of it makes him particularly happy
+
+2020: joins OpenAI when it's still a relatively obscure research laboratory
+
+helps develop reinforcement learning from human feedback (RLHF), the technique that transforms how people interact with AI
+
+2022: co-authors the landmark InstructGPT paper
+
+the work becomes foundational to ChatGPT
+
+November 2022: ChatGPT launches and becomes one of the fastest-growing consumer products in history
+
+2023: contributes to GPT-4, one of the most important model releases in AI history
+
+but starts questioning the fundamental assumptions behind the technology he helped build
+
+2024: leaves OpenAI while ChatGPT is exploding in popularity
+
+people think he's crazy for walking away
+
+co-founds TypeSafe AI with Erik Gafni and Sasha Sheng
+
+spends two years in stealth developing an entirely new class of AI models
+
+September 15, 2026: launches Jev, TypeSafe's first System One model
+
+Company makes $100M in revenue in the first 7 days of launch
+
+raises a reported $40M seed round led by DCVC
+
+October 2026: a reported $870M Series A at a $7.5B valuation, backed by a16z
+
+argues that the next breakthrough in AI will come from making intelligence cheap, reliable and autonomous
+
+My notes from my discussion with @CompleteSkeptic below:
+
+1. Why Jevons' Paradox Does Not Cut It. We Are Going to 10x That
+
+Diogo expects a "mega Jevons paradox", with usage that dwarfs the token consumption of LLMs and AI running in the background everywhere. He expects people to stop seeing AI as something that "slops crap at them" and start seeing it as something that makes life better.
+
+2. Why SaaS Incumbents Are Better Positioned Than OpenAI and Anthropic in Many Application Spaces
+
+SaaS companies know their customers' workflows and have the scale to fund the upfront engineering that real automation requires. Diogo argues their edge comes from being closest to the problems, not from distribution. Teams inside products like TurboTax know where to improve the interface, while OpenAI and Anthropic are "still living in their ivory tower."
+
+3. Why We Do Not Hire From OpenAI
+
+Diogo sees getting into OpenAI as an anti-signal and says its researchers love algorithms and scaling but hate data. Data is a low-status topic at most labs, and the few people focused on the right task would want to pursue their own. That leaves researchers obsessed with algorithms, which he likens to throwing money in the furnace.
+
+4. How the AI Bubble Could Burst and Where the Demand Shock Could Be
+
+Part of today's AI demand is driven by FOMO, from people believing they are getting good results. Diogo finds many buyers miscalibrated and overestimating what AI can do. Once they face the realities of its capabilities, demand could fall quickly.
+
+5. What Metric Did ChatGPT Optimize for in the Early Days?
+
+Before Claude Code, ChatGPT was optimized for monthly active users rather than the best chatbot experience, which is how sycophancy emerged. Companies are now optimizing for the MAU equivalent in coding agents. Without a dedicated model, Diogo doubts they will produce a comparable one soon.
+
+6. Why the Talent Market Is Not Crazy for Us and We Don't Pay for Mercenaries
+
+TypeSafe pays people good amounts but not the highest, which filters out hired guns. Diogo says Anthropic is suffering from mercenaries because it pays more than anyone else, and an entire market now exists to prepare candidates for Anthropic culture interviews.
+
+7. We Wanted Sonya Huang More Than We Wanted Sequoia
+
+Diogo did not want Sequoia's money and brought the firm in because of Sonya. He values her particular shape of brilliance, which offers a perspective no other advisor gives him. One TypeSafe value is to make great decisions slowly, and he sees her as a valuable thought partner for that.
+
+(links in comments)]

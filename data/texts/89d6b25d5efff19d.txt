@@ -1,0 +1,5 @@
+.@gabepereyra of @harvey on when app-layer companies should train their own models: 
+
+Use closed-source models until you hit the scale where you 'cannot economically serve intelligence at this scale.' 
+
+Harvey's inference bill was in the hundreds of millions when they

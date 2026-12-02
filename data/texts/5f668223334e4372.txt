@@ -1,0 +1,7 @@
+Your personal AI or your company brain needs a clean harness and this is the one our team built and uses every day 
+
+Free and open source https://t.co/OgptxBMpI0 [We’ve decided to open-source a multi-agent harness we use internally at YC.
+
+We call it “QM” and it’s meant to be easy to customize, like Hermes or OpenClaw, but useful for a whole company. We use it across accounting, legal, events, and engineering (including building QM itself!).
+
+The whole project is under an MIT license. It is cloud-first and has Slack and web UI natively.]

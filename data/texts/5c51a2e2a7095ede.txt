@@ -1,0 +1,5 @@
+What's the fastest way to get GBrain working with your agent?
+
+Now just point your agent (any kind, Claude Code, Codex, Muse, Grok Bot, OpenClaw, Hermes) at this and get it going super fast. GBrain hosted = postgres with pgvector autoscaling for you. 
+
+https://t.co/e1WU7slHg3

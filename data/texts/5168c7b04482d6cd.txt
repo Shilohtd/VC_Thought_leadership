@@ -1,0 +1,23 @@
+The @rauchg interview with Salesforce Ventures 🤝
+
+@vercel co-founder and CEO Guillermo Rauch says most page views on Vercel’s documentation now come from AI agents, not people.
+
+In his view, the best way to prepare for the agent era is to build a platform that ships fast and exposes clean interfaces, like the headless architecture Vercel has championed for years. Agents want raw data, not pixels, so the companies that present themselves well to agents will win.
+
+Guillermo joins Salesforce Ventures’ Managing Partner @pdrews  to discuss why “pull pain forward” is his operating rule, how product velocity separates scaleups from startups, what agents need that humans didn’t, the agent stack of gateways, sandboxes, and observability, how Salesforce Ventures and Vercel have worked together since the Series C, and what it’s like raising kids in the AI era.
+
+0:00 Intro 
+2:06 Why a CEO still answers customers on X 
+3:49 Guillermo on “pulling pain forward” 
+6:00 Product velocity, from startup to scale-up 
+7:12 Vercel’s journey: from developer love to enterprise
+10:17 Building software for agents vs. humans
+13:56 How agents are using Vercel 
+16:07 Why "anybody can cook" with AI 
+19:54 AI Trends: gateways, model choice, and security
+23:11 Prioritizing the agent stack 
+30:00 Why Vercel partnered w/ Salesforce Ventures
+36:02 What’s next, and what worries Guillermo
+40:12 Raising kids in the AI era
+
+Youtube: https://t.co/BHi6JnjKAZ

@@ -1,0 +1,5 @@
+Other code editors let you top down coordinate child agents
+
+I’ve never really seen this where agent swarms speak to one another as peers and self coordinate allowing you to organically explore the space instead of pre-arrange it, have you?
+
+Capy is special https://t.co/brMCMFttvW [It’s amazing you can just tell Capy coding agents to coordinate and reduce stomping on the same code paths and it just automatically injects agent to agent convos and it works without further orchestration https://t.co/5CFiRX6bC2]

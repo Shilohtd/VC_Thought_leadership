@@ -1,0 +1,9 @@
+Featherless has introduced a private cloud deployment of https://t.co/JfGLalC50w's open-source GLM 5.2 model for a flat monthly fee, claiming up to 94% lower inference costs than leading closed-source alternatives. For engineering teams using around 100B tokens a month, that could reduce annual costs from over US$1.5M to US$90K while providing a predictable budget.
+
+Beyond pricing, this launch combines AMD-native optimisation, a 1M-token context window, MIT licensing, and benchmark improvements, making open-source coding models an increasingly compelling option for enterprise software development.
+
+As @picocreator, CEO and Co-Founder of @FeatherlessAI, puts it: "The financial reality of closed-source AI models has become the leading bottleneck in enterprise software scalability. Spending over a million dollars every year on tokens is inherently constraining engineering speed. The open source framework is the way forward in software development since it breaks vendor lock-in and provides unparalleled economics."
+
+Full story here: https://t.co/eqMFAdndaQ
+
+@christine_tsai @TonyW @vishalharnal @atxfrench @leoclee @khailee @AriefJohan

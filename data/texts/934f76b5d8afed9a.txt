@@ -1,0 +1,3 @@
+experimenting with jev-backed model routing, opening prompt gets mapped to an eval, then choose which model has best cost / completion time for eval, can auto decide or can expose to user the cost latency tradeoff
+
+https://t.co/pFJl11MTCP

@@ -1,0 +1,8 @@
+here's a quick demo - it's basically a realtime voice agent that's piping to the actual agent, pretty cool & can get a lot better!
+
+can hack on it in <100 LoC with the higher level bindings or do lower level stuff w/ <200 LoC
+
+the crate is nanocodex-voice https://t.co/ATeRPboaw9 https://t.co/JHjeMFIPHx [curl -fsSL https://t.co/p15Haa0fgp | bash
+nanocodex update
+nanocodex
+type /voice & start talking]

@@ -1,0 +1,33 @@
+We're incredibly excited to be leading Linq's $90M Series B as they build the infrastructure layer for AI agents
+
+I first heard about Linq through my friend @rushir, whose startup Popchew I’d backed as an angel. When he joined as Head of Product, I got to know the founders @elliott__potter, @patricksullivan and the rest of the team alongside my colleagues @kimberlywtan @joshelman
+
+What got us excited was a simple idea: interacting with an AI agent should feel as natural as texting someone. Linq gives developers the infrastructure to build conversational experiences where people already spend their time across Apple Messages, SMS, WhatsApp, and more
+
+They’re already powering conversational agents for DoorDash, Town, Tolan, Poke, and hundreds of others - and are now expanding to voice and computer use
+
+We’re proud to be partnering with them [Today we’re announcing $90M in new funding, led by @a16z, and welcoming @bhorowitz to our board. 
+
+We've now raised over $120M to date. 
+
+We believe agents should be as easy to reach as a friend, and capable enough to finish the job. You should be able to text or call an agent and have it get real work done.
+
+We started with messaging. Poke launched on Linq last year, and today @DoorDash, @TownAI, and @tomo run their agents on Linq. Our customers have now processed more than one billion messages.
+
+DoorDash uses Linq to help customers find food, build a cart, and check out in a single thread. 
+
+And now, as an Apple Messaging Service Provider, we can help more enterprises launch and scale customer-facing agents on the same channel.
+
+We expect conversational agents to reach every category of software. 
+
+We’ll ask them to find a place to live, coordinate with our teams, and manage our appointments. Businesses will build agents their customers can use to book, buy, and get things done.
+
+Completing those requests often takes more than a conversation. An agent may need to call an office, use software on a computer, or come back to ask for approval.
+
+That’s why Linq is expanding beyond messaging. Our new HD Calling product lets agents make handset-quality phone calls. 
+
+We’re also giving agents access to physical computing infrastructure so they can interact with software and complete tasks, with @usekernel among our first computer use customers.
+
+We’ll use this funding to keep investing in messaging, expand our software and hardware infrastructure, and build the partnerships that make more powerful agents accessible to everyone.
+
+An eternal thank you to our customers, our investors, and the team building it with us.]

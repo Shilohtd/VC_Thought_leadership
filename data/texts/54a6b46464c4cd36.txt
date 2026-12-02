@@ -1,0 +1,6 @@
+The data Tesla is using to train their Optimus robots, per their Q2 call:
+
+- Internet video of people doing tasks, industrial and home settings
+- Recorded video of their factory workers doing their jobs
+- A small dedicated team capturing high-quality demos for post-training
+- "Optimus Academy" where robots run tasks themselves and improve through trial and error

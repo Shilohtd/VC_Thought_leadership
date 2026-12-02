@@ -1,0 +1,3 @@
+An aligned model ≠ a safe system.
+
+Freaky. Targeted hardware faults can substantially degrade a model's refusal behavior while leaving its performance on general capability benchmarks almost unchanged. https://t.co/HP5rH5S89U [Robots are soon to enter our homes. But are they safe? What would it take for a home robot to suddenly go rogue and attack you without warning? Turns out, very little. One electromagnetic pulse is enough to silently bypass AI safeguards – and half a second later, it’s lunging at your hand. Seriously, look at the videos on https://t.co/pCRJkVZZs1]

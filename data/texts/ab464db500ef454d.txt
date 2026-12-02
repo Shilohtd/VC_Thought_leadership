@@ -1,0 +1,9 @@
+Xinchen is a highly underrated thinker at the intersection of AI and Bio.
+
+Worth reading the motivations + strategy for Waypoint's platform they've built in pursuit of out-of-distribution medicines! https://t.co/V8zsKT7h7X [AI in biology may have a data problem before it has a model problem. 
+
+It’s easy to use AI to make drug discovery faster & more efficient. The much harder challenge is discovering impactful medicines humans would never have found.
+
+AI models are only as useful as the data they learn from, and it’s especially hard in biotech. The biggest and most valuable goals in AI in biotech are to cure diseases we haven’t been able to cure and design therapeutics capable of doing things that haven’t been possible before. By definition, these goals aren’t represented in our training data.
+
+For our second essay at Waypoint Bio, we wrote about the data we think we’ll need to build out-of-distribution medicines: https://t.co/ewf9Gu4l53]

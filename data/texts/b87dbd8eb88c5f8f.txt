@@ -1,0 +1,11 @@
+LLM is the last layer of abstraction of machines to humans.
+
+We've spent 75+ years translating machine language to human language, and have gotten closer each step
+
+1940s: Machine code -> binary
+1950s: assembly -> symbols
+1970s: C -> structured programming
+1990s: Python, Javscript -> higher-level abstractions
+2020: LLMs -> human language finally!
+
+each leap expanded the # of people who can program and harness the power of machines.  finally we've democratized computing... only took 75 years!

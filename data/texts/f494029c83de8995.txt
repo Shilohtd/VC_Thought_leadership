@@ -1,0 +1,9 @@
+Three GPU clouds have now bought inference software instead of building it:
+
+CoreWeave → Weights & Biases (~$1.7B)
+Nebius → Eigen AI (~$643M)
+Nscale → Anyscale (today)
+
+FLOPs are a commodity. Tokens per dollar are not. The margin between them is software.
+
+Here's why 🧵 https://t.co/IIc7D25pOJ

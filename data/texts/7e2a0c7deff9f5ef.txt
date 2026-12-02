@@ -1,0 +1,19 @@
+I don’t agree that enterprises will choose building over buying all sw, even in the age of AI. 
+
+While building something quick with AI is now incredibly easy, the ongoing costs to support maintain & upgrade custom sw typically dwarf the initial cost of building it, & no one inside an enterprise wants to be stuck maintaining sw year over year. 
+
+Established sw products get hardened over time through relentless real world use, bug fixes, security patches and iterative improvements from thousands of customers while custom sw built quickly tends to be fragile, full of edge case failures and tech debt that increases with every change. 
+
+Over time, given the scarcity of skilled resources, enterprises will build custom solutions only in areas that allow them to offer a differentiated offering or customer experience rather than reinventing commodity workflows that vendors will perfect at scale. [Build-vs-Buy Math is Now Squarely in Build
+
+For the entirety of the SaaS wave, it was always cheaper and faster to buy software vs build what you needed. 
+
+But the buying cycle continues to get more complicated. 
+
+Gartner says the buying group for a complex enterprise software purchase is 6-10 people. 77% of buyers describe their most recent purchase as very complex or difficult. 
+
+That process exists for well known reasons: someone runs the security review, another negotiates the terms and another signs off on the risk. 
+
+But because of AI, the “build” side of that comparison has now moved materially. When a “buy” evaluation still takes two or three quarters just to clear procurement but the workflow you want can now be specified, built, tested and running in production inside that same window, the oldest argument for buying, that it was the faster path is, no longer true. 
+
+We built Software Factory to help large enterprises take advantage of AI’s deflationary economics and make a build vs buy decision much more competitive than it has been historically.   How: https://t.co/QsCssrKTi1]

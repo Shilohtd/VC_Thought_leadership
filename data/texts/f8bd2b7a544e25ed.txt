@@ -1,0 +1,37 @@
+Google DeepMind's Alex Imas says AI agents still struggle to coordinate, and that's a key bottleneck to economic transformation:
+
+"What you actually need for real economic transformation is not just competence... It's the ability of these agents to coordinate with one another."
+
+"There's this idea of agentic swarms, right? But if you unpack it, these agents are still very bad at coordinating. They're not coordinating, they're mostly just doing parallel processing."
+
+"If you have benchmarks specifically on coordination, you could actually show that 1 agent does better than 2 agents splitting the work, even if they can communicate. Whereas if you give the same thing to people, they actually have division of labor, they communicate, and they do way better than 1 person with double the resources."
+
+"But if they get better at coordinating, you can basically break the Coasean ceiling on firm size, and you can get very, very different firms to emerge."
+
+"Once coordination becomes better, the economic space of possibilities of what firms look like, what happens to wages, what happens to employment, that's when the real kind of visible changes are going to happen."
+
+@alexolegimas [Will rapid AI capability improvements translate into runaway economic growth?
+
+Economists Alex Imas and Tyler Cowen are skeptical. In this conversation with a16z's Erik Torenberg, they cover:
+
+- Why smarter models can't automatically overcome economic bottlenecks
+- Why slow-moving institutions can limit AI's impact on the economy
+- How competition between AI labs is making powerful models cheaper to use
+- Why AI's benefits to consumers could be much larger than GDP captures
+- Why scientific advances and longer lifespans could be among AI's biggest benefits
+
+00:00 Intro
+00:58 Is AI progress speeding up?
+04:44 Why Tyler is a sober voice
+10:49 Could AI deliver double-digit economic growth?
+19:02 Is GDP the right way to measure AI's impact?
+23:51 What the Hugging Face hack teaches us
+29:53 Why agents struggle to coordinate
+33:45 What AI means for jobs and wages
+39:29 Elections, data centers and AI politics
+43:23 How Alex and Tyler got here
+50:00 Rapid fire: AI predictions and higher ed
+
+YouTube: https://t.co/O90OkvL9v6
+
+@alexolegimas @tylercowen @eriktorenberg]

@@ -1,0 +1,5 @@
+This isn’t unreasonable for covert comms. The data confinement problem is real. Any shared resource can be used for data exfil. Tempest attacks are an example, and why monitors had to be space apart. 
+
+However this is known. And used by humans. Not some new thing caused by AI. https://t.co/oNFMZDIqBA [OpenAI's Noam Brown says air-gapping the computers may not stop a misaligned AI, because two air-gapped machines can still talk by running a CPU hot and reading the temperature change
+
+"But I think the major takeaway from the incident is that people underestimated the AI. And we https://t.co/LNn1SchsGt https://t.co/HxIhk2PyRR]

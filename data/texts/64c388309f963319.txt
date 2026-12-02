@@ -1,0 +1,3 @@
+Datadog trained its own model for production incident work called Scout. 
+
+Scout runs investigations in their Bits AI agent at frontier-model performance and a fraction of the inference cost (~10x cheaper than Fable) https://t.co/pCPYM3NV3n

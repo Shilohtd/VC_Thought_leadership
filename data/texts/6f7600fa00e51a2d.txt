@@ -1,0 +1,3 @@
+Lux family co @appliedcompute launches Ari Autoresearch....
+
+an AI agent that ran a full 16hr post-training loop with no researcher stepping in... https://t.co/rk88J2pkrC [Post-training a model usually takes a team of researchers running experiments for weeks. With Ari Autoresearch, now live on AC2, an agent can run that whole loop itself. In one 16 hour episode with no researcher intervention, it took Qwen3.5-9B from 0.118 to 0.629 held-out reward on chess puzzles.]

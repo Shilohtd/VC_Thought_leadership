@@ -1,0 +1,5 @@
+solar is three hundred eighty three times faster against via ir on solc
+
+the crazy thing is that we have acquired the capability of building compilers in our team. where does this go next? https://t.co/qQwgO5AlPF [Solar on @OriginProtocol's OUSD repo: full build 37× faster than solc (383x faster against via-ir), deploys 35% cheaper, ~4% gas saved per call. Zero code changes. Wild.
+
+Thank you so much @gakonst @DaniPopes @djtodoro 🔥 https://t.co/7eeCdUqlgk https://t.co/4dDgp3e9V8]

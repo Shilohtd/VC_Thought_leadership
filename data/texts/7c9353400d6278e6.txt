@@ -1,0 +1,9 @@
+Turning The harness inside-out with Nanocode.
+
+Durability in Nanocode is just a backend-agnostic log. 
+
+Spinning millions of agents is trivial as each harness instance is a tiny WASM from Rust blob that can run anywhere.
+
+Append actions to the log, read the log to restart. KISS! https://t.co/AlNNkp9Co9 [Martin Kleppmann talks about a similar idea in "Turning the database inside-out with Apache Samza", highly recommended reading it (https://t.co/mbiuTsRQAv). Why are we getting rid of mutable global variables in our code while still using mutable global state in our databases?
+
+It https://t.co/Hp0f11mFIm https://t.co/oHU5i8V5iz]

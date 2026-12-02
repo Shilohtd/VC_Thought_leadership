@@ -1,0 +1,17 @@
+In investing and banking, perhaps the biggest bottleneck is the amount of cognitive labor that midlevel and senior professionals can process.
+For decades, the solution to this problem has been “bodies” — large classes of analysts and associates who sift through, summarize, and distill large quantities of information for their more senior colleagues.
+But AI is now proving capable of a lot of that same sifting, summarization, and distillation — and Hebbia is perhaps the leading provider of such AI to financial firms.
+More on Hebbia…
+Fast Facts
+- HQ in NYC
+- $160M raised to date, from firms including a16z and Index
+- Founded in 2020
+Product
+Hebbia builds AI software that lets knowledge workers (primarily in Finance) query and synthesize information across massive unstructured datasets (think PDFs, contracts, filings, decks).
+Its platform replaces manual review and search by decomposing complex questions into model-routed subtasks and returning traceable answers with citations.
+The company’s technical edge is in retrieval and decomposition — a proprietary alternative to standard RAG that delivers materially higher accuracy on multi-document reasoning.
+Links
+- Max on Linkedin
+- George on Linkedin
+- Hebbia at Hebbia.com
+- Hebbia’s Job Board

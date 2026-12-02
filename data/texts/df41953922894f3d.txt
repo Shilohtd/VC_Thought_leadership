@@ -1,0 +1,3 @@
+approx 10%+ of all compute at frontier labs is now being used to monitor training runs to ensure agents don't go rogue during RL rollouts
+
+tbh, should probably be higher

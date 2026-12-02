@@ -1,0 +1,13 @@
+"Mentat is built on @paradigm's open source Centaur agent platform. This is great because we don't get locked in to any of the AI labs and we can modify it as we see fit, including granular permissions to ensure we stay compliant and secure. We have a dedicated engineer working on this tool who also contribute to Centaur directly."
+
+Centaur is awesome because:
+- you own your data & can replace the harness / model with whatever you want (not now, but everybody wants the optionality).
+- you can add long-tail integrations with bespoke auth settings that you won't find in any upstream system (we have a lot of these at paradigm) [Dune now has it's own AI agent co-worker called Mentat, and just like in Frank Herbert's Dune: "The Mentats in Duneare walking supercomputers, capable of storing, processing and relaying vast amounts of information."
+
+In a few minutes I, or anyone on our team, can gain deep insights into what customers are asking for, how our product works, when we are shipping a new dataset, what adoption looks like and even build features outright! 
+
+Our Mentat agent lives natively in Slack and has access to all our tools: Linear, GitHub, Notion, Amplitude, Google Drive, meeting notes+++ It can analyse data, customer calls, put up PRs and more. 
+
+We've found that it's very important to give the agent maxim context to succeed. Especially lacking access to meeting context was initially a blocker. We therefore flipped from taking and sharing meeting notes being the exception to it being the default. Downstream we do a lot of filtering and cleaning so permissions and sensitive info is handled appropriately. Anyone is of course free to turn it off, but we find the vast majority of meetings can and should be shared context internally. 
+
+Mentat is based on @paradigm's open source Centaur agent platform. This is great because we don't get locked in to any of the AI labs and we can modify it as we see fit, including granular permissions to ensure we stay compliant and secure. We have a dedicated engineer working on this tool who also contribute to Centaur directly.]

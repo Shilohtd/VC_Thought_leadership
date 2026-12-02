@@ -1,0 +1,5 @@
+Interesting analysis by cursor breaking down agent inference spend.
+
+They were able to reduce token use by trimming the system prompt, loading tools on demand and compressing file reads
+
+https://t.co/qKnD4aKD1f https://t.co/4lkEZjUpcx

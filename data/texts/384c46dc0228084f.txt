@@ -1,0 +1,10 @@
+It's pretty clear there is little working consensus on what a network effect is. Definitions I've now run across:
+
+- A derivative of Metcalf's law 
+- A scale effect 
+- Value of the product grows as a function of the number of users
+- The previous definition but with a flywheel effect
+- A flywheel effect
+- Company growth and value are the function of an actual interconnected network (telco, ISP, social network, github etc). where the interconnections define the value
+
+I guess words can mean whatever you want if you don't care about communicating.

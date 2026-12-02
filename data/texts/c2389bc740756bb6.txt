@@ -1,0 +1,7 @@
+The unwritten rule of AI research: prove your architecture at small scale, then earn the compute to scale it.
+
+@MillionInt thinks that rule may have quietly killed the transformer's competitors.
+
+RL showed almost nothing interesting until it crossed a compute threshold – the https://t.co/nHp7zLYtyq https://t.co/2thB1C7hjw [Two of the people most responsible for scaling the transformer are now betting on a next act. 
+
+@MillionInt ran the Reasoning 🍓 team at OpenAI. @_arohan_ was a pre-training lead on Gemini after years at Google Brain and Anthropic. They just started @coreauto to find what comes https://t.co/HdDbry6wvX]

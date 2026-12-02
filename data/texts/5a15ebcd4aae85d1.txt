@@ -1,0 +1,15 @@
+Two Lux family companies team for magic...
+
+@huggingface x @skypilot_org 
+
+Easy open source AI getting easier https://t.co/8IH6o7OJyQ [Run AI workloads on any cloud, store on Hugging Face, no egress fees to worry about.
+
+@skypilot_org and @huggingface built this together:
+
+• Models and datasets stay in HF Hub. SkyPilot runs the compute wherever your GPUs are
+• Reading data onto your GPUs adds no egress fees
+• Mount at a local path hf:// URL and use the HF_TOKEN you already have
+
+Huge thanks to @huggingface team and @jhanikhil for making it possible.
+
+Read the blog: https://t.co/fJkdGZeExn]

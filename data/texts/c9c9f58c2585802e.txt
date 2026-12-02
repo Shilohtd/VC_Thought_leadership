@@ -1,0 +1,4 @@
+Previously, there were three different layers of "fraud" (and its corollary, validation) on the Internet. These are important in case a transaction is litigated:
+
+1. Is this a real identity/user
+Think: this is a valid government document, the profile is real and maps to a

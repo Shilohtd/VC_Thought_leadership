@@ -1,0 +1,7 @@
+True drone autonomy on top of almost any other flight platform is now here
+
+Degla is already working with mission critical government agencies for search & rescue https://t.co/VFcnBzZGmZ [Degla AI (YC F26) builds autonomy software that enables drones to understand spoken instructions, reason onboard, and adapt as the mission unfolds.
+
+At the core is an onboard vision-language model fined tuned on expert pilot decisions in video game simulations then running locally on NVIDIA Jetson, it makes mission decisions without relying on cloud inference.
+
+Once you’ve expressed your intent, the system owns the problem.]

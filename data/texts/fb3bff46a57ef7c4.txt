@@ -1,0 +1,3 @@
+Perplexity replaced AWS DynamoDB for their core webpage index with a database they built from scratch with coding agents saving them several tens of millions of dollars a year.
+
+(via @AravSrinivas on Newcomer podcast)

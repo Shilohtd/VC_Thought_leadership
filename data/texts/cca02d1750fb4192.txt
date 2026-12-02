@@ -1,0 +1,7 @@
+“Models only have so much sort of capacity to ingest a stream of tokens.”
+
+“As an agent goes through its loop, it’s basically stacking these on top of each other.”
+
+And long before the context window is full, “it turns out the models get a lot dumber in this zone.”
+
+@whoisnnamdi https://t.co/lMnmGeaUuE

@@ -1,0 +1,22 @@
+OpenAI is on a roll.
+Over the past few months, they’ve brought on some huge players in government and business - like Dan Driscoll (prev US Army Secretary), Jill Hazelbaker (prev President at Uber), and Jamil Jaffer (prev Venture Partner at Paladin Capital).
+They’ve hired Gideon Weiler (prev Google PM), Hammad Bashir (prev CTO at Chroma), Suhail Patel (prev Principal Engineer at Monzo), Max Korbel (prev Principal Engineer at Intel), and Austin Lau (who previously helped build Anthropic’s growth function). They also brought in the Pierre Computer crew, including co-founders Ian Ownbey and Jacob Thornton.
+There’s a research and policy bench, too - including Joy Hsu (prev Stanford PhD), Annie Liang (prev Associate Professor of Economics at Northwestern), Nora Ammann (prev Program Director at ARIA), and Matt Zieger (prev Chief Programs and Partnerships Officer at GitLab Foundation).
+Finally, the OpenAI design team picked up Josh Nelson (prev Instagram), Christopher Welch (prev Instagram, Facebook, and Google), and Justin Ankrom (prev VR at Meta).
+One of the most notable moves was when Cat Wu announced that she was leaving Anthropic, where she was Head of Product for Claude Code (4.7M views)…
+… and a few days later, announced that she’s joining OpenAI to lead product management for Core Products (4.2M views and counting):
+So, who is Cat Wu?
+Cat studied computer science at Princeton, interned at Google and J.P. Morgan, and graduated with honors in 2017. She then joined Scale AI as employee #20 and later helped build Dagster’s first commercial product. After that, she spent nearly three years as a partner at Index Ventures, where she wrote code to automate finding startups on Twitter.
+Her pivot to AI product work actually started with a tweet.
+In June 2024, she posted that Cursor and ChatGPT had made coding fun again: “i’m literally coding in english.”
+Two months later, she joined Anthropic.
+She started as a product manager on research, then got hooked on a little internal tool called Claude Code. At the time, there were only 3 people working on it. Cat used it to build an RL environment without manually writing a line of code - and then she sent Boris Cherny (Head of Claude Code) so much feedback that he asked her to be the PM.
+Boris and Cat retold the story on the Latent Space podcast:
+Boris and Cat worked closely together for about two years. Boris led the team that built the product, while Cat set feature priorities, testing, and launch timing. They were such a dynamic duo that they became known as Anthropic’s “Batman and Robin.” Cat also led product for Cowork, Anthropic’s agent product for knowledge work.
+Cat’s new role at OpenAI
+Last week, Cat announced that she’s joining OpenAI to lead product management for Core Products. In her own words:
+I have a lot of respect for OpenAI for showing the world that scaling works, for bringing AI to over a billion people, and for believing great products are core to the mission.
+I’m excited to work with Tibo Sottiaux, an incredible PM team, and everyone across OpenAI. Together, we’ll build agents that have your back and your team’s, and keep you in control, so you get more time for the people and work you love.She said she respects OpenAI for showing the world that scaling works, bringing AI to over a billion people, and believing great products are core to the mission.
+She’ll also be working closely with Nick Turley on enterprise products and Ashley Alexander on consumer products.
+We’re excited to follow her journey. Congratulations, and welcome to OpenAI!
+Whose career move should we feature next? Email us!

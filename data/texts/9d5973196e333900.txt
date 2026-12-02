@@ -1,0 +1,7 @@
+Voice models *should* run on-device (for privacy and latency reasons); very excited by the OSS release of Phonon https://t.co/MjvNXRS5u7 [A new frontier for on-device speech.
+
+We're open-sourcing Phonon, a suite of TTS models under 50m parameters, setting a new standard for naturalness and accuracy across languages, with the broadest inference support to date.
+
+Phonon-31m is available under Apache 2.0.
+
+https://t.co/d3qa9qmnzY🧵]

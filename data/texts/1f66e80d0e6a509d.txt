@@ -1,0 +1,1 @@
+I have a bit of a psychotic theory around AI quality degradation in multi-player repos as an artifact of mixed LLM output because everybody has different setups. So theoretically a single person with a single agent and 1 model type should outperform everythign else bc that’s the

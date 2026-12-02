@@ -1,0 +1,5 @@
+Agents will act unexpectedly. The question is what you've built to contain rogue behavior.
+
+@rauchg of @vercel has an answer: "robust frameworks that contain the blast radius."
+
+On stage with @kevinrose at last year's Connected Stack, Guillermo cut straight to what teams shipping https://t.co/5JGrBdwLqv

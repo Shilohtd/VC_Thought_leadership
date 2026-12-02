@@ -1,0 +1,3 @@
+https://t.co/zCEzwozfTG
+
+merged luna support by @vex_0x  after the pricing decrease, we won't support for now model switching mid-turn (but we support thinking level switch), but this seems useful for subagents (start small and invoke big subagents or vice versa)

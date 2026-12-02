@@ -1,0 +1,3 @@
+@trybasis and @braintrust just open sourced a standard for defining, evaluating, and rewarding agent behaviors. Take a look at the thread below for the details on scaling behaviors for long-horizon agents https://t.co/kQuyOkyzrg [Out of the box, long-horizon agents struggle to accurately perform end to end work in the real economy (outside of coding) because those tasks are not easily verifiable, the data is hard to scale, and going from inputs to real outcomes can actually take many days.
+
+Even if you https://t.co/La1nlfggDq]

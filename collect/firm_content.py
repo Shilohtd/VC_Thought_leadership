@@ -112,8 +112,10 @@ def candidates(firm, src, ws, we, cap):
         for e in substack_entries(s, ws):
             cands.setdefault(e["url"], e)
     for m in src.get("medium", []):
-        handle = m.rstrip("/").split("medium.com/")[-1]
-        for e in feed_entries(f"https://medium.com/feed/{handle}", ws, max_pages=1):
+        host = urllib.parse.urlparse(m).netloc
+        feed = f"https://{host}/feed" if host.endswith(".medium.com") and host != "medium.com" else \
+            "https://medium.com/feed/" + m.rstrip("/").split("medium.com/")[-1]
+        for e in feed_entries(feed, ws, max_pages=1):
             cands.setdefault(e["url"].split("?")[0], e)
     for b in src.get("beehiiv", []):
         for e in feed_entries(b.rstrip("/") + "/feed", ws, max_pages=1):

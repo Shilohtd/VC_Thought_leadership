@@ -1,0 +1,16 @@
+Lots of open questions (and opportunity!) around agent payments - more around guardrails, authority, liability vs enabling agents to pay https://t.co/1haYe4Y6Wu [Agents have started buying things online over the last month or so, and we still don't know who should be responsible after a bad purchase.
+
+With Stripe's Link, you get a notification and approve every purchase. I think Stripe set it up that way because mistakes can happen. It's a good product.
+
+But there are lots of cases where people won't want to approve every time, like repeat purchases, or ordering from a wholesaler. Some people draw the line at money moving around, and I get that.
+
+Here are the questions I think are still in play.
+
+- How much can the agent spend?
+- When should it ask a human for approval?
+- Which categories are off limits?
+- Who should be responsible for a bad purchase - the merchant, the processor, or the user?
+- How should recurring purchases work?
+- Who should catch purchases that don't match your usual pattern?
+
+There is a space to build businesses here! Or maybe we all trust our agents to get it right?]

@@ -1,0 +1,11 @@
+The 💥 moment here is that scaling pretraining makes S1 better at acquiring entirely new physical behaviors at inference time
+
+Not just a larger skill repertoire
+
+S1 can infer and execute novel OOD behaviors from context, without weight updates or task specific post training
+
+If that continues, robotics starts to look much more like promptable general purpose control ["Does S1 exhibit physical prompt steerability: different prompts induce distinct behavior in the same environment?"
+
+Yes! Watch S1 follow 4 different video prompt recipes in the same kitchen.
+
+The first one is something far out of distribution -- "putting a plate in a toaster". https://t.co/rKL2f9Xmqf https://t.co/vMb0OLPnuE]

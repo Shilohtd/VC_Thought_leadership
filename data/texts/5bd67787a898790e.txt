@@ -1,0 +1,1 @@
+Diffusion is how all image and video models work, but you can’t add noise to a word the way you can a pixel. Getting diffusion to work for language took a decade of research. The result is Mercury 2: the world’s fastest reasoning LLM at 1,009 tokens/sec: https://t.co/wNHGeRVKA9

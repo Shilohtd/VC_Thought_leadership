@@ -1,0 +1,5 @@
+Every SaaS company needs to offer first-class agent connectors or will get see customers churn to a competitor that does.
+
+- Datadog saw a 50x increase in MCP tool calls y/y
+- Figma's MCP usage grew 3x q/q
+- Atlassian is getting ~15M MCP calls per day

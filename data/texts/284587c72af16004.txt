@@ -1,0 +1,5 @@
+The Local Inference Myth 
+
+@dylan522p of @SemiAnalysis_ explained what it takes to run models locally and what people get wrong.  
+
+“It’s a misconception that running models locally is more efficient. It’s actually much less efficient on every metric: silicon, cost, and power.” https://t.co/fJyo3rFuNi

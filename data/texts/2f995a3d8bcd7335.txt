@@ -1,0 +1,2 @@
+Still the best talk on in context learning, and getting an intuitive grasp of how LLMs work. https://t.co/O7aRPfl1bV [Video of my MIT talk on LLMs: a first-principles view of how and why they work, without discussing attention/transformers. SFT/RLHF/RL reshape the distribution, but underneath it all the LLM is still next token predicting from a distribution.
+https://t.co/XGHtRzoqH5]

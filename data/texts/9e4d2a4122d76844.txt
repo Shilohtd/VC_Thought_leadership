@@ -1,0 +1,3 @@
+Chip design is a space that has strong parallels to autoresearch - and will be increasingly swarm-native over time. Architect clearly leading in this arena. https://t.co/VFSXhZhKil [Frostbite was designed with zero architectural priors. Our AI systems integrated over the compiler, instruction set, architecture, RTL, and verification, all against a formal, machine-checkable specification it maintained.
+
+Formal specifications allowed us to scale large agent https://t.co/0aYeg98Po0]

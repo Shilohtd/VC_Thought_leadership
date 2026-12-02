@@ -1,0 +1,13 @@
+everybody talks about the economics of the ai data center build, the biggest capex buildout in human history
+
+not nearly enough people are stepping back to just marvel at the technology itself
+
+i just met amin vahdat, leader of google’s ai data center buildout, whose team delivered this beautiful cluster. it is insane the elite level of technology and engineering excellence that goes into every component of the modern data center, from the accelerators to the model codesign to the racks to the networking to the manufacturing and assembly. the chips are the most insane feat of all, but every component of the whole system is a beast.
+
+goosebumps. we didn’t get to see the great pyramids get built, but this is even better.
+
+amin also predicted for me what this photo might look like for frontier clusters a decade from now…. training data episode drops soon :) [The first Vera Rubin clusters are here!
+
+Yesterday, @IneffableLabs took delivery of their Vera Rubin NVL72 cluster from @googlecloud @nvidia 
+
+The AI frontier jumps forward by yet another generation of hardware. Acceleration continues. https://t.co/wBpe9yfWSm]

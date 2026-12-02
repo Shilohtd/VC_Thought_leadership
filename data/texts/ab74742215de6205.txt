@@ -1,0 +1,11 @@
+Alex, Edward, and the GPTZero team just developed the most accurate AI detector model to date. 
+
+We're excited to see GPTZero 5 launch and encourage everyone to put through the wringer. There's a $1,000 bounty for anyone who can find a pre-2020 human text that they incorrectly detect as AI. https://t.co/ZmF3pmAM98 [The new GPTZero 5 model outperforms Pangram in almost all third-party benchmarks
+
+Our model has an industry-leading 1 in 50,000 false positives on essay-length writing
+
+We have zero false positives on benchmarks where Pangram lags behind, like ESL writers
+
+To achieve this, we had to completely change how we train AI detectors
+
+Here’s the full evidence]

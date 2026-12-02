@@ -1,0 +1,1 @@
+Git’s quirks have (mostly) been manageable for humans. But when agents write most of our code, they become untenable. jj’s always-committed model might be the better version control (for humans and agents): https://t.co/lmyC5X4j6S

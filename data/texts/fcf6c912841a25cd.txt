@@ -1,0 +1,35 @@
+AWS CEO Matt Garman says they could sell every GPU to the frontier labs, but deliberately hold capacity back for startups to support the full ecosystem:
+
+"We really think intentionally about our allocation strategy. We're great partners with the large frontier labs, the Anthropics and OpenAIs and Metas, and other large customers. We want to make sure we invest in them."
+
+"And we're very intentional about making sure we have capacity for startups."
+
+"We could sell every single GPU or AI accelerator we have to just the big frontier labs and call it a day. We choose not to, because we want to keep growing the full ecosystem."
+
+"The whole ecosystem is more healthy for us, there's some diversification, but it's also that we know these are gonna be big companies over time."
+
+"We say yes, in some way, shape, or form, to something like 60% of the requests we get."
+
+@mattsgarman @RaghuRaghuram [AWS CEO Matt Garman with a16z's Raghu Raghuram on the biggest cloud provider in the world being rebuilt for the agentic era:
+
+$220B in CapEx for 2026, two million NVIDIA GPUs on order, AWS's AI chips sold out through next year, and a new 30-second AWS account with no credit card required so agents can get rolling.
+
+0:55 $170B in revenue, growing 37%
+2:40 30-40% of revenue started as startups
+4:55 Startups want a cloud for agents
+9:10 An AWS account in 30 seconds
+12:25 Agents don't need bulletproof databases
+16:30 Why AWS won't sell every GPU to the frontier labs
+22:00 Why Matt isn't worried about a bubble
+24:45 Why AWS builds its own power plants
+27:45 Planning for the next supply shortage
+30:25 Saving one county $5K per resident
+33:10 How AWS built its own chips
+40:05 What's holding enterprise agents back
+45:35 Why Bedrock never sends your data to the model
+49:30 AWS's new AI security tool
+51:50 Why AWS teams of 10 are now 3-4
+
+YouTube: https://t.co/KZD2TR5A0r
+
+@mattsgarman @awscloud @RaghuRaghuram]

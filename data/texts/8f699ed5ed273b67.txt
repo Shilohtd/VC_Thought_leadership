@@ -1,0 +1,6 @@
+Anthropic's threat report from September found:
+
+- Alibaba-linked ops ran 150M+ exchanges May-Jul for distillation from Claude into Qwen
+- Moonshot silently relayed ~300K live user requests through Claude via 5K+ accounts
+- Distllation campaigns via 7 China-based labs 
+- 5

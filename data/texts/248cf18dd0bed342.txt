@@ -1,0 +1,13 @@
+Your app was secure yesterday, but not today. This is the way. 
+
+Wiz co-founder and CTO @amiluttwak says every new AI model can change what counts as a secure application:
+
+“You have to attack yourself with AI continuously because unlike what we had before where we had static defenses, now defenses... they have to be dynamic because every new model has new capabilities.”
+
+“So maybe your application was considered secure yesterday, but it’s not secure today... Think about you have a door. Maybe you hide your key under the mat. And that’s considered secure. But your attackers are getting superpowers every week.”
+
+“So maybe next week they’re gonna be able to get into your door. So whatever was considered secure last week, if every AI model can get into the door, it’s not secure anymore. So the watermark keeps going up.”
+
+“So the only way to know you have a problem is to continuously attack yourself with the latest models. So before the attackers can open the door, you figure it out, you fix it, and you don’t have a lot of time.”
+
+@zanelackey

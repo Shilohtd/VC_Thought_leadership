@@ -1,0 +1,15 @@
+What actually goes into a data center?
+
+@guruchahal whiteboards the entire stack - across land, power, cooling, storage, networking, compute - and shares where we're seeing the most interesting innovation + startup opportunities
+
+→ @basepowerco: virtual power plants from residential batteries
+→ @periodiclabs: using AI to discover new materials - ones that run cooler, conduct better, and waste less power
+→ @nexthopai: network switches that are 10–15% more power efficient than what's on the market
+→ @unconvAI: AI chips modeled after how the human brain works, targeting 100–1,000x better power efficiency
+→ @RicursiveAI: AI to design chips. Today a first chip costs $100M and takes 2–3 years. They want to build in months, at a fraction of the cost
+→ better materials → cheaper experiments → more chip designs → more efficient chips → less power
+→ and what happens when you package all of this into a satellite and put it in orbit 🚀
+
+As trillions of dollars of infrastructure flow into building the "AI factory", every layer of the intelligence economy is being rebuilt at once.
+
+Who are we missing? We'd love to meet if you are building somewhere on this stack.

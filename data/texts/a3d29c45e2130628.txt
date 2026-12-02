@@ -1,0 +1,1 @@
+playing with the idea in nanocodex of getting around model refusals by catching them at the harness, replaying the transcript to kimi k3 to get over the current refusal round, and then retrying again in the main model almost like an exponential backoff (did it not work? 2 kimi turns, then 4 etc.)

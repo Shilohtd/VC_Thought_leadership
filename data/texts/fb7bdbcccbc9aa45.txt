@@ -1,0 +1,5 @@
+I think every AI harness needs to support Tailscale
+
+Muse and Grok Bot do it out of box
+
+Codex and Claude Code cloud containers are missing this right now https://t.co/ppElx2uder [Can we all just pause for a sec and reflect on how fucking important Tailscale is, and how nobody ever talks about them? I don't think I've ever seen a more useful service with a more invisible corporate footprint.]

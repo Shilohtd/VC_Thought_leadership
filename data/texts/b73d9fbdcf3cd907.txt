@@ -1,0 +1,13 @@
+In many physical domains, AI is commoditizing the upstream work (design, simulation) and value is moving downstream, to proving the thing actually works where it has to work
+
+@DShaywitz draws a parallel to the early electrification of factories. Many just bolted an electric motor onto a layout built for steam and saw almost no gain. The returns came only once the whole floor was redesigned around the new power source, and that rebuild took decades.
+
+AI is the new power source. We're designing molecules, discovering materials, and simulating parts faster than ever… and still running them through a layout built for steam. 
+
+I don't think our rebuild takes decades. But we're only just starting on what is arguably the hardest part. [lithium-ion battery was demonstrated in 1965 and reached ordinary consumers around 2005. carbon fiber took about fifty years to travel from a lab to a commercial airplane. 
+
+these timelines are limited by verification and doing experiments on human timescales. in late '23, GDM GNoME predicted 2.2 million new crystal structures, around 380,000 of them stable, and an autonomous lab subsequently synthesized 41 of the 58 it attempted in 17 days. 
+
+that is a striking result, but notice the ratio: a model can propose millions of candidates, and the physical world can check a few dozen. in an industrial chemistry program, a failed candidate still consumes weeks or months of a scientist's time, and taking a route from bench to plant still takes years. 
+
+generation has become nearly free. verification has not moved.]

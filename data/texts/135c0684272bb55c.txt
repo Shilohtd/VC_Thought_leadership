@@ -1,0 +1,1 @@
+codex is awesome, but it's almost 1M Rust LoC - i suspect it could be better if there was a rewrite from scratch that didn't care about backwards compat and was focused only on latest generation of models

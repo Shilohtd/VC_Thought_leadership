@@ -1,0 +1,3 @@
+Bryan Cantrill (@bcantrill) of @OxideComputer asks why #Rust and code still matter when LLMs can write it. In this Rust NYC talk, he traces Rust’s infrastructure-first design to explain what we should preserve as software development changes, and where LLMs can deepen understanding rather than replace it.
+
+Watch the full talk and Q&A below: [For those who have been asking, the @rust_nyc talk with @bcantrill is now live on YouTube! https://t.co/E46BmgxmDu]

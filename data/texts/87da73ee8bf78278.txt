@@ -1,0 +1,9 @@
+4 months to develop…I remember when it took longer to train a classifier.
+
+coding agents and auto research are truly making the impossible possible. https://t.co/gzjeQUj2ey [Introducing Flint, @Recursive_SI’s first model: a fast local coding model built with our automated research system, the Eureka Machine.
+
+• Best-in-class fast local coding
+• Up to 2x faster than comparable models: 125+ tokens/sec on a MacBook Pro, 150+ on RTX Spark
+• Built from scratch in under 4 months
+
+Private, unmetered intelligence on your own machine. Open weights available now on @huggingface, run it locally on your favorite framework or try it for free on @opencode or @pidotdev.]

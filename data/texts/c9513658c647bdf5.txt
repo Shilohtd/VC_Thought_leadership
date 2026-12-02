@@ -1,0 +1,5 @@
+Hard to think of a better use of AI than finding treatments for diseases that have none. Excited that @AdiMashiach and @MirellaMashiach are sharing more about what they’re up to at @OutputLabsAI and the breakthroughs they’re seeing with Bonbon, a frontier-scale foundation model that independently learned how molecules and proteins interact.
+
+This team is a great combo of relentless and rigorous. They built their own dataset of about 3.2 trillion tokens because the data they needed wasn’t out there. Before going public, they also had an outside lab test compounds prioritized by Bonbon: 61.5% inhibited their intended targets, compared to a roughly 0.1% hit rate for traditional screening. [Today we're excited to share Bonbon, a vertical foundation model for biology with emergent biological capabilities (#NeurIPS2026 Oral). Bonbon independently learned the hidden relationships governing molecular biology, opening a path to understanding biology as a complex system.
+
+1/9]

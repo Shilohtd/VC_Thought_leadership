@@ -1,0 +1,3 @@
+I like Turing CEO @Jonsid's framing on how Enterprise's should think about AI over time. 
+
+For non-core workflows, its okay to rent intelligence. For important core workflows, you want to own the learning loop: have custom evals, deploy a system, record traces, fine-tune & hill climb on accuracy/cost/latency

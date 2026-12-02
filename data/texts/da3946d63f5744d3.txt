@@ -1,0 +1,9 @@
+Plz take the extra effort to own your data and your infrastructure, assign 1 person on your team to set up Centaur over Claude Tag and let me know how it goes - docs in reply.
+
+Claude Tag is awesome, I've spent a few reps using it to understand where it does better than our OSS alternative (just memory right now which we'll have next week and have intentionally delayed because we didn't think it was worth it) but it's just hard to risk your entire company's brain atrophying if that were to be taken away from you.
+
+And soon we'll allow you to swap out frontier models for finetuned OSS ones on each channel (working on the eval rn) and then your cost is going to be in the low tens of thousands per year vs 10-100x that, plus you owning it all. That's the catch the forces above us don't want you to know. [It seems extremely important for companies to be able to own their data and later on their models by finetuning open source models on their data. Products like Claude Tag are obviously against that, as the incentive is to deeply integrate and max out the data you can get.
+
+We built an OSS tool which empowers companies to get the "virtual collaborator" today on Slack/Teams etc. with existing hosted models, self-host it, capture all their own data, and then whenever the team feels like it, they can eject into sovereignty!
+
+https://t.co/RyUDGiOAyi]

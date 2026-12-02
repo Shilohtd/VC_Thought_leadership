@@ -1,0 +1,6 @@
+Nebius ran a B200 auction and found it was pricing 15% too low, per CRO Marc Boroditsky
+- pipeline pricing was 15-20% below what buyers would pay
+- preemptible compute now reprices algorithmically every 15 minutes
+- they have 4-6 customers lined up per unit of compute
+
+(via

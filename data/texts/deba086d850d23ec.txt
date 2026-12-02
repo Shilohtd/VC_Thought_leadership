@@ -1,0 +1,7 @@
+Centaur, our open source cloud agents framework ships a durable workflows engine built on Absurd which can be triggered manually, on cron, or via signed webhooks.
+
+Extremely powerful and supports interleaving deterministic Python calls with agent turns while also being plugged to https://t.co/67C0pRzS45 https://t.co/l4ZMNIJD2k [durable execution is the only sane way to do long running agents
+
+been in the trenches for months now adding heartbeats, fibers, llm checks, etc.
+
+migrating now]

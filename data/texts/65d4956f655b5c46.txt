@@ -1,0 +1,5 @@
+starting to be happy with the nanocodex in javascript API, works in browser and in node via wasm
+
+nanocodex is codex but embeddable in your app - same model performance, but way lighter and extensible
+
+https://t.co/qmInqdZqZ5

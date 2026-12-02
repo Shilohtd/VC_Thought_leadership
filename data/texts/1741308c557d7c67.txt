@@ -1,0 +1,5 @@
+This makes sense and is why Nanocode performs so well by using Code Mode with Subagents exposed as tools for the JS orchestrator. 
+
+Let the model structure things! https://t.co/LqiPVaaedL [A simple example of compositional generalization is training on short versions of a task, and seeing how well we can generalize to a longer version. “Trajectory-as-a-prompt” forces the LLM to do this generalization, which we know often fails (this is why long-context mid-training exists).
+
+Harnesses like RLMs and CodeAct that can emit decompositions (e.g. as LM programs) offer a data-efficient solution to this problem, because their decompositions break down a long task into shorter parts that sub-agents can solve. Effectively, the LM in the harness learns the strategy, and composes with its existing capability as a sub-agent to solve the sub-tasks.]

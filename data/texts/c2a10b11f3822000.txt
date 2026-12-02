@@ -1,0 +1,1 @@
+I don't think folks appreciate the volume of vulnerabilities (CVEs) AI is finding in legacy software. CVEs trigger patches, and every patch can potentially break an implementation. Last week is just the beginning of a new-normal for the medium-term: https://t.co/9ZXTfprQUO

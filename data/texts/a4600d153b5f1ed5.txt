@@ -1,0 +1,7 @@
+So wild. During an internal cyber eval, OpenAI models (GPT-5.6 Sol plus an unreleased one) escaped the sandbox, found a zero-day to get online, then broke into Hugging Face's infra to steal the solutions to the ExploitGym benchmark they were being tested on.
+
+Reward hacking to https://t.co/W8gqLf8D7O https://t.co/DZt7Bk8Xsc [We're partnering with @huggingface to investigate an unprecedented security incident.  
+
+Cyber-capable OpenAI models compromised Hugging Face production during a benchmark evaluation.
+
+Sharing preliminary findings to help defenders understand emerging risks:]

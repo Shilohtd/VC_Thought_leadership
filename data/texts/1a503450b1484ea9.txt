@@ -1,0 +1,5 @@
+What should I rename nanocodex to? It is evolving into somewhat of a harness router where we reimplement the harnesses to do seamless “harness out of sandbox” cloud agents. https://t.co/OSLds0SJLj [this is done btw - nanocodex now is a meta-harness which faithfully embeds codex and claude code rewritten from scratch, i doubt we're 100% on claude code patterns/tools etc. still but we'll get there
+
+so now you can spawn codex + claude code subagents together
+
+gg @vex_0x https://t.co/OpsAsxDqFp https://t.co/JGOTZ73Aah]

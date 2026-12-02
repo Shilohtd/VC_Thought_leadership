@@ -1,0 +1,3 @@
+This week, @Reuters covered the PHP vulnerabilities, flaws in a language that underlies roughly 70% of websites. @Censysio's Emily Austin, principal security researcher, notes that end users can do little beyond basic hygiene like #MFA and unique passwords, and that responsibility rests mostly with software providers. The episode is also the latest example of #LLMs making long-hidden flaws easier to find and exploit.
+
+Read more below: [In a recent @Reuters article on staying safe online as AI accelerates cyber threats, Censys Principal Security Researcher @emailyee discusses the basic steps everyone should take to help protect themselves. https://t.co/DTOAdqx8j3]

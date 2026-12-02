@@ -1,0 +1,5 @@
+psa: if your infra engineer proactively flags that your tensor core utilization sucks, promote them
+
+many exaflops are being wasted at AI labs right now as a result of treating utilization as an afterthought
+
+investors are starting to do the math and will ask you hard Qs soon

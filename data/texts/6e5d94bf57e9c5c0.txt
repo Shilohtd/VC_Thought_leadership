@@ -1,0 +1,1 @@
+some progress on the multi-device flow, now with astra support as well - built a small native iphone app so my mac, iphone can be used for compute/storage while connected and be driven by the cloud agent https://t.co/HfizbTtbLn

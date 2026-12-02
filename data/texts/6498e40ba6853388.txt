@@ -1,0 +1,7 @@
+Ever seen "ONLY SEND X TO THIS ADDRESS, ANYTHING ELSE WILL BE LOST" and sweated as you sent your transaction?
+
+Gone are these days, we built receive policies to solve this class of problems for every day users. https://t.co/KdwdlRwUvm [Introducing Receive Policies
+
+On most blockchains, any token can be sent to any account: There's no easy way to restrict who can send you assets or refuse an unwanted token.
+
+Receive policies bring these features to Tempo, enforced by the protocol. https://t.co/Xd7wamXCVO]

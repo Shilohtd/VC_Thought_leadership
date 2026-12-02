@@ -1,0 +1,1 @@
+i recall people raving about google's build infrastructure back in the day - anyone know how it's going now? i am thinking a lot about shared build / release infrastructure for high volume given our high agent output, but keen if ppl have it working well these days

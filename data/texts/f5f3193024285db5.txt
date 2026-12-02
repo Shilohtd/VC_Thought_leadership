@@ -1,0 +1,1 @@
+Legitimately can't believe people are still talking about managing fleets of sandboxes for their cloud agents infra. It's H2 2026. Harness out of sandbox. Virtualized bash & file system. Code mode. Sandbox only when you need to do something heavy. Not to edit files & simple data.

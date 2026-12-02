@@ -1,0 +1,9 @@
+Algolia is now available as a native integration in the Vercel Marketplace, putting AI-powered search directly where applications are actually being built.
+
+Developers can add @algolia without creating another account, managing another set of credentials, or introducing a https://t.co/PwFk2CAIne [Algolia is now a native integration on the Vercel Marketplace.
+
+Click install, pick a plan, deploy. Your API keys are already in your env vars and usage bills through Vercel.
+
+Free tier: 10k transactions/month.
+
+see: https://t.co/1CV22uTgsk https://t.co/dyLIVdVpI2]

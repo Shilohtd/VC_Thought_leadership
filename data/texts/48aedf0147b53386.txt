@@ -1,0 +1,13 @@
+As AI moves from pilots to production, inference performance is increasingly measured by cost per token, not just raw compute.
+
+@DeepInfra is among the inference providers using NVIDIA's inference software stack to bring frontier open source models like DeepSeek V4 to Blackwell from day one.
+
+For enterprises and developers, that means immediate access to the latest open models on highly optimized infrastructure, reducing the time and effort needed to deploy production AI applications while benefiting from ongoing software improvements.
+
+@christine_tsai @TonyW @vishalharnal @khailee @AriefJohan [NVIDIA inference software keeps driving down token costs, long after AI infrastructure is deployed. ⚡
+
+In just one month on NVIDIA Blackwell, software optimizations improved DeepSeek V4 performance by up to 5×, reducing token costs to roughly one-fifth of previous levels. NVIDIA's integrated inference software stack compounds improvements across runtimes, kernels, networking, and hardware, delivering up to 20× higher throughput on the same GPU.
+
+Co-designed with NVIDIA GPUs, CPUs, networking, and systems, and powered by CUDA-native open source frameworks, NVIDIA's inference software stack ensures new model breakthroughs and optimizations run on NVIDIA from day zero, and keep improving throughput and lowering cost after deployment.
+
+See how @Baseten, @Cognition, @DeepInfra, @togethercompute, and @Cursor_ai are turning continuous software innovation into lower cost per token: https://t.co/jQquhFMR2m]

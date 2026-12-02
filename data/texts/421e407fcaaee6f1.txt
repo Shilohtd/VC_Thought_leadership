@@ -1,0 +1,5 @@
+Today, the @coderhq team announced an integration with @AnthropicAI (another Notable company!) to run Claude Code in self-hosted, governed infrastructure.
+
+From Anthropic's Head of Claude Code, Cat Wu: "The teams that care most about running Claude Code on their own infrastructure tend to be the ones with the most rigorous environmental isolation requirements. Coder has built a strong reputation serving those teams, and Agent Relay gives them a straightforward way to bring Claude Code into environments they already control.”
+
+Read more on Coder's blog: https://t.co/prbodTcIGi

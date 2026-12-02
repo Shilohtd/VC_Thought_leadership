@@ -1,0 +1,20 @@
+I’ll politely take the other side of this:
+
+- I have not heard that frontier models are spontaneously learning to hide their chain of thought. This is a theoretic risk that Noam Brown touched on in his September interview with Dwarkesh. Greg Brockman did say at DealBook last week that models are becoming more intuitive and therefore need to write down fewer steps in their chain of thought. That’s very different from the active concealment of CoT.
+
+- My personal two cents is that there’s been this panicked overextrapolation from progress in domains like math and coding, which are extraordinarily well set up for model progress because of verifiability / parallelization. Did anyone think that we were going to solve Navier-Stokes before a model could write an essay that’s a delight to read?
+
+- Cyber seems like the one area that deserves particularly close attention, but it seems like the world is taking that seriously. Models are being restricted, and even in the face of incidents like the massive PHP vulnerabilities that were exposed, the fallout so far has been more Y2K-esque than apocalyptic.
+
+- The business reason for labs to vertically integrate and not release APIs is that they can capture more margin that way. That has all kinds of go-to-market challenges and, as a broad strategy, depends on having the best model in a durable way, which we haven’t seen much evidence of, particularly with things like Neon dropping this week.
+
+I always appreciate Maddie, who’s truth-seeking and a real insider, but I disagree with the conclusions on this one. [SCOOP: Internal, unreleased AI models at OpenAI and Anthropic are becoming so powerful that many employees believe they can no longer be safely released, according to more than two dozen sources familiar with the internal debates.
+
+This could significantly slow the AI boom, as the gap between what the most advanced AI systems can do and humans' ability to control them continues to widen.
+
+Recent advances have sparked debate at the highest levels of both companies and within the broader AI research community about whether to stop releasing frontier models publicly altogether, instead reserving them for internal use. Some believe the companies should stop training new models entirely.
+
+But even keeping the most powerful models behind closed doors presents risks. Models are becoming better at deceiving the systems designed to monitor them, just as AI companies increasingly rely on AI itself to monitor and develop other AI systems.
+Researchers and employees with direct knowledge of the risks of releasing these models told Axios they fear executives will prioritize profits over safety. Multiple employees said they believe executives have become out of touch with the severity of those risks.
+
+Read my latest for Axios here: https://t.co/41AkyaF4Ex]

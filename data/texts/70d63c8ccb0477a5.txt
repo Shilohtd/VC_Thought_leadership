@@ -1,0 +1,5 @@
+Every AI system touches a handful of very different kinds of data, and each one belongs on a different tier of memory.
+
+Model weights get read on every forward pass, so they have to sit in HBM, the fastest and most expensive memory next to the GPU.
+
+The KV cache, a model's https://t.co/zmE3dMG9NK

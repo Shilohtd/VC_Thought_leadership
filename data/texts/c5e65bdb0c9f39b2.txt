@@ -1,0 +1,3 @@
+Harnesses are training data generators for the next generation of models. The harness gets thinner after each release, then it gets thicker again. And the cycle repeats as tasks get more and more ambitious. https://t.co/dtIf8tAPz0 [Imagine spending a year with multiple engineers, countless tokens, to build an AI auditing agent, and being outperformed by:
+
+/goal Follow threat_model.md to find bugs. You can do it. I believe in you.]

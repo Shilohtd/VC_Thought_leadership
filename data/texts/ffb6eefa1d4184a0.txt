@@ -1,0 +1,21 @@
+America needs competitive open models.
+
+@MishaLaskin, CEO and co-founder of @reflection_ai, argues that AI labs need a voice in D.C. to help policymakers understand the technology they’re regulating.
+
+He sees Chinese labs’ open releases as part of a competition for global adoption. American open models give developers another option for the technology they build on.
+
+For startups, the appeal is practical: they can fine-tune models on their own data and run them on infrastructure they control. Misha connects those capabilities to companies seeking greater independence as they build their products.
+
+On safety, he argues for “a distributed defense where you have many people, many contributors looking at a problem.” Drawing on cybersecurity, he makes the case that wider testing can help researchers identify and fix vulnerabilities.
+
+Misha shares his perspective on Lightwork with @clairejyz. Watch the full video below.
+
+00:00 Why AI Labs Need a Presence in DC
+01:15 The Open Weights Fight Explained
+02:09 Closed vs. Open Models: The Real Estate Analogy
+03:16 Why China Is Leading Open Models
+05:05 Why Developers and Startups Are Adopting Open Models
+06:45 AI Safety and the Open Source Debate
+08:19 Linus’s Law Applied to AI Safety
+09:26 Why Open Models Are Actually Safer
+10:44 Open Models in Practice: The Hugging Face Incident

@@ -1,0 +1,5 @@
+The right model depends on the task.
+
+NVIDIA NeMo Switchyard helps developers route each agent workflow step across a chosen model pool based on their own quality, latency and cost criteria.
+
+Kari Briski joins @MTSlive to explain why agent workflows need model routing. https://t.co/3fMDh26MKY

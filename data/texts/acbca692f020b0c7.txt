@@ -1,0 +1,11 @@
+World Labs CEO @drfeifei on the need for world models:
+
+"There's no language out there. You don't go out in nature and there's words written in the sky for you."
+
+"There is a 3D world out there that follows laws of physics, that has its own structures due to materials. To fundamentally back that information out and be able to represent it and be able to generate it is just fundamentally quite a different problem."
+
+"We will be borrowing useful ideas from language and LLMs, but this is fundamentally, philosophically a different problem." [Introducing Atlas:
+
+The world's first multimodal world model that generates image and video frames with pixel-perfect camera control and reconstructs them in 3D.
+
+Model the world, move the camera, and simulate space & time. https://t.co/o0qeGubi19]

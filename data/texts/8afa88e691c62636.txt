@@ -1,0 +1,11 @@
+Skild AI's S1 just demonstrated it can learn a new workflow from a SINGLE video in context, with no task-specific post-training. That is what the GPT-3 moment in robotics looks like and Skild has shown the world's first demonstration of it over long horizon human labor tasks.
+
+The case for a general-purpose robotic brain gets stronger as the same model adapts across more robots, tasks and environments, and in an exponential environment decade-long outcomes can arrive much sooner than you'd expect. If this kind of generalization keeps compounding, advances in the foundation model will carry into an ever wider range of physical work, and we move closer to ubiquitous general-purpose robots that can perform any task, anywhere, set up with nothing more than a simple video prompt.
+
+Exceptional progress from @deepakpathak , @gupta_abhinav_ , and the entire @SkildAI team. Extremely excited to be your partners on this journey.
+
+CC: @ravirajjain [Introducing S1, our new foundation model that learns from one example.
+
+It can be taught 10-minute long tasks that it has never seen before, from one video prompt without any fine-tuning.
+
+Watch S1 operate in real-time via in-context learning: https://t.co/wmF3Byv179]

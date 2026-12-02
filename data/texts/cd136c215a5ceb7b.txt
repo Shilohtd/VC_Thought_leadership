@@ -1,0 +1,3 @@
+this is the one crypto/zk library I continue tracking without fail - private identity with selective openings without providers knowing everything about you will only be more important in the age of extreme cyberattacks https://t.co/PIo0vbOtcq [Proud to announce ProveKit v1! Devs can build authentication with ZK privacy, running on all user devices.
+
+2 years ago I started this project to show that every users’ phone is capable of ZK proving a passport document, under a minute, no trusted setup, 128bit post quantum]

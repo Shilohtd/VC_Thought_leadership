@@ -1,0 +1,13 @@
+Battery GP Dharmesh Thakker went on @BloombergTV yesterday to discuss where we see the biggest opportunities in enterprise AI, open source vs frontier models and our recent investment in @freehand_ai:
+
+"I'm a big advocate of open source. It wasn't until Linux came to the forefront that server computing went mainstream. Open-source foundation companies like Spark and MongoDB are behind many of the software companies in the world right now."
+
+"[Open source models] give you choice, and there's no reason why a basic task should cost 5 to 10 times more with OpenAI or Anthropic when you can do the same job with Llama, or perhaps DeepSeek or Kimi. That's just the law of economics, and that makes sense."
+
+"For the 80% of enterprise workflows that are relatively mundane, you can use open source in a way that makes economic sense to the end customer, and that in turn should help the AI wave grow even further."
+
+Dharmesh cited @freehand_ai as an example of this multi-model approach at work in the enterprise:
+
+"Fortune 500 companies [use] Freehand software for accounts payable automation, and we use a combination of frontier and open source models in a way that drives the best economic value for a company like Meta."
+
+Thanks to @daniburgz for having him!

@@ -1,0 +1,9 @@
+It's sort of silly to think about this transient phase where we are trying to optimize machine intelligence for our readability (and calling it slop) when in the future, machine-to-machine communication will be dominant vector on which economic communication actually matters (and human-to-machine is sort of a quaint recollection of the past) [Point 1. There are certain annoying/funny things about working with the agents to do math and one is that they write things in very pedantic ways. So for instance they may inflate the size of a proof written in text by a factor of 10 or more by writing all kinds of irrelevant details. They also write things in very stupid ways that humans don’t like. We call this kind of output “slop”. This doesn’t mean what the agents write is wrong, just incredibly hard to read, sometimes it’s almost funny.
+
+If you first write the proof in the formal language Lean (in some sense the most pedantic way possible) and THEN ask the agents to *translate* that proof into natural language, you can often get another 10x on the length, resulting an insanely and hideously long, almost hilariously long text.
+
+Levent did this and giggled to himself about the > 250 000 pages it generated, because this is objectively hilarious. I agree with him that this is funny, and if you don’t think this is funny I don’t know what to tell you.
+
+Best estimates of the "real" length of his proof are in the range 1000-2000 pages, before simplification. So many people quoting the 250k+ pages are very confused by this.
+
+2/5]

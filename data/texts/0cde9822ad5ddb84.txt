@@ -1,0 +1,15 @@
+Often it is those with an outsider’s perspective who bring breakthroughs to bear, the result of approaching an old problem in a new way.
+Case in point: Traversal, automating root cause discovery by applying research in causal inference led by Anish Agarwal as an academic.
+Their success could dramatically diminish time spent by on-call engineers hunting down what’s broken. Fewer 3am, hair-on-fire moments for those fixing what’s broken for a living—like Jason, perhaps the world’s first SRE Researcher(?!)
+Thanks to the Traversal team for letting me drop by!
+Fast Facts
+- HQ in NYC
+- $48M Seed and Series A led by Sequoia and Kleiner Perkins
+- Founded in 2023
+Product
+Traversal is an AI SRE agent that troubleshoots, resolves, and prevents production incidents. Engineers can ship features, not fixes. Traversal meets enterprises where they are: read-only access, on-prem deployments, no agents, no sidecars, and no writes to production.
+Links
+- Max on LinkedIn
+- Anish on LinkedIn
+- Traversal at traversal.com
+- Traversal Job board

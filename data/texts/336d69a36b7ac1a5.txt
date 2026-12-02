@@ -1,0 +1,3 @@
+Fun project for GBrain coming in the next few weeks using Vorflux as my software factory: GBrain backend engine written in Rust
+
+This will replace postgres+pgvector or pglite as the backing store for vector search, graph search, embeddings, RAG and HNSW

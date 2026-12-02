@@ -1,0 +1,6 @@
+Robots have gotten smarter. Now they need to get faster.
+
+A cloud round-trip can take a few hundred milliseconds per decision. A slipping box won’t wait that long.
+
+@rishub_nahar on the latency wall in robotics:
+https://t.co/oCLGmsLCSj

@@ -1,0 +1,3 @@
+Another great project having an agent play a video game. Again using memory mapping to convert emulator memory into a representation an LLM can understand. Super super cool. https://t.co/k7VJ21UXwH [Having way too much fun letting an exo agent play Pokémon Red!
+
+A minimal setup with a headless Game Boy emulator behind a lightweight HTTP API, TypeScript tools for button inputs/frames, and exo handling the turn loop & conversation history. https://t.co/3Gwu9C8GNV]

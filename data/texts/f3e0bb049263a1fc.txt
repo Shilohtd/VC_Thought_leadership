@@ -1,0 +1,36 @@
+Author’s Note: This post builds on the content laid out here. I will not re-explain the mechanics laid out there in this post, so I advise reading it first. This post also assumes you have a basic familiarity with convertible investments and know what a “priced” round is. I will not be re-explaining those dynamics here, although I may address them in a different post.
+Introduction: In a prior post I described the difference between fundamentals and basics. In the post linked in the author’s note, I lay out fundamental cap table mechanics we will now build on for more involved applications.
+This post will show you how to convert one or multiple SAFEs or convertible notes where there is a discount but no valuation cap. All of this math is done without circular calculations.
+Convertible math is deceptively tricky, especially when things start to get complicated with other parts of the deal. I see a lot of people get stuck on this math, and so I plan to add quite a bit over time to help people navigate how to convert these instruments.
+Part of managing any cap table is minimizing the math. You (typically) are not doing cap table math for the love of the game. You do it to get to an answer. With that in mind, we want to try to get to that answer as efficiently as possible.
+Note: This post will refer to SAFEs, but this works for a convertible note or SAFE.
+If you’ve ever tried to model this and found yourself stuck (especially when the deal includes multiple SAFEs or an option pool refresh) you’re not alone. This is one of the most common places I see people get stuck or start second-guessing if they have the right answer.
+New Formula: When converting a SAFE with a discount you can calculate the post-money ownership with the below formula:
+(SAFE Investment / Post-Money Valuation of New Round) / (1 - Discount %).
+You will see examples of this below:
+Example 1: Single SAFE:
+Current Cap Table: A company has 10 million shares. The founders hold 9.5 million shares and the available option pool holds 500,000 shares.
+SAFE Terms: The company raised a $2M SAFE with a 20% discount.
+Priced Round: The company raises $5 million at a post-money valuation of $25 million. The new investors receive 20% of the company ($5M / $25M). As part of this round, the available option pool will be refreshed to 10% on a post-money basis.
+Process:
+- Calculate the post-money ownership of the SAFE. The formula to do this is: 
+($2M / $25M) / (1 - 20%) = 10% of the post-money share count.
+- Calculate the ownership of the SAFE (10%), Priced Round Investors (20%), and Available Option Pool (10%). These three groups represent 40% of the company.
+- Calculate the post-money ownership of those who are not the new investors or the available option pool (in this case, that is just the founders). If the new investors + the available option pool is 40% of the post-money share count, then everyone who isn’t those groups is the other 60% of the total.
+- Now we can calculate the post-money share count for the round. If the founders hold 9.5 million shares, and that is 60% of the post-money total, we can calculate the post-money share count by doing: 9.5 million / 60%. This implies a post-money share count of: 15.8 million shares.
+- We can now calculate the shares received by the new investors and the post-money available option pool: 
+  - SAFE Investors = 15.8 million shares x 10% = 1.6 million shares.
+  - Series A Investors = 15.8 million shares x 20% = 3.2 million shares.
+  - Available Option Pool = 15.8 million shares x 10% = 1.6 million shares.
+Importantly, this is effectively the same process I laid out in the post on non-circular cap table math. The change is that we need to calculate the SAFE ownership and add it to the new investor + option pool ownership before doing the rest of the math. This ties back to the concept that fundamentals are core ideas with broad application.
+The same approach applies even when things get more layered, like when you have multiple SAFEs with different terms. This is often referred to as “stacked SAFEs.”
+Example 2: Stacked SAFEs:
+Let’s assume the starting cap table, terms for the first SAFE, and terms of the priced round are all the same as before. The one change is the company issued a second SAFE prior to the Series A. This SAFE was $2.5M raised at a 10% discount. This means we now have two SAFEs to convert.
+From a process standpoint, once we figure out how much ownership the second SAFE will end up with, we can just run the calculations the same way we did before.
+- The second SAFE will have 11.1% of the post-money share count. This is calculated by taking ($2.5M / $25M) / (1 - 10%).
+- The SAFEs + Priced Round + Available Option Pool now represents 51% of the post-money share count.
+- Those who are not the new investors or the available option pool will be 49% of the post-money share count.
+- If the founders hold 9.5 million shares, and that represents 49% of the company, the post-money share count is now 19.4 million.
+- By taking each party’s post-money ownership x 19.4 million, we can calculate the shares each party ends up with.
+As you can guess, I could extend this method to as many SAFEs as I want if they are discount only (i.e., there is no valuation cap). The math is easily scalable and not particularly complex when done this way.
+Conclusion: This is just the starting point. In future posts, we’ll layer in more complex round structures and show how these fundamentals help keep the math (and your model) clean, even when the deal gets messy.

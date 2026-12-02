@@ -1,0 +1,3 @@
+Design labor, not fab capacity, is what gates new silicon. If agents write RTL, the loop from idea -> bitstream -> running hardware collapses to something like a software release cycle. 
+
+Reconfigurable silicon stops being a compromise and becomes the fast path: you iterate

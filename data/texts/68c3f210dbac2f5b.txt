@@ -1,0 +1,3 @@
+Anthropic shipped an agent that lives inside your org’s Slack, builds memory, and runs autonomously for extended periods.
+
+As long-horizon autonomy improves, we’ll see more workflows designed for agents first. Instead of a person leading the work and looping in an AI tool for

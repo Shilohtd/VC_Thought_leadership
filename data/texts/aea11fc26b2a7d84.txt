@@ -1,0 +1,8 @@
+curious if Jev-like models might accelerate us towards on-device AI native functionality on mobile devices
+
+strong LLMs are a long way from running on phones:
+- slow memory bandwidth
+- only highly quantized MoE models will fit
+- lots of issues with power/heat/etc
+
+Folks are

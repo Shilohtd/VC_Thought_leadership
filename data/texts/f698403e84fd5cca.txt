@@ -1,0 +1,7 @@
+Cloud agents at scale is like an easy database problem IMO. The log is append-only, and you're never I/O bound cuz of the network. Obviously no real CPU load either.
+
+I've gotten some good results so far on 100K+ subagents in 1 durable agent thread on Nanocode. 
+
+More soon. https://t.co/4g71pCAunj [It's so obvious the bottleneck is no longer the model but the infra around it (sandbox, memory, CPU etc). We need infra that can support 1M agents working concurrently on the same project.
+
+"For this run, each agent had a sandbox on its own lightweight virtual machine. A single shared machine hit its limits at about 100 agents: more than half of our 100-agent runs had to be stopped or restarted because memory, disk, or CPU ran out."]

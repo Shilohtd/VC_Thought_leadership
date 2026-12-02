@@ -1,0 +1,26 @@
+Mark Chen and John Schulman on what today's AI research interns can do, and where they still need human direction:
+
+Mark: "I do believe that we've built AI research interns today."
+
+"This is most often deployed in places where you give the model something fairly scoped to do, right? You don't tell it to go off and come up with its own ideas, but you say, 'Hey, well, there's this particular experiment I want to run in this specific way.' And the model can go implement, run, and give you results."
+
+John: "I'll have Fable churn out tons of tokens and work on this idea for a few days, and it'll actually do some pretty reasonable experiments and bring in some pretty interesting ideas, but then the end result won't be that good. It'll maybe fail at what I asked it to do."
+
+"Then later maybe I'll have a few days where I have some time to code... We'll get a lot further because I'll build up my understanding as this process is going on and ask a lot of questions that the AI wouldn't have thought to ask and point it in directions that it wouldn't have gone in."
+
+@markchen90 @johnschulman2 @sarahdingwang [For decades, the idea of AI improving itself was just a thought experiment. Today, AI is already helping researchers at frontier labs run experiments, write code and test ideas faster. So how far are we from AI that can do the research on its own?
+
+In our first episode of Working Theory, a16z General Partner Sarah Wang explores recursive self-improvement with two leading AI researchers: Mark Chen, Chief Research Officer at OpenAI, and John Schulman, co-founder and Chief Scientist of Thinking Machines Lab, and co-founder of OpenAI.
+
+They cover what RSI actually means, why research taste is so hard to teach, and why AI may be one of our best tools for solving alignment.
+
+00:00 The last invention
+01:58 What is RSI?
+03:21 How far are we?
+05:56 Getting to full RSI
+10:57 Aligning RSI
+15:08 Working theory
+
+YouTube: https://t.co/FSHJdT8Lym
+
+@markchen90 @johnschulman2 @sarahdingwang]

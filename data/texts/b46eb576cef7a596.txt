@@ -1,0 +1,3 @@
+Many next-token predictors struggle with what’s known as the “reversal curse.”  
+
+In this clip from our latest High Bit episode, @guidelabsai cofounder and CEO @juliusadml explains why these models can struggle to reverse a learned relationship, and how diffusion language models https://t.co/WAE7VWvtkc

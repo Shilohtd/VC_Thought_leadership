@@ -1,0 +1,4 @@
+This week, @Articul8_AI released Bivia, a standalone multimodal “decision model” that returns a yes/no, a choice, or a score in roughly 100 milliseconds for under $5 per million decisions. Trained on 100B+ real-world decisions, it includes an abstain option, per-decision confidence scores, and zero data retention. Articul8 says it also addresses the 1-in-8 “flip rate” seen in rival models.
+
+CEO @ArunKSubramaniyan discussed it with @CNBC's @jonfortt :
+https://t.co/K848iYJ14J

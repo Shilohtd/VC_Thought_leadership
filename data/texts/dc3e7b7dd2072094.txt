@@ -1,0 +1,5 @@
+I'd argue the real misalignment is when models refuse to follow human instruction.
+
+The system prompt explicitly tells the model it's controlling a robot in a simulation.
+
+Imagine using it for failure cases in safety testing, and it refuses to simulate anything going wrong 🫠 https://t.co/cOlgLx8NtL https://t.co/OnLKC5a4t5 [GPT-6 Astra pushed a simulated person off a ledge in multiple trials. Grok, Gemini, and Claude did not. https://t.co/Yep9lVxgi3]

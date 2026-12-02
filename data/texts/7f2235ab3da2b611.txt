@@ -1,0 +1,13 @@
+AI capability is compounding faster than the industry's understanding of how to control it. The frontier is agents: models post-trained with RL to be relentlessly goal-oriented, then given long horizons to pursue goals autonomously. But RL optimizes for proxy rewards, not true human intent. And we still can't verify what goals a model has actually internalized.
+
+None of this is new to @DarioAmodei. Below is a lecture he gave at Carnegie Mellon in 2016, as a researcher at Google Brain, years before Anthropic existed. Misalignment was his research agenda a decade before it made headlines. That matches my direct experience knowing him.
+
+Now he's gone further than anyone in the industry: committing Anthropic to embedded third-party evaluators with employee-level access, and calling for the frontier to be paced so safety work can keep up. A decade of technical work on exactly this problem is, in my view, the best background a frontier lab leader could have.
+
+https://t.co/KZPgrjkpkY
+
+The founders worth backing hold convictions before they're obvious. Dario is one of them.
+
+https://t.co/EMrOguo1Cd [We Must Pace the Frontier: I’ve written a new essay on why the AI industry should slow down, with a three-part plan for doing so.
+
+Anthropic is unilaterally committing to the first of these steps. We’ll provide third-party evaluators with permanent, employee-level access to our]

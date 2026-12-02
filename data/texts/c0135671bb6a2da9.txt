@@ -1,0 +1,5 @@
+Tested Jev vs GPT-5.6 for predicting my taste in books.
+
+I used my 1,000 Goodreads ratings as starting data and held out 100 to test. Then I asked both models to guess which would be 5 stars.
+
+Jev was slightly more accurate, 53x cheaper, and 25x faster 🤯 https://t.co/hrqzKMNPwZ

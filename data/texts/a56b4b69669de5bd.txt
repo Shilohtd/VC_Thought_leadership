@@ -1,0 +1,5 @@
+Bending Spoons runs ~99% of its internal agent tokens on self-hosted open-weight models. 
+
+Frontier APIs handle ~1%, mostly to supervise the smaller & open-weight models.
+
+(via @sourceryy podcast)

@@ -1,0 +1,32 @@
+“Either the agent is talking or the user is talking at a time. Information is only ever traveling one way.”
+
+That's how most turn-taking AI systems work today.
+
+“Active listening is such a core part of real human interaction, and it's just completely impossible with turn-taking systems.”
+
+The team at @nuance_ai explains how full-duplex models enable AI to listen, react, and respond simultaneously, much like humans do in real conversations.
+
+From the Investment Memo with @whoisnnamdi [AI understands language, but can it master the art of conversation?
+
+Some AI avatars today still operate like walkie-talkies. You speak, they process, then they respond. They can miss the subtle cues that make conversations feel human.
+
+@nuance_ai is rethinking that problem from the ground up.
+
+Co-founders @Fangchangma, @Kyzyx, and @KarrenYangz2 joined @whoisnnamdi on The Investment Memo to discuss their full-duplex foundation model, the science of emotional intelligence, and why the future of AI interaction extends beyond text.
+
+“LLMs are trained on the task of next-token prediction… We’re doing almost a parallel task where we’re focusing on next-behavior prediction,” Fangchang explains.
+
+We recently led their $50M Series A because we believe the future of AI interaction hinges on building systems that can better understand human communication.
+
+Tune into the full episode below.
+
+0:00 Why LLMs Fake Conversation And Introducing Nuance Labs
+2:06 Why Audiovisual And The Limits Of Text
+5:32 Cascaded Systems Latency And Broken Causality
+10:04 The Full-Duplex Engine
+14:24 Feeling Human And The Data Problem
+18:04 Founder Origins, Team, Hiring, And Culture
+29:40 Seattle Talent
+31:44 Real Time IQ And EQ
+38:09 Lessons From ElevenLabs Use Cases And Competition
+45:10 Fundraising What The Capital Unlocks And The Vision]

@@ -1,0 +1,7 @@
+Anthropic's revenue grew 14x while compute spending grew < 4x (!!)
+
+From their S-1: in H1 2026 they spent nearly $9B on compute and infrastructure (~55% of $16.3B in revenue). A year earlier it was $2.3B against $1.2B in revenue.
+
+Ant CFO Krishna Rao talked with @patrick_oshag on  @InvestLikeBest earlier this year about how they spent years building an internal infra stack that flexes across NVIDIA GPUs, Google TPUs, and AWS Trainium. Rather than being reliant on one hardware provider, they can switch between architectures and chip generations depending on the workload.
+
+With so many new accelerators coming to market and demand for compute at unprecedented levels, more AI companies want access to heterogeneous compute. Actually securing that capacity and running it efficiently at scale is *extremely* challenging.

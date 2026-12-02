@@ -1,0 +1,3 @@
+Inference is one of the most interesting systems problems at scale.
+
+Near unlimited demand, wildly different workloads. Constantly shifting targets for models to optimize, and trade offs between cost, latency, throughput.

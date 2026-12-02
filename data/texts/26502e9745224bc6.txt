@@ -1,0 +1,5 @@
+API Compatible Rust rewrites are going to just keep winning esp post AI - you write in Rust, make it no_std, WASM or whatever else you need e.g. Maturin/pyo3 and you can go to any language that you want without headaches and with more performance, complete no brainer https://t.co/74Rk9OMogl [Introducing xy by @getreflex: an extremely performant Python charting library, written in Rust.
+
+xy is a direct replacement for Matplotlib, Plotly, Bokeh, and other Python charting libraries.
+
+At 10 million points, xy renders 523× faster than Plotly. We used it to render the https://t.co/O4uduIPCg9]

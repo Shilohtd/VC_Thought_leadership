@@ -1,0 +1,3 @@
+It's just incredible how far this stuff has come. This is all splats. It's a rigged model, with animation and real time lighting. Built on Radix which is the experimental WebGPU fork of Spark that went public today. Just unbelievable. https://t.co/BUb0yvY8b1 [Made a fun splat lighting demo in Radix.
+
+PBR Gaussian splats: each splat stores base color, roughness, metalness and a normal from the source mesh, so they can be lit in real time. https://t.co/oSbXoEMLEC]

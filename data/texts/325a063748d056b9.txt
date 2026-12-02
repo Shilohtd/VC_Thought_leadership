@@ -1,0 +1,9 @@
+OpenAI's GPT-6 models can design new proteins using natural language, without calling specialized biology models to generate the designs. 
+
+In our recent convo, @joyjiao12 described early signs that their general-purpose models could do what very few people can: look at a protein sequence and visualize its 3D structure, or spot a liability in a molecule. 
+
+This is another example of AI making society's scarce capabilities abundant. What's amazing to me is how much more scientific progress we could make if every researcher had access to the best protein design capabilities in the world. Infinite science. [We’re sharing a new preprint showing wet lab validation of intrinsic protein design capabilities of the GPT-6 family of models. 
+
+Our models can design new protein shapes and sequences using reasoning and code, without calling specialized biology models to generate them.
+
+https://t.co/cFfB0QHXub]

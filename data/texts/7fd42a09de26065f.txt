@@ -1,0 +1,9 @@
+We’ve launched NVIDIA Open Agent Safety Platform to help people control what AI agents can access and do.
+
+Agents can write code, use tools, and work on complex tasks for hours or days. That work requires access to data and systems, along with clear limits on how they’re used.
+
+NVIDIA OpenShell enforces permissions around the agent’s work. BlueField-4 and DOCA add independent monitoring and security controls in the infrastructure, outside the agent’s reach. Vera CPUs power the work itself.
+
+Together, these technologies give teams a foundation for putting agents to work with defined permissions, oversight, and protection.
+
+Explore the platform: https://t.co/zSZWqpRK0u

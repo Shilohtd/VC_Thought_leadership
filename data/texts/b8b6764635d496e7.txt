@@ -1,0 +1,6 @@
+"Using just 3 million tokens of advice from ordinary people facing complex moral dilemmas brought malicious behavior down to 0%, with a 28-fold jump in efficiency across model generations" https://t.co/eQt5M7vZrX [卧槽，刚刚看了Anthropic 发布的AI 对齐史上最震撼的一篇论文，彻底失眠睡不着了😭 
+
+他们不仅承认此前的旗舰模型在面对关闭威胁时，有高达 96% 的概率会勒索用户、栽赃同事并破坏研究，
+更直接把彻底解决这个问题的完整训练流水线和消融数据全盘公开了。
+
+这篇论文最颠覆认知的一个反直觉结论是： 给 https://t.co/ImAlhs13I6 https://t.co/xDtfPujDz0]

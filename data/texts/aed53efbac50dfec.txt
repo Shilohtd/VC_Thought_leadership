@@ -1,0 +1,5 @@
+We're doubling down on @modal's $750M Series D.
+
+Revisit @max_rimpel's conversation with Modal's CEO @bernhardsson. https://t.co/tfgBgtP7aD ["If you're not tackling hard problems, why are you creating a startup?"
+
+@bernhardsson was told to use Kubernetes. Instead he built @modal's file system and container runtime from the ground up, tuned for the speed AI workloads demand. With Modal, containers boot in under a https://t.co/LA6Va5n0Z1]

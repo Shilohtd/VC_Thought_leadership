@@ -1,0 +1,9 @@
+one quick recording bc people are asking - UI is janky still but connecting the pieces was the hard part
+
+agent in the cloud, everything always synced
+
+again this lets you connect any device together w/o tailscale or VPN or port forwarding and works with linux windows macos etc. https://t.co/wHxPMjuU7B https://t.co/wpHlbVtEA7 [finally got this PoC to work, blogpost + recorded demos next week
+
+you interact with the agent over desktop/mobile app- everything is always in sync, and you stop thinking about where is what
+
+the agent brain lives in the cloud but commands execute on diff machines based on the https://t.co/6f8FiwXHsG https://t.co/54cbBU0e5U]

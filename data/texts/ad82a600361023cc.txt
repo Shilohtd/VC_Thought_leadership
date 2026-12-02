@@ -1,0 +1,75 @@
+Most AI services businesses will not capture value.
+Gerry Neumann recently wrote a fantastic piece analogising container shipping to AI services. He makes the case that, AI, like container shipping, will completely transform the economy—but almost no value will accrue to the people building AI.
+It will all go to incumbents and customers.
+I mostly agree.
+In this post, I want to lay out what the good AI services markets are, and why most are bad.
+Here’s the brutal math: most services markets have little defensibility, so the TAM is way smaller than you think. When companies can’t defend an advantage, they can’t exercise pricing power. So both unit economics and margins collapse.
+A $100bn services market will become a $5bn market, once technology does all the work.
+But in markets with high defensibility, prices don’t get competed away. The full $100bn stays accessible.
+The challenge to future AI founders is to answer this question: How sure am I that the part of the value chain I build in will create defensibility?
+I’ve helped a dozen early stage founders think through this question now, and here’s my current approach:
+What creates defensibility for AI services companies today?
+A few things:
+- Owning the system of record (all applications must play nice with your systems and your data)
+- First-mover advantage (being first in a land grab and exerting pricing power when you scale)
+- Network effects
+- Owning the end customer relationship and hence their entire lifetime value.
+Good investments:
+1. Market-leading systems of record in vertical software markets
+Think: a CRM for pharmacies. Construction management software. Maritime logistics platforms.
+Examples: Deel, Watershed, Medme, Jobotics.ai
+It’s a great time to build an “AI native operating system” for a large, underserved market.
+The playbook: you already own key operational workflows and data. Now you strap AI to it, give the AI features away free to gobble market share, then flip to usage-based pricing once competitors die.
+Defensibility here is due to large switching costs. Once pharmacy workflows run through your system, they won’t leave for a 10% better AI feature from your competitor.
+The hardest thing about building this kind of business is that you need incredibly deep domain expertise in order to succeed.
+How many technology founders understand how constructing general contractors, or healthcare payer-provider networks work from the inside?
+The rate limiting step for founders is access to the end-user jobs-to-be-done, which are locked inside large legacy businesses.
+If you know any founders building a version of the above, I’d love to meet them.
+2. Fully vertically integrated knowledge work firms for the enterprise
+Think: an AI law firm that sells legal services to enormous companies.
+Examples: Build.inc,
+You can compete against the legacy incumbents on both price and time-to-value. And you can have a business model that is closer to outcome-based instead of billable-hours based.
+The defensibility is in the enterprise relationship, and in the access you get to the clients’ data and systems over time. Instead of selling legal software to Blackstone’s law firms, you sell legal services—powered by software—to Blackstone itself.
+Once you’re embedded at the Blackstones of the world, competitors can’t easily displace you. Revenue can expand unboundedly as you automate more and more white-collar processes over time.
+Enterprise executives don’t want to multi-vendor their core decision making. They want one trusted partner.
+The catch: to sell, you must differentiate on knowledge services. You become a cyborg-McKinsey. You need either:
+- A differentiated perspective/expertise, OR
+- Access to a unique dataset that no one else has (to create unique insights)
+1 is easier than 2. The way I’d approach building this kind of startup is by partnering with top domain experts in the field, and building AI services that make them more money than they would at a legacy firm.
+- AI companies that create a new marketplace by unlocking 100x useful context
+Think: an AI agent that talks to two sides of a previously fragmented marketplace, aggregating supply & demand, and gathering 100x context on the needs of both sides—thereby facilitating better matching.
+Example: JackandJill.ai
+Take a large, highly fragmented market with low NPS (like recruiting), and build a marketplace.
+AI drives the transaction costs to 0, so now you can have an AI agent talk to every job seeker for free. This lets you gather far more data on each candidate than a legacy recruiter could.
+And technology drives search costs to almost 0, so you can search over all of this data, facilitating better matching of prospective candidates to employers.
+Defensibility here comes from network density and liquidity.
+To some extent you can reason by analogy with Uber and Lyft. It’s a winner-take-almost-all market, and each in-person hiring market has 2-sided marketplace-like network effects.
+If you are placing candidates for a large number of semi-commodified job roles (like software engineer or account executive at a large company), you own the relationship with the employer, and you are the preferred partner of the majority of job seekers, you have a highly defensible business.
+Bad investments:
+Verticalized LLM companies purely in the application layer (no system of record)
+Examples: building an AI application for pharmacists / dentists etc, AI SDRs
+Red flags:
+- No proprietary data
+- Fast deal cycles (sounds good, means low switching costs)
+- New-user revenue ramps quickly... but expansion doesn’t ramp
+Your product may provide significant value to the customer, but you are always vulnerable to being excluded by the upstream competitor which owns the system of record.
+AI “marketplace” companies where there is no 100x context
+Examples: an AI marketplace for influencers
+An AI marketplace is only possible when the AI can gather 100x useful context—and this context facilitates better liquidity.
+If you are quickly rolling up two sides of a marketplace but have no better way to facilitate transactions than prior generations of software, then you will be beaten by point solutions that do one side of the marketplace better than you. (And the winning point solutions will likely own the system of record, above)
+Selling AI services to an intermediate part of the value chain that doesn’t capture the end user
+Example: selling AI services to marketing agencies or law firms, selling AI services to a back-office department in a hospital.
+These kinds of businesses are mainly selling a cost saving. In the short-term there is value, but the challenge is you have to keep proving the value of your cost-saving year-over-year. Unless you have proprietary data, there is no way to protect your prices.
+You could try and gain defensibility by building a “copilot” for these firms. But if the copilot is purely in the application layer, you’re competing with ChatGPT and Claude.
+Eventually you will be highly vulnerable to these knowledge services firms rolling their own internal tooling, which will get easier over time as the models improve, and knowledge of how to work with AI improves.
+The other path is to try to build the “AI operating system” for a particular knowledge work industry. This shape of business has more defensibility—but you are now selling software, not services, so the TAM is smaller.
+It’s likely faster, easier, and higher upside to build a competing knowledge-services firm with its own “AI operating system” from scratch—and if there is demand for the AI OS, sell that to your competitors too.
+Founder investment framework
+If you’re exploring building an AI services business, ask these questions:
+- Can this company own a system of record or have network effects?
+- Can we exercise pricing power in Year 3+? How?
+- What prevents customers from switching to a competitor or hiring in-house?
+- Is the TAM stable or will it compress 20x when AI competition arrives?
+- Do we have a path towards owning the end-customer relationship?
+In AI services, defensibility is the entire investment thesis. Everyone knows AI is transforming the future of work. But why will your AI continue to capture the value it creates?
+Good luck. If you are exploring ideas in this space—let me know.

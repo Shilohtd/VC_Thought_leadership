@@ -1,0 +1,7 @@
+Inference is now the dominant AI workload, and one-size-fits-all hardware can't keep up.
+
+@GimletLabs built the first multi-silicon inference cloud: each phase of a workload runs on the silicon best suited to it, up to 10X gains in throughput.
+
+Billions in contracted revenue https://t.co/ngMvw4NFAD [1/ Today, we announced Gimlet Labs’ $300M Series B, led by @a16z, joined by @SapphireVC as a major investor bringing our valuation to $3B.
+
+We started Gimlet with a simple conviction: inference would become the dominant AI workload, and its infrastructure would need to be rebuilt from the ground up.]

@@ -1,0 +1,1 @@
+Inference optimization feels awfully a lot like database optimization? Disaggregate storage from compute to scale, add lots of memory near the compute and keep filling it from the storage via prefetching, optimize access based on storage layout, pipeline compute with networking?

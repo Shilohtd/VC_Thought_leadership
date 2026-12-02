@@ -1,0 +1,1 @@
+Compute zeitgeist is shifting from “who trains the biggest model” to “who serves inference cheapest.” AMD’s Venice/Helios launch + Intel’s blowout DC beat today both point the same way: the money’s moving to the inference layer. TCO > raw FLOPs

@@ -1,0 +1,11 @@
+We are entering an era of customization; per customer models, personalized models. To support this transition we not only need new modeling approaches, but also tools to scale benchmarks/evaluation and to monitor, update and orchestrate dozens to thousands of models. https://t.co/NxgQW4Nt2z [Re-releasing noahbench™
+
+Our top 3 models are:
+
+Fable 5.1
+Grok 4.7
+Opus 5.5
+
+I've been building out a benchmarking framework specifically to grade the output quality behind a model based on real world tasks and problems i solve every day. 
+
+This is intentional personalized, and it aligns with what i feel the best models are perfectly.]

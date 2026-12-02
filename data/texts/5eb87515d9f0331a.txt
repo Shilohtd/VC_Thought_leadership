@@ -1,0 +1,33 @@
+The 90% gross margin era is over.
+
+AI companies need a new way to pitch their economics:
+
+For years, investors got used to SaaS companies with 80-90% gross margins.
+
+AI changed that.
+
+In AI, the cost of serving a customer is much higher. Every query runs through a foundation model, and that cost sits in COGS. If you’re using frontier models, your gross margin could be 40%, close to zero, or negative.
+
+For me, a low margin doesn't mean a bad business. Frankly, a negative one doesn't necessarily either (though it is really painful). What I care about is whether the margin is going up, and why.
+
+Two trends should be pushing it up: the industry's and your company's.
+
+The first is the industry's. Cost per token of the same intelligence has fallen roughly 98%+ in 18 months. And as companies move from selling a tool to selling an outcome, they capture more of the value they create and their price goes up. Both of those bring gross margin up as the company matures.
+
+The second is your company's. Investors need to see the same thing happening inside your business. Your blended gross margin doesn’t show that.
+
+Breaking it out two ways does:
+
+1. Gross margin by customer.
+
+Ideally, you can show that customers who went live a year ago have much higher margins than customers still being implemented. Once a customer is live, you've already paid for the implementation work, so the margin on that account goes up.
+
+2. Gross margin by pricing cohort.
+
+If you've changed your pricing, ideally you can show that customers on the new model have higher margins than those on the old one, and that the gap keeps widening.
+
+For example, customers on your original seat-based pricing might be low margin, while customers on usage-based pricing are higher margin and still climbing. Chart the two groups as separate lines.
+
+The story you want to be able to tell is pretty simple: customers that are fully implemented have strong margins, customers still in implementation don't, and the new pricing is materially better than the old pricing.
+
+That is a far stronger answer than a blended number with a promise that “margins will improve.”

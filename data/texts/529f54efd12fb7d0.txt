@@ -1,0 +1,5 @@
+Mercor CEO @BrendanFoody on how enterprise AI spend should mature with inference budget:
+
+- Under $10M: still figuring things out, little focus on evals, mostly closed source models
+- $10 to 100M: ~10% of the inference budget should go to evals
+- $100M+: in addition to

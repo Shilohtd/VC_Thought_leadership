@@ -1,0 +1,14 @@
+New research from @Security_Score's STRIKE team finds internet-exposed Copeland XWEB PRO refrigeration controllers are being hijacked for use in a suspected #spam botnet and as proxy exit points. Three of nine email-sending IPs were confirmed as controllers, with the overlap in their targets suggesting a single coordinated operator.
+
+Read more from @helpnetsecurity below: [📰 Help Net Security covered research from SecurityScorecard’s STRIKE Threat Intelligence Team on hijacked refrigeration controllers.
+
+Here’s what our team found:
+🧊 Copeland XWEB PRO controllers sit inside a suspected spam botnet
+🌐 Attackers also use exposed units as proxy exits and tunnel gateways
+🔧 Unpatched controllers give attackers a Linux device that no security team watches
+
+“Refrigeration control software is internet-connected but often goes without security updates, either because updates require taking equipment offline or because the risk is overlooked,” STRIKE researchers wrote.
+
+👉 Read the Help Net Security coverage and see why exposed controllers go without updates: https://t.co/CJwxcqB1W0
+
+#cybersecurity #threatintel #TPRM #cyberrisk #vendorriskmanagement #thirdpartyrisk #fridgehacking]

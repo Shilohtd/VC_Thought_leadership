@@ -1,0 +1,35 @@
+Founded pre-ChatGPT? Loser. Founded post-ChatGPT? Winner.
+
+The market wants to split AI companies into winners and losers based on when they were built.
+
+This is an oversimplified narrative. AI-native does not equal an automatic winner.
+
+A lot of the growth I'm seeing is less about founding date, and more about these companies are going after bigger revenue opportunities.
+
+AI-native companies are not selling tools into software budgets. Instead, they are going after labor budgets by automating the work itself.
+
+That labor spend is much, much greater than software spend. When the ROI is clear, it is an easy buy. Tapping into those larger budgets is where a lot of the growth is coming from.
+
+But not being LLM-native does not mean your product is done.
+
+First, figure out 2 things. What is your value prop? And can you add LLMs to it without reinventing it? If yes, a founder can still turn it around.
+
+I split companies into 3 buckets.
+
+1. LLM-native.
+
+2. AI-native but built before LLMs.
+
+3. Companies with no AI at all.
+
+Take the AI-native companies built before LLMs, like @SafelyYou . We backed them at seed; they were founded back in 2015, way before LLMs. They use vision models to catch when someone in memory care falls. As the models got better, the product did more. At first it flagged the fall, now it can tell whether the resident hit their head. Same cameras, but the product keeps moving to more powerful models and stays competitive without rebuilding the whole product.
+
+If a company was built after LLMs with no AI at all, I think they should ask an honest question. Does this product still deserve to exist today? If it does, great. If it doesn't, move as fast as you can and rebuild something. Doing nothing is what kills companies. Speed is what lets you survive.
+
+But being built around AI from day one doesn't automatically make you a durable business.
+
+Say you're going to war and you just invented gunpowder. Sure, you have an edge over everyone still fighting hand to hand. But does that mean your tactics stop mattering? Probably not. Especially once the gunpowder is open source and everyone can use it.
+
+Same with AI-native companies. The AI advantage is real, but it's temporary if that's all you have. The models are commoditizing fast. The companies pulling away are the ones turning that edge into deep customer integrations, compounding data flywheels, and implementation expertise that gets harder to rip out every quarter.
+
+None of that is exclusive to companies founded after ChatGPT. And none of it comes free just because you were.

@@ -1,0 +1,2 @@
+AI search is actually five separate problems masquerading as one feature. Decision to search, tool calling, SERP APIs, query generation, citations. Each one is hard.
+https://t.co/mnb722Hvml

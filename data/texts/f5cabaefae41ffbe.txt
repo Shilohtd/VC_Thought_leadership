@@ -1,0 +1,15 @@
+Ben Horowitz and Diogo Almeida on TypeSafe AI's "build prod, not God" approach:
+
+Ben: "You said something there that is so unusual in today's world, which is, 'AI is really, really fun.' The company has such a different demeanor and view of AI than everybody else."
+
+"If we had https://t.co/3FCobRFYyF https://t.co/tfgkP4nDN2 [launched a model
+
+accidentally served trillions of tokens a day
+
+29.4% of the fortune 500 showed up
+
+raised a really big series A from @a16z 
+
+it's been 3 weeks
+
+we would like to sleep now https://t.co/skpaLPd2Bz]

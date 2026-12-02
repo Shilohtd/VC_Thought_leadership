@@ -1,0 +1,5 @@
+Salesforce announced Koa, their first CRM reasoning model, last week.
+
+It was post-trained on NVIDIA Nemotron 3 using a synthetic dataset modeled on decades of CRM deployments.
+
+On Salesforce's CRM benchmark, it matches or beats leading models with fewer errors

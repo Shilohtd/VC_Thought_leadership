@@ -1,0 +1,11 @@
+We released Mercator a few weeks ago as our search engine & gateway for agent tools and we have done this!
+
+After an agent uses a tool route our MCP also exposes a tool for the agent to submit feedback on its experience
+
+mercator dot sh https://t.co/N1v4BI7PkY [Every public API should have a feedback endpoint for agents
+
+When my agent struggles to use your API, it should be able to submit structured feedback directly
+
+Your agent should consume that feedback, fix the API + docs, ship an update, and notify my agent
+
+Remove the human from the loop and let the agents work!]

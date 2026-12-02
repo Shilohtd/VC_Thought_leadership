@@ -1,0 +1,17 @@
+Matt Bornstein says open source is how AI companies stop being wrappers:
+
+"A year ago, a bunch of smaller companies or new application companies were trying to figure out, 'How do I really build an AI without just being a wrapper on top of OpenAI?' The answer to that question turned out to be open source."
+
+"This is what Cursor did. This is what Decagon and Harvey are in the process of doing now. A bunch of really strong application-level startups made the determination: we can't build just on closed source."
+
+"We need to do our own mid-training, our own post-training, our own inference and deployment tricks. All of that means it must be built on top of open source. The closed-source vendors won't give you the access to do this."
+
+"Open source became really central in a way that's not always visible because it's deeply embedded in some of these products. Some of the most innovative products and applications now really depend on this very deeply."
+
+https://t.co/xFgyd5YjXv
+
+@BornsteinMatt [Frontier labs argue distillation threatens R&D and US national security. Open-weights proponents counter that diffusion is essential to competition and innovation.
+
+Both believe theirs is the only safe path.
+
+Luckily, the economics is loyal to neither. https://t.co/jFnLjqz5DR]

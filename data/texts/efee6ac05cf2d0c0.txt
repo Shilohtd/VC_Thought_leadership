@@ -1,0 +1,13 @@
+Big launch. @recallai just made it possible to send agents into meetings. It is becoming a key context layer for agents. 
+
+Every agent stack needs a model, tools to act, and context to know what to do. Context is the biggest gap. The most important stuff at a company gets said out loud, in meetings and by the water cooler, rarely written down. Agents can’t act on what they never heard.
+
+Recall gives agents that context. They join the meeting, hear everything, then go off and execute. Important infra for the agent stack. [Huge announcement:
+
+We launched our API to send agents to meetings!
+
+Talk about everything you need to do in your meeting.
+Then have your agent do it - immediately.
+
+Check out our API to send agents to meetings:
+https://t.co/tOKjFV3f6P https://t.co/naZOwRYarF]

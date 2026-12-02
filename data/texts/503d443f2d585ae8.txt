@@ -1,0 +1,9 @@
+Privacy is one of the hardest problems in crypto because of hard tradeoffs (performance, what’s private from whom, compliance, UX, DevEx, etc).
+
+But real-world flows (like payroll, vendor payments) need practical privacy to truly scale.
+
+Enter… Tempo Zones 👇 https://t.co/52F8lZOE5C [We're publishing a technical deep dive on Tempo's privacy solution.
+
+Tempo Zones are private execution environments that keep transactions and balances private while preserving access to liquidity on mainnet through exchanges, onramps and DeFi.
+
+Here's how they work: https://t.co/fg4F7eaS0r]

@@ -1,0 +1,5 @@
+a16z's Yoko Li on agent loops and what it takes for them to work:
+
+"The first loops that worked well were coding loops. This is not an accident. Code is both editable and executable. An agent can change one function, run the program, read the test failure, and try again."
+
+Loops https://t.co/15Qd3ixwor https://t.co/rB4zccKcYF [https://t.co/nWnbHUSEED]

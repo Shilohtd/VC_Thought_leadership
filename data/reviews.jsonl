@@ -177,3 +177,81 @@
 {"id": "a6a9835eda23042a", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-01"}
 {"id": "545bbef78b6052df", "stance": {"ai_preempt": "not assessed"}, "market_call": null, "reviewed": "2026-12-01", "summary": "a16z response to the FTC and DOJ request for comment on updated guidance for business collaborations among competitors (attachment not readable from here)."}
 {"id": "68f9ae57c73f40c3", "stance": {"ai_preempt": "not assessed"}, "market_call": null, "reviewed": "2026-12-01", "summary": "General Catalyst's Marc Bhargava testified to House Energy and Commerce at its May 2025 hearing on AI regulation and U.S. leadership."}
+{"id": "7437cec806db593a", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Calls for an industrial strategy for batteries, motors and power electronics, including aggressive permitting reform so projects reach scale."}
+{"id": "5f30771e3a17cf9a", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Argues U.S. mining lags partly on permitting delays and urges the government to streamline permitting and clarify rules."}
+{"id": "25cc03ef7dae1871", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "a890a19f0319db07", "stance": {"fda_cms": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "d35299b3ae1f0ccf", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "ed1e66c8df56fae6", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "a5c224de5bd8130c", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "af3f123d0ab034db", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "d2ce10765d6d99d7", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "a442ea6c610fa1a3", "stance": {"qsbs": "supports NVCA", "rd174": "supports NVCA", "ai_preempt": "neutral", "antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Lux's Riskgaming podcast on why Washington misreads Silicon Valley, citing fights over QSBS and the Section 174 R&D amortization bills hitting startups."}
+{"id": "81a10156042e4644", "stance": {"energy_permit": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "c68fd2770013b1fb", "stance": {"energy_credits": "neutral", "research": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "5754836f174e9176", "stance": {"energy_credits": "neutral", "research": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "22a63b2760cf1152", "stance": {"immigration": "supports NVCA", "antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Danny Crichton warns that narrow high-skilled immigration pathways and H-1B fee swings threaten America's software lead."}
+{"id": "dfae29ad51adb461", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "3eb31dcc3dd7dfed", "stance": {"research": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "6af976a39a2a44c1", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "aba3913d5f511073", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "12e162028299912f", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "f1c9b9c42fac2315", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "765b374d9db8a162", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "4f6fc16efd26bae3", "stance": {"immigration": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Argues new H-1B fees and rules push top founders abroad; calls for a startup visa and stapled green cards for STEM PhDs."}
+{"id": "7a76f122643d78fa", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "f447ac43a03b5442", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Garry Tan attacks California's proposed one-time wealth tax as an asset seizure that will impoverish the state."}
+{"id": "2c6b5294ac9717bb", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "72eb4d54f8aeea95", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "90d9c84dc3dd7c93", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "5f00de70fd774cf2", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "6aa2c53dbdb4271d", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Criticizes the California Democratic Party for endorsing the Prop 40 wealth tax, which he says would wreck the state's tax base."}
+{"id": "a138207c9eb66f7b", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "A Sequoia partner argues the California wealth tax sounds good in theory but fails in practice."}
+{"id": "9e24093d9780c90e", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Argues zoning, permitting delays and environmental reviews make it harder and costlier to build in the U.S."}
+{"id": "967de5252df9d730", "stance": {"unrealized": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "f21345100d174374", "stance": {"unrealized": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "0991253503ea000c", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "dbcd7df04b2045fb", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "1aa922ff1ae1f9c4", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "54e75003651953ac", "stance": {"unrealized": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "8036866242c07c8f", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Praises San Francisco Democrats for voting against the state billionaire tax."}
+{"id": "6c6f66ee5b447be0", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "fea84cefdbfcdce3", "stance": {"fda_cms": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "061ebfc41d6e2c8e", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "5bd3dcc2cf489bb3", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "ca871ed376e0bd74", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "c3b23691e0e2ddcd", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "6ed32b300c902fc5", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "0652194c556be298", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "413d8eb08ee12820", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "fc928642ef894016", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "53ab89436269103f", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "a16z policy staff promote their op-ed on the need for permitting reform."}
+{"id": "48cb9847fcb8d0df", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "97275e7c8de0e4d9", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "dbe0a35676412a2c", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "333041bf52826545", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "8eb34f8eaa965d2e", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "bfc2ebfbb7b287dd", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "b7ff5e7255f54a17", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "b61fb0024fc4818a", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "162afacb691603be", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "e7b8cd3891ca303a", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "d95144f958745c6a", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Criticizes Rep. Huffman for blocking permitting reform needed for energy and housing abundance."}
+{"id": "2df901aee996df56", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Criticizes funders of litigation that stalls housing and energy projects."}
+{"id": "0658729474138206", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Says California's proposed wealth tax would drive founders and capital out of the state."}
+{"id": "8ca075213a044263", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "be61344b6818a866", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "27eef0638ca25227", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "44a9cd74718d19d3", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "005915c34a28c0de", "stance": {"energy_permit": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "4afb2b8caf302ae4", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Notes France dropped its wealth tax after capital flight, arguing California's proposal repeats the mistake."}
+{"id": "4f0874267748ed63", "stance": {"antitrust": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "be4f37ddcf23e713", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "A Sequoia partner criticizes the academics behind the billionaire tax proposal."}
+{"id": "af794ae0e3badf99", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "c42aff01d7965d29", "stance": {"unrealized": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "b16eed3c1cac3d25", "stance": {"energy_permit": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "a16z promotes its work on bipartisan permitting reform."}
+{"id": "005765182fbcb9bc", "stance": {"unrealized": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "9f6c6fc89cccc476", "stance": {"unrealized": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Argues the California wealth tax was designed to target tech founders through its treatment of dual-class shares."}
+{"id": "f250224c7db708ef", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "f4318c1659190095", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "c695b44db16a5929", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}

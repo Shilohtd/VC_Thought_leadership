@@ -1,0 +1,3 @@
+Before @DoorDash's delivery robot Dot hits the road, it's already driven millions of miles—in simulation.
+
+Using  @awscloud EC2, DoorDash Labs runs massive parallel simulations across hundreds of GPUs, compressing what would take lifetimes of real-world  driving into results https://t.co/MaSM7c0itZ

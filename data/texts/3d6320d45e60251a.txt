@@ -1,0 +1,3 @@
+Today a model spends the same compute on every token, easy or hard.
+
+In my conversation with @jainprateek_ we discussed his research on MatFormer, an architecture that nests smaller transformers inside a big one so an agent can dial up or down depending on task difficulty https://t.co/WaWzXuWEWY https://t.co/DyBdcyGIie [https://t.co/5t4685qHO1]

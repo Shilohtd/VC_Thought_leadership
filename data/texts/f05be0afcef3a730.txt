@@ -1,0 +1,3 @@
+AlphaGo won partially through the innovation of self-play…and yet don’t we do this with LLMs.
+
+Instead of scaling compute, we should be teaching models to design their own curriculum: https://t.co/5wNckQqRJc

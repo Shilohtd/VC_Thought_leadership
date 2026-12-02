@@ -1,0 +1,7 @@
+On harnesses, I vacillate between three beliefs:
+
+- the less harness, the better. Models are the magic
+- post training a model and harness is dramatically better and the model providers win
+- harnesses have real independent value from the model
+
+I have no idea which is right.

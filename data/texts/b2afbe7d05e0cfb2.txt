@@ -1,0 +1,13 @@
+For full sci fi AI avatar controlling your house, @bot running on a mac mini with home assistant is basically all you need.
+
+My current setup:
+- mac mini running Home Assistant in a VM
+- Grok bot on same mac mini to manage Home Assistant
+- SONOFF Zigbee USB dongle for smart lights
+- all TVs, sonos, thermostats controlled by Home Assistant
+- Presence sensors (Aqara FP2) in every room so Grok bot knows where I am 
+- iPad mounted in every room so Grok bot can display pages or talk as an avatar
+- Talking head for Grokbot avatar   https://t.co/CL6eRRmjsZ
+- I just speak to grok bot from my phone, it knows where I am, and can control the display near me an all the smart house elements
+
+Pure magic.  Also Grok bot architected my setup and ordered all the components. I didn't know anything about home automation before this.

@@ -1,0 +1,3 @@
+More from @CallosumAI's big day: a flagship partnership with @cerebras , making ultra-low-latency wafer-scale capacity available through Callosum's APIs. Why it matters: in one matchup, Llama 70B on Cerebras matched a frontier model's accuracy at 5x the speed and 1/5 the cost. This is the bet that AI hardware’s future is heterogeneous. [We are proud to announce our first major partnership with @CerebrasSystems.
+
+Their wafer-scale engines are delivering inference at speeds that are hard to comprehend. Composed within Callosum's platform, that speed becomes something entirely new: heterogeneous multi-agent systems operating in regimes of intelligence that were not possible before.]

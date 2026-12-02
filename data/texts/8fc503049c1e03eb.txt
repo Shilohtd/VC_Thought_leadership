@@ -1,0 +1,7 @@
+Intology's Locus post-trained a model that beats the official human-tuned Qwen3-1.7B release and it's already running in production for Bubble at 105x lower cost, no ML team involved.  
+
+The signal that matters: it kept improving with more compute while every coding-agent https://t.co/q1RtI10m8l [The models are improving the models.
+
+Locus, our automated AI research system, is SOTA on PostTrainBench and post-trains Qwen3 base models that surpass the human post-trained Qwen3 model.
+
+Today, LLMs post-trained end-to-end by Locus are in production to millions. 🧵👇 https://t.co/IkgE1wdO3O]

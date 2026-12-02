@@ -1,0 +1,13 @@
+Tempo's next upgrade is the one I'm the most excited by so far, as it makes me feel high trust in storing 10-100x more dollars in the system than before. Video below.
+
+TL;DR - Configurable Accounts:
+1. Post-quantum future proofing. We haven't decided on what PQ signer we want, but this does the most important groundwork.
+2. Native multisignatures. No explanation needed. Need to store more dollars in an account? Require multi factor authentication.
+
+Were these possible before? Yes, of course. Were they ever as seamless to use, and too cheap to even think about "Should I use this"? No.
+
+Configurable accounts will be the default accounts in Tempo. I think it's gonna be the standard in every blockchain.
+
+For my Ethereum friends, we are approaching the finish line on what I'd consider "Pragmatic Native Account Abstraction". We have one last part of the puzzle, "Attestable Accounts", but more on that in the coming weeks.
+
+T14 - Configurable Accounts - Mainnet December 1st

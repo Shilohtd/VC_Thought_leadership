@@ -1,0 +1,6 @@
+very rough demo as it's almost 4am but i think i've got a solid OSS implementation of managed/durable/cloud agents that survive detaching and are accessible anywhere but when you're running a local app (CLI or native app) they get access to your filesystem https://t.co/urIFIUvX71 https://t.co/JfPADRVY96 [one real issue I have with various agents now is "where is this code going to run"
+
+- does it need access to my local filesystem
+- can I fire it off from my phone and if so does it run on the cloud or needs my Mac mini fired up / synced?
+
+The current UX metaphors around this seem]

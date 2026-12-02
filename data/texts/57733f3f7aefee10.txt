@@ -1,0 +1,7 @@
+Grok Bot can recreate any viral video from the link 🤯
+
+How it works: I send @bot a link to an AI clip.
+
+It watches the video and writes a prompt to recreate it (with any changes I want).
+
+Then it uses @imagine to generate the new video! I tried it on the subway trend 👇 https://t.co/PKzeu0VoeX

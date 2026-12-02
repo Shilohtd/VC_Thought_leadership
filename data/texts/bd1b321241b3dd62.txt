@@ -1,0 +1,5 @@
+.@vercel announced a broader agentic infrastructure platform as it reported that coding agents now account for more than half of deployments to its infrastructure, up from less than 3% six months ago.
+
+The agent category is moving quickly from experimentation to production infrastructure, raising new questions about how software is built, deployed, governed, and monitored when humans are no longer the only actors in the development lifecycle.
+
+Read how agentic infrastructure is moving into production: https://t.co/Q9IZk87ZYY

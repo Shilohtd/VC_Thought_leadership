@@ -1,0 +1,125 @@
+Author’s Note (1): Before reading this post, I’d recommend a review of the below posts:
+- The Golden Rule of Dilution (Venture Finance)
+- Cap Table Math Without Circular Calculations (Introduction)
+- Converting Discount SAFEs / Convertible Notes Without Circular Calculations
+This post also assumes you have a basic familiarity with convertible investments and know what a “priced” round is. I will not be re-explaining those dynamics here, although I may address them in a different post.
+Author’s Note (2): This post focuses on the most common structure of a post-money valuation cap SAFE (as drafted under market-standard terms). It does not cover every edge case or variation, but instead is meant to explain the mechanics that most people will encounter.
+I am also not going to cover pre-money valuation caps at all here. That is for another post.
+Introduction: 
+This post is my white whale. I’ve started and stopped writing it too many times to count. Post-money valuation cap math is deceptively tricky. There are tons of primers or explainers for how these caps work online. The challenge is that those primers typically either give a partial or (in some cases) incorrect explanations of how the math works. This leads to mistakes that can have significant cap table impacts.
+I’ve wanted to write a primer on these caps for a while, but what I write always ends up denser than I’d like, because this is a dense topic. That said, I’ve reached a point where I don’t want perfection to be the enemy of good enough, so I am going to post this and hope it can help those struggling with this math.
+I will start by discussing the common explanation, its strengths and weaknesses, and then we will go through some level-setting and provide many examples.
+Speaking as a writer, I am placing a bit of a bet here that people have a longer attention span than we typically assume if it is something they are interested in. My hope is that, for those who need this information, the clarity justifies the density.
+Level-Setting:
+Common Explanation: The most common partial explanation you will see for how post-money caps work is:
+“If you take SAFE Investment / Post-Money Cap, you get ownership at conversion. If you reduce that by dilution from the new round, including the pool creation or refresh, you get your post-money ownership.”
+Reality: In many cases, this method will get you to the right answer. The problem is that this math only works if you are converting using the cap (i.e., you get the best deal by converting via a cap instead of a discount or using the terms of the new money). When that is not true (i.e., the cap is not the best deal), the math gets much trickier.
+Before we get into the math, I want to do some level setting.
+Golden Rule of Post-Money Caps: The point of a valuation cap is that it guarantees the investor that they will never have a worse deal than the investors in the round that is causing the conversion of the SAFE. This is demonstrated in two related ways:
+- The converting SAFE will never have a higher share price than the new money. The share price may be the same (discussed below), but it will never be higher.
+- The converting SAFE will never get less ownership than if they had invested at the post-money of the new round. They may get the same ownership as if they’d invested at the post of the new round, but never less.
+If you are ever converting a SAFE with a valuation cap and one or both of these rules do not hold up, you know the math is wrong.
+How to Think About Caps: The fundamental framing I want you to use for a valuation cap is that it’s like locking in terms for a round before the round that is causing the conversion, with the option to take the terms of the round causing the conversion if it is better for you.
+To illustrate the above in more detail, let’s go through a ton of examples.
+Single SAFE (Post-Money Cap Only):
+Let’s pretend that you are going to invest $2M into a company in advance of a larger round. As the CEO, I offer you (the investor) two options for how to do that:
+Scenario 1:
+Option A: You invest in the below Seed, and I immediately raise a Series A after that. The terms of the Seed and Series A are below. What we are calling the Seed will function in the same way as a post-money valuation cap SAFE would.
+- Shares: Current share count of 10M. There is no available pool currently.
+- Seed: $2M raised on a post-money of $10M (20% at conversion w/ cap).
+- Series A: $5M raised on a post-money of $25M (20% at investment).
+- Available Pool: 10% of the post-Series A capitalization.
+To be clear, you will know the exact terms of the Series A when you invest in the Seed, so you know what your post-Series A ownership is.
+Option B:
+- Shares: Current share count of 10M. There is no available pool currently.
+- Series A: $7M raised on a post-money of $25M (28% at investment).
+- Available Pool: 10% of the post-Series A capitalization.
+Here, rather than two separate rounds with different valuations, all $7M raised was done at a post-money of $25M. In other words, even if you invested before the new money, you get the same post-money valuation that they would.
+Below is a cap table comparing the two options. The “Seed” line reflects the $2M invested by you in either case (even if there isn’t technically a seed round in Option B).
+In this scenario, taking the Seed round terms, even when accounting for the dilution, is a better deal for you. Our $10M valuation cap is a better deal than using the Series A terms.
+Scenario 2:
+Let’s change the terms a bit. The Series A terms are the same as before, but let’s say that the post-money valuation cap (i.e., the “post-money for the seed round”) was $20M instead of $10M. We will assume all of the other terms are the same. Let’s look at how the cap table would look under the two options:
+In this scenario, it is a worse deal for me to convert at a $20M cap followed by 30% dilution from the Series A and available pool than it would be for me to invest $2M at a post-money of $25M. In this case, I would opt to convert at the same terms as the Series A investors (i.e., I am not using my cap).
+Benefit of the Cap: The benefit of having a valuation cap here is that I get to opt for whichever option is better for me. If I had actually done a priced seed round at a $20M post-money, followed by the Series A described above, I would be stuck having paid a higher price per share than the Series A investors. The valuation cap gives me the ability to wait until the next round occurs to decide which option is a better deal.
+Again, a key way to spot which option is better is to look at (1) the share price and (2) the ownership received in the two scenarios. For Scenario 2, you would never convert using the cap, as that gets you a worse deal than the new investors.
+Ok, so we’ve talked about this with a single SAFE, how do we do this if there are multiple SAFEs with a post-money valuation cap?
+Stacked SAFEs (Post-Money Cap Only):
+Dilution Protection: A key feature of post-money valuation cap convertibles is that they are protected against dilution from other convertibles converting as part of the round. That makes our lives easier, as it means that the process to decide if each SAFE converts using the post-money cap or using the new money’s terms (or discount if we have one) is easier than if we had to account for the dilution from other convertibles.
+Decision Point: The decision for each SAFE is to convert using the cap or convert using the terms of the new priced round (or discount). Each SAFE makes this decision independently (again, assuming they all have post-money caps).
+Let’s go through a couple of examples:
+Scenario 1: Both SAFEs Convert Using Their Caps
+Premise: This time there are two SAFEs converting at the Series A.
+- Shares: Current share count of 10M. There is no available pool currently.
+- SAFE 1: $2M raised on a post-money of $16M (12.5% at conversion w/ cap).
+- SAFE 2: $3M raised with a post-money cap of $20M (15% at conversion w/ cap)
+- Series A: $10M raised on a post-money of $40M (25% at investment).
+- Available Pool: 10% of the post-Series A capitalization.
+SAFE 1 Process:
+- Convert Using Cap: Final ownership of 8.1% (12.5% reduced by 35%).
+- Convert Using A Terms: Final ownership of 5% ($2M / $40M).
+- SAFE 1 Decision: Convert Using the cap.
+SAFE 2 Process:
+- Convert Using Cap: Final ownership of 9.7% (15% reduced by 35%).
+- Convert Using A Terms: Final ownership of 7.5% ($3M / $40M).
+- SAFE 2 Decision: Convert Using the cap.
+Below is the final cap table.
+Scenario 2: Both SAFEs Convert Under Series A Terms:
+Premise:
+- Shares: Current share count of 10M. There is no available pool currently.
+- SAFE 1: $2M raised on a post-money of $50M (4% at conversion w/ cap).
+- SAFE 2: $3M raised with a post-money cap of $60M (5% at conversion w/ cap).
+- Series A: $10M raised on a post-money of $40M (25% at investment).
+- Available Pool: 10% of the post-Series A capitalization.
+SAFE 1 Process:
+- Convert Using Cap: Final ownership of 2.6% (4% reduced by 35%).
+- Convert Using A Terms: Final ownership of 5% ($2M / $40M).
+- SAFE 1 Decision: Convert Using the Series A terms.
+SAFE 2 Process:
+- Convert Using Cap: Final ownership of 3.3% (5% reduced by 35%).
+- Convert Using A Terms: Final ownership of 7.5% ($3M / $40M).
+- SAFE 2 Decision: Convert Using the Series A terms.
+Below is the final cap table.
+Scenario 3: One SAFE Uses Its Cap. One SAFE Doesn’t
+Premise:
+- Shares: Current share count of 10M. There is no available pool currently.
+- SAFE 1: $2M raised on a post-money of $16M (12.5% at conversion w/ cap).
+- SAFE 2: $3M raised with a post-money cap of $60M (5% at conversion w/ cap).
+- Series A: $10M raised on a post-money of $40M (25% at investment).
+- Available Pool: 10% of the post-Series A capitalization.
+SAFE 1 Process:
+- Convert Using Cap: Final ownership of 8.1% (12.5% reduced by 35%).
+- Convert Using A Terms: Final ownership of 5% ($2M / $40M).
+- SAFE 1 Decision: Convert Using the cap.
+SAFE 2 Process:
+- Convert Using Cap: Final ownership of 3.3% (5% reduced by 35%).
+- Convert Using A Terms: Final ownership of 7.5% ($3M / $40M).
+- SAFE 2 Decision: Convert Using the Series A terms.
+This math is always a funny mix of tricky and straightforward. Fundamentally, the method I am applying here is that I am doing the math twice for each SAFE, once using the cap and once using the new money’s valuation.
+We are almost done, but I want to address one final item before ending the post: What about if there is a discount and a post-money valuation cap?
+Stacked SAFEs (Post-Money Cap and Discount):
+Fundamentally, this is not going to look much different from the previous examples. The only difference is that, rather than comparing the final ownership we’d receive based on the cap to our ownership based on if we invested at the new money’s post, we are comparing the final ownership we’d receive based on the cap against the final ownership we’d receive based on the discount.
+I cover conversion math with a discount in another post (linked above and re-linked here). As a reminder, to calculate your post-money ownership with a convertible that has a discount you use the formula:
+(SAFE Investment / Post-Money of New Round) / (1 - Discount).
+For example, if I invested $2M in a SAFE with a 20% discount and then the company raised a Series A with a $40M post-money, my SAFE’s post-money ownership would be 6.25%: (($2M / $40M) / (1 - 20%)).
+A crucial thing to remember is, when you have a valuation cap and a discount, at the point of conversion, you use one or the other (i.e., you don’t combine them). Either you convert using the cap or you convert using the discount.
+Now that the above context has been given, let’s go through our final example.
+Premise:
+- Shares: Current share count of 10M. There is no available pool currently.
+- SAFE 1: $2M raised on a post-money of $16M and a 15% discount.
+- SAFE 2: $3M raised with a post-money cap of $25M and a 25% discount.
+- Series A: $10M raised on a post-money of $40M.
+- Available Pool: 10% of the post-Series A capitalization.
+SAFE 1 Process:
+- Convert Using Cap: Final ownership of 8.1% (12.5% reduced by 35%).
+- Convert Using Discount: Final ownership of 5.9% (($2M / $40M) / (1 - 15%)).
+- SAFE 1 Decision: Convert Using the cap.
+SAFE 2 Process:
+- Convert Using Cap: Final ownership of 7.8% (12% reduced by 35%).
+- Convert Using Discount: Final ownership of 10% (($3M / $40M) / (1 - 25%)).
+- SAFE 2 Decision: Convert Using the discount.
+While the math is slightly adjusted to factor in the discount, it is not a huge change.
+Conclusion:
+SAFE math is a prime example of boring but important. You can easily screw up a cap table by not grasping the dilutive impact of SAFEs. I’m not just talking about doing the math wrong on a model. I am talking about actually shifting the fate of a company because the team got too diluted relative to the funds raised and the stage.
+Sometimes these mistakes are made by founders who have not fundraised before. Often, these mistakes are initiated or supported by VCs who do not have as strong a grasp of this math as they think they do. The way this can really blow up is when a company raises a ton of money via SAFEs with high valuation caps only to have a priced round at a lower valuation than expected. When that happens, they can suddenly discover that those inflated caps didn’t prevent dilution in the same way an inflated priced round would. This is when rounds get extremely dilutive.
+This dynamic happened a TON in 2022 / 2023 when the market first started to turn. SAFEs with caps that had been set in the boom market of 2021 and earlier were now converting at valuations well below expectation, leading to extremely dilutive rounds. Unfortunately, in these moments (which are extremely stressful for leadership teams), it doesn’t help to have investors or lawyers who are not as strong on this math as they’d thought. If the only way you know how to convert a SAFE is when you are using the cap, it can (and did) lead to a lot of incorrect cap tables.
+My hope is that this article can serve as a reference point to people going through conversion math in the future. To learn more about these concepts and see examples of how to model this out in more detail, you can learn about my course here. Thank you for reading.

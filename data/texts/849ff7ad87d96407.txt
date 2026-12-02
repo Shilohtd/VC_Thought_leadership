@@ -1,0 +1,1 @@
+my main prompt for high performance stuff in rust with AI is to ask it to make the code lockfree/shard the locks and for shared state use the actor/message passing pattern w/ backpressure - always works

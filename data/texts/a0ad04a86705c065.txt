@@ -1,0 +1,3 @@
+Who touches every token that flows through @anthropic? 
+ 
+It’s not any one model, but it’s @katelyn_lesse, @angjiang and the platform team. A year ago, it was just a messages API. Today, their platform sits under every API call, every workflow, and every agent built on Claude. https://t.co/xLzArTsR6u

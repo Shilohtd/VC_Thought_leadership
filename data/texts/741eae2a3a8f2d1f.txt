@@ -1,0 +1,5 @@
+This excellent post about AI compilers leaves out the key detail: i.e. how to verify program correctness
+
+@cdleary I asked 5.6-sol how you did it, what do you think? 🙂 https://t.co/cKbETRUX7D https://t.co/xf76e5lL3q ["openai engineer explains /why/ he didn't need to understand the kernel line by line" 🙃
+
+we're doing compilers 2.0 https://t.co/LAqjaXsnlk]

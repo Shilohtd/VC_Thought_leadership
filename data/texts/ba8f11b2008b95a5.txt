@@ -1,0 +1,6 @@
+The infrastructure supporting AI experimentation should enable cheap, fast, *and* robust experiments. Read how Datology implements elastic determinism with Zephon, while still supporting faster/cheaper data loading. https://t.co/v1s6a4YCBQ [At @datologyai we run thousands of data experiments. Two things keep biting us:
+
+- Same run on 16 vs 8 GPUs → different evals
+- Every pipeline change → re-materialize the dataset
+
+Introducing Zephon, the data loader we built to process data on the fly, deterministically. 🧵 https://t.co/VxpjbXTcZh]

@@ -1,0 +1,4 @@
+Very cool result. One caveat, the big gains in math come from fixing reasoning loops. On Gemma, where looping wasn’t the issue, math performance improved by only 1%. Still would love to see how far this goes on larger models. https://t.co/RujELQBYyO [We asked GPT-6 Astra to edit Qwen3.5-0.8B weights to improve math.
+It directly changed only 0.016% of weights, fixing 0.8B's reasoning loops & improving math up to 6x and even instruction following 3x, without gradients or training.
+
+We call this Weight-Space Programming: https://t.co/DwTwzXzSbE]

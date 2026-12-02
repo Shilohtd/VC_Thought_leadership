@@ -1,0 +1,7 @@
+TEMPOLANG - Languages for a correct, fast Tempo node.
+
+It outperforms our Rust code in many cases and syncs mainnet.
+
+This was my major AI psychosis project a few weeks ago, but the idea is gaining some steam, so wanted to share with the world.
+
+TL;DR It's a Tempo-specific DSL https://t.co/2px0rsudW0

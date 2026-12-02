@@ -1,0 +1,15 @@
+Steven Sinofsky on the middle ground nobody wants: AI stays legal, and every agent action comes with a safety warning.
+
+"My biggest fear is that Europe decides that GDPR was the best thing ever, and they're going to just GDPR AI."
+
+"AI will be fine. It'll have one prompt for when text gets emitted that says, 'This vendor is emitting text, and it's probably wrong. Yes or no?' At least in North America, you're not going to censor speech. In Europe, they still will. They'll have filters and keywords and block lists."
+
+"Any time an agent, a background agent, or a frontline agent touches a third-party product, I'm really worried that they're going to say, 'We need a GDPR prompt on that.'"
+
+"Every single write or every single non-lookup becomes a safety warning, like the airbag thing in your car. Regulators love that because it's a liability assignment, and so it has this sort of legal precedent."
+
+"I really worry that that's the middle ground where we're going to end up... Europe is going to lead with that because they have nothing to lose... I just can't get out of my head that they love prompts."
+
+@stevesi [Box CEO Aaron Levie, Steven Sinofsky, and Martin Casado join Erik Torenberg to discuss "We Must Pace the Frontier," the upcoming AI election in 2028, and Jev:
+
+They argue that most of today's AI regulation debate is happening before anyone has defined the risks being regulated. https://t.co/6QkSrO6rIS]

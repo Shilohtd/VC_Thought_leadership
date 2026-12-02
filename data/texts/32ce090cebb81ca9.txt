@@ -1,0 +1,5 @@
+Some notes from @MarioMartone01 of Elise AI on building reliable AI products at scale (5M+ voice calls per month):
+
+- team of 10 focused on evals / analyzing calls
+- aim for 99.9%+ on reliability, every 9 is a hill to climb
+- only look at models on internal benchmarks since

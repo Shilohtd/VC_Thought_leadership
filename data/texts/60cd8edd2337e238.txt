@@ -1,0 +1,8 @@
+So much of the economy is, or will be, defined by the following function - person passes to person passes to person who eventually passes to Claude/OpenAI:
+giveToAI(data, layer)
+{
+    if (layer == 0)
+        return OpenAI(data);
+    else
+        return giveToAI(data, layer-1);
+}

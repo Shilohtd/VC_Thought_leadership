@@ -1,0 +1,7 @@
+Broadcom’s Charlie Kawwas on co-designing custom chips: 
+
+"This is why people come to the haute couture. You come to us. You tell us what kind of tuxedo or dress you want. We will customize it and build it for you and remove that general compute tax."
+
+That tax, he argued, is paid twice, in efficiency and in margin, which is why four of the five hyperscalers now spending most of the world's compute budget are moving custom at the rack level. The demand behind it is staggering: from under $1 billion in this space two years ago to a projected $100 billion-plus, and labs scaling from one or two gigawatts toward more than ten. Whoever first integrates GPU, XPU and CPU into a single platform, he suggested, may reach AGI first.
+
+Chips need to move at the speed of software, hence our investment in @cognichip whose AI models will deliver tomorrow’s chips.

@@ -1,0 +1,15 @@
+In 2016, @cerebras was still a set of ideas.
+
+But we knew that if the team could solve wafer-scale integration - something 70 years of the semiconductor industry had never cracked - that would be the start of something new.
+
+3 years later, at a nerdy conference called Hot Chips on Stanford's campus, Andrew and the team launched the very first wafer-scale system. It was clear this thing was going to transform the industry.
+
+But getting there was not easy. I sometimes joke that Cerebras was 5 startups in one.
+
+You’ve solved wafer-scale? Great. Now you have to power the system. Cool it. Package it. Deploy code onto it. Integrate it with existing frameworks. Get it into data centers. Each one of those challenges was quite literally its own company.
+
+Some board meetings would call into question everything you thought you knew about the problem. Other board meetings, the team would share a stepwise change in innovation that just blew you away.
+
+Slowly, painfully, we made progress on the problem.
+
+That was really the first 3 or 4 years.

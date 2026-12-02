@@ -1,0 +1,10 @@
+Leading benchmark developers are now iterating on their tasks and verifiers to make them more robust; seems like the next stage of public benchmarking https://t.co/VvAhA8SW0A [Terminal-Bench 4.1 is here with updated verifiers for all tasks.
+
+In this release, we focused on:
+- resisting reward hacking
+- reducing false negatives
+- improving reproducibility
+
+Re-grading the 4.0 leaderboard trials with the 4.1 verifiers, resulted in ~1% of rewards flipping. 
+
+Leaderboard scores remain within previously reported confidence intervals.]

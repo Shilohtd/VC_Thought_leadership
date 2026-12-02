@@ -1,0 +1,1 @@
+CBO of @EPICMicrosystems, Aashish Malhotra was interviewed by @pulse2news on the #power delivery bottleneck in #AI infrastructure. A rack takes in 48V DC while the GPU runs at roughly 0.75V, and EPIC's Hybrid Switch Cap architecture aims to balance efficiency, current density,

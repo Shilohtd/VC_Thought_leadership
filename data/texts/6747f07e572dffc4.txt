@@ -1,0 +1,3 @@
+btw it's painfully obvious that every agents SDK sucks - the only good OSS agents SDK is Codex App Server over RPC because it's just Codex (or similar, e.g. Pi/OpenCode RPC). whereas the dumb API wrapper/orchestration libs can't keep up.
+
+shipping the org chart strikes once more.

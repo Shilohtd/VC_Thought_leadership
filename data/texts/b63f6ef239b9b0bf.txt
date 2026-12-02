@@ -1,0 +1,92 @@
+It’s been a while…
+I’m Tom, and this is Between the Cracks, where we look at ideas that are either generally surprising or surprisingly general.
+It’s been a year since I joined a16z. I’ve spent it building our New Media team and working with founders & execs (SpaceX, Atoms, OAI, etc) on how to earn attention for things that matter. This has left rather less time for writing here than I intended.
+But I keep coming back to a question: what becomes scarce (and valuable) when the cost of producing knowledge work approaches zero?
+There are the obvious answers: food, energy, land, physical infrastructure, trust. I want to explore another one. When we can make more of what we want, more cheaply, how do we learn to want better things?
+This is partly a personal question. I’ve written before about working out what I want. I now think the institutions around us have more to do with the answer than we like to admit.
+Ambition needs somewhere to go
+An ambitious person rarely chooses from all the things they could do. They choose from the few things their world has taught them to take seriously.
+If everyone you admire is a founder, founding a company feels like the natural expression of ambition. You know what the first steps look like. You can imagine explaining the decision to your parents. There are people to copy, places to go and investors whose job is to hear you out.
+Compare that with deciding to spend a year investigating an unexplained result in physics, restoring a neglected church, or learning to make furniture worth keeping for a century. You may want to do these things. It is much harder to believe they constitute a serious life.
+In Technology entrepreneurship and the disruption of ambition, Matt Clifford argued that institutions channel ambition by giving people skills, peers and access to resources. By tracing the influence of the Church, the state, and the market throughout history, he makes a key point: ambition needs a social structure through which it can act.
+Entrepreneur First made this concrete. It backs people before they have companies, and makes finding a cofounder and starting something a path that talented people could deliberately choose.
+We in the venture capital industry have become very good at making entrepreneurship a legible ambition. I think we will need to get equally good at making other ambitions legible too.
+As AI makes ~most execution cheaper, the choice of what projects to attempt becomes more consequential. A person who can specify a worthwhile project, recognise when the result is good, and persuade others to care can direct far more effort than before.
+In the future I believe the most scarce, valuable resource will be having a unique perspective—having “good takes”. In the worlds of Jeremy Giffon on Invest Like the Best—becoming a great poster.
+The posters shall inherit the earth.
+“The end state is just posting… The billionaire class has become subservient to the posting class… At a dinner with several billionaires, the person everyone wanted to sit next to was Tyler Cowen.” — Jeremy Giffon
+Cue Greg Brockman:
+So here is the institutional question. If Entrepreneur First helped ambitious people start companies, what would help ambitious people discover better things to want?
+What does EF for having good takes look like?
+I think one piece of the answer is a more serious culture of grants.
+It’s time to grant
+Imagine giving someone $25,000 to spend six months on a project they cannot quite justify to an employer, a university department or an investor.
+The cheque buys time. A credible person putting their name behind it also makes collaborators more willing to join. It gives the recipient something concrete to say when asked what they are doing with their life.
+A public grant goes further. By being public, a grant tells people who never receive it that the project belongs among the things a serious person might attempt.
+The OG public grant was the Thiel Fellowship. It gives young people money and a network to pursue their work outside college, backing the claim that leaving an elite university can be a serious choice.
+The fellowship made the alternative (dropping out) visible to everyone considering it. ~10 years on from the Thiel Fellowship and dropping out has become almost a default. By funding a few dozen teenagers and helping them blossom into success stories, the Thiel fellowship widened the aperture of projects that young people consider attempting.
+More recently there have been other excellent models:
+- Emergent Ventures: Tyler Cowen backs unusual people and ambitious ideas. It gives projects that are too early, unconventional or hard to classify a route to funding without requiring them to fit an established institution’s priorities.
+- A Call for New Aesthetics: Patrick Collison and Tyler Cowen offer $5,000–$250,000 to artists, architects and designers asking what the twenty-first century should look like. Like the Thiel Fellowship, the invitation itself sets a cultural ambition that even people who never apply can orient towards.
+- Claudestronomy: This programme combines grants, AI tools and a community searching public sky archives for astronomical discoveries. The observations already exist; the funding gives more people the time, tools and encouragement to look again.
+- Vesuvius Challenge: Nat Friedman used prizes, open data and shared tools to help researchers read the Herculaneum scrolls without unrolling them. They turned a seemingly hopeless archaeological problem into a collective technical effort, recovering writing that had been inaccessible for two thousand years.
+The common thread among all of the above is that someone has named a concrete ambition, explained why it matters, then put money behind it.
+The funding enables the work, and more importantly, the public endorsement changes the landscape of ambition—making it higher status for people to attempt comparable projects.
+There is a straightforward economic case for more grants: many things create positive benefits, externalities, their makers cannot fully capture. Consider open source software such as Linux, the collections of the British Museum, the beauty of Sagrada Família, or the communities of learning built around Oxford and Cambridge.
+Markets are incredible at responding to wants people can already express and pay for. Wants that are “priced in” to economic demand. But some of the most important work changes what people are capable of appreciating in the first place.
+If AI makes it much easier to satisfy existing demand, I expect more of the interesting human work to happen at the illegible edges of the distribution: discovering questions, experiences and ways of organizing that people do not yet know to ask for.
+New money, old ambitions
+Another reason I’ve recently become excited about grants is that the timing is excellent: today, new wealth is arriving faster than we are inventing good purposes for it.
+Anthropic’s IPO prospectus, for example, included roughly $2 billion of sales by existing shareholders at the offer price, around half of whom already donate their money.
+We are minting decamillionaires by the thousand whose imagination to spend and donate extends only as far as Effective Altruist spreadsheet math. There are only so many bednets to buy.
+It’s not that EA is bad per se. It’s that one perspective is limited. I’d like to see an explosion in the funding of projects at the edge of human wants and desires.
+Towards a bazaar of grantmakers
+The most useful new grantmaking institution would have many independent centres of judgment.
+Tyler Cowen’s Emergent Ventures is an obvious reference point. The UK Dynamism Fund’s backing of Spark Grants provides a more literal precedent: a grantmaker funding someone else to make small, fast grants. Field Building looks to be another promising approach.
+Start by backing people who have a track record of noticing good work before others do. They may be scientists, editors, craftspeople, investors or community organisers. Give them each a modest budget to allocate & experiment with.
+Try not to be too concentrated in the perspectives of any one benefactor: as Grace Werner writes in Who Pays for What We Know, funders shape inquiry through the questions they finance, even when they leave the answers alone.
+Be deliberately catholic in the group you curate. Funding grantmakers with a variety of perspectives will increase your luck surface area. A good goal is to be happily surprised by the projects each grantmaker choses to fund.
+Things I would like to see funded
+1. Serious work on scientific anomalies
+I am convinced that the current scientific paradigm which is a hodge-podge of the standard model of physics plus general relativity will collapse in the next ~decade.
+I don’t know what comes next but I know that there are many well documented anomalies not explained by the current paradigm. Here are a few I’d love to see people funded to look into:
+- Transient flashes on telescopes before there were any satellites in the sky: Beatriz Villarroel and collaborators have identified over 100,000 candidate transient features in old sky photographs. Their papers on aligned flashes and nuclear-test correlations suggest intriguing patterns. I’d fund independent searches through other archives.
+- The Baltic Sea anomaly: Explorer Dennis Åsberg reports GPS failures and electrical interference near an unusual underwater formation which seems to have several right angles on it. Ocean X’s expedition accounts need independent, instrumented follow-up. Send another team, measure what happens above the feature and elsewhere, and publish the data. Search for comparable features elsehwhere.
+- Telepathic children: The Telepathy Tapes follows nonspeaking autistic people who reportedly identify information known to a parent or teacher. Diane Hennacy Powell’s account, on pages 12–18, describes the earlier experiments. I’d fund independent tests in which anyone helping produce the answer cannot know the target.
+- A much older human past: The many questions Graham Hancock popularises deserve specific tests. To take one example, the White Sands footprints, supported by independent dating, put people in North America over 20,000 years ago. How long have humans really been around?
+- The Biefeld–Brown effect: Townsend Brown claimed high-voltage capacitors could produce unusual forces; his 1928 patent records the idea. NASA-funded experiments explained their measured thrust through ordinary electrical forces and ionised air. I’d fund rigorous tests of the strongest remaining vacuum claims.
+2. Restoring and studying ancient sites
+Like Riva Tez, I’d like more funding to flow towards preserving ancient sites we might otherwise lose.
+Old things deserve to survive for their own sake. They are majestic and sacred. They connect us to our deep past. That connection is worth preserving, whether or not it produces a commercial return.
+Most churches are far older than their buildings. The parish where my late grandparents lived was built on land with a yew tree—a portal to the underworld in pagan Saxon belief. Rituals have been conducted on that hallowed ground for thousands of years. Many religious sites carry this continuity: generations returning to the same patch of earth to confront death, worship and wonder.
+These buildings do not simply stick around. Roofs leak. Stone crumbles. Buildings fall into disrepair or are demolished to make way for something more profitable.
+Other losses are more violent and more tragic. ISIS destroyed ancient monuments at Palmyra and Assyrian ruins at Nimrud, deliberately breaking our contact with the great peoples who made them.
+We have inherited these places because people before us built them, cared for them and kept them standing. Continuing that work is a worthy use of a new fortune.
+3. Elevating artisans
+As AGI and recursive self-improvement take over more of the economy, authorship—the sense that a thing was made by a unique human who poured their care into it and provenance—a documented history of ownership of a valuable artifact—will become increasingly scarce.
+Having a distinctive style and deliberately sacrificing commercial returns to create surplus social value will become more valuable as resources become abundant. Men will become artisans again.
+I had a remarkable experience of artisanship earlier this year, at a beach club on the Amalfi coast.
+Traveling to the beach is a unique experience in itself: to get there, you descend the steps of Positano to the docks. Under the beating sun, you look for a rickety boat with a big distinct wooden red fish on it. Skippered by a tanned italian, the boat takes you to a small secluded beach cut between the cliffs, upon which a shack is perched.
+This shack is the world famous Da Adolfo beach club.
+The master of ceremonies, Sergio, is a greying, irate, 60-something italian man wearing a t-shirt of the same red fish, with several holes in it. He spends 50% of his time shouting at the staff (his relatives), 40% of his time shouting at the guests, and the remaining 10% chain smoking cigarettes.
+There are only a few tables, allocated first come, first served. We catch one of the last boats and arrive to a full house. After badgering Sergio three times I finally see a menu: the food costs a third of what you pay in Positano town, and it is better.
+We ordered one pasta, then another. One fish, then another. Perhaps a beer? Before long, five hours had passed in a tranquil, dreamlike state. As the temperature began to drop after the sun dropped behind the cliffs and Sergio served his last tirimasu, melancholy swept over me. I didn’t want to leave. The experience had unmistakable authorship.
+Over the decades, the Bella family have turned down repeated offers from private equity to buy the business, license the name and build ten more beach clubs. Those refusals have preserved the soul of the place. They have chosen to keep making something extraordinary when they could have made considerably more money instead.
+This kind of soulfulness, authorship, will be one of the most prized qualities of the future. Yet overfinancialisation has left us less able than ever to produce it. It is too easy for us to reward people for expanding, standardising and selling the things whose intrinsic value depends on their refusal to do so.
+Louis Elton’s grant for artisanal creation at Nation of Artisans is a start. I want to see much more funding for these uniquely authored goods and experiences.
+Worth Noticing
+Riemann hypothesis was proved... and mathematicians are MAD
+A human proof was rushed out soon after. To me, the most interesting thing about the superintelligence explosion in mathematics is most mathematicians are now fully decrying AI. I wonder if mathematicians are uniquely predisposed to freaking out because most of them get into it for high minded reasons around “truth, beauty, elegance”, instead of solving problems that help people.
+As RSI makes its way into the increasingly empirical domains of physics and then biology I expect those academics to be more adopting of the technology and less disempowered, because superintelligence will help them solve more real-world problems. [vs just sound smart].
+Mathematics is to physics as masturbation is to sex. It’s pleasurable but its not the real thing. — Feynman
+Justin Murphy wonders whether a lot of people “aren’t really there anymore”.
+I know what he means, especially around people who came of age online. The Covid years seemed to make the internet the default place to be, with the physical world something you dipped back into. For some young zoomers, their online avatars now feel more inhabited than their physical bodies.
+A few years ago Venkatesh Rao’ made the case against “waldenponding”: the people in your phone might be more interesting than the people in the room. Today in San Francisco, reaching for that company of your internet friends mid-conversation increasingly feels normal.
+Meeting new people in SF often reminds me of a bad party. Everyone is looking over your shoulder for someone better to talk to. Online there is always someone better: a group chat waking up, a favourite poster with a new take, a conversation already in progress. We’re at one enormous dinner party, all the time. The person across the table is competing with everyone on your phone.
+Working Theory: Self-Improving AI. 
+We at a16z published our first video originals content this week, on RSI. I think its the most accessible RSI explainer out there and worth sending to friends and family.
+Going Places
+Kitty Mayo | One of EF’s best OG talent investors and CEO of Project Europe is exploring pastures new.
+Amol Rajan | Former editor of BBC media has started his own “big ideas” tech show, the Amol Rajan Connection. He’s had many hitters on already, including Ian Hogarth, and Gareth Southgate.
+Tyler Fairbanks | First Vegas employee at The Boring Company, and the guy who actually had to fulfil all the “not a flamethrowers” Elon sold to raise the original seed money. He helped us put together this excellent profile of The Boring Company which is worth a read.
+Thanks for reading!

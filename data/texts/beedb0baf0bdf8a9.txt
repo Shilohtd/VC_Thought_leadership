@@ -1,0 +1,5 @@
+AI-related revenue is now almost 20% of Similarweb's revenue, and it accounts for over 2/3rds of the net new ARR they are adding.
+
+It primarily takes two forms:
+- LLM training: labs purchaing their clickstream/search/browsing data for training
+- MCP/CLI for agents: Agents like Manus/Perplexity using their data to help enrich things like website traffic / engagement

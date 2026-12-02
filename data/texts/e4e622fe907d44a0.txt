@@ -1,0 +1,75 @@
+For decades, advice for ambitious women has circled the same themes: lean in, build confidence, find mentors, negotiate harder. Useful, but incomplete. Organizations value strategic thinking and strong execution. Many women are already doing this work, but find themselves stuck in a loop of having too many good ideas and too little time and resources to act on them. AI changes these dynamics in a very specific way: it reduces the cost of turning good thinking into visible, usable output.
+If you strip workplace outcomes down to mechanics, a lot of “career growth” is about cycle time:
+- How quickly can you form a point of view
+- How quickly can you express it clearly
+- How quickly can you turn it into action
+- How quickly can you align others around it
+The people who win aren’t always the smartest; they’re the ones who move ideas through the cycle faster, more consistently, and with fewer dropped balls. AI is a cycle-time tool that can speed up the translation layer between thinking and doing—organizing thoughts, drafting documentation, comparing options, mapping tradeoffs, summarizing, and sharpening narratives. Most importantly, it protects your cognitive energy for higher-order work.
+AI levels the playing field for anyone with strong thinking skills who is constrained by time, bandwidth, or institutional friction (which is pretty much all of us, right?). This presents a window of opportunity for you to compound impact faster than the system expects, creating an unfair advantage in your favor.
+(Word of caution: Always check AI outputs for clarity, accuracy, and common sense. At best, AI acts as a really smart, but overeager B-school intern. It will confidently deliver results that are mostly accurate. But like an intern, it cannot read your mind. It lacks the ability to effectively discern the nuances of your business and circumstances. And it most certainly can’t replace your own taste and judgement. So use some of that glorious time saved to check AI’s work.)
+What this looks like
+Among the executives and operators I work with in venture-backed high-growth startups, the most effective AI users are using it to externalize their thinking faster, improve decision quality, and translate partially formed ideas into coherent narratives that they or their teams can act on.
+It looks like this:
+- Executive adopts AI personally (for writing, brainstorming, analysis)
+- Quality of communication improves (clearer memos, tighter strategy)
+- Decision latency drops (fewer cycles, fewer meetings)
+- Team output rises (because inputs are clearer)
+Now, a lot of people claim they’re “using AI” when they’re actually just asking a basic question and generating some text. That’s not what I’m talking about.
+Using AI well looks like:
+- Forming an initial point of view
+- Stress testing it
+- Creating an artifact that makes it actionable
+- Iterating until the artifact is aligned with your judgment
+Using AI poorly looks like:
+- Asking AI to generate ideas in isolation
+- Deferring to AI as “smarter” than you
+- Allowing vague “strategy-speak” with no clear action
+- Sending output to others without review (AI slop)
+A useful mental model: treat AI like a competent intern with infinite stamina, but no authority.
+It can: organize — compare — draft — critique — summarize — propose options
+But it cannot: know what your company values — understand internal politics without being told — make tradeoffs for you — own the consequences
+Whether you use ChatGPT, Gemini, or another LLM, the competitive advantage is not the tool—it’s the quality of your inputs: your context, constraints, and point of view.
+AI helps women:
+- Arrive with fully formed perspectives instead of half-articulated ones
+- Pressure-test ideas privately before exposing them publicly
+- Reduce the invisible labor of “making things understandable”
+This isn’t just about doing more; it’s about spending less time translating value into acceptable formats.
+Need help figuring out how to leverage AI in your work?
+Three AI use cases every ambitious woman should start using now
+1. Decision framing and pre-thinking
+Before important meetings, decisions, or conversations, use AI to:
+- Clarify decision parameters
+- Separate symptoms from causes
+- Identify constraints and map tradeoffs
+- Identify stakeholders and incentives
+- Articulate risks and counterarguments
+Example prompt:
+“I’m deciding whether to prioritize X over Y this quarter. [Enter context, constraints, and stakeholders]. Act like a skeptical executive team member: what am I underestimating, and what would make this decision look obviously wrong in 90 days?”
+Why it’s an equalizer
+Women are often interrupted, challenged, or forced to defend their thinking in real time. Pre-thinking gives you an opportunity to think more deeply about an issue and be prepared with more decisive framing in the meeting.
+2. Strategic writing (memos, narratives, positioning)
+In modern organizations, writing is power. Clear writing forces clarity of thought—and clarity of thought drives alignment, speed, and accountability. AI reduces the friction of producing high-quality writing from messy notes and half-formed drafts.
+Use AI to:
+- Turn bullets into a draft memo
+- Copyedit to improve grammar or clarity
+- Remove unwanted tone (e.g., hedging, defensive)
+- Tailor the narrative to different stakeholders (CEO vs board vs team)
+Example prompt
+“Turn these rough notes into a 1-page executive memo with: decision, rationale, risks, and next steps. Keep it specific. Flag anything that reads vague or untestable.”
+Why it’s an equalizer
+Women are often judged on polish and coherence. AI helps you produce artifacts that match the quality of your thinking, without consuming all of your time.
+3. Pattern recognition across inputs
+Executives operate at the intersection of customer feedback, team updates, market signals, and board expectations, where insight depends on connecting fragmented inputs. Identifying trends, inconsistencies, and second-order effects requires time-consuming analysis. AI can synthesize across those inputs far faster than any human.
+Use AI to:
+- Summarize themes across meeting notes or transcripts
+- Synthesizing customer feedback
+- Identifying execution bottlenecks across teams
+Example prompt
+“Here are 12 customer call notes and 8 internal updates. Summarize the top recurring themes, what’s changing over time, and where our internal narrative diverges from customer reality.”
+Why it’s an equalizer
+AI changes this by lowering the cost of aggregation. It expands your ability to connect dots, improving decision timing (you intervene earlier), decision accuracy (you act on recurring signals, not outliers), and decision credibility (your rationale is grounded in patterns others can’t easily see).
+In general, you’ll confidently feel like you have your shit together (like a “Boss-Ass Bitch”, for my Ted Lasso fans out there).
+The takeaway
+Use AI to shorten decision cycles, replace unnecessary meetings with clear written direction, and eliminate menial repetitive work. When applied this way, AI reduces friction in how decisions are made and executed across the organization.
+Now, let’s get to work.
+If you found this article interesting, keep reading:

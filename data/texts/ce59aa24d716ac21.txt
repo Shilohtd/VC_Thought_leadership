@@ -1,0 +1,1 @@
+so im compiling nanocodex to wasm, i'm running a tui in the browser, then i'm running python over pyodide running in wasm that's dynamically pulled in by the agent called via codemode https://t.co/N1b8xK7pDm

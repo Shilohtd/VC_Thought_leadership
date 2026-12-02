@@ -1,0 +1,5 @@
+As model capabilities change, new tasks arrive, and new tools become available, the agent *should* adapt its harness. However, doing this safely and reliably will require thoughtful harness architectures. Excited by projects like Exo (and how they might integrate with other https://t.co/7SQvfmb5i1 [Agent harnesses are usually hand-tuned, or optimized offline against benchmarks. What if an agent could improve its own harness *while doing the work*?
+
+Introducing Exo, a harness architecture for runtime self-improvement 🧵
+
+(paper: https://t.co/0PZQms3Jo0) https://t.co/yjPuwqQIr0]

@@ -1,0 +1,5 @@
+Open-weight models are up to 31% of tokens from 7% in July per the new Databricks AI Index. Split of open-weight models:
+
+• Zhipu: ~60%
+• DeepSeek: ~28%
+• Moonshot: ~9%

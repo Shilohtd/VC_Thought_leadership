@@ -1,0 +1,35 @@
+Every silicon wave follows the same law.
+
+Most people see the term GPU and forget what the G actually stands for.
+
+Graphics.
+
+It was purpose-built for exactly that workload: rendering graphics, floating point math, managing lots of cores. It was never designed for AI.
+
+It was a battlefield promotion - better than a CPU, but not what anyone would build starting from a blank sheet of paper.
+
+If you zoom out, you’ll see the same pattern has repeated across 5 decades:
+
+70s-80s: Personal computers. Serial single-threaded, scalar performance, standard instruction set, perfectly suited to x86.
+
+90s: Graphics - a new workload with highly parallel floating-point operations, created a new chip. The GPU.
+
+00-10s: Mobile came along. It needed low power, a small form factor and always-on connectivity. Those constraints created the opportunity for ARM - a wildly successful business for two decades.
+
+Then around 2015, we saw it again through the lens of our portfolio at @FoundationCap: statistical inference over large datasets. AI workloads that are intensely data I/O bound and were ramping very, very steeply.
+
+Whenever you see a workload spiking that hard, there's an opportunity to replace the compute layer.
+
+So you ask the first-principles question:
+
+“If you were designing for this workload from scratch, what would you build?”
+
+You'd build what we built at @cerebras.
+
+New workloads deserve custom, purpose-built silicon.
+
+That's been the story of every silicon wave for 50 years. If you want to know where the next generational chip company comes from, don't watch the chips.
+
+Watch the workloads.
+
+Thanks again for a great conversation @OzWoloshyn

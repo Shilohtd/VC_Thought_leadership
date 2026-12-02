@@ -1,0 +1,9 @@
+Could robots that keep learning after deployment be the path to general-purpose robotics?
+
+@SkildAI is showing incredible progress with their S1 that can learn a workflow up to 10 minutes long from a single video, with no task-specific post-training.
+
+Today, a single base model https://t.co/qvqqPTCDxW [Introducing S1, our new foundation model that learns from one example.
+
+It can be taught 10-minute long tasks that it has never seen before, from one video prompt without any fine-tuning.
+
+Watch S1 operate in real-time via in-context learning: https://t.co/wmF3Byv179]

@@ -1,0 +1,1 @@
+Maybe it's because I'm a VC dev. But I feel AI code generation is saturated. Nearly all the time I spend now are architectural or dealing with semantic issues (scale, performance trade offs etc.). And I don't think I've seen meaningful improvement here since Opus 4.5 or so.

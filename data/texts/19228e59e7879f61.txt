@@ -1,0 +1,5 @@
+tempo’s cryptography will be fine. both the consensus and accounts are generic over signature type. 
+
+sign time and sig size and pubkey sizes arent a bottleneck or a concern to us, so i dont worry about it. 
+
+main choice is which pq sig to pick, but we dont need to be a first

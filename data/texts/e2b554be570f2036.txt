@@ -1,0 +1,3 @@
+Configurable Accounts is the endgame design for crypto wallets at the protocol layer. 
+
+Beyond the other good stuff i have talked about such as future proofing against cryptography attacks and scaling assets via multisigs, it enable a long envisioned pattern with @_jxom and

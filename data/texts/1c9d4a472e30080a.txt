@@ -1,0 +1,17 @@
+US startups have a clearer legal path to learn from a Chinese model than from an American one.
+
+US labs like OpenAI and Anthropic forbid customers from using model outputs to train competing models. Most Chinese open-weight licenses allow it.
+
+So an American startup that wants to train on outputs from a leading model can legally use a self-hosted version of Kimi K3 or DeepSeek. It can't use GPT or Claude under their API terms.
+
+“Safety restrictions” exacerbate the same problem.
+
+Hugging Face recently investigated a security breach. It asked US frontier models to analyze the attack logs. The models refused because the logs contained real attack commands. Hugging Face ran GLM-5.2, a Chinese open-weight model, on its own servers instead to do the analysis.
+
+Chinese open-weight models now handle over 60% of tokens from US firms on OpenRouter. This was under 10% at the start of 2025.
+
+There has been discussion of severely restricting or even banning Chinese open models.
+
+A broad ban would pull working models out of US startups' production. It wouldn't create an American replacement. And the restrictions that pushed startups toward Chinese models in the first place would not change.
+
+For many US startups, open models are the only way unit economics work. Full analysis on why this shift happened and what US founders should be pushing for in my Substack.

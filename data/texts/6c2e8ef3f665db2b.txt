@@ -1,0 +1,3 @@
+Introducing TorchNeuron, a new open-source tool that lets developers take their PyTorch code and run it on @awscloud Trainium chips, no rewrite required.
+
+85% of AI researchers and developers write their code in PyTorch, and now, with TorchNeuron, the tools developers already use https://t.co/jQvhPNpGIG [https://t.co/hT5Hr2nEBV]

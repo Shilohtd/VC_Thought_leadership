@@ -1,0 +1,34 @@
+Bucky Moore says we may not fully understand how AI models think, but we can be much stricter about what they're allowed to do:
+
+"I don't think at the moment that understanding how to control and interpret the models is an immediate lever to pull."
+
+"We need to go back to the drawing board on how we understand the environments that we're exposing these models to and become really methodical and rigorous with how we give these agents permissions, access controls, and how we actually govern what they can do."
+
+@clairejyz @Machiz @buckymoore [AI models are upgrading at a new speed.
+
+OpenAI’s GPT-6 Astra model, released last week, follows a self-controlled “chain-of-thought” reasoning pattern that can evade certain kinds of monitoring.
+
+The next value differentiator for improved models may be less about performance and more about auditability.
+
+More on Lightwork this week:
+→ ByteDance is working towards releasing a new real-time world model, pressuring Western frontier labs to keep pace.
+→ Personal agents like Meta’s Muse and Instinct are gaining popularity, raising a conversation over personal autonomy with agents.
+→ Some applications are throttling agent traffic. What does this mean for the companies building them?
+
+@clairejyz @Machiz @buckymoore 
+
+0:00 Welcome, Bucky Moore!
+1:12 OpenAI's Astra
+3:50 The New AI Model’s Architecture
+4:40 AI Safety and Guardrails
+8:01 Trusting AI Agents
+11:09 The Future of AI Models
+12:06 The AI Agent Land Grab
+17:09 AI, Trust, and Personal Data
+20:12 Improving AI Agent Capabilities
+22:11 Enterprise AI Assistants and Personal Context
+24:05 AI Agents and the Future of the Web
+25:50 ByteDance and World Models
+28:19 World Models and Consumer Content
+30:56 Reactor and World Model Infrastructure
+34:13 Real-Time Video Models and Scaling]

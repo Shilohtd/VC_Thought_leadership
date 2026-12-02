@@ -1,0 +1,72 @@
+We’re entering a new era of software, not defined by bigger models, but by smarter systems. At the University of California, Berkeley Agentic AI Summit yesterday, it became clear: the AI stack isn’t breaking. It’s bending. And in that bend, new seams are forming, seams where the next foundational platforms will be built.
+🧠 From Smart Models to Smarter Systems
+LLMs are no longer the story. They’re the baseline.
+The real momentum lies in what’s happening on top of them: agents that don’t just autocomplete but remember, reflect, and act autonomously. But as soon as you cross that threshold, everything downstream becomes unstable. Not theoretically. Architecturally. And infrastructure doesn’t like uncertainty.
+1. Memory Is the Missing Primitive
+Agents today forget everything between sessions. It’s an accepted flaw, but it’s one we can no longer afford to overlook. True memory that is persistent, editable, and composable isn’t a UX layer; it’s infrastructure. Persistent, editable, structured memory changes the game:
+- Tools like ChatGPT become collaborators. Instead of restarting every conversation, they remember who you are and what you’re trying to do
+- Agents can evolve, adapt, and personalize.
+- Redundant queries disappear, and the user experience improves significantly.
+We need systems that treat memory like a database: composable, queryable, persistent. For founders: build with the state in mind. Stateless agents won’t scale
+Sherwin Wu from OpenAI emphasized how long-horizon memory isn’t just a nice-to-have feature; it’s the foundation for enabling agents to work collaboratively across multi-step goals. Without it, systems will never achieve continuity or compound learning.
+And in that framing, memory becomes not just storage, but the substrate of evolution.
+2. Context Is the New API Surface
+Memory stores. Context orchestrates. Agentic workloads explode token usage, which is 10–100x traditional LLM calls. That’s not a cost issue, it’s a usability problem. Every millisecond of latency and every dropped token creates drift.
+The next generation of platforms will:
+- Treat context as a first-class abstraction
+- Enable real-time orchestration, not static retrieval
+- Help agents know “who they are,” “what they know,” and “what matters right now.”
+Think: a contextual operating system. Every agent knows what they’re working on, who their teammates are, and what happened yesterday.
+As one panelist put it:
+Agents without context are just noisy autocomplete.
+Without a grounding sense of self and goal state, they’re doomed to wander.
+3. Reliability Will Be the Moat That Matters
+We’ve relied on specs, tests, and determinism for decades. But probabilistic agents break that playbook. Agents behave differently on every run. And yet, we still need to trust them.
+Ion Stoica’s team at Berkeley/ Databricks introduced the MASS project (Multi-Agent System Specification), where they studied 1,000+ failure traces of multi-agent systems and surfaced a core insight:
+Most failures weren’t due to model hallucination. They were due to poor specification.
+That’s the big unlock: reliability is not just a model or eval problem, it’s a design problem. To make agents production-grade, we’ll need:
+- New languages to specify agent behavior.
+- Debugging tools that track across toolchains.
+- Eval methods that incorporate human preference and subjective correctness.
+Karthik Narasimhan from Sierra showed how even simple tasks break without careful interface design, context management, and multi-agent validation. The remedy: careful interface design, context management, and even multi-agent validation networks.
+Reliability won’t be brute-forced by more GPUs. It will need to be architected.
+4. Edge-Native Agents Will Redraw the Map
+A quieter but no less important theme across the summit was the future of where inference happens. You may not run GPT-4 in your car or phone anytime soon. But you will run task-specific agents, tuned for context, latency, and power.
+Why?
+- Copilots in IDEs.
+- Companions on mobile.
+- Agents embedded in vehicles, wearables, and homes.
+These workloads demand fast response times, low power draw, and robust memory. That means designing for the edge from day one. Not shrinking LLMs but building agentic systems around smaller, composable parts.
+That’s where form factor meets foundational infra and entirely new habits emerge.
+5. Learning Without Retraining
+How do we evolve agent behavior over time? Here’s where Matei Zaharia at Databricks shared a novel idea: what if, instead of backpropagating a scalar reward signal, we asked the agent to reflect? Instead of retraining a model from scratch, agents can “learn” by leaving themselves notes after mistakes, like a human would, a concept of Reflective Optimization via Prompt Space. Think of it like this:
+A model reflects on its own trajectory including commands issued, errors seen, tools used, failures encountered. Then, it writes its own behavioral update in natural language to improve future performance.
+These natural language “lessons” become Behavior Optimization Modules (BOMs updates to prompts, not weights. This method, powered by the GEPA (Genetic-Pareto) evolutionary algorithm, is sample-efficient, interpretable, and leverages the model’s own reasoning to improve itself.
+In short, prompt updates > weight updates. And it aligns with Andrej Karpathy’s recent post:
+“Are you really going to do all that work just to learn a single scalar outcome at the very end, to directly weight the gradient?… There are significantly more bits of supervision we extract per rollout via a review/reflect stage.”
+This makes agent learning faster, cheaper, and more flexible. Early startups using this approach could leapfrog slow, GPU-heavy training methods.
+6. Enterprise Agents Are a Different Beast
+Enterprises don’t want agents that merely “work”; they want agents that explain themselves, follow protocols, and respect boundaries.
+May Habib offered a pragmatic rubric for enterprise agent autonomy:
+- Level 1 to Level 4 autonomy frameworks
+- Guardrails based on structured workflows and sandboxed APIs
+- Transparent reasoning logs instead of static dashboards
+Her insight: Enterprises aren’t adopting agents. They’re redefining delegation.
+Richard Socher emphasized accuracy as the bedrock. His team demonstrated how precise search infrastructure can significantly reduce compound error rates in multi-step agents, highlighting the importance of verified citations and task-specific retrieval to prevent hallucination.
+🧱 The Stack Is Still Liquid
+Almost every talk at the summit came back to this: we’re early.
+- Agent orchestration is fragile.
+- Evaluation is underspecified.
+- Memory is makeshift.
+- Prompt engineering is still closer to witchcraft than software.
+But the trajectory is visible:
+- From prompts → protocols.
+- From hacks → primitives.
+- From stateless tools → evolving systems.
+The next giants won’t just build larger models. They’ll build smarter systems with reflective learning loops, contextual orchestration, and memory-first design.
+As Ed H. Chi joked:
+“We’ll know we’ve reached AGI when your grandma tells a robot how to put away dishes and only has to say it once.”
+It was funny. And profound.
+Founders building infra for memory, orchestration, edge agents, or self-optimizing systems, you’re on the frontier. And this time, the frontier isn’t just about scale. It’s about intelligence that adapts.
+Let’s talk if you’re building here
+#AIInfrastructure #LLMops #VibeCoding #BerkeleySummit

@@ -1,0 +1,9 @@
+ok here is my tl;dr for "network effect" intellectual history
+
+- in 1974 Rohlfs from Bell Labs gives a simple model around communications networks based on subscribers and their interactions
+- in 1985 Katz and Shapiro try and generalize, but this looses the implicit concept of a network (and I find to be largely tautological and useless)
+- in 1994 Liebowitz & Margolis point out Katz and Shapiro's work is sorta braindead and start to classify things better (this is a great paper, I recommend reading it)
+- in 2000 Rochet & Tirole pull out two sided marketplaces as a separate category
+- meanwhile, the business press adopts various forms of this discussion branching off at various places along the way, which results in a bunch of different working definitions.
+
+... and thus we've constructed the business jargon tower of babel

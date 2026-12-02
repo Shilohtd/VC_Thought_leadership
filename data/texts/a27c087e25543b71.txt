@@ -1,0 +1,1 @@
+ai or not, the "cant go wrong" fault tolerant distributed architecture will always be a postgres, a job dispatcher to workers, and workers which coordinate over the postgres

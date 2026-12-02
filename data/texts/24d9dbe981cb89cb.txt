@@ -1,0 +1,7 @@
+If I had to categorize Opus 5.5 vs. Neon vs. OAI GPT:
+
+Opus 5.5: best enterprise worker, most “aligned,” closest to drop-in worker
+
+Neon: best to “interact” with, could be good managerial layer in a multi-modal setup
+
+OAI GPT: best infra for AI startups, very cost competitive

@@ -1,0 +1,7 @@
+we just merged @NousResearch Hermes Agent support in Centaur!
+
+can call it by invoking --hermes in your prompt, or asking it to use hermes, or by setting it as the default harness!
+
+thanks @Teknium!
+
+https://t.co/ddRmO43h4e

@@ -1,0 +1,25 @@
+.@AppliedInt Co-founders @qasar and Peter Ludwig on why tools like Dana will make building autonomous robots as easy as building iPhone apps:
+
+"Why can't a ninth grader make a delivery robot in their home?"
+
+"The robot runs into the wall. Okay, what happened there? The loop closes."
+
+"That platform for designing and developing is what we're launching, it's called Dana."
+
+"If you look at how tooling has changed in the digital AI world... now everything has moved into a very different, almost IDE. We think the same thing's going to happen in the physical world."
+
+"Fundamentally, Dana is our agentic platform for physical AI. And everything that we've built and developed over the past nearly a decade, every tool, every technique, that's available in Dana."
+
+"And it's very easy to use with the agentic interface. And so workflows that used to maybe take days or weeks to run, you can now run those in minutes in many cases." [For 9+ years we’ve been building simulators, data engines, data pipelines, scenario editors, RL environments, what's now world models... and dozens of other products.
+
+Now we’ve connected them all under one agentic layer.
+
+It is not just another harness but also the broader system to safely design, develop, and deploy Physical AI.
+
+I continue to believe a modern, AI-first development environment is one of the biggest bottlenecks to putting intelligence on a billion machines.
+
+Unsurprisingly, we’ve been using it internally for a while now and the impact has been profound in almost every measurable way.
+
+As you might know, our old office was on the corner of Pioneer and Dana – and calling it Pioneer would be too cliche. Introducing Dana :)
+
+https://t.co/DgaQFLyrKC]

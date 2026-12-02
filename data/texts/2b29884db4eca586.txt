@@ -1,0 +1,8 @@
+The US is struggling to produce frontier open-weight models.
+There are 4 reasons why:
+
+1. Limited economic incentives to build them
+
+Leading American labs make money by selling access to closed models.
+
+Release the weights and that revenue disappears. Anyone can serve the model

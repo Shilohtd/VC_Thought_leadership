@@ -1,0 +1,3 @@
+i think meaty durable execution workers for "serious jobs" likely will need bare metal performance - we saw that in the limits of benchmarking our crypto database work in reth, so it seems like a gap in the current market of workflows, durable execution and sandboxes
+
+might be wrong tho! but i really like having a meaty bare metal machine that i can abuse with tons of jobs, vs having to think about 1 sandbox 1 job or isolates and stuffs

@@ -1,0 +1,1 @@
+Everyone’s training coding agents, and they all need sandboxes. Reinforcement learning alone means thousands of trajectories, multiple steps, dozens of tasks, and an absurd number of sandboxed executions. Here is how @modal’s architecture handles it: https://t.co/OgaURkko15

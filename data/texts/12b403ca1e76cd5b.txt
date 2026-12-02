@@ -1,0 +1,1 @@
+How to do secret management for agents. Open source & running in production for months now. https://t.co/FotQEyBqGe [@zebassembly You use an egress proxy, and if you want approvals you add them there - see @mslipper https://t.co/sBhPS9a61X]

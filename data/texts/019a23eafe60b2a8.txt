@@ -1,0 +1,5 @@
+The legacy of Binius will continue on - as people retreat to hash-based systems which are the only ones seemingly safe from future quantum attackers, proof systems over binary fields built for proving traditional hashes will be the new standard.
+
+@benediamond & @jimpo_potamus were way ahead of this. [Proving standard hashes matters for the post-quantum transition of blockchains, so: what's the simplest proof system to reach the "escape velocity"? Turns out old techniques can get you past both Ethereum's and Bitcoin's requirements! 
+
+In eprint queue from a few days! https://t.co/lRFzFtCMth]

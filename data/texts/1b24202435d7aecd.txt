@@ -1,0 +1,3 @@
+Something changed in the latest frontier models where cross model review and code review is just less useful now https://t.co/iNHrPH0Bz0 [maybe a hot take but i now consider adversarial reviews mostly a waste of tokens. far better to use those tokens on empirical combined with formal verification. i have updated pstack to use the interrogate skill less, and eventually i think i may remove it altogether
+
+i have found very little value with code review in the abstract, agents tend to just get lost in the nitpicks and yagnis]

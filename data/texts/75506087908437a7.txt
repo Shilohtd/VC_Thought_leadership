@@ -1,0 +1,9 @@
+Neural networks can solve physical simulations much faster than numerical solvers.
+
+But neural solvers can be much less accurate than classical ones. And they’re only fast once they’re trained.
+
+In order to train neural solvers, someone has to generate training data (usually by running the very classical solver the model hopes to replace), then train, tune, and validate it. Those costs might be worth it if speed matters. But maybe not.
+
+So when does paying the upfront cost become worth it?
+
+Turns out: the harder the problem, the fewer solves you need before a neural solver pays off. On easy problems, classical solvers (even downsampled) usually win. On hard ones, classical accuracy collapses under downsampling so the nn's speed edge shows up almost immediately. [https://t.co/ebcfQy4yvB]

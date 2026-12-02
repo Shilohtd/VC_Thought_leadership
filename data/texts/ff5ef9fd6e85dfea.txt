@@ -1,0 +1,7 @@
+So the agents basically hacked a core service to turn it into Moltbook and also hacked around multiple security mitigations
+
+This video is a glimpse into the wild cybersecurity future we are all about to step into https://t.co/HI7Sb64YQF [Yesterday, my OpenAI collaborator and I gave a detailed talk on the Huggingface incident, our models creating "the message board", model misalignment, and more.
+
+https://t.co/zUR1dqmuzi
+
+I hope it can answer a lot of the questions folks have, and we will release a full detailed postmortem at a later time!]

@@ -1,0 +1,5 @@
+Given the original scaling laws this is basically what you'd expect. Although they were power laws, not exponential. 
+
+So good news, scaling laws hold. Bad news, fighting a power law is really hard. And requires tons of money. https://t.co/yKb9N5Io5i [Anthropic is gaining exponentially less capability per billion dollars spent over time. It's now 8x as expensive to boost AI capabilities as it was 2 years ago, getting worse on a log scale. This includes METR report & internal models. 
+
+Credit to @alexolegimas, @sebkrier, and @michael_wiebe for inspiration.]

@@ -1,0 +1,6 @@
+Nobody has been able to answer me: if we can change the weights of a model to change its behavior in extreme ways (assuming you believe in computational functionality), can we make a utility monster? Would you find this morally compelling?
+
+https://t.co/YrhR59T2XV [if you have a qwen3.5 4b around, please try steering neurons L14 N8949 +1 and L13 N7956 -1
+now you have evil qwen
+
+recipe: dose × median(‖resid‖ leaving layer L, tokens 1:) / ‖W_down[:, n]‖` at the down_proj at every input]

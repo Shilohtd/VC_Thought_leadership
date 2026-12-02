@@ -1,0 +1,6 @@
+Share of OpenAI research tasks that agents can complete (Aug to Oct) with no human intervention:
+
+• Monitoring runs for issues: 79%
+• Answering technical questions: 72%
+• Building eval, RL and agent environments: 29%
+• Writing inference and serving code: 25%

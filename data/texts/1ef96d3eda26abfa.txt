@@ -1,0 +1,5 @@
+Agents are becoming specialized, using reinforcement learning post-training to develop domain-specific skills 🛠️
+
+Every post-training rollout is an inference call, so a lower cost per token flows straight into a higher Intelligence per Dollar on every run. 
+
+That is what the NVIDIA Vera Rubin platform is built for: extreme co-design that drives Cost per Token down and Intelligence per Dollar up, on every run of agentic post-training.

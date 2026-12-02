@@ -1,0 +1,20 @@
+Napkin math on how $1 of AI spend becomes $100 of asset value:
+
+A law firm spends $100M on Harvey
+➡️ Harvey trades at ~40x ARR (last round was $16B on ~$400M). That $100M of ARR marks Harvey up by $4B
+
+➡️ Harvey spends most of that $100M on Anthropic inference. Gross margins at the app layer are rough. Call it $80M to the lab
+
+➡️ Anthropic trades at ~15x revenue ($965B on a run rate heading toward $110B). That $80M marks Anthropic up by ~$1.2B
+
+➡️ Anthropic backs every $1 of revenue with ~$5 of compute commitments ($500B+ of signed commits against ~$100B of run rate). So that $80M of revenue supports ~$400M of new compute POs
+
+➡️ Nvidia books a big chunk of those POs at ~60% net margins and ~30x earnings. Call it $300M of orders → $180M of earnings → $5.5B of market cap
+
+Add it up: $4B + $1.2B + $5.5B = $10B of asset appreciation from a $100M contract.
+
+And that's before the clouds take their markup. Before the datacenter REITs. Before the power companies. Before CoreWeave marks up the same GPUs again.
+
+$1 in and $100 and of asset price appreciation. This is one of the greatest flywheels in capitalism
+
+H/t to a friend in our group chat

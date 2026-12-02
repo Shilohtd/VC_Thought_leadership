@@ -1,0 +1,1 @@
+i am not sure i buy that 100% of dev will move to cloud sandboxes, or that every agent will be SCPing stuff to the cloud box as needed - i feel there's a need to have the cloud agent call into your local data and edit it directly locally (like i did in the demo i showed last

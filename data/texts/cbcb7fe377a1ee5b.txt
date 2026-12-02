@@ -1,0 +1,7 @@
+Play a world model with Frameboy 🕹️
+
+Such a cool launch from @theworldlabs - you load a world and then can explore it like a game.
+
+This is a highly optimized version of Atlas for real-time inference that streams from cloud GPUs. https://t.co/TeqLqAMDHt https://t.co/3KNtqfTJkl [Two months ago, we introduced Atlas, an autoregressive world model with pixel-perfect camera control.
+
+Today, we're releasing Frameboy, a demo allowing you to explore worlds in real-time with a highly optimized version of Atlas, streaming from cloud GPUs at up to 15 fps. https://t.co/kvBLxz7ZTk]

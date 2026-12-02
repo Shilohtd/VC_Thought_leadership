@@ -1,0 +1,3 @@
+Per @hwchase17, Langchain spends ~30% of engineering salary on coding agents. 
+
+That percentage is down over the last few months while token usage went up, thanks to better visibility, cost controls and a better harness

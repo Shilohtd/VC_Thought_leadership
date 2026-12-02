@@ -18,6 +18,8 @@ Window: from the previous run's end date (newest `built` in site/meta.json) to t
 ## Layout
 - data/members.csv: NVCA members (firm, domain, top25, site). Refresh from member_monitor/snapshots/nvca_members_latest.csv and member_domains.csv in Shilohtd/NVCA_NON_MEMBER_MONITOR.
 - data/people.csv: member people from the member monitor's latest team-page snapshots (collect/people.py).
+- data/people_links.csv: X, Substack, Medium, beehiiv and blog links found on member team and bio pages (evidence = the page); data/people_harvested.csv: names from those pages; data/substack_people.csv: Substack profiles found by name, verified only when tied to the firm; data/person_sources.json: the personal channels collected each month.
+- x_intake/handles_reconciled.csv: Grok's handles checked against the firm sites (confirmed, site_only, conflict, grok_only).
 - data/sources.json: each member's channels (feeds, sitemaps, Substack, Medium, beehiiv, YouTube, podcast links), from collect/discover.py.
 - data/raw/*.jsonl: raw items per channel. data/raw/pages/: page cache. data/texts/<id>.txt: extracted text.
 - data/corpus.jsonl: merged, categorized items (classify.py). data/reviews.jsonl: stance and market-call judgments (step 5). data/review_queue.jsonl: items still needing one.
@@ -28,9 +30,11 @@ Window: from the previous run's end date (newest `built` in site/meta.json) to t
 
 ## Steps
 1. Setup. Attach and clone Shilohtd/VC_Thought_leadership (push) and Shilohtd/NVCA_NON_MEMBER_MONITOR (read). `pip install --break-system-packages trafilatura feedparser rapidfuzz pypdf playwright` (Chrome at /usr/bin/google-chrome, or `playwright install chromium`).
-2. Members and people. Copy the latest member list into data/members.csv (keep columns firm,domain,team_url,note,top25,site). For any new member, run `python3 collect/discover.py --only "<firm>" --render`. Then `python3 collect/people.py <path to NVCA_NON_MEMBER_MONITOR>`. Every January, rerun discover.py for all members.
+2. Members and people. (People's own channels: every January, and for any new member, run `python3 collect/people_links.py <path to NVCA_NON_MEMBER_MONITOR>` to pull X, Substack, Medium, beehiiv and blog links from team and bio pages, then `python3 collect/substack_people.py` to search Substack by name, keeping only profiles tied to the firm; it resumes from its cache, so run it every month until "still to search" is 0. Then `python3 collect/reconcile_handles.py` to check Grok's X handles against the firm sites.)
+    Copy the latest member list into data/members.csv (keep columns firm,domain,team_url,note,top25,site). For any new member, run `python3 collect/discover.py --only "<firm>" --render`. Then `python3 collect/people.py <path to NVCA_NON_MEMBER_MONITOR>`. Every January, rerun discover.py for all members.
 3. Collect (START = window start minus 7 days, END = today):
    - `python3 collect/firm_content.py START END --max-per-firm 150`
+   - `python3 collect/person_channels.py START END` (partners' personal newsletters and blogs)
    - `python3 collect/press.py START END`
    - `python3 collect/podcasts.py START END`
    - `python3 collect/policy.py START END --sec-only` (SEC comment files)

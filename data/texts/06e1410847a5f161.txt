@@ -1,0 +1,7 @@
+Reactions to the SALP letter:
+- Interesting to think about economic diffusion itself as a model problem. That makes total sense, though I suspect it will be lumpy. For example, he says AI will be superhuman at sales — fine — but in many sales contexts, buyers still prefer human involvement (there's a relational good component for which buyers are willing to pay a human premium).
+- I think he's overstating the case for runaway RSI leading to a single frontier lab winning it all. We see models leapfrogging each other all the time, and the recent release of Neon shows what's possible despite anthropic reportedly accounting for ~30% of worldwide claude inference compute through its own internal usage (which separately is an insane stat).
+- Totally disagree with him on microsoft and every other software company going to zero. The moat of these businesses has never been the complexity of building the software, and no amount of intelligence is going to make replicating the network effects of a business like tik tok trivial.
+- Agree on agent swarms being another scaling axis, massively token-consumptive and as different from the agent era as agents were from chatbots. We are going to need a LOT of compute.
+
+Overall, I thought it was very well done, and I agree that the "out of distribution" trade right now is that we're all insufficiently optimistic. We can quibble on the details, but it's fun to think about the implications and pretty wild that any of this stuff is possible at all.

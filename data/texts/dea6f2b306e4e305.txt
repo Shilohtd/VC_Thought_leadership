@@ -1,0 +1,1 @@
+the most important thing right now is to find the few pieces of software that you care about and extract specs/oracles/simulators from them - this will  be the core that will power the rewrites you will be doing in the next big model release

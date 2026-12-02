@@ -1,0 +1,21 @@
+Databricks just raised $5B at a $190B valuation.
+
+13 years ago, I remember when it was just @istoica05 and a handful of his PhD students.
+
+I first met Ion in 2008, when I joined the board of Conviva - the video optimization company he'd co-founded.
+
+Around 2009, he saw that data from web and mobile was exploding exponentially - while the systems that processed it were only improving linearly. The math didn't work. A fundamentally different approach was needed.
+
+At the time, Hadoop was all the rage. But it had a fatal flaw: every intermediate step of a computation had to be written to disk. For workloads that loop over the same data again and again - exactly what machine learning requires - this made it painfully slow.
+
+We lived this problem at Conviva. Hadoop couldn't keep up with real-time video analytics. So Ion pulled in one of his PhD students, @matei_zaharia, to solve it. The result was Apache Spark: an open-source engine that kept data in memory between steps instead of writing to disk, making iterative computation orders of magnitude faster.
+
+But enterprises wouldn't move off Hadoop. Machine learning was still a niche. So in 2013, Ion started Databricks to commercialize Spark and prove the technology worked at enterprise scale.
+
+By this point, Ion was juggling 3 jobs: Berkeley professor, Conviva co-founder, and founding CEO of Databricks. All while staying in good spirits.
+
+As soon as Ion told me about Databricks, I wrote one of the first checks in the seed round. How could I not? Ion was one of the smartest people I knew, solving a giant problem.
+
+13 years later, Databricks is one of the most important AI infrastructure companies on the planet.
+
+Ion, @alighodsi and Matei Zaharia could see where the world was headed - and had the conviction to build for it before anyone asked.

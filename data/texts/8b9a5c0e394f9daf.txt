@@ -1,0 +1,15 @@
+So proud of this team @RicursiveAI! @annadgoldie  and @Azaliamirh's vision: Better models design better chips, and better chips train better models. 
+
+Ripple-65B Preview, is a step toward that loop:
+• 65B parameters, trained from scratch
+• $32M in total R&D
+• U.S. open-weight SOTA on TerminalBench 2.1
+• Runs locally on a MacBook Pro or DGX Spark
+
+Ricursive designed the model architecture around the hardware it trains and runs on. 
+
+An internal variant already powers Ricursive’s AI chip design platform. [Today we release Ripple-65B Preview, our 65B dense LLM we pretrained from scratch.
+
+Ripple sets a new state-of-the-art for U.S. open-weight models in agentic coding tasks, surpassing significantly larger models including Muse Spark Open-816B, Beam-501B, Inkling-975B, and Nemotron 3 Ultra-550B.
+
+Learn more: https://t.co/Pe04ZKhkE9]

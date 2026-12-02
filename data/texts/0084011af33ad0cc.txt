@@ -1,0 +1,15 @@
+Just got a text from @Amir_Safavi_N saying this
+
+Amir is an applied physics professor at Stanford and was one of my closest friends at Caltech
+
+The intuition came from David Schuster another Stanford professor
+
+A fun thought experiment around cooling in space 
+
+—-
+
+Just saw your post on X in response to someone concerned about space thermals… I don’t understand why people are worried about cooling for space compute being impossible …. 
+
+One my colleagues explained it like this and I’ve used this argument on a few people to change their minds: Imagine you have a black sphere in orbit… it will absorb sunlight and emit thermal radiation to cold 3K background. It will reach an equilibrium temp of around 300K (like earth… since it’s about the same distance from the sun). How is a satellite with solar panels any different from this sphere? There’s an order of unity geometric factor sure.. but Having computers inside doesn’t change that argument. The only thing you need is to be able to spread the heat.
+
+I think the issue is people’s intuition on thermal engineering is centered around systems that bring in their power from external sources (like via electrical wires or fuel or pre charged batteries) as opposed to via solar panels.

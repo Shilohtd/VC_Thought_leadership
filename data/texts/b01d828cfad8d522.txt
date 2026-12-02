@@ -1,0 +1,9 @@
+>$100B has been deployed and tested with Foundry btw
+
+Foundry’s Forge btw is what OpenAI used in EVMBench - to evaluate agents’ crypto security capabilities, Anvil made its appearance in their alignment research
+
+Foundry is the standard for secure smart contract development https://t.co/qyJnIVH3CI [tempo is built by the same team that i started in 2021 that built reth, foundry, alloy etc
+
+reth is powering not just tempo, but also all of our competitors like arc, plasma, base- basically 100% of the high perf evm ecosystem
+
+still lotta work to do but proud of the last 5 yrs]

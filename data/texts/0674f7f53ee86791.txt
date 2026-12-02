@@ -1,0 +1,5 @@
+finally got this PoC to work, blogpost + recorded demos next week
+
+you interact with the agent over desktop/mobile app- everything is always in sync, and you stop thinking about where is what
+
+the agent brain lives in the cloud but commands execute on diff machines based on the https://t.co/6f8FiwXHsG https://t.co/54cbBU0e5U [very rough demo as it's almost 4am but i think i've got a solid OSS implementation of managed/durable/cloud agents that survive detaching and are accessible anywhere but when you're running a local app (CLI or native app) they get access to your filesystem https://t.co/urIFIUvX71 https://t.co/JfPADRVY96]

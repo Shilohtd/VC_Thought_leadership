@@ -1,0 +1,26 @@
+Cyber risk is going parabolic right now.
+
+None of our existing security systems were built for agents.
+
+The security industry has historically worked by isolating risk and writing rules in advance. Can employee B access this document, yes or no? 
+
+That works when you know the path in advance. A firewall can police network traffic because traffic follows known routes.
+
+An agent doesn’t always follow a known route. Ask one to book a family trip and it might pull your passport number, your credit card and your kids’ birthdates, send them to a model, write them into logs, then pass them to Stripe. 
+
+Often the route isn’t tightly mapped so your next request may take a different one.
+
+Yes-or-no access rules don’t scale when employee B has thousands of agents invoking tools on their behalf.
+
+So, as @anshublog puts it, you invert the problem.
+
+Instead of trying to secure every possible path an agent might take, how do you secure the data itself - whatever route it takes? 
+
+That’s the premise of @SkyflowAPI.
+
+Learn more here: https://t.co/FzNRQYiZeX [Cyber is having a moment
+
+Across 21 major software companies, including Apple, AWS, Microsoft, and Google:
+
+- Reported critical vulnerabilities never cleared 100 per month in four years
+- Since spring they've jumped to over 600 per month https://t.co/wVMnMJOF2F https://t.co/vHjkyItC6U]

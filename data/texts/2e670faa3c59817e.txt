@@ -1,0 +1,3 @@
+AI agents need great context. But they also need to *learn* how to navigate this context! Great work by @EngramLab, as always. https://t.co/6VC1nqoFQ7 [In our new blog, we share some new science investigating how RL complements text-based memory by letting models learn how to use their notes.
+
+It turns out that training can be cheap compared to building notes, and stays surprisingly robust even through millions of tokens of https://t.co/SQJdAYXiBz]

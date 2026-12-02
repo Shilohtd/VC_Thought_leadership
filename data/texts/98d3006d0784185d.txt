@@ -1,0 +1,20 @@
+When I see a robot do a backflip on stage, my first question is: 
+
+“What job is that going to do?”
+
+At @FoundationCap, we’re actively investing in physical AI across the whole stack: world models, evals, hardware and the robots themselves.
+
+By physical AI, I mean machines that make non-deterministic decisions. My dishwasher is technically a robot, but it runs the same cycle every time and never has to decide anything.
+
+Very few machines in the world make real decisions today. Autonomous vehicles are the big exception.
+
+For robotics to have its ChatGPT moment, we need millions of robots in our factories, our offices and our homes, making those decisions and doing work people will pay for.
+
+The companies that get us there will be very valuable.
+
+I don’t expect a seed-stage company to have robots in the field yet.
+But I do expect founders to paint a picture of how what they’re building gets more robots into the wild.
+
+If you’re building robots, tell me the first job they’ll do and who will pay for it.
+
+If you’re building a world model or evals, tell me which deployments you’ll make possible that aren’t possible today.

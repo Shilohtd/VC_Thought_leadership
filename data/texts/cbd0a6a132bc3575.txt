@@ -1,0 +1,7 @@
+Meet Portable Computer, Perplexity's new local-first agent stack on NVIDIA DGX Spark.
+
+When running locally, Portable Computer offers one-click local inference setup and an optimized agentic experience for DGX Spark.
+
+Learn more and get started today: https://t.co/0UElxhCnkY https://t.co/W07ZafKYdC https://t.co/3YbCM0TssY [Today we’re launching Portable Computer on @NVIDIA DGX Spark.
+
+Portable Computer is a fully local version of Perplexity Computer, where the entire runtime: orchestrator LLM, subagent LLM, agent harness all run on your local hardware. No cloud dependency. https://t.co/plVWz5PaAw]

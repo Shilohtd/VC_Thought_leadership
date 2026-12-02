@@ -1,0 +1,5 @@
+Speech-to-speech models will undoubtedly replace cascades for many use cases in the future; but evaluating them is hard. Very useful benchmark from the team at @withdavidai https://t.co/aK04PyjLWv [A good voice conversation takes more than a good first response.
+
+We just released Dialogue Interaction Assessment Leaderboard (DIAL), the most comprehensive human preference benchmark for S2S models to date, backed by 30k+ ratings across 9k+ live, multi-turn calls. 
+
+DIAL https://t.co/MSIrqleWra]

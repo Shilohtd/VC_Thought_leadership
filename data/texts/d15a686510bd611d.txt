@@ -1,0 +1,7 @@
+AI workloads aren't just prefill and decode anymore
+
+Users expect hundreds of thousands of cached context tokens that persist for hours
+
+Today's memory-constrained GPUs have to choose between paging that context out (slow time-to-first-token) or sitting idle
+
+@majestic_labs

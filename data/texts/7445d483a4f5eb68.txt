@@ -1,0 +1,1 @@
+just-bash seems to be a very good idea, because it liberates agent SDKs from having to write out custom tools for their edge or other environment because models are worse at calling these custom tools vs just cat/ls etc.

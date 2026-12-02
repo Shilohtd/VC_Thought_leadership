@@ -1,0 +1,3 @@
+Crazy. Been fiddling with a self improving harness for an agent to learn to play Phantasy Star 1 by writing its own tools. I started just by using screen shots of the game. However it decided this was too inaccurate and created a probe to read the emulated game's RAM for x,y and map ID. It also realized sending images was too expensive, and so created a tool for gif to ascii conversion. 
+
+This with all its latent knowledge of the game walkthroughs, it's able to play very well.

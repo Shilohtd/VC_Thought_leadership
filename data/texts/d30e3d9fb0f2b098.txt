@@ -1,0 +1,5 @@
+NVIDIA Vera: The Max Single-Threaded CPU at Scale. 
+
+Agentic AI systems run sequentially, each reasoning step, tool call, and code execution happens one at a time on the CPU. When that CPU slows under load, the entire agentic loop slows and valuable GPUs go underutilized.
+
+A max https://t.co/g4JHZpUpam

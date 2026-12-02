@@ -1,0 +1,16 @@
+SOLAR: 100x FASTER SOLIDITY
+
+Solar is the future of Solidity and the EVM. 
+
+It's >100x faster than Solc.
+
+It has faster bytecode than Solady with no assembly.
+
+Its bytecode is faster to interpret by the EVM.
+
+Solar fixes Stack Too Deep!
+
+foundryup
+forge --use solar
+
+Blog below.

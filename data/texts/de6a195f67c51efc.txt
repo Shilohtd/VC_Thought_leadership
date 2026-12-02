@@ -1,0 +1,13 @@
+Supabase began as an open-source alternative to Firebase. Its ambition now is much larger: to become the world’s most successful database company and store all the world’s data.
+
+That vision requires solving one of Postgres’s biggest challenges: operating reliably at enormous scale. Through Multigres, Supabase is building an open-source scaling layer designed to bring high availability, operational simplicity, and eventually Vitess-grade horizontal scaling to Postgres.
+
+It is a characteristically ambitious next chapter from @kiwicopple, @AntWilson, and the @Supabase team. They are pairing one of the world’s largest developer communities with deep, long-term technical differentiation.
+
+We at Felicis have been true believers since we led Supabase’s Series B and are proud to continue supporting the team as they build toward a future where there is no size Postgres cannot reach.
+
+This is the story of two founders who built the invisible backend of the AI coding boom without losing the developers who got them there: [LINK]
+
+cc: @vivfaga @asenkut 
+
+🔗 https://t.co/ZKLtQgVKJR

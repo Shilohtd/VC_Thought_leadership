@@ -1,0 +1,14 @@
+⚽️ 🤝 🤖 @SkildAI is bringing back self-play, this time for physical AI. Inspired by the World Cup this summer, Skild started from S1 to have a humanoid play soccer against increasingly capable versions of itself:
+
+- for 140+ simulated years
+- only objective during self-play: score goals
+
+No new demonstrations. No hand-crafted rewards for dribbling, shielding, tackling, shooting, or recovering from falls. 
+
+Those behaviors *emerged* because they helped it win, and transferred to a real robot
+
+A scalable way for robots to create their own curriculum, improve beyond human-provided data, and keep making themselves better! [We trained a robot to play football.
+
+How? Self-play for 140 years in a virtual World Cup.
+
+Meet the #Messinator: https://t.co/WJNkb2mfoI]

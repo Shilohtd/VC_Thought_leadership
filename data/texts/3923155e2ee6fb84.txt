@@ -1,0 +1,56 @@
+What is co-design?
+Why does it matter for AI?
+What are examples?
+What are the tradeoffs?
+
+1. What is Co-Design?
+
+In traditional computing design, one company designs a general-purpose chip and other companies write software to run on it. Nvidia ships the GPU. Everyone else adapts their models to it.
+
+Co-design means that the chip and the software are designed together for a specific job at the same time.
+
+You start with the actual programs you need to run, measure where they spend their time, and then change whichever side fixes it: the chip, the model, the memory layout, the compiler. Nothing is fixed in advance except the objective.
+
+The payoff is much better performance on the jobs you optimize for.
+
+2. Why does it matter for AI?
+
+Because AI workloads are becoming huge.
+
+Google now processes over 3.2 quadrillion tokens a month, 7x more than a year ago. When a workload like inference gets that big, even small efficiency gains from co-designing the hardware and software are worth billions.
+
+3. What are examples of co-design?
+
+Google's first TPU is one of the earliest examples I know.
+
+Google did not build a chip for every AI workload.
+
+They picked the ones that were most important for them (RankBrain for Search, the LSTM behind Google Translate, Inception for image recognition, and AlphaGo) and designed the first TPU around what those programs needed.
+
+MLPs and LSTMs were 90% of Google's inference demand. CNNs, the thing everyone benchmarked on, were 5%.
+
+In 2015, TPU v1 goes to the data center and they found the chip was sitting idle most of the time, waiting for data to arrive. For RankBrain and Translate, the bottleneck was memory.
+
+In TPU v2 they swapped the memory for a much faster kind (HBM), which had roughly 18x the bandwidth.
+
+That fix exposed the next one. Models like Translate had outgrown a single chip, so the slowest link became the wiring between chips.
+
+In v3 they built a dedicated network that wired 1,024 chips together into one machine.
+
+By v4 even that wiring was the constraint, because different models want the chips connected in different shapes.
+
+So they replaced fixed copper links with optical switches - tiny mirrors that route data at the speed of light, so the network can be rewired in software to match whatever model is running on it.
+
+Another great example is @cerebras. They co-designed their chip for AI training workloads, which were bottlenecked on memory, the same problem Google hit with the TPU.
+
+4. What are the tradeoffs?
+
+- The tighter you fit the chip to the job, the worse it does on everything else.
+
+- It only works if you have a job big enough to design around.
+
+- The job can change under you - chips can take years to build. TPU v1 went into the data center in 2015, 2 years before the transformer paper.
+
+All that said, the biggest AI jobs are now big enough to design around.
+
+I expect a lot more of this to come.

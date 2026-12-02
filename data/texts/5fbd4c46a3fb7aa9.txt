@@ -1,0 +1,11 @@
+GPU rental rates aren't depreciating on schedule.
+
+As of October 19, rental rates were above a six-year straight-line depreciation path from their first observed rent:
+- A100s by 9%
+- H100s by 54%
+
+@mavolpi: "The demand is so high that even if the watt-to-dollar conversion is https://t.co/RO6TJHtfrZ https://t.co/qbVvUegAwZ [Mike Volpi explains why older GPUs are holding their value:
+
+"We thought this asset had a five-year life ... If you're in the business of financing an asset and that asset ends up having a longer useful life, then you're the beneficiary of that."
+
+" In theory, at some point when https://t.co/KsOSfHdbLO https://t.co/3hdPFm0LoG]

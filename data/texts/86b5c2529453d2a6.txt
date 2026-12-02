@@ -1,0 +1,3 @@
+The more I learn about different applications of AI in the physical sciences, the more I realize they share the same fundamental bottlenecks.
+
+Eg) AI in manufacturing is hard in large part bc the data and physical feedback loops are missing. That’s also a big part of what makes

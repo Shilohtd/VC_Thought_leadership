@@ -1,0 +1,1 @@
+A new blog from @lightbitslabs' Arthur Rasmusson argues that $/GPU/hr is the wrong metric for #AI #inference. Two providers with identical GPU pricing can differ by more than 2x in cost per million tokens, because on long-context traffic much of a GPU hour goes to re-running

@@ -1,0 +1,7 @@
+Disaggregating different parts of AI inference makes the memory tradeoff really interesting.
+
+SRAM-heavy architectures offer extraordinary bandwidth and locality, but capacity is expensive. @Majestic_Labs takes a different approach: putting vastly more weights within a https://t.co/FjP0leJ9kO [Impressive that Jalapeño outperforms the comparable TPU and is in the mix with Rubin.
+
+Credit where credit is due - first good ASIC outside of TPU/Trainium.
+
+However, will likely significantly underperform a disaggregated GPU/Trainum plus SRAM accelerator setup. Especially with]

@@ -1,0 +1,11 @@
+the bitter lesson is coming for multi-agent systems, too!
+
+instead of hand-designing agent roles, hierarchies, and communication protocols, what if we let agents learn how to work together?
+
+exciting work showing that swarms can learn to self-organize through RL, developing emergent coordination and division of labor (and outperforming best-of-N) ‼️ [What if a swarm of AI agents could learn to work together on its own? 🐝
+
+No leader. No roles. No turn order. Just one shared reward.
+
+Our new paper s³: multi-agent RL lets LLM swarms self-organize, beat best-of-N, and scale past their training size!
+
+https://t.co/c4SyIKhX7O 🧵]

@@ -1,0 +1,11 @@
+Given all the discussion around the labs pushing into the app layer, we thought it'd be a great time to record a podcast with @DecagonAI.
+
+The bet @DecagonAI made was that the model was never the moat. The hard part is everything you build before an enterprise lets a model talk to its customers: guardrails, experts to shape its behavior, regulatory testing, and observability across millions of conversations.  
+
+So I asked @thejessezhang and @AshwinSreenivas the question every application company eventually has to answer: if the models become perfect, what's left for you to defend?  
+
+Ashwin says "Let's assume that every model is just perfect and makes no mistakes. But to make something like this deployable within the enterprise, you need a way to be able to tell the model what it can and cannot do and make sure that it cannot do anything catastrophically wrong."  
+
+"There's a lot of infrastructure and software that you need to build around these models to make them deployable within an enterprise."  
+
+We’re excited to see Decagon build it. Listen to the full pod in the link below! @thejessezhang @AshwinSreenivas @sarahdingwang

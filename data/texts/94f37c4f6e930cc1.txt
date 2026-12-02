@@ -1,0 +1,19 @@
+HUGE moment for the US OSS AI ecosystem 🇺🇸
+
+@reflection_ai is releasing Beam: a 23B active / 501B MoE model competitive with GLM 5.2 and approaching Qwen 3.8 Max, at ~1/4 the size
+
+44 DeepSWE. 80 Terminal-Bench 2.1. 15 CritPt
+
+4x more efficient at inference than open models at similar capability
+
+A strong reasoning pretrained base + one of the largest sustained high-compute RL runs documented in open source.
+
+Frontier coding and agentic intelligence. Dramatically better efficiency. Open weights. LET'S GO! 🚀 [Introducing Beam: a highly efficient agentic open model with 501B total parameters and 23B active.
+
+- Frontier reasoning efficiency
+- Advances the Western open frontier on coding & agentic tasks
+- Trained end-to-end from scratch
+
+Full weights release this month.
+
+Learn more about Beam: https://t.co/c3Qx2cpM8G]

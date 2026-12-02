@@ -1,0 +1,4 @@
+Speaking of recursive self-improvement AND the criticality of high quality data [mixtures]...
+
+Research agents, designed purposefully to solve specific problems, may be the future (this obviously emulates human research). These agents might also learn from each other. https://t.co/7BE2FggaBL [General coding agents often lack research taste: they make small tweaks and get stuck in local optima. We built DataSmith to automate data research. It inspects failures, searches wider, and makes better research bets, beating Claude Code by 5.1 pts on avg.
+1/n]

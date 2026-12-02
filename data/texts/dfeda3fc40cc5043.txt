@@ -1,0 +1,24 @@
+I keep my writing and projects together at rmcentush.com.
+Monitor the Situation
+A live map of world news. I pull in news feeds, public posts, and official alerts, then use AI to group reports about the same event. Click a dot to see who reported it, when, and what independent sources corroborate it. The map scores the severity of an event separately from the strength of the evidence.
+Pick one of 12 regional maps and watch the feed update as news comes in. You can follow ships and aircraft, turn on weather radar, or see where fires and internet outages have been reported. The daily brief rounds up the day’s biggest stories and links back to the reporting.
+In March 2026, more than a million visitors came to the map in a single day. The site now averages about 15,000 visitors a day.
+BuildList
+I built a directory of companies working on everything from nuclear energy to spacecraft, then connected it to their job boards. On November 25, 2026, BuildList tracked 813 companies. Of those, 690 were hiring, with 46,268 open jobs between them.
+Try telling the job matcher, “I’m a mechanical engineer. I need to stay in Los Angeles, and I’d love to work on satellites.” It treats Los Angeles as a requirement and satellites as a preference. It checks the responsibilities in each posting alongside what the company builds, then gives you a shortlist with a reason for each match and flags anything it couldn’t verify.
+You can narrow the list by saying “only senior roles” without starting over. You can also upload a résumé and choose which details the matcher should use.
+Whaling Logs
+I used AI to read 31 handwritten logbooks from the Providence Public Library’s Nicholson Whaling Collection. It read each scan twice and compared the readings to pick out dates, coordinates, whale sightings, and encounters with other ships. From those entries I mapped 50 American whaling voyages between 1822 and 1922.
+On August 6, 1878, the crew of the Draco weighed anchor off Clarks Point and rigged the whaleboats. You can follow the ship day by day on the map and read each entry in modern English. Click “Source” on any entry to see the original page in the logkeeper’s handwriting.
+I wrote about Moby-Dick in Madness Required.
+Archived Futures
+A collection of government plans that sound made up. I indexed 281 files by year and agency, with links to the original documents. Start with the 1910 proposal to bring hippos to Louisiana.
+I ♥ Capitalism
+A catalog of corporate merch from 297 companies, including Pan Am and Enron. I combined official company stores with vintage listings from eBay and Poshmark so you can browse by company.
+The Dogs of San Francisco
+I used San Francisco’s dog license records from January 2017 through May 2026. I matched 82,070 license records by animal ID so a dog that renewed its license counted once. That left 51,379 dogs with 13,525 distinct names across 26 neighborhoods. Look up your dog’s name to see how many others share it.
+Headwatts
+Type in a ZIP code to see where its power comes from. Headwatts finds the home’s supplier and its fuel mix, picks the plants that generated the most of each fuel that month, and traces the real transmission lines from each plant to the home.
+Press play to watch a typical day hour by hour: each hour’s mix, wholesale price, and weather, and how much power a typical home in that county uses.
+I built it from public data: EIA’s plant and grid reports, state utility maps and fuel mix disclosures, wholesale prices from six grid operators, and NREL’s models of each county’s homes. On November 29, 2026, it covered 2,368 suppliers and 40,822 ZIP codes in all 50 states and DC.
+Project counts as of November 25, 2026.

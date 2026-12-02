@@ -1,0 +1,5 @@
+Symbolic Testing in Foundry - forge test --symbolic
+
+Foundry has been used to secure >100B of value in deployed smart contracts. This is achieved through state of the art high performance fuzzing made available to every developer for free.
+
+Going beyond fuzzing, AI empowers us to

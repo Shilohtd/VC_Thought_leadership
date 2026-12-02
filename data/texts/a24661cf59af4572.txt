@@ -1,0 +1,24 @@
+When we think about text-to-speech, we think about Open AI’s TTS , Cartesia, Play.ht or Eleven Labs (which raised $180M at a $3.3B cap in Jan 2025).
+I always found these voices to be bland and too formal for most use cases. It was clear Eleven Labs was going after high-ticket voiceover use cases for advertisements, audiobooks, education, news, and people just experimenting etc. Regardless, the market is huge and Eleven Labs already hit $100M t ARR 6-8+ months ago.
+Nonetheless, I couldn’t see how these same voices could realistically help me when I called in to a restaurant, customer service agent, or car mechanic.
+The typical Eleven Labs voice:
+I thought we’d have to deal with these way-too-formal (and expensive!) voices forever…
+That is… until I discovered Rime AI’s ‘voices with personality’ which recently closed a $5.5M seed round
+Rime AI Estelle voice:
+Rime AI Orion voice:
+If Eleven Labs can grow to such enormity, what’s stopping someone like Rime AI?
+We are still early in the market and only a small % of voice AI use cases have been created with relatively low penetration. In the application layer, there’s yet to be outstanding winners that have blown their competition out of the water. Most are at the Seed - Series A stage (apart from a handful like Decagon, Sierra, 11x)
+When choosing which voices to use for a product, clicking around and testing them a few voices is a relatively quick decision. The voices seem interchangeable on the surface. But there’s a number of factors oft overlooked:
+- Prosody: rhythm, pitch, and intonation 
+  - Speech rate variation, emotional inflection, stress patterns
+  - Controls naturalness and understandability
+- Voice timbre, quality 
+  - The “color” or “texture” of the voice (e.g., warm, nasal, raspy, smooth)
+  - Defines personality and brand voice
+- Accent & dialect 
+  - Sociolects, southern or rural accents, variation in pronunciation
+  - Build trust, relatability, or feelings of inclusion
+I was blown away by Rime AI’s voices on these metrics. Of course on the surface, these are vibes based judgments, but when a customer is talking to their AI voice agent, they are also making vibes based judgments.
+As the text-to-speech layer of voice AI systems increasingly becomes commoditized (i.e., price drops as higher quality voices become more widely accessible) and companies move from cascading models to speech-to-speech models, how does Rime AI carve its own market?
+Is there still room for newer companies like Rime AI in the market?
+Try it out and let me know what you think!

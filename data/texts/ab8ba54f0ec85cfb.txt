@@ -1,0 +1,7 @@
+Kimi K3 is out — the first open 3T-class model: 2.8T params, 1M-token context, native multimodal.
+
+Everyone's scoring it against Fable 5 and GPT-5.6. It’s dangerously close.
+
+The one that matters for allocators: who captures the value when frontier *weights* go free?
+
+Answer: inference and silicon. 🧵

@@ -1,0 +1,7 @@
+In the AI era, ten seconds is too slow.
+
+Models and agents need fresh context in real time, making database latency a direct constraint on the quality of the products they power. @ClickHouseDB was built for this moment, returning answers across billions of rows in fractions of a second while often significantly reducing infrastructure costs.
+
+@ceo_clickhouse, Alexey Milovidov, @izrailevsky, and the entire ClickHouse team are building the cloud-native data infrastructure behind some of the world’s most demanding AI applications, and we're proud to be part of their Circle! 👏
+
+Read more from @mkjung and @DominickRichiu2 about why we invested and how the journey began with a conversation on a chairlift: https://t.co/XUC7nK1z1S

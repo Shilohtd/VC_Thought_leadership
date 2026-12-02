@@ -1,0 +1,13 @@
+The ability to resist panic and think in dimensions rather than memes seems increasingly important in the age of AI https://t.co/MFr02gRW9O [People read one emotional Matt Green tweet about public key encryption, spent 0 seconds thinking about it, and decide to panic.
+
+Sure ECDLP will be broken with QC's one day. But there's so many levels to this being wrong to panic over. 
+- 0 actual progress on attacking anything
+- We have tons of alternate plans available.
+  - Quadratic advantage hash-based PKE
+  - Lattices
+  - Multivariate polynomials
+  - A whole field of KEM's from fine grained cryptanalysis. (Fun fact, works even if P=NP)
+
+Sure you can wake-up and choose doomer and be wrong.
+
+We have decades of cryptography to draw from on for all the above options, AND how to build a lot of what we want from UX tweaks without PKE. PKE just made a lot much easier, and less web of trust routing like.]

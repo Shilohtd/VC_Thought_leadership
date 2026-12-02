@@ -1,0 +1,1 @@
+For many top labs, 90% of the GPU fleet dedicated to RL training isn’t actually training. It’s generating data via inference while the trainer sits idle. Some research on how labs are solving this: https://t.co/5uwUWhYteX

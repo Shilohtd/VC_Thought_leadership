@@ -1,0 +1,5 @@
+this syncs tempo mainnet btw - the interesting thing is that for every big bug that you find during fuzzing/hillclimbing, you then encode it to the typesystem, making it impossible to construct by default the next time https://t.co/oaIi3YbUEY https://t.co/IEUu0ZCRsD [brace yourself, 2027 will be the year of the neolangs
+
+early 2027 will be focused on performance + formal verification + compilation speed
+
+end of 2027 langs will have the Effect effect -- more correct, but far more verbose than humans want]

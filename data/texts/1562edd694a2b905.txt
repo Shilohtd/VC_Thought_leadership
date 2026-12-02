@@ -1,0 +1,9 @@
+From teams generating embeddings for knowledge bases to evaluating models and processing large datasets, many AI workloads don't require real-time responses.
+
+@DeepInfra's new Batch API is designed for these jobs, allowing developers to run asynchronous inference workloads at 20% https://t.co/GDNNmCdMJJ [🆕🚀Batch API is live on DeepInfra.
+
+Run large inference jobs → embeddings, evals, classification, summarization — asynchronously at 20% off real-time pricing.
+
+OpenAI-compatible. If you've used OpenAI's Batch API, your existing code just works. Change base_url, done.
+
+Results]

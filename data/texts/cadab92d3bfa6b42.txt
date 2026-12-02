@@ -1,0 +1,1 @@
+if you are gonna be spawning a billion agents, you want them to live in a very thin serverless isolate eg wasm on vercel/cf workers and only use sandbox when needed. most knowledge work is just map/reduce search/synthesis and doesnt need a sandbox

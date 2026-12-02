@@ -1,0 +1,1 @@
+It’s becoming increasingly clear that file systems are the right storage abstraction for agents. But do the options we have today work for agent scale? https://t.co/JtDrJ6mtGm

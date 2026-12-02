@@ -1,0 +1,5 @@
+The era of personalized software will beget the era of personalized infra. No, that doesn't mean agents will rewrite complex systems from scratch each time. Instead, we're heading toward a world where agents can assemble and optimize systems for specific workloads. 3D-printed infra! [Many are proclaiming the death of the database and saying agents will just use filesystems. This is dumb. 
+
+Instead, agents may enable everyone to “3D print” their own custom DBMS e.g. a @TigerBeetleDB for every company.
+
+https://t.co/zNnbcRG0Zr]

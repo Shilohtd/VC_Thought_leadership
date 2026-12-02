@@ -1,0 +1,10 @@
+Today, @cerebras launched CS-4.
+The fastest AI in the world just got much faster.
+
+Some highlights:
+
+- Up to 2x faster inference than CS-3 and up to 30x faster inference than GPUs.
+
+- Can deliver more than 1,000 tokens per second on models exceeding 10 trillion parameters.
+
+- Up https://t.co/abEodI5ZvX

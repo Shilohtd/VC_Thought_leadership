@@ -1,0 +1,5 @@
+Built a podcast clipping app with Inkling from @thinkymachines ✨
+
+The model is exceptional at reasoning over long-form audio - so I have it listen to full episodes and direct FFMPEG on which clips to cut.
+
+You can have it choose the best moments or search for specific topics 👇 https://t.co/XKHh8AVRlc

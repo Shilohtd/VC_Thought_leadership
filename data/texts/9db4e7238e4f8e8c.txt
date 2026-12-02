@@ -1,0 +1,29 @@
+Last week, @cerebras and @AMD announced a massive partnership.
+
+It's the 2nd deal like this in 4 months - AWS in March, AMD now.
+
+Here’s why it’s so important for the industry:
+
+Two of the biggest players in compute are restructuring how they serve AI around the same idea: disaggregated inference.
+
+Why?
+
+Because when an AI answers you, it's doing two very different jobs.
+
+First, it reads your question. This is called prefill. Reading happens all at once - the model takes in the whole prompt in a single gulp. GPUs like AMD Helios and AWS Trainium are terrific at this.
+
+Then it writes the answer, one word at a time. This is called decode. Each word requires pulling enormous amounts of information out of memory, so the writing speed is determined by memory bandwidth. Almost all of the waiting you experience with AI happens here.
+
+For years, the industry used the GPU for both jobs - it is great at reading but mediocre at writing.
+
+Disaggregation just means splitting them up. AMD's systems do the reading. Cerebras’ WSE - with 2,625x more memory bandwidth than a leading GPU - does the writing.
+
+The system is expected to deliver 5x more speed for the same power vs. running everything on a GPU alone.
+
+That extra speed matters most in 2 places:
+
+1. Coding agents - write, run, hit an error, and rewrite - sometimes hundreds of times per task. Faster loops can turn an hour-long task into minutes.
+
+2. Reasoning models - often think by writing 1,000s of words before you see a single one. As models get smarter, they write more.
+
+The joint system goes live in the second half of 2026 and the engineer in me couldn’t be more excited to see it really cook!

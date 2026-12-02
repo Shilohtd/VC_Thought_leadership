@@ -1,0 +1,5 @@
+Agents with wallets can access any service, but services will not want to be accessed by any agent.
+
+Sometime your agent will need to prove things about who's behind it.
+
+Here's our take on what the identity dance for agents and APIs should look like. Looks like trad authz! https://t.co/2IDfxAItds [I | Introducing expanded identity primitives for MPP - supporting any identity protocol for machine payments https://t.co/Qq58ANyLQe]

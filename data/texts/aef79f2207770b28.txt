@@ -1,0 +1,5 @@
+I just made some new GBrain evals that help prove that my retrieval-for-AI-agent open source layer is SOTA for reading memory back without LLM-in-loop
+
+And I've also added evals for memory-save from agent transcript, which is the best way to enrich your brain
+
+Receipts at https://t.co/D5yLqCfQBk

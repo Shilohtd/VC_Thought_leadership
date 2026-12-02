@@ -1,0 +1,5 @@
+Cool new result from AlphaGenome 2 paper:
+
+AlphaGenome 1 accepted only 1 Mb of DNA sequence. The new model accepts condition (tissue, cell line, cell type, or cell state) and species as additional context. And they trained on both bulk and single-cell data.
+
+They showed that they https://t.co/Uh2jSYeERS

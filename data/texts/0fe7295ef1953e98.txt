@@ -1,0 +1,11 @@
+Sakana AI is doubling down on a thesis we believe will play an increasingly important role in AI development: the future of AI won't be defined by a single frontier model, but by how intelligently many models work together.
+
+The team's expanded collaboration with NVIDIA brings the open-weight NVIDIA Nemotron models into Sakana Fugu, @SakanaAILabs' multi-agent orchestration system. Rather than relying on one model, Fugu dynamically selects and coordinates specialized models for complex, multi-step tasks, making AI systems more modular, adaptable, and resilient.
+
+As open models continue to improve, orchestration is becoming an increasingly important layer for developers and enterprises looking for greater flexibility and less dependence on any single AI provider.
+
+Read the full announcement: https://t.co/gvdxRPTKab
+
+@christine_tsai @TonyW @vishalharnal @atxfrench @leoclee
+
+Christine Tsai | Tony Wang | Vishal Harnal | Atika French | Ally Boffa-Taylor | Iris Sun | Leonard Lee | Jeff Matsuda | Mei Chel Tan | Austin Lee | Shawn Chu

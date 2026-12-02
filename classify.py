@@ -37,6 +37,7 @@ TOPICS = {k: re.compile(v) for k, v in TOPICS.items()}
 PORTFOLIO = re.compile(r"^(partnering with|our (investment|partnership) in|investing in|why we invested|welcom(e|ing)|announcing our|(we'?re|we are) (excited|thrilled|proud)|congratulations|introducing)|\b(raises|raised|closes|secures|lands|announces) \$?[\d.]+ ?(m|mm|b|million|billion)\b|\bseries [a-f]\b|\bseed round\b|\b(leads|led|co-leads) .{0,40}(round|financing)|\bacquired by\b|\bjoins .{0,30}(portfolio|board|team)\b", re.I)
 FIRMNEWS = re.compile(r"\b(fund [ivx\d]+|new fund|closes? .{0,30}fund|final close|promot(es|ed|ion)|joins? (as|the firm)|names? .{0,30}(partner|managing director)|hires?|appoint(s|ed))\b", re.I)
 NEWSY = re.compile(r"\b(acquires?|acquired|acquisition of|announces?|announcing|announced|selects|pricing of|secures?|invests? in|behind the investment|awards?|recogni[sz]es|recogni[sz]ed|named to|appoints?|launch(es|ed)?|plans \$|grants?|raises|closes|expands|partners with|completes|initial public offering|listed on|update:|monthly update|newsletter:|press release|welcomes|congratulat)", re.I)
+XPROMO = re.compile(r"\b(join us|register (now|here|today)|sign up|tickets?|RSVP|we'?re hiring|now hiring|job opening|apply (now|here|today)|tune in|live (now|today|at)|today at \d|this week at|see you (at|in)|come (by|say hi)|booth|panel(ist)?s? (today|tomorrow|at)|day \d of|new episode|listen (now|here)|out now|link in|congrat(s|ulations)|welcome (to|our)|thrilled to (welcome|announce|share)|excited to (welcome|announce|share)|proud to (welcome|announce|back|partner)|announcing|just announced|raised \$|raises \$|series [a-f]\b|seed round|led (the|their|its)|leading (the|their|its) (round|seed|series))", re.I)
 OPED = re.compile(r"^(opinion|op-ed|commentary|guest (column|essay|post)|column|perspective|viewpoint)\b|\b(op-ed|opinion)\s*[|:]", re.I)
 OPED_URL = re.compile(r"/(opinion|opinions|commentary|op-?ed|perspectives?|contributors?|guest-column|views)/", re.I)
 QUOTEY = re.compile(r"\b(says|said|warns?|argues?|thinks|believes|predicts?|calls for|urges?|on why|explains|talks|interview|Q&A|podcast|told|according to|sees|bets?|wants|slams|criticizes|praises|defends|pushes)\b", re.I)
@@ -120,7 +121,7 @@ for _n, _fs in PEOPLE.items():
 def main():
     tier = {m["firm"]: ("Top 25%" if m.get("top25") == "Y" else "Other") for m in members()}
     raw = []
-    for f in ("firm_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items", "linkedin_items"):
+    for f in ("firm_items", "person_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items", "linkedin_items"):
         raw += load_jsonl(os.path.join(RAW, f + ".jsonl"))
     reviews = {r["id"]: r for r in load_jsonl(os.path.join(DATA, "reviews.jsonl"))}
     pk_path = os.path.join(RAW, "pickup.json")
@@ -175,10 +176,14 @@ def main():
         elif r["channel"] == "policy":
             kind = r.get("subtype", "Policy record")
             voice = "Member"
-        elif r["channel"] == "x":
-            kind, voice = "Post on X", "Member"
         elif r["channel"] == "linkedin":
             kind, voice = ("LinkedIn repost" if r.get("subtype") == "repost" else "LinkedIn post"), "Member"
+            if kind == "LinkedIn post" and (PORTFOLIO.search(text[:300]) or NEWSY.search(text[:200]) or XPROMO.search(text[:400])):
+                kind = "Firm or portfolio news"
+        elif r["channel"] == "x":
+            voice = "Member"
+            kind = "Firm or portfolio news" if (PORTFOLIO.search(text[:300]) or NEWSY.search(text[:200]) or XPROMO.search(text[:400])) else \
+                ("Short post on X" if len(text.split()) < 25 else "Post on X")
         else:
             pv = person_voice(title, r["firms"], PEOPLE)
             fdom = {m["firm"]: m["domain"].split("/")[0].replace("www.", "") for m in members()}

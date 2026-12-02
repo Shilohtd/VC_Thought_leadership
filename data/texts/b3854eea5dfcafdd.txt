@@ -1,0 +1,5 @@
+Surprised the Minimax H3 Max model by @fal isn't getting even more attention. 
+
+They post-trained Minimax H3 to be better and significantly cheaper and faster.
+
+Good blog post on how they post-trained it and designed the inference engine to serve it: https://t.co/KwsYCAWQzr https://t.co/OfOmoHh79X

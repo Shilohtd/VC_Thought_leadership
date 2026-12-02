@@ -1,0 +1,5 @@
+Finally nailed the workflow for AI-generated real estate videos.
+
+This was a one-shot generation from the new Kling 4 - the first model I've found that retains full consistency from the ref images.
+
+The key is writing a script in advance, which you can  automate. More 👇 https://t.co/WIhdz1oz5O

@@ -17,7 +17,7 @@ TEXTS = os.path.join(DATA, "texts")
 def main():
     names = {m["firm"] for m in members()}
     rows, bad = {}, []
-    for path in sorted(p for p in glob.glob(os.path.join(ROOT, "x_intake", "*.csv")) if os.path.basename(p) != "handles.csv"):
+    for path in sorted(p for p in glob.glob(os.path.join(ROOT, "x_intake", "*.csv")) if not os.path.basename(p).startswith("handles")):
         for n, r in enumerate(csv.DictReader(open(path, newline="", encoding="utf-8-sig")), 2):
             r = {k.strip().lower(): (v or "").strip() for k, v in r.items() if k}
             d = to_date(r.get("date"))

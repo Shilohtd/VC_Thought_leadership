@@ -1,0 +1,5 @@
+Good post from Databricks on how agentic dev is reshaping what databases need to be.
+
+- Half of agentic app databases live <10 seconds
+- Projects average ~10 branches, some nesting 500+ deep
+- Scale-to-zero and branching go from nice-to-have to requirement https://t.co/GhDSCZPdNo

@@ -1,0 +1,18 @@
+We were scared of plenty of technologies before AI.
+Take PlayStations.
+
+In 2000, Japan put export controls on the PlayStation 2 amid concerns that its chips could be used for military purposes.
+
+Sensationalist stories spread that Saddam Hussein was stockpiling 1,000s of consoles, wiring together chips into a supercomputer to simulate missile guidance.
+
+Consoles kept getting more powerful, and those fears faded.
+
+I hear a version of the same argument about AI today: the models are too powerful to release, and the safe thing is to keep them closed.
+
+Some of the concern about AI is fair.
+
+But a scary story is a bad reason to keep a technology closed. We need to be specific about what could go wrong and how to prevent it.
+
+That starts with separating what a model can do from what we allow it to do: what systems it can access, which actions need human approval, and where deterministic rules take over.
+
+The risks are real, but they’re product and engineering problems we can solve. We shouldn’t underestimate how much agency we have to get this right.

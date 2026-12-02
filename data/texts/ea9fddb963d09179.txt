@@ -1,0 +1,21 @@
+The most interesting thing about Centaur is that it's not an AI project, it's a security project. There's very little AI here, beyond "run harness in cloud".
+
+But there's a lot about "who can access what how when", which is the biggest barrier to AI agent deployment. https://t.co/hyH5zH7LY3 [Announcing Centaur 2.0! 
+
+Centaur is frontier, agentic infrastructure that you own. Centaur is like Claude Tag, but open source and on steroids.
+
+Centaur 2.0 can connect to everything you have access to, and can reason over it next to where you work, either in Slack, Discord, Teams or in your local Codex or Claude Code via an MCP.
+
+But context isn't useful if it can be accessed by anyone, so we rebuilt Centaur from the ground up for security. Centaur obviously doesn't have access to secrets because we're leveraging egress proxies.
+
+Centaur 2.0 takes that a step further enabling administrators to configure who can access what from where. This means that Centaur can have access to private information that you normally wouldn't feel comfortable giving it access to (e.g. DMs or sensitive channels and docs) but only expose it to authorized principals. 
+
+It also means you can add Centaur to external channels and leverage it as a virtual colleague that doesn't live only in your Slack, for example, but also your Slack Connect channels! This is extremely powerful as we start moving to a world where agents cross organizational boundaries.
+
+Also in case anyone's wondering, yes we rewrote it in Rust! Centaur is now way way more stable at durably executing threads, and its workflow engine is now based on Absurd.
+
+We have been operating Centaur since January, officially launched and Open Sourced it in May, and now we're full speed towards making it the #1 open source agentic infrastructure.
+
+To succeed at that, I'm thrilled to welcome @mslipper to the @paradigm team who will be leading all our Applied AI work, while continuing to maintain and extend Iron Proxy as the leading secure secret access for agents. Welcome Matt, it's an honor after all these years of knowing you!
+
+Read the full blogpost below, and apply to join our team!]

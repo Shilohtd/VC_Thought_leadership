@@ -1,0 +1,8 @@
+In many ways you can think about swarms (and the perfect parallelization of work tasks) as a paradigm similar to test-time compute scaling.
+
+Inference test-time compute = reasoning (serial)
+Swarm compute = coordination (parallel)
+
+These are multiplicative off of each other. Sort https://t.co/JUP5Ww0vvC [Great post on “swarm” scaling. Good coverage of cost / speed tradeoffs. 
+
+https://t.co/z4zSfk5lKV]

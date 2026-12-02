@@ -1,0 +1,7 @@
+if you believe consumer brands will continue to exist post OAI/Anthropic, then it's easy to believe that there'll be large AI-powered apps that aren't Codex or Claude
+
+Instead of the browser being in Codex, or plugins living inside of the Claude, the AI will be inside the app, whether as a chat bot, or as an invisible engine.
+
+The "embedded harness" much like the embedded wallet will reverse people's thinking about where AI should live.
+
+I am working on solving this exact problem with Nanocodex because I'm tired of seeing these agent SDKs underperform stock Codex and Claude Code, preventing them from seeing their full potential.

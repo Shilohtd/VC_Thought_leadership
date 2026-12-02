@@ -1,0 +1,8 @@
+Good insight! I assume swarm harnesses will use a more human-focused model to communicate and underlying swarms will use more a machine-to-machine communication modality https://t.co/eZteKIbTbY [I want to explain why Claude and Astra often speak unintelligible English.
+
+The answer is that 
+1. It is more token efficient to speak as information dense English as possible
+2. It is more optimal for inter agent communication in swarms to speak as information dense English as possible
+3. Assuming you only care about long range RSI tasks, then this manner of speaking is optimal for RSI as humans will not be communicating with the agent swarm ever.
+
+I wouldn’t be shocked if they don’t start releasing a public version of their models that is RLed to speak normal English but use an information dense model internally.]

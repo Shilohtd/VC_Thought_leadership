@@ -1,0 +1,13 @@
+The shift from reactive to proactive agents gets particularly interesting when agents have access to real-world data. The @TownAI x @Plaid integration is a good example of this. You shouldn’t need to know what to look for to know what needs your attention. https://t.co/CjdVGm9wGO [Today, we’re launching our @Plaid integration. 
+
+Before Town, I was CTO at Plaid, helping build the infrastructure that lets apps connect to people’s financial accounts. So this one’s personal: your Townie can now keep an eye on your money.
+
+We’ve built three out-of-the-box routines around this read-only integration.
+
+Weekly Money Check compares this week’s spending with recent weeks and flags odd charges. Card Bill Guard sends a reminder when a statement posts or a bill needs attention. And Monthly Money Review sums up income, spending, and changes in recurring charges.
+
+You can also always ask for one-off things, like turning the charges from a trip into an expense note.
+
+It was a blast working with my former team members at Plaid to make this happen.
+
+https://t.co/R7kAlFNS69]

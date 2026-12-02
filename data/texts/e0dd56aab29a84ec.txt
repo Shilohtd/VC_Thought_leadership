@@ -1,0 +1,5 @@
+Learning in imagination (if you can pull it off) means you don't need to collect huge amounts of data to train your agent; data is generated basically for free by your world model! https://t.co/9npuAy1pPG [More and more teams are doing RL via learning in imagination, where the agent learns a policy from a sample efficient world model instead of the "actual" environment. 
+
+Our writing fellow @xyntechx put together a wonderful beginner's guide/introduction 
+
+https://t.co/txcBzqK30f]

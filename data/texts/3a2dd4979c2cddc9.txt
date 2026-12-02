@@ -1,0 +1,8 @@
+Your agents can pay for Fable 5.2 with stablecoins via the @BoundlessHQ MPP!
+
+Try it out now.
+
+```
+tempo request https://t.co/4ky2K5VgFN \
+                                       --json '{"model":"anthropic/claude-fable-5.2","input":"Reply with just: pong"}'
+``` https://t.co/O1ZSFCgEja

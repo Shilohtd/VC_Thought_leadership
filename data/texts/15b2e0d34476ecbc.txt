@@ -1,0 +1,40 @@
+The AI revolution has a power problem that even the most hyperbolic reports are understating.
+While everyone debates which model will achieve AGI first, the real constraint is hiding in plain sight: electricity. ChatGPT alone consumes 564 MWh daily—enough to power 18,000 homes. GPT-4 training required 50+ MW for months. The entire AI industry's power demand is projected to grow 8,000% as models scale and deployment accelerates.
+The hyperscalers know this. Amazon just signed the largest corporate renewable energy deal in history—10.5 GW across 100+ projects. Google committed $20 billion to renewable infrastructure. Microsoft is restarting Three Mile Island's nuclear reactor and paying $16 billion over 20 years for the electricity. Meta is building dedicated solar farms larger than Manhattan just to power their AI training clusters.
+These aren't sustainability initiatives—they're survival strategies. When your business model requires consuming small cities' worth of electricity, power availability becomes an existential constraint.
+But here's what the hyperscalers discovered: throwing billions at renewable energy doesn't guarantee getting electricity. Despite $2.2 trillion in annual global renewable investment, 60% of projects face delays and 30% get cancelled outright. The bottleneck isn't technology or capital—it's operational chaos.
+What the Industry Actually Needs
+The renewable energy industry has built its business model around predictable processes designed for an industry scale that we left behind decades ago. To understand that scale of dysfunction, consider that the U.S. built 200 total power plants in 2005. In 2022, we built 10,000 solar projects—a 50x increase in complexity with zero infrastructure evolution to match.
+Despite regulatory headwinds, renewable energy remains the cheapest and fastest source of new power (on track to deliver 93 percent of power buildout this year).
+Each renewable project requires orchestrating dozens of stakeholders through interconnection queues, environmental reviews, tax credit compliance, and multi-million-dollar financing structures. When any single workflow breaks down, projects collapse. Of the $300 billion in annual U.S. renewable investment, $25-30 billion goes to "soft costs"—administrative overhead that creates the bottleneck.
+Project delays cost an average of $2 million each. Cancellations cost $4 million. At current failure rates, that's $84 billion in annual waste from workflow dysfunction alone.
+What the industry desperately needs isn't more capital or better technology—it's operational infrastructure that can handle complexity at scale. Specifically:
+- Leverage AI to automate complex workflows. Manual coordination across dozens of stakeholders becomes impossible when project volume grows 50x. The solution isn't more project managers—it's eliminating the need for human coordination through intelligent automation.
+- Continuous learning to improve outcomes. Every renewable project generates massive amounts of unstructured documentation: regulatory filings, engineering reports, financial models, compliance certifications. Converting this chaos into structured insights requires domain-specific AI trained on proprietary and industry-specific transaction data, not generic tools.
+- Single Source of Truth Platforms. Multi-stakeholder transactions fail when information fragments across spreadsheets, email chains, and Box folders. Success requires centralizing all project data, workflows, and communication in collaborative environments that become mission-critical infrastructure.
+Enter Euclid Power
+Euclid Power built exactly what the renewable industry needs: an AI-powered operating system that transforms chaotic multi-stakeholder workflows into automated pipelines. But their full-stack, outcome-focused approach is what makes them inevitable winners.
+AI-enabled Operating System
+While most companies sell software and leave execution to customers, Euclid takes end-to-end responsibility for project outcomes. They don't just provide tools for compliance tracking—they deliver compliant projects. They don't offer document management—they manage the entire transaction from financing through completion. Customers pay for guaranteed results, not software licenses.
+This outcome-based model creates unprecedented alignment. Euclid's success depends entirely on project success, and so their AI gets trained on what actually works, not what theoretically should work. The numbers prove this approach, growing exponentially over the last three years.
+Founder-Market Inevitability
+Jacob, Brian, and Ryan didn't just study this market—they built Goldman Sachs' renewable investing business from $0 to $3B in deployed projects. They lived through the operational chaos that kills deals and know exactly which workflows matter most. This isn't product-market fit—it's founder-market inevitability.
+The Complete Solution Advantage
+Euclid enters at the highest-stakes phase: project financing. But rather than stopping at transaction management, they become the operational backbone for everything that follows. Every successful project feeds their platform with proprietary data about what works in practice—pricing patterns, regulatory requirements, risk factors—creating intelligence that unlocks new opportunities and better outcomes.
+Since its founding, Euclid has onboarded more than 12 gigawatts of solar and storage capacity, has supported over $10 billion in renewable energy investment, and is already embedded in more than 1,000 distributed generation (DG) and utility-scale projects.
+Market Transformation Creates Massive Opportunity
+Recent regulatory changes make AI-native platforms even more critical. Trump's "Big Beautiful Bill" creates new compliance requirements—supply chain audits, six-year data retention mandates, foreign component restrictions—with severe penalties for errors. Manual processes can't handle these requirements at scale.
+What makes Euclid compelling is how they've transformed renewable project management where customers actively prefer paying them to handle critical workflows rather than just accessing tools. Their AI-powered platform leverages proprietary project data to deliver outcomes competitors can't match, establishing them as essential infrastructure for the industry's transition to abundant energy.
+The AI Services Thesis
+Taking a step back, this represents our AI services thesis:
+- Services are the wedge into the high-touch, slow-change vertical
+- Vertical-specific software enables those services to be delivered more efficiently
+- AI supercharges the software, unlocking high margin and fast scale
+- The solution is delivered via superior outcomes and product workflows (not chatbots)
+- Proprietary customer and vertical data creates an AI moat of scalable expertise
+In this market specifically, the customer buying behavior prefers full-service over pure software; and customers actively want to pay more for Euclid to handle the work rather than just access the tools.
+This model effectively flips the typical tech-enabled services model—instead of using services to land software deals, they're using software to make services more efficient and sticky.
+The Meta-Opportunity
+The renewable energy industry faces a choice between AI-native platforms or administrative collapse. While AI companies race to build breakthrough models, they're all bottlenecked by the same constraint: getting critical electricity infrastructure projects from signed contracts to operational reality.
+Companies like Euclid aren't just enabling clean energy—they're enabling AI's future. The window for AI-native platforms in critical infrastructure is wide open now, but it won't stay that way. The winners will be those who move first, build data moats fastest, and lock in operational workflows before the market catches up.
+We are thrilled to have led Euclid Power’s Series A and to support them in delivering the infrastructure that powers the future of AI.

@@ -1,0 +1,7 @@
+synthesizing this w/ my other tweet about durable execution - the fast differential runner is not a complex coordinator written out in code, the core machinery is a database, and an agent that's producing individual runs (which themselves may be agentic runs or not)
+
+the "outer" agent loop is then responsible for churning through the data, and find the diffs there - this shouldnt require frontier intelligence if you've done the work to produce good data from the individual runs
+
+so because the meat of the work happens in the inner loops, the outer loop can be a cheaper model, while also relieving you from the debt of having to write an epic multithreaded/multi-box orchestrator [the most important devtool right now is the fast differential fuzzer/runner
+
+whatever lets you run 2+ implementations and ensure that they always reach the same outcome & inspect their intermediate states lets you iterate at turbo speed fearlessly whether it is a refactor, a feature or an optimization]

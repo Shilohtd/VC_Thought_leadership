@@ -1,0 +1,14 @@
+What is "loop engineering"?
+
+From prompt engineering → context engineering → harness engineering → loop engineering, it seems like every few weeks there's a new term du jour
+
+@whoisnnamdi breaks down what all of these mean and how they stack together
+
+→ prompt engineering: the first words a model hears
+→ context engineering: everything else it sees, and when it sees it
+→ harness engineering: the body around the brain (tools, files, memory)
+→ loop engineering: how to get the agent working for hours without you
+
+If you're curious about agents and the infrastructure that supports them, Nnamdi consistently shares a lot of his research and thinking on this space @whoisnnamdi @lightspeedvp
+
+"long live prompt engineering"

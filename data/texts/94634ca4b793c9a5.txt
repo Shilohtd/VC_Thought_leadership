@@ -1,0 +1,3 @@
+I'm excited by the deluge of new benchmarks for RSI; but I'd also like to see things more focused on user experience. How do we measure if agents are getting better at addressing user needs/if alignment with user intentions is improving? https://t.co/vgqbomGVX7 [Introducing DeepRSI, a new industry standard for measuring recursive self-improvement.
+
+On preexisting benchmarks, tasks are contributor-based and short-horizon (~12 hrs). In DeepRSI, we push agents to work 48 hours on ML tasks actually derived from ongoing proprietary research.]
