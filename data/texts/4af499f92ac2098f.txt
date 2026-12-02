@@ -1,0 +1,4 @@
+Yikes.
+
+[Reposted from josh-ross1]
+Hope everyone had a happy Thanksgiving 🦃 🦃 🦃 !! I was catching up on emails and saw this one! Feels like 1Password really buried the lead. The line that seems most consequential to me doesn't come until the 3rd section: "the attacker also copied source code from private repositories and gained access to our CI/CD system." We'll have to wait for more news to get the full story; however, even if 1Password rotates all of their keys, if there are any additional unpatched vulnerabilities in 1Password's own software, the attacker now has a much better chance of exploiting them. In my opinion, attacks like this are going to drive companies to trust third parties less and less and run more systems fully on-prem. It's a big part of why we built Ironloop the way we did. https://lnkd.in/g8j_9C8Y

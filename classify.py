@@ -121,7 +121,7 @@ for _n, _fs in PEOPLE.items():
 def main():
     tier = {m["firm"]: ("Top 25%" if m.get("top25") == "Y" else "Other") for m in members()}
     raw = []
-    for f in ("firm_items", "person_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items", "linkedin_items"):
+    for f in ("firm_items", "person_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items", "linkedin_items", "linkedin_people_items"):
         raw += load_jsonl(os.path.join(RAW, f + ".jsonl"))
     reviews = {r["id"]: r for r in load_jsonl(os.path.join(DATA, "reviews.jsonl"))}
     pk_path = os.path.join(RAW, "pickup.json")
@@ -177,7 +177,7 @@ def main():
             kind = r.get("subtype", "Policy record")
             voice = "Member"
         elif r["channel"] == "linkedin":
-            kind, voice = ("LinkedIn repost" if r.get("subtype") == "repost" else "LinkedIn post"), "Member"
+            kind, voice = ("LinkedIn repost" if "repost" in (r.get("subtype") or "") else "LinkedIn post"), "Member"
             if kind == "LinkedIn post" and (PORTFOLIO.search(text[:300]) or NEWSY.search(text[:200]) or XPROMO.search(text[:400])):
                 kind = "Firm or portfolio news"
         elif r["channel"] == "x":
