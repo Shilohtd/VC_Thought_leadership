@@ -38,6 +38,32 @@ PORTFOLIO = re.compile(r"^(partnering with|our (investment|partnership) in|inves
 FIRMNEWS = re.compile(r"\b(fund [ivx\d]+|new fund|closes? .{0,30}fund|final close|promot(es|ed|ion)|joins? (as|the firm)|names? .{0,30}(partner|managing director)|hires?|appoint(s|ed))\b", re.I)
 NEWSY = re.compile(r"\b(acquires?|acquired|acquisition of|announces?|announcing|announced|selects|pricing of|secures?|invests? in|behind the investment|awards?|recogni[sz]es|recogni[sz]ed|named to|appoints?|launch(es|ed)?|plans \$|grants?|raises|closes|expands|partners with|completes|initial public offering|listed on|update:|monthly update|newsletter:|press release|welcomes|congratulat)", re.I)
 XPROMO = re.compile(r"\b(join us|register (now|here|today)|sign up|tickets?|RSVP|we'?re hiring|now hiring|job opening|apply (now|here|today)|tune in|live (now|today|at)|today at \d|this week at|see you (at|in)|come (by|say hi)|booth|panel(ist)?s? (today|tomorrow|at)|day \d of|new episode|listen (now|here)|out now|link in|congrat(s|ulations)|welcome (to|our)|thrilled to (welcome|announce|share)|excited to (welcome|announce|share)|proud to (welcome|announce|back|partner)|announcing|just announced|raised \$|raises \$|series [a-f]\b|seed round|led (the|their|its)|leading (the|their|its) (round|seed|series))", re.I)
+# LinkedIn: firm pages are mostly promotion. A post is thought leadership only if the firm's or person's own words
+# run to 50+ words and it is not an event plug, hiring post, deal or people announcement, award, or pointer to a link.
+LIPROMO = re.compile(r"\b(will (speak|be speaking|join|be joining|moderate|present|host)|speaking at|sat down with|joined .{0,40}(podcast|panel|stage|show)|"
+                     r"(tonight|tomorrow|next (week|month|monday|tuesday|wednesday|thursday|friday)|this (morning|evening|thursday|friday|week))[,:]? .{0,20}(join|we|our)|"
+                     r"happy hour|webinar|fireside|save the date|(annual|investor|ceo|founder|portfolio) (summit|day|meeting|conference|retreat|dinner)|"
+                     r"applications? (are |is )?(open|close|due)|apply by|open roles?|is hiring|are hiring|hiring (a|an|for)|job board|talent network|"
+                     r"(delighted|pleased|happy|thrilled|excited|proud|honored|grateful|humbled) to|great to (see|host|be|have|join)|what a (week|night|day|year)|"
+                     r"leaving .{0,30}(energized|inspired)|thank you to|thanks to (everyone|all)|shout ?out|kudos|well deserved|"
+                     r"portfolio (profile|spotlight|news|company)|in this edition|(report|list|issue|episode|video|recap) is (now )?(live|out|available|here)|"
+                     r"is live\b|now available|read (more|the full|it here)|learn more|check (it )?out|full (story|piece|post|article|episode|interview) (here|below|in)|link (below|in)|"
+                     r"named (to|a|one of)|recogni[sz]ed (as|by|on)|ranked|award|"
+                     r"(joins|joined|joining) (us|the (firm|team|board))|promot(ed|ion)|new (partner|principal|hire)|"
+                     r"(invest(ed|ing|ment) in|backing|backed|led|co-led|leading) .{0,60}(round|seed|series|financing)|\$\d[\d.,]* ?(m|mm|b|bn|million|billion)\b.{0,40}(round|raise|funding|financing|series|seed)|"
+                     r"looking for (a|an) .{0,40}(to join|investor|associate|analyst|principal|partner)|join our team|we'?ve moved|"
+                     r"(history|heritage|pride|awareness) month|a time to (recognize|celebrate|honor)|co-?host(ed|ing)?|we (recently |just )?hosted|"
+                     r"had (the|a) (best|great|wonderful|fantastic) time|our latest (digest|newsletter|roundup)|monthly (digest|newsletter|roundup)|"
+                     r"ipo|acquir(ed|es|ing)|acquisition|fda (approval|clearance)|phase [123i]+\b|first patient)", re.I)
+LIJUNK = re.compile(r"https?://\S+|#\w+|[^\w\s.,;:!?'\"“”’%$()\-/&]", re.U)
+
+
+def li_words(text):
+    """The poster's own words: nothing after a repost marker, no links, hashtags or emoji."""
+    own = text.split("[Reposted from")[0]
+    return LIJUNK.sub(" ", own).split()
+
+
 OPED = re.compile(r"^(opinion|op-ed|commentary|guest (column|essay|post)|column|perspective|viewpoint)\b|\b(op-ed|opinion)\s*[|:]", re.I)
 OPED_URL = re.compile(r"/(opinion|opinions|commentary|op-?ed|perspectives?|contributors?|guest-column|views)/", re.I)
 QUOTEY = re.compile(r"\b(says|said|warns?|argues?|thinks|believes|predicts?|calls for|urges?|on why|explains|talks|interview|Q&A|podcast|told|according to|sees|bets?|wants|slams|criticizes|praises|defends|pushes)\b", re.I)
@@ -178,8 +204,11 @@ def main():
             voice = "Member"
         elif r["channel"] == "linkedin":
             kind, voice = ("LinkedIn repost" if "repost" in (r.get("subtype") or "") else "LinkedIn post"), "Member"
-            if kind == "LinkedIn post" and (PORTFOLIO.search(text[:300]) or NEWSY.search(text[:200]) or XPROMO.search(text[:400])):
+            own = text.split("[Reposted from")[0]
+            if kind == "LinkedIn post" and (len(li_words(text)) < 50 or PORTFOLIO.search(own[:300]) or NEWSY.search(own[:200])
+                                            or XPROMO.search(own[:600]) or LIPROMO.search(own[:600])):
                 kind = "Firm or portfolio news"
+            title = " ".join(LIJUNK.sub(" ", title).split()) or title
         elif r["channel"] == "x":
             voice = "Member"
             kind = "Firm or portfolio news" if (PORTFOLIO.search(text[:300]) or NEWSY.search(text[:200]) or XPROMO.search(text[:400])) else \
