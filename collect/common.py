@@ -111,9 +111,16 @@ def meta_date(h, url=None):
     return None
 
 
+def skipped():
+    """Members left out of the tracker (config/skip_firms.csv): no site or LinkedIn page to anchor them, name collides with others."""
+    p = os.path.join(ROOT, "config", "skip_firms.csv")
+    return {r["firm"] for r in csv.DictReader(open(p, newline=""))} if os.path.exists(p) else set()
+
+
 def members():
+    skip = skipped()
     with open(os.path.join(DATA, "members.csv"), newline="") as f:
-        return list(csv.DictReader(f))
+        return [r for r in csv.DictReader(f) if r["firm"] not in skip]
 
 
 def load_jsonl(path):

@@ -10,7 +10,7 @@ Usage: python3 classify.py
 import json, math, os, re, sys
 from collections import Counter, defaultdict
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "collect"))
-from common import DATA, RAW, load_jsonl, members, write_jsonl
+from common import DATA, RAW, load_jsonl, members, write_jsonl, skipped
 
 POS = json.load(open(os.path.join(os.path.dirname(__file__), "config", "nvca_positions.json")))
 ISSUES = [(i, [re.compile(p, re.I) for p in i["patterns"]]) for i in POS["issues"]]
@@ -149,6 +149,8 @@ def main():
     raw = []
     for f in ("firm_items", "person_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items", "linkedin_items", "linkedin_people_items"):
         raw += load_jsonl(os.path.join(RAW, f + ".jsonl"))
+    skip = skipped()
+    raw = [r for r in raw if r.get("firm") not in skip]
     reviews = {r["id"]: r for r in load_jsonl(os.path.join(DATA, "reviews.jsonl"))}
     pk_path = os.path.join(RAW, "pickup.json")
     pickups = json.load(open(pk_path)) if os.path.exists(pk_path) else {}
