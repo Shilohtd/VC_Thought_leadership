@@ -255,3 +255,8 @@
 {"id": "f250224c7db708ef", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
 {"id": "f4318c1659190095", "stance": {"immigration": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
 {"id": "c695b44db16a5929", "stance": {"ipo": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "e8aa0291500d438b", "stance": {"patents": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "0ebcd79743a63068", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "8b4468338de30bf7", "stance": {"immigration": "supports NVCA"}, "market_call": null, "reviewed": "2026-12-02", "summary": "Lux promotes an op-ed by Josh Wolfe and NYU's Deepak Hegde urging immigration reform and criticizing DHS's new time cap on F-1 student visas."}
+{"id": "bc35be638b4c8b52", "stance": {"fda_cms": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
+{"id": "44bc44cc295bb7a5", "stance": {"ai_preempt": "neutral"}, "market_call": null, "reviewed": "2026-12-02"}
