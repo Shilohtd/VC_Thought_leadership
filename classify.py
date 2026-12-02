@@ -120,7 +120,7 @@ for _n, _fs in PEOPLE.items():
 def main():
     tier = {m["firm"]: ("Top 25%" if m.get("top25") == "Y" else "Other") for m in members()}
     raw = []
-    for f in ("firm_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items"):
+    for f in ("firm_items", "press_items", "podcast_items", "policy_items", "policy_federal_regs_items", "policy_federal_hearings_items", "x_items", "linkedin_items"):
         raw += load_jsonl(os.path.join(RAW, f + ".jsonl"))
     reviews = {r["id"]: r for r in load_jsonl(os.path.join(DATA, "reviews.jsonl"))}
     pk_path = os.path.join(RAW, "pickup.json")
@@ -177,6 +177,8 @@ def main():
             voice = "Member"
         elif r["channel"] == "x":
             kind, voice = "Post on X", "Member"
+        elif r["channel"] == "linkedin":
+            kind, voice = ("LinkedIn repost" if r.get("subtype") == "repost" else "LinkedIn post"), "Member"
         else:
             pv = person_voice(title, r["firms"], PEOPLE)
             fdom = {m["firm"]: m["domain"].split("/")[0].replace("www.", "") for m in members()}

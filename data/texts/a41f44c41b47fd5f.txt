@@ -1,0 +1,4 @@
+Felicis’ Post
+
+[Reposted from aydins]
+Faster chips are only half of the inference story. The other half is software that gets every bit of performance out of them. That's what Luminal is building. Instead of interpreting models at runtime, Luminal compiles them ahead of time into native code for whatever hardware they run on, from GPUs to custom chips. When we led Luminal's seed last year, we believed Joe Fioti , Jake Stevens, and Matthew Gunton could turn a hard compiler problem into a real business. Since then they've grown incredibly fast with virtually no marketing. Today Luminal announced its Series A !! Congratulations to Joe, Jake, Matthew and the entire Luminal team. We at Felicis are true believers and excited to back you again in this round !! 🧡🚀 Read more in Axios : felicis.link/ewdrShg And why we invested: felicis.link/faDjo90

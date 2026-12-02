@@ -1,0 +1,4 @@
+Congrats to Igor Zalutski and the Digger team on the launch! Introducing @Computer, high-performance cloud workspaces for coding agents built on Digger’s infrastructure. https://lnkd.in/ekRuW5pz
+
+[Reposted from izalutski]
+We have collectively somehow reconciled to the fact that cloud coding agents are supposed to be slow. Today we’re launching one that, well, isn’t. Introducing ＠computer by opencomputer.dev . Claude Code and Codex in the cloud, as fast as your local machine. Sometimes even faster! Slow cloud agents which are status quo today, turn into “background agents”. You send a task and go do something else. That’s fine for work you don’t care about but we’ve found that its terrible for work you do. So after building it atop our infra and using it as our daily driver, we are launching the public beta today. Try it from Slack with your existing Claude/Codex subscription. Write-up, methodology and benchmark repo: https://lnkd.in/eYQ_gh_P

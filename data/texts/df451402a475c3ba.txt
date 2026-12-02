@@ -1,0 +1,4 @@
+Exciting to see Recursive launch Flint, its first model built with the Eureka Machine. Proud to have co-led Recursive’s $650M round alongside GV and to support Richard Socher and the team as they push the frontier of AI research.
+
+[Reposted from richardsocher]
+Introducing Flint, Recursive 's first model: a fast local coding model built with our automated research system, the Eureka Machine. • Best-in-class fast local coding • Up to 2x faster than comparable models: 125+ tokens/sec on a MacBook Pro, 150+ on RTX Spark • Built from scratch in under 4 months Private, unmetered intelligence on your own machine. Open weights available now on Hugging Face , run it locally on your favorite framework. Links below.

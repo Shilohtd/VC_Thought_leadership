@@ -23,6 +23,7 @@ Window: from the previous run's end date (newest `built` in site/meta.json) to t
 - data/corpus.jsonl: merged, categorized items (classify.py). data/reviews.jsonl: stance and market-call judgments (step 5). data/review_queue.jsonl: items still needing one.
 - config/nvca_positions.json: NVCA's positions by issue (from nvca.org issue pages) with matching patterns, plus market-call patterns. config/aliases.csv, exclude.csv, corporate.csv (corporate parents: keep only venture-arm items), press_queries.csv (search phrases for ambiguous names), policy_names.csv (exact organization names required before a comment or testimony counts for an ambiguous name): name handling. Every new namesake you find goes into one of these.
 - x_intake/: CSVs of posts on X gathered outside the pipeline (collect/x_import.py documents the columns).
+- config/linkedin_pages.csv: each top-25% member's LinkedIn company page (firm, linkedin_url, note), taken from the firm's own site and checked on LinkedIn. data/raw/linkedin_items.jsonl: their posts and reposts (collect/linkedin.py).
 - site/: index.html (the page), items.json and meta.json (built by build_site.py).
 
 ## Steps
@@ -35,6 +36,7 @@ Window: from the previous run's end date (newest `built` in site/meta.json) to t
    - `python3 collect/policy.py START END --sec-only` (SEC comment files)
    - with DATA_GOV_KEY set: `python3 collect/policy.py START END --federal-only regs` and `... --federal-only hearings` (regulations.gov comments; congressional witnesses for the current Congress, 119th through 2026: change the Congress number in hearings() in January 2027)
    - `python3 collect/x_import.py` (if x_intake/ has new files)
+   - with BRIGHTDATA_API_KEY set: `python3 collect/linkedin.py --per-page 30` (firm company pages in config/linkedin_pages.csv, through Bright Data's posts scraper; takes about 20 minutes; billed per post returned, free up to 5,000 a month, so pages x per-page must stay under that)
    Press takes about 20 minutes per month of window; run collectors in parallel.
 4. `python3 classify.py`, then `python3 collect/pickup.py`, then `python3 classify.py` again.
 5. Review. Open data/review_queue.jsonl. For each item (members' own words touching an NVCA issue), read the source (data/texts/<id>.txt, or the URL) and append one line to data/reviews.jsonl:
@@ -48,7 +50,8 @@ Window: from the previous run's end date (newest `built` in site/meta.json) to t
 8. Message Shiloh: count of new items; then, briefly, new breaks with NVCA positions, new support, notable market calls, the most-cited pieces, and policy statements (comment letters, testimony); then the page link. No em dashes.
 
 ## Known gaps
-- LinkedIn and X need a login: X comes in only through x_intake/ (Grok instructions to follow).
+- X needs a login: X comes in only through x_intake/ (Grok instructions to follow).
+- LinkedIn: firm company pages only, top-25% members, the 30 most recent posts per page each run (started 2026-12-02). The busiest pages (a16z, TechStars, Lightspeed, Menlo, Bessemer, 500 Global) post more than 30 a month, so a monthly run misses some of theirs. No partner profiles yet. No page found for Citi Ventures, NewView Capital or Novartis Venture Fund; Amazon, Fidelity, Lockheed Martin and NVIDIA have only the parent's page and are left out; ARCH, JJDC, Threshold and Versant pages show no public activity; CapitalG returned nothing.
 - YouTube video pages require sign-in from cloud servers: only each firm channel's latest ~15 videos are dated, from its RSS feed. Most firm video is also on their podcast feeds.
 - Podcast transcripts only where the feed publishes one; otherwise the episode description.
 - Press: Google News returns headlines and outlets, not article text, so press quotes are found from headlines naming a member's person as the speaker. Coverage that quotes a partner only in the body is filed as coverage of the firm.
