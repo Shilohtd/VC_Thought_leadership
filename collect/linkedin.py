@@ -4,11 +4,12 @@ LinkedIn needs a login, so the other collectors can't reach it. Bright Data's Sc
 public company feed and returns one record per post (dataset gd_lyy3tktm25m4avu764, discover by company URL).
 Records are billed per post; the free tier covers 5,000 a month, so keep pages x PER_PAGE under that.
 
-Pages come from config/linkedin_pages.csv (firm, linkedin_url, note). Rows with no linkedin_url are skipped.
-`firm` must match a name in data/members.csv.
+Pages come from config/linkedin_pages.csv (firm, linkedin_url, note, per_page). Rows with no linkedin_url are skipped.
+`firm` must match a name in data/members.csv. per_page, when filled, replaces --per-page for that firm: use it
+for pages that post more than 30 times a month.
 
 Usage:
-    BRIGHTDATA_API_KEY=... python3 collect/linkedin.py [--per-page 30] [--only "<firm>"]
+    BRIGHTDATA_API_KEY=... python3 collect/linkedin.py [--per-page 30] [--only "<firm>" ...]
     python3 collect/linkedin.py --from-file snapshot.json     (a snapshot already downloaded as JSON)
 
 Writes data/raw/linkedin_items.jsonl (merged with what is already there, keyed by post) and data/texts/<id>.txt,
@@ -23,6 +24,7 @@ DATASET = "gd_lyy3tktm25m4avu764"
 TEXTS = os.path.join(DATA, "texts")
 OUT = os.path.join(RAW, "linkedin_items.jsonl")
 PAGES = os.path.join(ROOT, "config", "linkedin_pages.csv")
+CAPS = {}  # page url -> its own per_page
 
 
 def pages(only=None):
@@ -30,12 +32,14 @@ def pages(only=None):
     out = {}
     for r in csv.DictReader(open(PAGES, newline="", encoding="utf-8-sig")):
         u = (r.get("linkedin_url") or "").strip().rstrip("/")
-        if not u or (only and r["firm"] != only):
+        if not u or (only and r["firm"] not in only):
             continue
         if r["firm"] not in names:
             print("  not a member name, skipped:", r["firm"])
             continue
         out[u.lower()] = r["firm"]
+        if (r.get("per_page") or "").strip().isdigit():
+            CAPS[u.lower()] = int(r["per_page"])
     return out
 
 
@@ -68,7 +72,7 @@ def fetch(urls, key, per_page):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-page", type=int, default=30)
-    ap.add_argument("--only")
+    ap.add_argument("--only", action="append")
     ap.add_argument("--from-file")
     a = ap.parse_args()
     pg = pages(a.only)
@@ -78,7 +82,13 @@ def main():
         key = os.environ.get("BRIGHTDATA_API_KEY")
         if not key:
             sys.exit("set BRIGHTDATA_API_KEY")
-        recs = fetch(sorted(pg), key, a.per_page)
+        groups = {}
+        for u in sorted(pg):
+            groups.setdefault(CAPS.get(u, a.per_page), []).append(u)
+        print("at most", sum(c * len(us) for c, us in groups.items()), "records")
+        recs = []
+        for cap, us in sorted(groups.items()):
+            recs += fetch(us, key, cap)
 
     rows = {r["id"]: r for r in load_jsonl(OUT)}
     new, dead, seen_firms = 0, [], set()
