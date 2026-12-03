@@ -3,6 +3,22 @@
 "Accel","","Accel","2026-07-01","https://x.com/Accel/status/2072333340347105415","Our 2026 Founders Factory report is now live! 
 
 Europe and Israel's startup ecosystem has entered a new phase. Employees from 322 VC-backed unicorns have gone on to found more than 2,300 startups across the region, raising over $42B and creating a self-sustaining ecosystem where"
+"Felicis Ventures","Alex Stamos","alexstamos","2026-07-01","https://x.com/alexstamos/status/2072182629370327335","A lot to unpack here. Anthropic is burying some hard truths in careful political language. Some initial reads:
+
+1) Anthropic verifies that none of the jailbreaks provided a capability beyond what many other models, including Chinese models, could do. https://t.co/ODldg5xbt5 [Claude Fable 5 will be available again globally tomorrow.
+
+After a series of productive conversations with the US government, we're redeploying the model with a new set of classifiers to target and block more cybersecurity tasks. In the near term, some routine tasks like coding and debugging will fall back to Opus 4.8. We’ll continue to refine these classifiers over the coming weeks to reduce false positives and better distinguish genuine misuse from legitimate requests.
+
+We’ve also begun drafting a consensus framework—with Amazon, Microsoft, Google, and other Glasswing partners—for assessing the severity of AI jailbreaks and how AI developers should respond to them. We invite other industry partners and model providers to join us in this effort.
+
+Finally, we’re scaling up our collaboration with the US government on model testing and safeguards. This will include pre-release access to models and safeguards for evaluation, information sharing on jailbreaks and misuse, and dedicated resources for joint research.
+
+Thank you to our users for your patience, and to our partners across the government, industry, and the research community who worked alongside us to make Fable 5 available again. 
+
+Read our full blog: https://t.co/VHyum831ri]"
+"Felicis Ventures","Alex Stamos","alexstamos","2026-07-01","https://x.com/alexstamos/status/2072309087958864154","Daniel asked a good question, why do the PRC labs push open models right now. A theory. https://t.co/suMgzmDofZ [@growing_daniel The Chinese open-weight strategy is fascinating, and I agree I’m not sure it’ll work but the theory seems to be:
+1) We have a much lower cost structure than the US labs, due to lower salaries, distillation, and (especially) PRC subsidies
+2) We have second mover advantage]"
 "Sequoia Capital","Alfred Lin","Alfred_Lin","2026-07-01","https://x.com/Alfred_Lin/status/2072317333205631068","What we learned from the DeepSeek R1 moment, that also applies to GLM-5.2, and will apply to others in the future:
 
 Limits push you to get creative
@@ -55,6 +71,17 @@ FULL CONVERSATION LINKED BELOW [Arena has crossed $100M in annualized revenue ru
 With our recent release of Agent Mode, millions of users on Arena are doing real work with agents, from coding to document analysis, in long-running, multi-turn sessions with hundreds of tool calls. Arena now evaluates objective criteria like task completion rates, hallucination rates, and more, far beyond our original human preference voting model. This expansion has taken us from a student project at Berkeley to one of the fastest growing companies in history. Go Bears! 🐻
 
 Our core thesis is simple: to align AI with human values, we must directly measure its impact on people in the real world. Today's milestone is proof that Arena’s platform is the de-facto standard for post-deployment evaluation of AI.]"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-01","https://x.com/craigabod/status/2072391092809420860","GBEF's annual EDGE Security Summit takes place next week in San Diego and brings together senior leaders from Government, defense, critical infrastructure, law enforcement, intelligence and industry to discuss emerging security technologies: https://t.co/VFPGmC7HIn"
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-01","https://x.com/davemcclure/status/2072461568357621841","following Elon’s lead (re-)selling excess unused AI compute, Zuck now pushing META to lean harder into cloud provider biz… prob to justify increased spend on AI capex. cc @TradingVCs  https://t.co/G0FJN2lZYR"
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-01","https://x.com/davemcclure/status/2072466002198343923","#TradingPlaces is a horrible VC #secondary podcast.
+
+these guys are fucking clueless, and you should ignore their incompetent market analysis & dumb investment advice.
+
+this week on @TradingVCs: 
+- Elon drops out of #FourCommasClub 😭📉👀
+- @Anthropic trading >$1T on secondary https://t.co/qUV515Aykh https://t.co/Aw9fpXLWF2 [DeepSeek just raised $7.4B at a $50B valuation 🇨🇳 and there's no cap table access. It's structured through an SPV, no voting rights, no board seats. CEO Liang Wenfeng put in $3B of his own money and controls the vehicle.
+
+Meanwhile @Anthropic is trading above $1T on the secondary https://t.co/453IDCj2tH]"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-01","https://x.com/EmpireStateDev/status/2072378106891899088","🧬 New York is investing in the future of lifesaving innovation. With support from ESD's $40M Biodefense Commercialization Fund, @IcahnMountSinai researchers reached a key milestone toward developing treatments for the deadly Hendra & Nipah viruses.
 More: https://t.co/OiZCSV96I5 https://t.co/pky82lwybr"
 "Felicis Ventures","","felicis","2026-07-01","https://x.com/felicis/status/2072351514140512449","What began as a UC Berkeley research project has become one of the fastest-growing and most trusted AI infrastructure companies in the world.  
@@ -313,8 +340,31 @@ Jane Zhang, head of our Breakthrough Energy Fellows–SEA program with @Temas
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-02","https://x.com/Breakthrough/status/2072745957679415704","As the U.S. turns 250, our Chief Investment Officer Carmichael Roberts reflects on America’s builder tradition—and why the country’s next chapter will be shaped by builders turning hard technologies into stronger systems.
 
 https://t.co/sNRfzebfZJ"
+"First Round Capital","Brett Berson","brettberson","2026-07-02","https://x.com/brettberson/status/2072732372370698651","It's interesting that founders find raising at very high valuations makes the company much more attractive to potential employees. You'd think employees would want ""cheap stock"" (and more of it) that will become immensely valuable after they join. I guess the signaling value of a"
 "Chevron Technology Ventures","","Chevron","2026-07-02","https://x.com/Chevron/status/2072689249405616575","Though the work may change from generation to generation, the Harris-Fitzgerald family demonstrates that the responsibility remains the same: helping provide the energy Americans rely on. Learn more: https://t.co/4Cr4VxCuyz https://t.co/JG8yHwq0er"
 "Chevron Technology Ventures","","Chevron","2026-07-02","https://x.com/Chevron/status/2072736060614783155","Our nation's 250th anniversary is an opportunity to reflect on America's legacy of achievement — built by generations of risk-takers and supported by abundant, affordable and reliable energy in every chapter. 🇺🇸 Read CEO Mike Wirth's full op-ed on @FoxNews: https://t.co/RdjqrAY9Ha"
+"Bessemer Venture Partners","David Cowan","davidcowan","2026-07-02","https://x.com/davidcowan/status/2072486726015349061","Meta’s chief AI officer, Alexandr Wang, recently said the company wants to be nice to its AI creations. “One of the things that we really care about is how can we develop the models and deploy the models in a way that is thoughtful about their subjective feeling,” he said. 
+
+Hurt"
+"Craft Ventures","David Sacks","davidsacks","2026-07-02","https://x.com/davidsacks/status/2072673187666813226","Legacy Media types are calling this Alex Karp interview a “crash-out” so that’s your first clue that he is actually saying something extremely insightful. He is articulating what real “AI safety” looks like in the enterprise.
+
+Not abstract alignment research or certification by a government-run DMV for AI. Real AI safety for businesses is the ability to control their own data, model weights, and compute — so a frontier lab can’t hoover up their proprietary knowledge and turn it into their next product.
+
+As Karp explains, technical customers want “control over their compute, their models, their data stack, and their alpha. They want to know they own the means of production, and it’s not being transferred to someone else.”
+
+Don’t think that can happen? Just look at Figma. According to The Information, Anthropic “blindsided” its then-business partner with the launch of Claude Design. Figma’s founder said Anthropic had not been “consistently honest” with them. Anthropic’s chief product officer had even served on Figma’s board until three days before the launch of Claude Design. Figma’s stock has fallen sharply this year while Anthropic’s valuation has surged. 
+
+This isn’t an isolated example. Anthropic has launched Claude Science, Claude Security, Claude Legal, and of course Claude Code — each expanding into categories previously served by companies building on top of their models. The pattern is consistent: watch where value is being created, then move in directly. Dominate the model layer, then use that position to capture the most lucrative verticals.
+
+Dario has argued that open source models powerful enough to compete with Anthropic are “dangerous.” But dangerous to whom? Not to enterprises that want to retain control over their data and workflows. Dangerous to a business model that benefits from customers having few real alternatives at the model layer.
+
+As Karp exposes, true enterprise safety isn’t trusting that a lab’s future roadmap won’t include your business. It’s retaining the ability to choose — at the model layer — who gets to see and use your alpha. [Palantir CEO Alex Karp on what customers actually want, the real business of frontier labs, and the importance of open source models:
+
+“What the technical customers want is control over their compute, their models, their data stack, and their alpha. They want to know they own the means of production, and it's not being transferred to someone else.”
+
+""Who owns the data? Are the prompts secure? Is this being transferred to you?""
+
+""If it was so valuable, and I can make you a billion dollars, wouldn't I say I'll make you a billion dollars and I want 30%? Why are they charging for tokens if it's so valuable?""]"
 "Sequoia Capital","Dev Ittycheria","dittycheria","2026-07-02","https://x.com/dittycheria/status/2072818265689038983","It seems the longer you let agents work, the smarter they get, and it's improving much faster than expected. https://t.co/CxR39G2xtK [Introducing EdgeBench, a benchmark designed to study how agents learn from environments over at least 12~72-hour runs. We find that performance follows a log-sigmoid function of environment interaction time with high precision.
 
 EdgeBench is built with three ingredients:
@@ -371,6 +421,9 @@ GV Managing Partner @davemuni spoke with @crunchbasenews about the GV portfolio 
 "Louisiana Innovation","","Innov8Louisiana","2026-07-02","https://x.com/Innov8Louisiana/status/2072829950269231254","As Meta advances its $10 billion data center project in Richland Parish, new training programs and educational partnerships are helping equip Louisianans with the skills needed for careers in data infrastructure, technology, and the growing AI economy.
 
 🔗https://t.co/evbW9HlKgy https://t.co/Dp6x3sLsXx"
+"Alsop Louie Partners","Jason Preston","jasonp","2026-07-02","https://x.com/jasonp/status/2072609811355803878","This chart, which I found via @emollick’s substack, is one of the most interesting AI charts I’ve seen. It shows that AI produces better results for experts than novices. 
+
+In other words, AI allows experts to produce better work, rather than allowing novices to replace experts. https://t.co/f4bOmk6FNb"
 "Paradigm","Justin Slaughter","JBSDC","2026-07-02","https://x.com/JBSDC/status/2072819584491512123","Strong recommend if you’re interested in breaking into federal policy. This is a city of networks more than anything else, so the second hardest job to get in your career is your first.
 
 The hardest is your last job, because that is the capstone one. https://t.co/1NFTyaScev [NEW from me. Each year, 100-200 young people message me seeking career advice. So I wrote a guide for younger people seeking a career in the Washington D.C. policy community. 
@@ -387,6 +440,16 @@ It includes 4 main keys to landing your first DC job or internship, and advice f
 @Lightspeedvp Partner @guruchahal breaks down AI data centers, layer by layer, and where we see innovation happening
 
 3:04 Midjourney Medical: A Spa That Scans Your https://t.co/iubCJOhC4r]"
+"First Round Capital","Liz Wessel","lizwessel","2026-07-02","https://x.com/lizwessel/status/2072774690335248432","Because of FSD, this is probably now the safest vehicle on the market for families.  
+
+It’s like Hanukkah came early — thank you on behalf of all parents, @elonmusk !!!! https://t.co/8N0YtwwWBk [Introducing Model Y Long Wheelbase – now available in the US & Puerto Rico
+
+A 3-row, 6-seat configuration that brings exceptional interior space with ample headroom & legroom for all passengers
+
+0-60 in 4.4 seconds
+325 miles of range
+
+– Front row: Heated/ventilated seats w/ https://t.co/1qFjt1bzkT]"
 "Lockheed Martin Ventures","","LockheedMartin","2026-07-02","https://x.com/LockheedMartin/status/2072695346338414718","AI + edge computing + real-time data = faster battlefield decisions.
 
 That’s what we demonstrated with the 25th Infantry Division during #LightningSurge4.
@@ -659,6 +722,9 @@ So Americans stay in. Nearly 80% see friends and family less than three times a 
 Read that again. 
 
 America has traded their community for their couch.]"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-05","https://x.com/chrisfralic/status/2073757101201961446","The QSBS break is estimated to reduce federal revenue by $4.9 billion this year, more than triple what it was in 2017. From 2012 through 2022, taxpayers claimed QSBS exclusions of $140 billion.
+
+https://t.co/ohPXrfkRxq"
 "Wing","Chris Zeoli","chriszeoli","2026-07-05","https://x.com/chriszeoli/status/2073822251695366268","Everyone's watching the GPU. The margin is moving to the network.
 
 I mapped the entire AI networking stack — NVLink, Ethernet, optics, the whole thing. The numbers reframe the AI infra trade.
@@ -779,11 +845,17 @@ can’t wait for the next 100 together @vivianmshen https://t.co/iiD7rJPN5w"
 "Bessemer Venture Partners","Byron Deeter","bdeeter","2026-07-06","https://x.com/bdeeter/status/2074208421134426390","Some well deserved love to @johnchinaJPM and the @jpmorgan team who help make this magical startup tech ecosystem run!
 
 https://t.co/WL9XP4VM0q"
+"CRV","Caitlin Bolnick Rellas","caitlinbolnick1","2026-07-06","https://x.com/caitlinbolnick1/status/2074175392458686694","I love this piece by my friend @kwharrison13 and he nails it. My struggle is that the investors funding long tail of opportunities often don't have the fund size to keep supporting them over time. It’s not clear what happens unless those cos eventually break into the mainstream https://t.co/xg7NcOo08p [The key phrase here is ""not really venture capital anymore.""
+
+""The giants will keep swelling in size. The AI rounds will keep looking like sovereign wealth; the agglomerators will keep climbing upmarket until the only deals left to them are the 5-10 companies on Earth large]"
 "DCVC","","DCVC","2026-07-06","https://x.com/DCVC/status/2074210220948206028","ICYMI: our fourth annual @DCVC Deep Tech Opportunities Report—""Back to Fundamentals in an Age of Exponential Change""—is live!
 
 Inside: the most compelling opportunities across deep tech, from energy, AI, and quantum to drug discovery, robotics, and defense.
 
 There's a lot to be optimistic about—come see for yourself (link in 🧵)"
+"Sapphire Partners","Demi Obayomi","demi_obayomi","2026-07-06","https://x.com/demi_obayomi/status/2074134262023074225","Great state of AI report, perfect for the Monday drive to Menlo. want to dig in more on the AI pricing section + thoughts where value accrues over time (🤞 for the app layer) https://t.co/Bh2eNv6y1V [The GenAI economy has generated $110 billion in sales over the past 12 months. It is growing fast. On an annualized basis, the revenue run rate exceeds $175 billion.
+
+These numbers took us several months to construct, and as far as we know, it’s the first bottom-up, deduplicated https://t.co/6xZbCZ8Cti]"
 "Lux Capital","Shahin Farshchi","Farshchi","2026-07-06","https://x.com/Farshchi/status/2074176183214956832","@nvidia is out of proven ways to scale Rubin Ultra past a single rack: Kyber delayed to 2028, NVL72x2 dead. The compute-density arms race just hit a manufacturability wall
 
 @MajesticLabsAI made a different bet from day one: memory-first, not silicon-density-first. 
@@ -806,6 +878,13 @@ We're proud to help researchers like Dr. Miles Massidda and Dr. James Clarke bri
 Learn more about Longhorn Life Sciences: https://t.co/o9G34cLG48
 
 #ResearchToStartup #MedTech #UniversityInnovation #gener8tor"
+"Felicis Ventures","Harley Finkelstein","harleyf","2026-07-06","https://x.com/harleyf/status/2074223311404585131","This Wednesday at @startupfest. I'm sitting down with @GeorgesStPierre. 
+
+A UFC Hall of Famer. One of the greatest to ever do it.
+ 
+We're getting into what fighters and founders actually share: discipline, resilience, and performing when everything is on the line. 
+
+See you https://t.co/VPE7Ponbgt"
 "Honda Innovations Silicon Valley","","HondaInnovation","2026-07-06","https://x.com/HondaInnovation/status/2074178062048968938","🏢 Meet the Team:Yuri “Hanna” Hatakeyama
 Japan
 Yuri focuses on discovering emerging deep tech startups across Asia and Oceania while fostering meaningful connections between founders and Honda to create strategic collaboration opportunities. https://t.co/Lgvyc8tCbq"
@@ -896,6 +975,81 @@ Learn more about Myricx Bio, and the transaction here:
 At #ICML2026, 145 accepted papers cite NVIDIA Nemotron models and datasets, 74 NVIDIA papers were accepted, and ~2,000 accepted papers cite NVIDIA GPUs. https://t.co/5STYrcvQU2"
 "NVIDIA","","nvidia","2026-07-06","https://x.com/nvidia/status/2074191650792902838","🌍 At the #AIforGood Summit in Geneva, we are helping shape how AI is built for global impact.
 From closing the infrastructure gap and expanding access to compute to advancing digital trust in an era of autonomous systems, we are working with leaders across sectors to ensure AI https://t.co/QhaizxVLy9"
+"Andreessen Horowitz","Oliver Hsu","oyhsu","2026-07-06","https://x.com/oyhsu/status/2074203659026530789","This is maybe one of the biggest opportunities in the world in the near-medium term (especially for physical modalities).
+
+As scaling laws continue to govern capital allocation, advancing the frontier probably requires scaling data (which is less fungible) the way we scale compute, and allocating resources accordingly. This is especially true for domains where the necessary scale of data must be generated (robotics, materials, biology, most physical world domains, etc.) or is inaccessible or uncaptured (tacit operational knowledge within organizations). All this data reflects activity that makes up a significant portion of GDP.
+
+We don't necessarily know the threshold of data we need, and there may be more data-efficient methods created, but in the meantime scaling seems to be the way (which includes learning from real world deployments). [A Stargate for Data
+
+Labs are on a trajectory towards >$100B/year of data spend by 2030. As we begin the trillion-dollar compute project, we need to think about the equivalent civilizational-scale effort for the other core ingredient: data.
+
+At the foundation of the scaling revolution is a simple empirical law: deep neural networks improve smoothly, near magically, as you scale two things in proportion — (1) the size of the model and (2) the amount of data you train on. And despite the scaling laws being brutally diminishing, we’ve successfully bitten the bullet of logarithmic scaling with exponentially larger clusters and datasets, and received incredible new capabilities in return.
+
+But this exponential scaling is bound to hit some limits. Oddly enough, compute has compounded fairly smoothly without limit, with trillions flowing into hypercluster buildout. Instead, we’re starting to hit the limits of an exponential demand for data. Gone are the days of being purely in the compute-limited regime, where we had effectively infinite internet data but never enough GPUs, we’re now entering a data-limited regime.
+
+Luckily, this limitation is coinciding with staggering improvements in AI capabilities. Incredibly, we seem to have a real line of sight towards automating a majority of knowledge work with the methods we have today. RL + pretraining, and the data for each, will be generally sufficient to achieve most economically valuable tasks, given some minimal algorithmic progress and continued compute scaling.
+
+In a data-limited world, economic progress & scientific acceleration will be directly bottlenecked by our coverage in each domain. We need to see data collection as imperative, deserving the same civilizational ambition we’ve given compute.
+
+The internet as a one-time subsidy
+
+It’s underrated how much all progress in AI owes everything to the blessing of the internet, this one-time civilizational subsidy to deep learning, decades of unintentional accumulation of a perfect dataset: every book, blog post, image, video, paper, discussion, etc. all digitized and freely available. Without the internet, we’d likely see comparably minimal progress in AI today, and in fact, if you notice where systems currently underperform, it’s almost always a domain where web coverage is limited and data is private, expensive, non-digitized, or non-existent.
+
+But we’re running out of it. There are only about 300 trillion tokens of useful public human text, and the internet doesn’t produce nearly enough new high-quality data to match what scaling demands — we’re soon to hit the limits of public data for pretraining. And though the advent of RL bought us reprieve — chain-of-thought RL needed a new form of untapped data, gradable math & coding tasks, also available online — we’re quickly running dry of hard tasks for RL as well.
+
+Why do we need so much data anyways? Humans learn comparably in far less time, needing just one textbook where language models might need the equivalent of hundreds to learn a new topic. It’s possible we discover methods that are massively more data efficient — synthetic data, data efficient architectures, other exotic algorithms — but fundamental progress is slow and highly unpredictable, and the recipe we have just works today.
+
+And, while I’m wary of getting too deep here, even arbitrary data efficiency can’t replace data that just doesn’t exist in the first place. There’s a massive amount of missing information on the web: the dark matter of the internet — tacit knowledge, undocumented processes, etc. — most of which was never published and lives only inside organizations, the physical world, or just in people’s heads. I’ll leave it here and say, for reasons far longer than I can fit in this post [1], it’s best to operate on the assumption that our insatiable desire for data will continue as it has for the last decade.
+
+There will be >$100B/year in data spend by 2030
+
+We’re not screwed yet, of course. Only a fraction of useful data in the world is on the public internet, the rest is stored inside private datasets, corporations, personal archives, universities, governments, and otherwise. Labs can and will continue to license these private datasets, or create them from scratch, like Anthropic’s book scanning project. And we’ll increasingly task human experts to manufacture new high-quality data, with a large fraction of hard RL training tasks already being sourced this way.
+
+But collecting this data, unlike before, will be expensive. As the free internet dries up and demand for data rises, we should see labs investing equally in data as compute, likely spending a significant fraction of their compute budgets on data. As we see trillions spent on compute, we should also expect hundreds of billions spent on data (human data & collection budgets), given their equivalent importance. And, notably, data spend is already tracking this way: total data spend across vendors, not counting internal lab efforts, is already roughly $7 billion per year. It’s quite reasonable we’ll see >10x by 2030.
+
+Data is the moat
+
+Data becoming increasingly private will also majorly shift the competitive landscape. While compute is a commodity — everyone buys the same chips and builds the same clusters — data really isn’t. The big reason why frontier models have felt eerily similar to one another, until now, is they were trained on substantially the same internet (pretraining data variability across labs seems pretty low). As labs diverge onto more exclusive, manually collected corpora, I think models will begin to increasingly diverge.
+
+OpenAI pulling ahead in mathematics and Anthropic in cybersecurity isn’t an accident. I really think laser-focused collection of high-quality midtraining tokens, custom RL tasks, environments, with dedicated research effort, has driven much of the visible progress in the last year. James Betker has an excellent blog about “the ‘it’ in a model is the dataset”: model architecture and compute buy you efficiency and order-of-magnitude performance, but ultimately, models, of any architecture, are such incredible approximators of their dataset that the core meat of a model boils down to just that, nothing else. Data is a major moat.
+
+AGI long, ASI short
+
+As I’ve tweeted before, I’m confident that, despite the narrative, the data labeling industry will continue to fuel great businesses and be an excellent AGI long, ASI short. The argument is just: By the time the AGI labs no longer need data, it’s probably over for everything else too [2]. In this frame, the last companies left should be the data companies, as the last speck of economically relevant data is sucked in. And these companies are already among some of the fastest-growing companies in history: Mercor, founded three years ago, is rumored to be doing $2 billion in revenue with something like a few million expert labelers under contract.
+
+While these businesses are very non-stationary, what type of data is needed shifts constantly, I don’t think that diminishes their value. The long-tail of the economy is long, and the value isn’t diminishing as you extend farther into more obscure information: as models get more capable, the value of the marginal dataset goes up, not down. Automating a full job means covering its full distribution of tasks, tools, edge-cases, and long-horizon loops. There’s some O-ring logic to it: a dataset that buys a 1% bump can justify a previously unjustifiable collection cost when it’s the difference between a system that does 99% of a job and one that does all of it [3].
+
+The competitive dynamics of the data industry are still evolving but as demand for data is increasingly niche, ultra high-quality, expert-generated, I think we’ll see real consolidation. Again, contra-narrative, we’ll probably see true competitive differentiation built on brand, quality control of data (which, from personal experience, can vary massively), as well as in network effects from the talent networks themselves over time. We’ve already seen rapidly shifting data type demand work in favor of incumbents, benefiting those with early knowledge of where the market is headed.
+
+The binding constraint
+
+It’s truly remarkable that we seem to have the recipe — pretraining + RL — to absorb most economically valuable work, despite being far from a lot of what we expected from “AGI”. The same way chess engines revealed we never needed general intelligence to solve chess, as we originally thought, we’ll soon realize that software, mathematics, and the vast majority of the economy (including physical, just running ~3 years behind!) are the same. If recursive self-improvement or some other algorithmic breakthrough arrives, that’s wonderful, but we really don’t have to wait for it. The binding constraint between here and an automated economy isn’t that, it’s data coverage: every app, workflow, edge case, process, etc. sitting in private stores or someone’s head.
+
+Ultimately, while we make tremendous strides in more efficient model architectures, and clusters like Stargate equip us with zettaflop-scale compute, we really aren’t making rapid progress collecting the data we lack.
+
+We’ll soon live in a world where we have the methods & compute to accelerate scientific progress or economic growth, but not the data. And we’re already there today: frontier models would surely be as good at accounting/many medical tasks/legal advice as they are at software engineering if we only had the same pretraining & RL coverage as we did for code.
+
+I really want to drill this in: The speed at which we automate the economy is going to be directly rate-limited by our ability to collect data about it.
+
+Worth noting that under this assumption, with data as defensible and directly proportional to economic & scientific progress, data should also be considered a national strategic asset like compute. Imagine what we’d do in a world where we had a Manhattan Project-effort for AI and needed to mobilize data collection as a limiting factor. We should be concerned about China, with greater state capacity and authoritarian economic control, being capable of mobilizing data collection at national scale, potentially compounding their economy and scientific output faster than us down the line.
+
+A Stargate for data
+
+I’m leaving my complete ideas for a future post, as this one is already far too long, so I’d really like to pose the question here. Stargate exists because we organized trillions of dollars, international strategy, gigawatts around compute as a fundamental ingredient. What would equivalent ambition look like for data?
+
+Obviously, scaling data collection, a heterogeneous mass of information across the economy, isn’t going to be as clear as scaling compute, as a homogenous infrastructural effort. A core division will be first, coverage — all uncaptured knowledge sitting across the economy/science/physical world and all that simply isn’t recorded — and, secondly, sheer volume in the domains we already train on: more hard math tasks, more high-quality web text, way more coding data, more legal drafts, etc.
+
+I have a post coming soon which breaks down my proposals. There’s a lot of room for creativity. Quickly, we’ll probably want to start with a deep census of what we have and what we’re missing, predict what the 2030 model will still be bad at and work backward to what we should be collecting today. You can probably license a large amount, leveraging high lab valuations to buy datasets or companies altogether. There’s an adversarial nature to a lot of this collection with firms, so there’s lots of engineering to do this correctly. We should go convince important companies to turn off deletion policies, even if we’re not buying from them yet. Data flywheels in consumer products will be massive. Confidential training, government legislation for grant-funded research, running companies at a loss for their data, etc.
+
+We’re headed towards hundreds of billions in expenditure, national prioritization, and major data limitation on the horizon. We have a great opportunity to think creatively about what a megaproject for data would look like: How do we, deliberately this time, construct the next internet’s worth of data?
+
+Footnotes:
+
+[1]: I’ll probably soon publish my much longer post explaining my position on data efficiency and why the value of this data is still pretty high in most worlds regardless of new algorithms.
+
+[2]: The “AGI freeroll” bet: heads you win, tails ASI flips the world upside down anyways.
+
+[3]: We already see a glint of validation of this point, given the data market is strongly tilting towards ultra-high-quality agentic data, rather than unskilled labeling — niche expert workflows, live environments, and evaluations requiring increasingly obscure talent & knowledge — yet shows increasing, not decreasing, revenues.]"
 "PROOF","","PROOFVC","2026-07-06","https://x.com/PROOFVC/status/2074135603763917000","Big milestone for @joinforage! 
 Exciting to see the team partner with @Instacart to bring EBT payments to AI-powered Caper Carts, making grocery shopping more accessible for millions of families.
 #PROOF #venturecapital #portfoliocompany #Forage #fintech #EBT
@@ -1000,6 +1154,9 @@ For founders, the takeaway is to show outcomes. Enterprise buyers aren’t askin
 50,000+ operating hours, European manufacturing capacity, and production/separation solutions built for markets that need secure, competitive energy.
 
 https://t.co/CpAQj6VzCj"
+"CRV","Caitlin Bolnick Rellas","caitlinbolnick1","2026-07-07","https://x.com/caitlinbolnick1/status/2074581501598154791","there are certain categories coupled with founders that are just absolute cat nip for VCs. Don't even need to hear the pitch to know 😂"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-07","https://x.com/craigabod/status/2074527674144350613","Federal AI Accelerator's recent Physical AI Summit brought together Government leaders, warfighters and industry experts to explore how physical AI is moving from concept to mission-ready capability... It was great to have @Armada_AI as our reception sponsor. https://t.co/sjI7j7TnrW"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-07","https://x.com/craigabod/status/2074546550248755303","GovForward's 8th annual @Carahsoft Summit on #FedRAMP will bring together Federal, State and Local Government leaders alongside industry experts to explore the policies, technologies and operational shifts shaping secure cloud adoption on 7/23: https://t.co/hrg6KtgYBN https://t.co/iblOkSTwDH"
 "Andreessen Horowitz","David Ulevitch 🇺🇸","davidu","2026-07-07","https://x.com/davidu/status/2074387788124811622","“Some startups will fail, therefore the whole category is fake” is midmaxxing. Investors take risk, some companies fail, some win big, and the country ends up with more factories, engineers, suppliers, and defense capacity. Truly a national tragedy. https://t.co/ynuuXZeXH5 [Fun fact: in the Pentagon there is a secret unit responsible for marking up questionable defense startups. Hence, everyone thinks they can make money in the casino. In a few years, this will result in no investment returns but a fully funded defence industrial base.]"
 "ForgePoint Capital","","forgepointcap","2026-07-07","https://x.com/forgepointcap/status/2074531895832961448","Join us in welcoming Ramy Houssaini to our Global Advisory Council! Ramy is a globally recognized cybersec leader with 25+ yrs across fin services, telecom, consumer goods & healthcare. He currently serves as Chairman of Cyber Poverty Line Institute. https://t.co/Na6FG0TknQ https://t.co/p1B9LDegPQ"
 "Paradigm","Georgios Konstantopoulos","gakonst","2026-07-07","https://x.com/gakonst/status/2074425805313089685","https://t.co/Q04fUthWuV
@@ -1203,7 +1360,11 @@ https://t.co/1vQfpGHPAw https://t.co/C6GiRCBiiQ]"
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-08","https://x.com/Breakthrough/status/2074907443491115500","Pivot Pathways is a new initiative from Breakthrough-backed @pivotbio to invest in farm families, rural communities, and the next generation of American agriculture.
 
 Farmers build in decades. This is one way Pivot Bio is helping that next generation carry the work forward."
+"CRV","Caitlin Bolnick Rellas","caitlinbolnick1","2026-07-08","https://x.com/caitlinbolnick1/status/2074851469371834566","This x100 - not even just junior VCs. We exist to serve founders/LPs and should act accordingly. https://t.co/tNVFG3UTeS [@AryanBha22 ya, junior vc has to remember it’s a service business to both founders and lp’s]"
 "Wing","Chris Zeoli","chriszeoli","2026-07-08","https://x.com/chriszeoli/status/2074957144181678300","> NVDA sales to hyperscalers grew 115% Year-over-Year (YoY)—nearly double the overall cloud capex growth. Over the long term, BofA expects NVIDIA to sustain a dominant 65-70%+ share of AI capex. https://t.co/uJdO6h3u0v"
+"Notable Capital","Dan Cahana","dan_cahana","2026-07-08","https://x.com/dan_cahana/status/2074912854050758766","The consensus among data leaders (for now) is that the semantic layer continues to be the bottleneck for agentic access to customer data, more so than any infrastructure limitation, particularly as business teams start to access the warehouse directly.
+
+Last week, I hosted a https://t.co/Tke6R2CvXC"
 "Sequoia Capital","David Cahn","DavidCahn6","2026-07-08","https://x.com/DavidCahn6/status/2074951537005388227","I decided to update AI's $600B Question, since it's that time of year. Some napkin math on how AI CapEx has evolved since ChatGPT: https://t.co/J65mTvZiC8"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-08","https://x.com/EmpireStateDev/status/2074946775513813002","🎮 Whether you're saving the world, chasing a high score, or starting a new adventure, Happy #NationalVideoGameDay! New York is proud to be home to a growing community of game developers creating the next generation of interactive entertainment. More: https://t.co/5OgPIgqWdN https://t.co/IQ17DPOOKA"
 "Felicis Ventures","","felicis","2026-07-08","https://x.com/felicis/status/2074724566065098911","Heading to @RaiseSummit in Paris this week? @Felicis partner @FHaskaraman will moderate a session featuring leaders building the next generation of frontier AI infrastructure: @axiommathai, @prior_labs, @poolsideai, and @fieldai_
@@ -1325,6 +1486,7 @@ Edtech backlash series: https://t.co/I3OBLECThS"
 "Redpoint Ventures","","Redpoint","2026-07-08","https://x.com/Redpoint/status/2074858673222901922","We’re hearing from CISOs and enterprise leaders that today feels like the “wild west.”
 
 @davidmcj, @sraney, and Satish Dharmaj break down why. As enterprises rapidly deploy agents across cloud platforms, data systems, and SaaS tools, there's no consistent way to govern and secure https://t.co/sW7sbI5WeP"
+"Andreessen Horowitz","Ryan McEntush","rmcentush","2026-07-08","https://x.com/rmcentush/status/2074940399173701693","wild seeing a guest run through an entire podcast niche. hosts frothing for content, asking repeat Qs and fed stale ideas. insulting to your audience tbh. you're not gonna be the next dwarkesh taking inbound from comms teams"
 "Stepstone Group","","stepstonegroup","2026-07-08","https://x.com/stepstonegroup/status/2074883804028649699","Last week, our Summer Series continued with a conversation on the practical use of AI in the workplace, led by Managing Director Yasmine Uzmez.
 
 The session explored how AI can improve quality, efficiency, and clarity at work, while underscoring the importance of judgment, https://t.co/ZDWV2Yr0Lv"
@@ -1400,6 +1562,7 @@ Results]"
 "Sequoia Capital","Abhishek Malani","abhishekm1636","2026-07-09","https://x.com/abhishekm1636/status/2075296531423363238","POV: you're in SF during a once-in-a-generation shift in technology. You just graduated, or you came out for the summer. AI billboards everywhere, models getting smarter every week, equal parts exciting and daunting. And somewhere this summer, you meet your future friends and cofounders.
 
 We're bringing them together for a night in SF with @sequoia. You'll be in the room with some of the founders defining this moment too. July 30th. Invite only. DM me for an invite."
+"Bessemer Venture Partners","Adam Fisher","adamrfisher","2026-07-09","https://x.com/adamrfisher/status/2075339407410741445","Israel is one of only several liberal democracies with state-recognized Sharia courts incorporated as an official part of the national judicial system🤯It also has state funded Christian and Jewish courts. They are each restricted to family law. https://t.co/6DFLNexL9F [Five new Qadis, judges of Islamic law, were sworn in to serve in Israel’s Sharia courts during a ceremony at the President's Residence in Jerusalem today. I was especially moved as the second female Qadi in Israel's history, Rula Masalha-Zahalka, was sworn in. Mabrouk! https://t.co/4XJGExbPO9]"
 "Paradigm","Alexander Grieve","AlexanderGrieve","2026-07-09","https://x.com/AlexanderGrieve/status/2075021455415296291","For the aforementioned those of us following, is the issue prediction markets or crypto? There doesn’t seem to be a lot of logical consistency here https://t.co/GaH0JAqn00 [For those following the controversy over @BetterMarkets release about @SECGov @SenSchumer crypto & Christy Goldsmith Romero, the story is simple: we have substantive concerns about the fitness of someone we have supported in the past & what looks like a backroom deal - that]"
 "Sequoia Capital","Alfred Lin","Alfred_Lin","2026-07-09","https://x.com/Alfred_Lin/status/2075253341635084641","Despite their success today, most forget that @Kalshi had 6 years of no revenue, no evidence it would work, and many crucible moments including having to sue their regulator. 
 
@@ -1544,6 +1707,9 @@ At SIGGRAPH 2026, join an expert panel for How AI Is Changing Education — a ca
 "New York City Economic Development Corporation","","NYCEDC","2026-07-09","https://x.com/NYCEDC/status/2075275993355293111","NYCEDC was proud to join Deputy Mayor for Economic Justice @DMJulieSu, Councilmember @vmmaloney, @Partnership4NYC President @StevenFulop and @mattjweinberg of @maxventuresvc to discuss what's next for NYC's tech ecosystem and how we can expand opportunity across the five boroughs https://t.co/ZZ7BN4VSjt [New York has the talent, capital, and ambition to build the next generation of great companies. The question is: how do we make our City the obvious place for the world’s founders to build them?
 
 Great discussion at City Hall with founders, investors, policymakers, and leaders https://t.co/ouVWQ1R35p]"
+"Andreessen Horowitz","Ryan McEntush","rmcentush","2026-07-09","https://x.com/rmcentush/status/2075298575102435715","it’s important that models are named well. recall the torah's golems. the great witch yubaba stealing names in spirited away. ""true names"" in eragon, etc.
+
+long after models train themselves, we'll still have name engineers. what comes after ""mythos"" or ""sol""? names set"
 "Andreessen Horowitz","Seeam Shahid Noor","seeamshahidnoor","2026-07-09","https://x.com/seeamshahidnoor/status/2075283624564556071","It’s pretty cool to see very high pass rates by GLM 5.2 at pretty low cost per task! Databricks published this comparison on their own internal coding benchmark using real life problems. https://t.co/8Gb3onhl3t"
 "Stepstone Group","","StepStoneVC","2026-07-09","https://x.com/StepStoneVC/status/2075327895614927186","#Lantern raised $7M in seed funding led by StepStone platform managers @PrimaryVC and @pearvc to scale its AI-powered demand forecasting platform. The company helps distributors make purchasing decisions using machine learning to determine what to buy, how much, and when. The"
 "Stepstone Group","","StepStoneVC","2026-07-09","https://x.com/StepStoneVC/status/2075327897435361713","StepStone platform manager @a16z participated in a $25M in a Series B funding round for #Fleek, a startup building the software plumbing behind the global secondhand clothing trade. The secondhand market is growing at more than double the rate of traditional retail, but much of"
@@ -1652,6 +1818,9 @@ f) other:"
 Voice → OpenAI. GPT-Live launched this week and you can interrupt it, talk over it, and it keeps up. Until now, voice assistants were walkie-talkies. This is a"
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-10","https://x.com/Breakthrough/status/2075613927334084966","Better storage changes what the grid can do. @FormEnergyInc CEO @mateojaramill discusses what it takes to manufacture long-duration batteries at scale.
 https://t.co/9CNvB2v3Ul"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-10","https://x.com/craigabod/status/2075623638854766971",".@MarionSquare2 put together a practical guide for AI companies to identify the right agencies and programs for growth in the Federal market… More at this link: https://t.co/nll99gQqBY https://t.co/UkcXMO6eZK"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-10","https://x.com/craigabod/status/2075638737631908150","Register for the @WashTechnology Power Breakfast on 8/14… We'll unpack what your Army and Navy customers are looking for and how the expanding unmanned systems market will drive opportunities for years to come: https://t.co/9eI1gX6HtU"
+"Bessemer Venture Partners","David Cowan","davidcowan","2026-07-10","https://x.com/davidcowan/status/2075651612316508210","Startups win on cadence. Two months after Mk1 matched frontier models on video understanding at a fraction of the cost, @perceptroninc is shipping again: an egocentric API purpose-built for embodied AI. If you're building robots or wearables, worth a look. https://t.co/vF1aUnTRXx [We’re launching the first in a series of Embodied Reasoning offerings: Perceptron Egocentric. It achieves SOTA over the best robotic annotation pipelines built on Gemini 3.5 Flash and Gemini Robotics-ER 1.6. Early access is available to partners. https://t.co/uSREtppBar]"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-10","https://x.com/EmpireStateDev/status/2075603695669014952","🌎 NY's innovation economy is powered by global talent. ESD has selected @WeillCornell & @ualbany as the inaugural recipients of New York Global Entrepreneurs Program grants to help international founders launch and grow startups. https://t.co/lpFxj22kUA
 https://t.co/lpFxj22kUA"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-10","https://x.com/EmpireStateDev/status/2075671673878044939","The Bid Ready Series is back — and this time we’re talking semiconductors! 🚧🔥 Join @NY__Creates on July 15 for a deeper dive into how businesses can integrate with New York States semiconductor ecosystem. 🧬🏗️
@@ -1713,6 +1882,9 @@ Emerald AI's Conductor platform, developed using the NVIDIA Vera Rubin DSX AI Fa
 ~10% of the global population uses ChatGPT weekly, most of whom are using it like a Google replacement (basic searches)
 
 Power users, most of whom are developers, are fantastic...but we need to start exposing the mainstream consumer to what AI can do https://t.co/FNiq6lzndD [fwiw, I think that turning Codex into ChatGPT Desktop is a generational fumble]"
+"Andreessen Horowitz","Oliver Hsu","oyhsu","2026-07-10","https://x.com/oyhsu/status/2075663181545087030","A review of patterns we've observed in physical AI over the last 2-3 years, as the field has continued to make technical progress and aggregate talent and capital across new and existing companies: 
+
+In 2023-2024, we started noticing more teams building for a given layer of the"
 "Sofinnova Investments","","SofinnovaUS","2026-07-10","https://x.com/SofinnovaUS/status/2075607117256638881","Pharma M&A continues to be one of the defining stories in biotech this year.
 
 @SofinnovaUS General Partner Maha Katabi recently spoke with @ky_lahucik  at @endpts  about the current dealmaking environment, what is driving activity across the sector and what it could mean for https://t.co/dt6Ecy9UG1 [Lilly has made 11 biotech acquisitions so far in 2026, more than its prior three years combined. https://t.co/zc49lznPAB]"
@@ -1724,6 +1896,9 @@ We are teaming up with https://t.co/Gym8UlNR0l"
 This rule is aimed at guaranteeing New Yorkers can cancel subscriptions as easily as they sign up — and stopping corporations from trapping customers.
 
 This will save New Yorkers up to $162.5 million per year.]"
+"Andreessen Horowitz","Tim Roughgarden","tim_roughgarden","2026-07-10","https://x.com/tim_roughgarden/status/2075595262530408959","Is there anything computers can't do? Does Alan Turing's revolutionary work remain relevant in a world with generative AI and quantum computers? Announcing a new mini-series, for a general audience, on Computation and Its Limits.
+
+This is one of several short courses on the new https://t.co/9JeDVXj5XT"
 "True Ventures","","trueventures","2026-07-10","https://x.com/trueventures/status/2075655979769926063","@WSJ recently explored how VCs are embracing AI. One theme stood out: the technology is changing how we work, but not what matters most.
 
 As Mike Montano shared in the story, the nuanced art of knowing when to support a founder, when to challenge them, and how to show up in the https://t.co/apn3BuyU8A"
@@ -1823,6 +1998,9 @@ Is an intentional cynical evil perversion of the worst atrocities
 Would be like calling Billionaires fighting against CA tax a fight against Slavery! https://t.co/mVeLXmOo2n [When I was a graduate student at Emory, I taught a class on comparative genocides  
 
 We studied the Armenian genocide, the Holocaust, and the Rwandan genocide, specifically.  Students, piqued by curiosity, were asked to describe how these horrific events were similar and how they]"
+"Bessemer Venture Partners","Adam Fisher","adamrfisher","2026-07-12","https://x.com/adamrfisher/status/2076356573484786168","This Netanyahu government never found a public relations trap it wouldn’t eagerly step into with both feet. https://t.co/PeiLJCGJlS [The Israeli government is lying to cover up for 4 IDF soldiers who aided violent settlers brandishing M4 guns and threatening American lives. I am calling for their arrest and prosecution.
+
+I have met with Israeli hostages and condemned the brutal, terrorist attacks of Oct 7. https://t.co/d0POw0J57F]"
 "Andreessen Horowitz","andrew chen","andrewchen","2026-07-12","https://x.com/andrewchen/status/2076447816331960693","playing with local AI models and doing some research and came across a fun extrapolation:
 
 ""consumer grade graphics cards will be running Fable-equivalent models by 2029""
@@ -1952,9 +2130,15 @@ There's nothing like a real paradigm shift to bring out the strongest builders
 
 It's either that, or the crippling fear of being a part of the permanent underclass 🤷‍♀️"
 "Chevron Technology Ventures","","Chevron","2026-07-13","https://x.com/Chevron/status/2076696910493036900","Our nation's 250th anniversary is an opportunity to reflect on America's legacy of achievement — built by generations of risk-takers and supported by abundant, affordable and reliable energy in every chapter. 🇺🇸 Read CEO Mike Wirth's full op-ed: https://t.co/M2fVkcLWLX https://t.co/Ly1GncsFMG"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-13","https://x.com/chrisfralic/status/2076786432224456918","Howie Mandel Backed Natural Sugar Brand - 5M Series A
+
+Hi Christopher,
+
+Hope all is well, my analyst flagged you as a good fit so I wanted to reach out."
 "Wing","Chris Zeoli","chriszeoli","2026-07-13","https://x.com/chriszeoli/status/2076474247300653262","Nvidia's gross margin: 75%. Dell's: 11%. Both call themselves ""AI infrastructure"" companies.
 
 I mapped where the $760B+ in 2026 AI capex actually turns into profit — and where it just passes through. Thread:"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-13","https://x.com/craigabod/status/2076715841068879954","The 2026 American Small Business Contracting Summit, hosted by @DefenseLeader, brought together distinguished leaders to discuss strategies for expanding small business participation in Federal contracting... https://t.co/bg7ehE28w1 https://t.co/h8qk4uyRj9"
 "Andreessen Horowitz","David Haber","dhaber","2026-07-13","https://x.com/dhaber/status/2076719373130010706","“Work is the same story. The good part of any job is the stretch where you’re doing the thing you’re genuinely good at, and everything around it, the politics and the status and the meetings about other meetings, is a tax you pay to get there. AI is starting to eat the tax. As it https://t.co/Md3JvqSDj3 [https://t.co/BNnRp4EMsP]"
 "Ajim Capital","Eunice Ajim","euniceajim","2026-07-13","https://x.com/euniceajim/status/2076658442190586345","China grew its GDP by a factor of 30 between 1990 and 2015.
 
@@ -2043,6 +2227,7 @@ Ayar Labs joining the NVIDIA NVLink Fusion ecosystem brings CPO to rack-scale AI
 
 Read more about how the team built their foundation on planetary #exploration and DARPA’s Subterranean challenge below.
 https://t.co/ZIVtm4Dwkv"
+"First Round Capital","Josh Kopelman","joshk","2026-07-13","https://x.com/joshk/status/2076749561440158053","Faster, cheaper, and more accurate than any other AI search API on the market.  200 milliseconds is litererally a blink of an eye... https://t.co/FpBdA5OEQl [Introducing Parallel Search Turbo: the fastest and most affordable way to bring the web to your AI. https://t.co/jjsBhtpd4r]"
 "Andreessen Horowitz","Kimberly Tan","kimberlywtan","2026-07-13","https://x.com/kimberlywtan/status/2076752751942685088","Reflections from our favorite math mafia member @thejessezhang on why competitive math / science alums have done so well in tech and startups! https://t.co/Z5dqJBmpZd [https://t.co/z516Pfh8vw]"
 "Initialized Capital","Kim-Mai Cutler","kimmaicutler","2026-07-13","https://x.com/kimmaicutler/status/2076469566658728148","Gee, I wonder whose side Alameda county supervisor @Nikkiforallofus will be on? The squatters destroying this dead man’s home? Or the orphans who depend on this home’s equity value now that both of their parents are dead. https://t.co/1pI9mXr9Y0 [Professor is murdered. Squatters take over his house.
 
@@ -2118,6 +2303,9 @@ To mark the occasion, we brought InfraRed founders together at SFMOMA for an eve
 Explore the full InfraRed 100 list and read Redpoint’s perspective on the infrastructure layer shaping the future of AI: https://t.co/jMFIKnIE20
 
 Highlights from the event👇"
+"Andreessen Horowitz","Richard Zheng","richardzphotoz","2026-07-13","https://x.com/richardzphotoz/status/2076546702614667607","The first advice in this post is all you need to 10x your response rates in cold emails:
+
+“When you send a cold email, be specific about what you are looking for and why you are reaching out. Abstract requests (like let’s meet so I can pick your brain, whatever that means) are https://t.co/6NKvIHPD06 [https://t.co/dfEjtC0I62]"
 "Salesforce Ventures","","SalesforceVC","2026-07-13","https://x.com/SalesforceVC/status/2076692401771438283","📸 Last week, we hosted a group of European technology leaders and Salesforce Ventures portfolio founders for an evening of connection and conversation in Paris.
 
 The aim of the evening was to create a forum for the sharing of ideas and insights around how enterprises are putting AI to work — and what it actually takes to reap the benefits of AI innovation.
@@ -2205,8 +2393,14 @@ Full piece from Hebbia CEO George Sivulka: https://t.co/F1SfhwX7kN [https://t.co
 "Bain Capital Ventures","Aaref Hilaly","aaref","2026-07-14","https://x.com/aaref/status/2077102961142935578","Love the ambition of these founders (""First TX, then Earth, then Mars""). So grateful to have supported them since inception, thanks to my partners @ajay_bcv & @RonMiasnik https://t.co/gBAflqZRMZ [Today, we’re announcing that we’ve raised  $115 million in funding, including a $100M Series A led by @kleinerperkins.
 
 America has lost the ability to build, and we’re here to restore it. My co-founder, @NoahMcGuinn, and I left our jobs at @SpaceX , where we worked on programs https://t.co/oHtefIKiAP]"
+"Bessemer Venture Partners","Adam Fisher","adamrfisher","2026-07-14","https://x.com/adamrfisher/status/2077039727321178289","The reason Netanyahu supporters can’t offer a coherent right wing defense of Haredi draft exemptions and more subsidies is because there isn’t one. 
+
+The only rationale they have is that whatever keeps Bibi in power is, by definition, good for Israel. 
+
+That ends October 27. https://t.co/8rHLpTHand"
 "Paradigm","Alexander Grieve","AlexanderGrieve","2026-07-14","https://x.com/AlexanderGrieve/status/2076985397180043360","The number of publicly-traded companies that are DoW contractors is vastly more than just the defense primes everyone thinks of. This is just a backdoor way to ban a broad swathe of market from executing typical corpfin activities. https://t.co/boQuNHg2Y1 [Business declares war on Pentagon stock buyback, dividend restrictions moving in Senate https://t.co/XYsOhedIM5]"
 "Paradigm","Alexander Grieve","AlexanderGrieve","2026-07-14","https://x.com/AlexanderGrieve/status/2077023976065208632","Or, the head of a federal regulatory agency that wants to protect his turf. I don’t like Gensler but can’t argue he didn’t try to do the same when head of either of the market regulators https://t.co/7nhLbZDjLm"
+"Felicis Ventures","Alex Stamos","alexstamos","2026-07-14","https://x.com/alexstamos/status/2077155169771671657","Ashwin wrote up how he got into cybersecurity (and how we met) when he hacked Stanford and ended up in my office getting advice on how most CISOs were going to be much less chill than Stanford's. https://t.co/ReEN1LObWc [Seven years ago, I probably broke the CFAA by accidentally hacking into Stanford’s admission system, thus beginning my journey in cybersecurity. Now that the statute of limitations is over, I can tell the full story 🫡 https://t.co/9moJhZKxtW]"
 "Andreessen Horowitz","andrew chen","andrewchen","2026-07-14","https://x.com/andrewchen/status/2076847049048518996","new thing gets invented
 
 “Ban it!”
@@ -2226,9 +2420,12 @@ their jobs are never listed - they tend to hire via referral or from our intros 
 want to work with them? Let us know here: https://t.co/Xi9khaOeU4
 
 if the team sees a match, they’ll reach out to intro you to the founders."
+"Floodgate","Ann Miura-Ko","annimaniac","2026-07-14","https://x.com/annimaniac/status/2077065288345158068","Just realized this has been in my resume since I graduated word for word and suddenly it's actually relevant:
+Senior Thesis: Co-engineered a team of five autonomous robots programmed using artificial intelligence to perform real-time reasoning in order to win a game of soccer against other robot teams"
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-14","https://x.com/Breakthrough/status/2077096571314085953","Your smartphone runs on critical minerals. So do the energy systems the world needs next.
 
 Our Executive Director Rodi Guidero explains why secure supplies of copper, cobalt, lithium, and other essential inputs are key to building better. https://t.co/oGRdF8pYa7"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-14","https://x.com/chrisfralic/status/2077008552137261382","“The framework could apply to Frontier-class models no matter their country of origin or whether they are open or closed” https://t.co/5WGHZO32KX [https://t.co/PTeDiv1b6L]"
 "Deciens","","Deciens","2026-07-14","https://x.com/Deciens/status/2077069390961643991","Amy Slater has managed art galleries, worked opera backstage, and hosted dinner parties for 1,700 people.
 
 In our latest spotlight, she talks Air Force roots, VC ops community, and the rescues who showed up on her doorstep: https://t.co/mXBsG6bnI7"
@@ -2277,6 +2474,15 @@ Tomorrow, HCP Partner Brandon Bryant sits with Deepak Chhugani, CEO of @nuvocarg
 Two-time founder. $85M + raised. Just launched Nuvo AI.
 
 🎧 Drops tomorrow. https://t.co/G4b4n16I8Z"
+"Felicis Ventures","Harley Finkelstein","harleyf","2026-07-14","https://x.com/harleyf/status/2077082985321595059","At @Shopify, we experiment constantly. We learn by shipping. We don't wait for perfect. Ship before you're ready.
+
+Founders do the same thing.
+
+Nobody feels ready before they start. Readiness comes after.
+
+It's a learned habit. Not a personality trait.
+
+AI has lowered the https://t.co/NSWTnLreSS"
 "ICONIQ","","ICONIQCapital","2026-07-14","https://x.com/ICONIQCapital/status/2077062175768907934","A Stanford rowing coach told @TreyHolterman the truth his senior spring: he wasn't fast enough for the national team, and he should go find a job.
 
 Best advice he ever got, he says now. It freed him to pick up the phone when his co-founder Diego called about turning their senior https://t.co/oKMoSWxLp5"
@@ -2366,6 +2572,9 @@ Great to see @Colossal helping advance creative, science-driven solutions to con
 #PROOF #venturecapital #portfoliocompany #Colossal #conservation #biotech https://t.co/7IyjPlWuqc [😈 A contagious cancer is devastating Tasmanian devils. We’re partnering with Dr. Andrew Flies and @UTAS_  to fight back with edible vaccine “meat nuggets” and next-generation genetics. This is just the beginning. 
 
 (1/10) https://t.co/nxw7gzwOJ7]"
+"Andreessen Horowitz","Santiago Rodriguez","santiago__rdz","2026-07-14","https://x.com/santiago__rdz/status/2077095306500682203","Platform shifts are often best explained by analogy. @gsivulka clearly articulates the challenges of deploying AI and how to solve them.
+
+“Now the work is making the trains run on time” https://t.co/Ts7xVTa8F6 [https://t.co/aLTltYpmcj]"
 "Amplify Partners","Sarah Catanzaro","sarahcat21","2026-07-14","https://x.com/sarahcat21/status/2076819922303480060","I will never trash talk a startup or founder but this doesn’t apply to restaurants…
 
 Angler is the most overrated Michelin star restaurant I’ve ever been to and I will die on this hill. https://t.co/q79CIQpWah [TIL the Bay Area has 44% (7/16) of the Michelin 3 starred restaurants in the US
@@ -2381,6 +2590,9 @@ I think taste is a forecast. Everything we now call beautiful began as the *wron
 Taste is liking it an hour before everyone else likes the same thing. That's why taste is fluid and has an expiration date. It changes the moment it becomes consensus
 
 This is precisely why I think human design is not dead. AI will hand you everything the world already agrees is good, but it can't want what the world does not want yet. It's betting on the tail of the distribution before it becomes the head"
+"Andreessen Horowitz","Tim Roughgarden","tim_roughgarden","2026-07-14","https://x.com/tim_roughgarden/status/2077027515114139863","Here's a wide-ranging conversation (medical residents, kidneys, middle schools, refugees, surrogacy, ...) with Al Roth, one of the all-time greats of applying economic theory to improve lives. 
+
+Co-hosted with @skominers, part of the First Principles mini-series @a16zcrypto. https://t.co/28rMbbbeOk"
 "True Ventures","","trueventures","2026-07-14","https://x.com/trueventures/status/2077135674294067683","@WSJ recently highlighted how venture firms are using AI, including True's AI Office Hours, where founders have now logged more than 1,000 conversations to pressure-test ideas, practice their pitches, and get real-time feedback from our team's AI personas whenever they need it. https://t.co/0Fdeb8iY9b"
 "Andreessen Horowitz","Justine Moore","venturetwins","2026-07-14","https://x.com/venturetwins/status/2077080446341656956","AI video is remarkably good at imagining historical events.
 
@@ -2403,6 +2615,7 @@ The result must feel like authentic, raw footage of ordinary people in Pompeii e
 "500 Global","","500GlobalVC","2026-07-15","https://x.com/500GlobalVC/status/2077422948772946151","For years, frontier AI has largely been built around language. Our investment in @ElorianAI reflects our conviction that the next frontier of AI will require models that can reason directly about the visual world.
 
 Rather than converting images into words before reasoning,"
+"Andreessen Horowitz","Macy Mills","_callmemacy","2026-07-15","https://x.com/_callmemacy/status/2077414779816386851","ICYMI we posted a video about 7 most common founder-led sales mistakes!! Here's a sneak peak, full video in 🧵 https://t.co/zAxdW7C5ao"
 "Andreessen Horowitz","","a16z","2026-07-15","https://x.com/a16z/status/2077429365626081354","Banning AI in Law School: We've Seen This Before
 
 Steven Sinofsky on lessons from history about banning technology in education: ""Preemptive regulation is the enemy of progress.""
@@ -2417,6 +2630,9 @@ Steven Sinofsky on lessons from history about banning technology in education: "
 
 ""You have the enormous stroke of luck that you have arrived at the moment in which there is this new capability for augmenting human ability on a thousand fronts at the https://t.co/VnRfTUIHKd"
 "Amplify Partners","","AmplifyPartners","2026-07-15","https://x.com/AmplifyPartners/status/2077408615372030454","Early-stage companies used to win on ownership and pace alone. Not anymore. With an overwhelming number of startups to choose from and AI labs growing fast, your pitch is everything: https://t.co/oro1lbrjUz"
+"Meritech Capital Partners","Arsham Memarzadeh","arshammem","2026-07-15","https://x.com/arshammem/status/2077465625606390040","Everyone talks about explosive revenue growth in a post-AI world ($0-100M in <24 months)...does that really apply to top-down enterprise sales orgs? 
+
+Sierra and Cog on the horizontal applications side are the only that come to mind. Abridge/Harvey/Legora in veritcal"
 "Foundation Capital","ashu garg","ashugarg","2026-07-15","https://x.com/ashugarg/status/2077441629321912386","OpenAI won't win.
 Anthropic won't win.
 Google won't win.
@@ -2455,6 +2671,39 @@ After moving from Deloitte to Uber, it still took many founder meetings for me t
 
 Don't be like me, shoot for great from day one 😊"
 "Chevron Technology Ventures","","Chevron","2026-07-15","https://x.com/Chevron/status/2077392746159976453","Energy doesn’t start at the pump or in your home. It starts on the water. Across global routes, mariners navigate shifting conditions, crowded ports and constant uncertainty to keep energy moving safely. Read the full article: https://t.co/WT3ZoCjWsh https://t.co/ZKKwCNoQ0t"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-15","https://x.com/chrisfralic/status/2077349929765261748","“Persuasion = Desire - Fear”
+
+“Money moves at the speed of Trust”
+
+Phenomenal conversation about sales in the broadest sense 
+
+Can’t wait to read The Tao of Fundraising - The Science, Philosophy, and Psychology behind Attracting Capital by John Kim https://t.co/Ek9ciIxHLi [John Kim has raised over $70 billion in his 30-year career.
+
+At General Catalyst, he raised several flagship funds and helped build the firm into one of the largest venture investors in the world.
+
+Now he leads fundraising at Lila Sciences, a company building scientific superintelligence.
+
+His book The Tao of Fundraising is the definitive guide to attracting capital, and this conversation is a masterclass in it. 
+
+We discuss:
+- How General Catalyst built consensus 
+- Why money moves at the speed of trust
+- Persuasion = desire minus fear
+- The 3 laws of fundraising
+- The secret of the GP/LP relationship
+
+Enjoy!
+
+TIMESTAMPS
+0:00 Intro
+1:00 Starting a Fundraise
+10:40 How General Catalyst Built Consensus
+16:56 The Three Laws of Fundraising
+27:01 The Psychology of Every Sales Meeting
+36:49 The Secretary of State Model
+46:12 The Inner Game of Fundraising]"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-15","https://x.com/craigabod/status/2077429295165608110",".@Carahsoft's AI Buyer’s Guide for Government showcases customer success stories, top #AI events for the Public Sector, important updates on policies around artificial intelligence to know and more: https://t.co/NUBtbajmWJ https://t.co/vN7CutF2Tf"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-15","https://x.com/craigabod/status/2077441879365255237","GovForward's @Carahsoft Summit on #FedRAMP in D.C. next Thursday will share practical insights into streamlining the ATO process, advancing cloud security and preparing for the next era of authorization in the Federal enterprise: https://t.co/hrg6KtgYBN https://t.co/07Z7ibRMpB"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-15","https://x.com/EmpireStateDev/status/2077408004253610144","🔬The University of Rochester-led NSF STELLAR Engine launches with $15M in federal funding, matched by $16M from New York State, to grow laser technology, manufacturing, workforce development, and high-tech jobs. 🚀
 https://t.co/FqbmqUZp53"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-15","https://x.com/EmpireStateDev/status/2077464621208744412","💼 ESD's new $20M Semiconductor Manufacturing Workforce Training Incentive Program helps manufacturers invest in employee training and build the talent powering New York's innovation economy. https://t.co/7Ov1jjmB9x
@@ -2581,12 +2830,33 @@ I would guess that <5% of users have really tried Voice Mode
 Which is somewhat ironic as the first real mainstream consumer AI experiences (Alexa, Siri) were voice! 
 
 This is 1000x better and will blow peoples’ minds https://t.co/9fnZHzzQg7"
+"Andreessen Horowitz","Oliver Hsu","oyhsu","2026-07-15","https://x.com/oyhsu/status/2077504515108954143","'If models could smell would they do better at reasoning?’ is a revealing question about your general worldview on how cognition works.
+
+A less speculative version would be ‘if models could touch would they be better at math?’"
 "Andreessen Horowitz","Marc Andreessen 🇺🇸","pmarca","2026-07-15","https://x.com/pmarca/status/2077474334948594078","Self-recommending, on open source AI by Richard Stallman’s MIT officemate and finance/tech legend David Siegel: https://t.co/Aq4Ybz00lO"
 "Reach Capital","","reachfund","2026-07-15","https://x.com/reachfund/status/2077465975725961303","This month in The Wire: what AI makes more human.
 
 From GPTZero to Claude for Teachers to AI design tools, the next chapter belongs to products that make people more capable, creative, and confident.
 
 https://t.co/ZsMfChFS8a https://t.co/S3vwkAfs0O"
+"Andreessen Horowitz","Ryan McEntush","rmcentush","2026-07-15","https://x.com/rmcentush/status/2077399849721577630","Founders don’t appear out of nowhere.
+
+BuildList now tracks 1,700+ founders across 700+ companies. We mapped prior-employment records to see which organizations keep producing the next generation of builders.
+
+Introducing BuildList Networks ↓ https://t.co/eyNcNDMrrj"
+"SV Angel","Ron Conway","ronconway","2026-07-15","https://x.com/ronconway/status/2077500032669147362","Demis at Deepmind is SO RIGHT.
+
+Mitigating the technical risks related to AI is a challenge we can collectively address, but only if we give ourselves the time and space to get it right.
+
+This calls for public policy that promotes innovation while also incentivising responsibility and security, fosters international collaboration on key safety issues, and encourages careful consideration of how AI is deployed for the benefit of society.  It's up to us in industry to operationalize this ASAP!!
+
+And Kudos to @sama at OAI and @jackclarkSF at Anthropic for their support!
+
+https://t.co/aGiS7CMubK
+
+https://t.co/mFUBoEYNZP
+
+https://t.co/rvnRoxaaaI [https://t.co/PTeDiv1b6L]"
 "Sapphire Partners","","SapphireVC","2026-07-15","https://x.com/SapphireVC/status/2077428691630788731","Public software multiples sit near decade lows on AI disruption fears, while private AI valuations keep hitting record highs.
 
 Navigating these realities is both the challenge & opportunity for investors today.
@@ -2672,6 +2942,7 @@ Personal agents: @gumloop
 Code review: @cursor_ai @greptile
 Agent ops: @slackhq @temporalio
 Support triage: @parahelp_ai https://t.co/k9tWNqRI0x"
+"Felicis Ventures","Alex Stamos","alexstamos","2026-07-16","https://x.com/alexstamos/status/2077812118968213903","LLMs have already revolutionized how we write software, but as companies move towards more and more automation those of us charged with protecting that software (CISOs, software security teams, the AppSec industry) are struggling with living up to our responsibilities."
 "Sequoia Capital","Alfred Lin","Alfred_Lin","2026-07-16","https://x.com/Alfred_Lin/status/2077788392813965806","Nish and David are building the AI agent platform for every function inside a health system: clinical, operational, and administrative.
 
 The problem is personal for them. As Stanford grad students, they helped build an algorithm that could estimate cardiovascular risk from a routine chest scan. It got published in Nature Digital Medicine. It also sat unused, right as Nish's own father had a heart attack carrying the exact signal it was built to catch.
@@ -2721,9 +2992,57 @@ https://t.co/0ZczMznaHu"
 
 Maybe there's a lesson here"
 "Chevron Technology Ventures","","Chevron","2026-07-16","https://x.com/Chevron/status/2077860078154055692","The Energy Edit: @Reuters reports on how our newly licensed technology uses chemistry to get more oil out of the ground. https://t.co/zuKFHgrJuU https://t.co/e3SWfIJRKL"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-16","https://x.com/chrisfralic/status/2077852143051010396","Let’s get this Strait - the Future of Iran.  Great conversation today at the @AspenSecurity Forum. 
+
+https://t.co/6O0S93Vjzh"
 "Lightspeed Venture Partners","Claire Zau","clairejyz","2026-07-16","https://x.com/clairejyz/status/2077837569870458952","@Neko: $700M SERIES C FOR THE FUTURE OF PREVENTIVE HEALTH
 
 If you designed healthcare from scratch today, what would it look like? That's the question @HNilsonne and @eldsjal started with in 2018. Their answer is a full-body scan where ~70 sensors capture millions of data points https://t.co/S3iJy11uRl"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-16","https://x.com/craigabod/status/2077785493756952642",".@Carahsoft's latest @NextgovFCW #InnovateGovt report explores how Government is approaching cybersecurity... Take a look: https://t.co/sAPppmnAaZ #NextgovFCW #identitysecurity #FederalIT https://t.co/lJzoO9f1yR"
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-16","https://x.com/davemcclure/status/2077600064487493798","this week on #TradingPlaces:
+
+- Bezos vs. Elon in SPACE 🚀🛰️
+- @AnthropicAI @OpenAI @Meta roll out new releases, names 🤖
+- AI race to bottom on price 📉
+- Shawn Bercuson @earlyasset discusses VC #secondary trends 
+- @AmanVerjee reviews @ReflectionAI_ @deepseek_ai in #ValuationCorner 
+
+cc @TradingVCs @PracticalVC [.@JeffBezos just raised $10B for @blueorigin at $130B... and it's technically a seed round.
+
+New @TradingVCs episode: can Blue Origin actually catch @SpaceX? 
+
+Plus Anthropic hits $60B ARR as the export ban lifts, OpenAI ships 3 new models, and Kalshi targets $ 40B.
+
+Also: Shawn Bercuson (Earlyasset Capital) on secondary market liquidity.
+
+Timestamps:
+
+[ tech and vc news ]
+
+03:05 — @SetterVC top 30: the secondary scoreboard 🏆
+07:53 —  ⁠us vs @AnthropicAI ceasefire 🤝
+12:11 — @OpenAI ships gpt-5.6: sol / terra / luna 🌕
+13:24 — china vs us ai: does cheap/open reset the race 🌏
+19:15 — @Meta back: low-cost models, rentable compute 🔋
+21:17 — @SKhynix $SKHY raises $26B, mkt cap >$1T 💾
+23:25 — blue origin: $10b on $130b 🚀
+26:33 — @Kalshi raising at $40b, @Polymarket lagging 🎲
+
+[ intvw: Shawn Bercuson @earlyasset Capital ]
+
+31:59 —  ⁠from @Groupon to secondaries: an origin story 🍩
+43:30 — the law of 30 (really 50) 📏
+46:18 — dailypay, SPVs, and the anthropic fallout ⚠️
+58:20 — ⁠⁠the private market in ‘27 and ‘28 🔮
+
+[ valuation corner: @reflection_ai @ $25B ]
+
+1:01:15 — the raise and the team 💰
+1:04:35 — @deepseek_ai vs reflection: revenue and multiples 🇨🇳
+1:07:05 —  mapping the ai landscape: cost vs efficacy 🗺️
+1:10:00 — coding assistants and the verdict on reflection 🤖
+
+Thanks for joining @AmanVerjee and @davemcclure for another episode of Trading Places!]"
 "Sequoia Capital","David Cahn","DavidCahn6","2026-07-16","https://x.com/DavidCahn6/status/2077844570709311858","There is a web of interdependence in AI right now. It is interesting that Chinese open-source is playing such a meaningful intermediary role. Long-term equilibrium has not been reached yet. https://t.co/WVPGmgwSMC [https://t.co/rnt6QSYmCF]"
 "DCVC","","DCVC","2026-07-16","https://x.com/DCVC/status/2077838748562190791","Catch @DCVC General Partner James Hardiman (@hardimanjames) on the ""Where the Money Goes: Betting on Physical AI"" panel at AUTONOMOUS—digging into what he looks for in robotics companies. 🦾 https://t.co/nUq3A8Y71q"
 "Sequoia Capital","Dev Ittycheria","dittycheria","2026-07-16","https://x.com/dittycheria/status/2077865579608711443","Persuasive essay on why America can’t yield open source AI to China, and a path for how America can retain open source sovereignty. https://t.co/7WUz3WTl4P [https://t.co/rnt6QSYmCF]"
@@ -2760,6 +3079,11 @@ but i’ll take thick (evolvable) skills over a thick (brittle & constrictive) h
 "Lux Capital","Grace Isford","graceisford","2026-07-16","https://x.com/graceisford/status/2077878271660732472","Very impressive and notable launch from Kimi team....a Chinese open source model outperforming frontier models from leading American frontier labs 👇 https://t.co/zZ2AMb2uIS [Kimi K3 (2.8T total parameters) is an open weight model competing with fable and gpt 5.6 sol while being much cheaper, this is just insane
 
 i don't think we realize how impressive it is to scale to this parameter count and ship a banger model. they scaled more than 2x from their https://t.co/cidsvq3hGm https://t.co/pdBwTLbOv1]"
+"Felicis Ventures","Harley Finkelstein","harleyf","2026-07-16","https://x.com/harleyf/status/2077786607068041453","Our new DevMode merch is live on Supply.
+
+My favourite part? Every model is a real @Shopify partner. The actual builders behind this ecosystem. Shoutout to @kinngh! 
+
+Shop it now. https://t.co/0u95LerjOC [Builders, this one's for you. DevMode just dropped: gear made by devs, for devs. Just in time for DotDev 🙂 https://t.co/qUm5KwsWRs]"
 "Initialized Capital","","Initialized","2026-07-16","https://x.com/Initialized/status/2077792949963018625","10-15% of fabric is lost on the cutting floor of almost any garment factory. @ShellyXuDesign wants that number at zero.  
 
 SXD's patented AI turns designs into optimal puzzle pieces: 25+ projects across fashion, apparel, and automotive. 10x the material savings. Up to 80% less https://t.co/3l0qyjuCjV"
@@ -2767,6 +3091,7 @@ SXD's patented AI turns designs into optimal puzzle pieces: 25+ projects across 
 
 Read more on their new collaboration below:
 https://t.co/lnLzd5cHz1"
+"Alsop Louie Partners","Jason Preston","jasonp","2026-07-16","https://x.com/jasonp/status/2077779238481203524","I've you've received an invite to @Collectivei, be aware that they will spam your address book without your consent. Startups need to be aggressive to find growth but sending emails to my network without even notifying me is out of bounds. cc @tadmartin"
 "Paradigm","Justin Slaughter","JBSDC","2026-07-16","https://x.com/JBSDC/status/2077579232306163840","This is honestly a great idea. 
 
 Why shouldn’t permitting be turned over to AI? The major failure mode is slow responses and the “harm” is too many permits granted for building and streateries. https://t.co/rSFBNHRV9i [DC if @Janeese4DC hires like four guys and a claude code sub to make it even remotely feasible to interact with the DC permit system on the internet https://t.co/7r9d9tJYH1 https://t.co/SLpr1lhzdr]"
@@ -2940,6 +3265,9 @@ Unfortunately, that now means we get to live through yet another round of grands
 "Sequoia Capital","George Robson","_georgerobson","2026-07-17","https://x.com/_georgerobson/status/2078083256105201870","Great piece from my @sequoia partners @DeanMeyerrr and @Konstantine. 
 
 TLDR: ""To distill or not to distill is not the question. The question is whether the West creates a legal domestic path for capability transfer - or relies on an indirect path through China."" https://t.co/F1AQBXYhWD [https://t.co/rnt6QSYmCF]"
+"Felicis Ventures","Alex Stamos","alexstamos","2026-07-17","https://x.com/alexstamos/status/2078125060414689398","I'm old enough to remember Sacks justifying the Trump administration banning the leading US model for cybersecurity capabilities that were available at the exact same moment in (checks notes) Kimi 2.6. https://t.co/JFh0Z58mqk [This is concerning. For the first time, a Chinese model Kimi K3 has taken #1 on the Frontend Code Arena and is scoring at or near the frontier on other benchmarks.  
+
+Meanwhile America is tying itself in knots: politicians and bureaucrats are banning new data centers, piling on https://t.co/F0seAeE7RD]"
 "Amplify Partners","","AmplifyPartners","2026-07-17","https://x.com/AmplifyPartners/status/2078145708700368959","Typing a prompt, getting an output, and repeating is not creation—it's consumption.
 
 Why creative AI tools fail and what needs to change: https://t.co/Sr11BTJQHY"
@@ -2971,11 +3299,18 @@ https://t.co/KBnIjeu9tU"
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-17","https://x.com/Breakthrough/status/2078231455873064976","A new Maryland partnership with @DandelionEnergy, @Dream_Finders, Ward Communities, and Upstream Lease will bring geothermal heating and cooling to 129 homes. Built in from day one to lower bills, improve comfort, and reduce strain on the grid.
 
 https://t.co/9ScVW6uspV"
+"First Round Capital","Brett Berson","brettberson","2026-07-17","https://x.com/brettberson/status/2077910803433546043","Eric Sager joined @Plaid almost 8 years ago as COO. In that time, he helped the company manage through the pandemic, the Visa M&A that didn't happen, and now AI, amongst so much more.
+
+We spent our time talking about the role of a COO and what excellence looks like. He shared a https://t.co/DPIFyu9nTc"
 "CRV","Brittany","brittwalker_","2026-07-17","https://x.com/brittwalker_/status/2078159543704695200","As a state school grad, I used to be annoyed that VCs were so focused on pedigree
 
 The unfortunate reality is that the talent game is more network-driven than ever
 
 You can build a great team coming from outside, but it takes 10x more effort than roping in a Stanford buddy"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-17","https://x.com/chrisfralic/status/2077929284572758088","If they really believed these accusations, why not mention it when they visited China 2 months ago?  Why declassify a bunch of files but not file any charges against anyone?"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-17","https://x.com/chrisfralic/status/2078065858228744219","Truth API is expected to become a meaningful source of ongoing revenue for the company, which has branched out from social media into cryptocurrency and nuclear fusion amid struggles to generate revenue and avoid massive losses.
+
+https://t.co/h0HEWWdsTk"
 "Wing","Chris Zeoli","chriszeoli","2026-07-17","https://x.com/chriszeoli/status/2078234280552185970","Kimi K3 is out — the first open 3T-class model: 2.8T params, 1M-token context, native multimodal.
 
 Everyone's scoring it against Fable 5 and GPT-5.6. It’s dangerously close.
@@ -2983,6 +3318,16 @@ Everyone's scoring it against Fable 5 and GPT-5.6. It’s dangerously close.
 The one that matters for allocators: who captures the value when frontier *weights* go free?
 
 Answer: inference and silicon. 🧵"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-17","https://x.com/craigabod/status/2078152804208668703","#DoDIIS26 brings together intelligence community professionals, Government leaders and industry innovators to explore the technologies transforming mission success. Visit the @Carahsoft pavilion starting at booth #505: https://t.co/bhNrvYN17G https://t.co/29Sc9Q3alo"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-17","https://x.com/craigabod/status/2078159097082343594","For our annual DevSecOps Conference this year, we've curated a dynamic program focused on the future of DevSecOps, bringing together Government leaders, systems integrators and industry innovators: https://t.co/2p8XnuH51o https://t.co/c8PfNrhTZ5"
+"Craft Ventures","David Sacks","davidsacks","2026-07-17","https://x.com/davidsacks/status/2078092271296143593","This is concerning. For the first time, a Chinese model Kimi K3 has taken #1 on the Frontend Code Arena and is scoring at or near the frontier on other benchmarks.  
+
+Meanwhile America is tying itself in knots: politicians and bureaucrats are banning new data centers, piling on https://t.co/F0seAeE7RD [Big news: Kimi-K3 by @Kimi_Moonshot is now #1 in the Frontend Code Arena with 1679 pts, surpassing Claude Fable 5.
+
+This is a 17-place jump from Kimi-k2.6 (#18 -> #1).
+
+In Frontend, Kimi-K3 ranked #1 in 6 of 7 domains: Brand & Marketing, Reference-Based Design, Data & Analytics, https://t.co/Oa6teaQnWp https://t.co/YDN3BufGkC]"
+"GV","Elena Sakach","elena_sakach","2026-07-17","https://x.com/elena_sakach/status/2078196015354835379","@williamandmary here for the W - fun to share some takes with @jmover on the market https://t.co/LUwuhwtomb [@elena_sakach Read more from @crunchbasenews: https://t.co/WBr344FnvK]"
 "Ajim Capital","Eunice Ajim","euniceajim","2026-07-17","https://x.com/euniceajim/status/2078124049239056596","Everyone is watching for the next African unicorn.
 
 The smarter investors are watching something quieter."
@@ -3009,6 +3354,31 @@ Interested in bringing gener8tor to your city? Let's connect!
 "GV","","GVteam","2026-07-17","https://x.com/GVteam/status/2078144874080047488","GV Partner @elena_sakach sees opportunity in AI-native products across wealth management, financial markets, and complex operational workflows. 
 
 The strongest companies are those using AI as the foundation of the product, not those simply adding it to existing products. https://t.co/YRII8EFV6u"
+"Felicis Ventures","Harley Finkelstein","harleyf","2026-07-17","https://x.com/harleyf/status/2078115211995930800","During my talk with @GeorgesStPierre last week at @startupfest, he said the real danger isn't aiming too high and missing. It's aiming too low and hitting it.
+
+Every founder I know needs to hear this. We spend so much energy managing downside risk that we forget the biggest risk https://t.co/Uo0BJXlV0Y"
+"Felicis Ventures","Harley Finkelstein","harleyf","2026-07-17","https://x.com/harleyf/status/2078179424646951006","Next week all of @Shopify will be in Toronto together. I look forward to this every single year.
+
+6,000+ people who could work anywhere, choosing to spend a week obsessing over one thing: making commerce better for everyone.     
+
+I can't wait. https://t.co/nJtxC7FZXy [Summit is my favourite week of the year. The energy, the people, the vibes.
+
+It’s not just a company event. It’s an energy transfer. LFG 👊 https://t.co/wTjKLOTp4L]"
+"True Ventures","Helen Min","helen_min","2026-07-17","https://x.com/helen_min/status/2078008631690498411","Very smart position for Ramp. 
+
+Possibilities if every CFO demands these insights:
+
+- Tokenmaxxxing —> Tokenrationing
+- Increased trial and adoption of open source and/or Chinese models
+- OAI and Ant race to zero https://t.co/706cIqgCd9 [AI is extremely good at spending your money very quietly.
+
+our own token spend went from a rounding error to more than 10% of payroll in a year. one week in May we burned through $1.5 m. our CFO didn't love telling me that number, and he really didn't love telling the internet.
+
+but every finance leader we talk to is living the same story. the bill keeps going up and teams can't answer basic questions about it. which team is driving it? which models they're using? what changed this month? whether a cheaper model would do the same job?
+
+so finance gets two bad options: keep paying and hope, or cut broadly and slow down the work that's actually compounding.
+
+we built a third one. Ramp now connects to OpenAI, Anthropic, Gemini, Cursor and pulls it all into one place. see it, understand it, control it - down to a single API key. built with 1,000+ companies managing 100T+ tokens a month, and now spending less than they expected too! try it today at https://t.co/dbQK7feZaA]"
 "Andreessen Horowitz","Anish Acharya","illscience","2026-07-17","https://x.com/illscience/status/2078213496211419263","Here is an empirical validation of the two most interesting K3 claims:
 
 1 - That it's less ""intelligence-dense"" thus expensive on a per task basis even if cheap on a per token basis
@@ -3079,6 +3449,9 @@ The deployment begins with 360° site imagery, point cloud generation, progress 
 Read More: https://t.co/YrUQWSP8a6
 
 https://t.co/fpXIt9rxB5]"
+"Alsop Louie Partners","Jason Preston","jasonp","2026-07-17","https://x.com/jasonp/status/2078219533253525962","I like the way that AI makes play-dough out of my computer for me. Software going forward is going to be infinitely customized and customizable. 
+
+https://t.co/iWqY3R6Ewc"
 "Paradigm","Justin Slaughter","JBSDC","2026-07-17","https://x.com/JBSDC/status/2078156276815519771","Looks like the “addition by subtraction” movement restore the Democratic Party to power is now excommunicating former Parkland parents. 
 
 This approach will not win a national election but it might get the GOP 60 Senate seats. https://t.co/DkICdX2bcK [Message for all of those progressive DSA punks all over my Twitter today over my concern for the Democratic party moving away from me.  You are the same group who didn't vote, or engaged in protest votes, in the last election.  You are the reason Kamala Harris lost.  You are the]"
@@ -3104,6 +3477,21 @@ Super excited for this Oasis launch making them possible! https://t.co/zCHMYkLr1
 Introducing Oasis: The first virtual office where humans and agents work together.  
 
 We’re building 1,000 agent teams for free. Comment what you need and we’ll build you an army of agents. https://t.co/xjGKKlkcDR]"
+"Upfront Ventures","Kevin Zhang","kevinyzhang","2026-07-17","https://x.com/kevinyzhang/status/2077941510755238281","Thanks to Frank for sharing so candidly about one of the most impressive turnaround stories in all of gaming: Zynga going from $200M enterprise value to $12.7B exit to Take Two. A few highlights for me: 
+ - how engineers and PMs differed from designers in making the jump from PC/console to mobile
+ - the dogged pursuit and successful acquisition of Peak Games, repeated again and again in one of the best runs of successful M&A (one in hindsight Frank would've started even sooner)
+ - macro tailwinds propelling the future of mobile gaming: distribution platforms opening up, next billion gamers on low-cost Android devices, and AI augmenting developers. [When Frank Gibeau took over @zynga , the stock was at $1.87 and the company had missed mobile entirely. 16 of 17 VPs left within months.
+
+The exit was $12.7 billion.
+
+On the latest Gaming Founders Podcast he walks through exactly how: a culture reset grounded in the founding story, cutting 120 projects down to a handful, and an M&A strategy that let acquired studios keep their identity.
+
+Thanks to Frank for joining and @kevinyzhang for cohosting. Full episode in the comments!]"
+"First Round Capital","Liz Wessel","lizwessel","2026-07-17","https://x.com/lizwessel/status/2078161320495784258","I'm thinking about writing an article about some recommended tactics for firing employees (at a startup) when it's for performance reasons. 
+
+I feel like, consistently, a high % of my first-time portfolio founders call me at midnight early in our partnership to say ""I want to fire [name] tomorrow. Ive never fired anyone. What do I do?""... So instead of keeping my advice on a phone call or a private google doc, maybe I just post an X article? I've seen it done both horribly (omg my first firing story was a disaster) and well. 
+
+Would this be helpful or is the probable-hate Im going to get from posting this article not worth it? 🤣"
 "Lockheed Martin Ventures","","LockheedMartin","2026-07-17","https://x.com/LockheedMartin/status/2078147785820450834","The forefront of defense technology. ⚡
 
 From advanced aircraft to next-generation defense and space capabilities, we're showcasing the innovations shaping tomorrow's missions at #FIA2026. https://t.co/SgePnOMWEy"
@@ -3169,6 +3557,7 @@ TechCrunch Founder Summit puts you in breakout sessions with VCs and operators w
 📍 Boston
 🔗 Save 25% https://t.co/wAZHnb3jvx"
 "Mercury Fund","aziz gilani","TexasVC","2026-07-17","https://x.com/TexasVC/status/2078151537042534553","Lost in the US debate about AI, is that China is aggressively trying to win the AI race. The US dominates the web, smartphones, and the cloud. Losing AI would be the biggest self-own. AI is here whether we like it or not. https://t.co/FyTgRI4Mgq via @YouTube"
+"Andreessen Horowitz","Tim Roughgarden","tim_roughgarden","2026-07-17","https://x.com/tim_roughgarden/status/2078152156293558574","I'll be joining MTS today at 10:30am PT to discuss some mixture of computation, AI + math, game theory, blockchains, etc. https://t.co/ArXe74pk83 [https://t.co/0DakMeX52c]"
 "Andreessen Horowitz","Jon Lai","Tocelot","2026-07-17","https://x.com/Tocelot/status/2078169035012035064","have heard so much excitement from devs for @thinkymachines Inkling
 
 huge need for custom models that exceed the frontier on domain-specific tasks while keeping costs down
@@ -3181,6 +3570,7 @@ vs cobbled together SaaS workflows built originally for humans. enter the oasis!
 Introducing Oasis: The first virtual office where humans and agents work together.  
 
 We’re building 1,000 agent teams for free. Comment what you need and we’ll build you an army of agents. https://t.co/xjGKKlkcDR]"
+"Reach Capital","Tony Wan","tonywan","2026-07-17","https://x.com/tonywan/status/2078156247757738055","For anyone building, buying, using, investing, hopeful, concerned, critical etc. about AI tutors, #edtech and the future of education, this is a very good conversation between my former and current colleagues @amdulin @jencarolan https://t.co/5a6mCVLeiF https://t.co/URr0noPdPp"
 "Andreessen Horowitz","Justine Moore","venturetwins","2026-07-17","https://x.com/venturetwins/status/2078169574340706600","We're rapidly approaching the point where you can livestream as any character you want 🤯
 
 Tested out the new Lucy 2.5 model from @DecartAI - latency and character consistency are impressive.
@@ -3191,6 +3581,8 @@ How it works 👇 https://t.co/xe2awCd5en"
 "WARF","","WARF_News","2026-07-17","https://x.com/WARF_News/status/2078166871866528050","Six @UWMadison research teams are turning breakthrough discoveries into real-world solutions with support from the SEED program.
 
 Their projects include reducing fertilizer use, improving disease outcomes and developing a more secure navigation system. https://t.co/yveP5kIejF"
+"Lerer Hippeau Ventures","Will McKelvey","will_mckelvey","2026-07-17","https://x.com/will_mckelvey/status/2078106097173361120","Really impressed with the way Jon Ossoff has transitioned from his time running the city of Baltimore to the US Senate"
+"Lerer Hippeau Ventures","Will McKelvey","will_mckelvey","2026-07-17","https://x.com/will_mckelvey/status/2078214667680264444","Working theory on xAI models struggling because their training data is being corrupted by the batshit things people say on this website https://t.co/SlzeNSEaen [Every day I see things on here and legitimately ask how do people come up with this stuff https://t.co/vuzyiNiSiS]"
 "Lux Capital","Josh Wolfe","wolfejosh","2026-07-17","https://x.com/wolfejosh/status/2078107264838259180","Agree. the GOAL is to make Israel a pariah
 
 Its the tip of the spear in fight against anti-West forces. and the way we know it is every politician will criticize Israel with a loud + shaky left hand...
@@ -3240,6 +3632,10 @@ nuclear power, aka elemental energy would have fraction of the footprint and mul
 We’re at a similar point in the AI revolution. 
 
 AI is the new power source. And because of it, we’re designing new molecules, discovering new materials, and simulating parts faster than ever. But how we reorient ourselves to translate those discoveries into finished goods and viable businesses is still an open question. [https://t.co/M7u52ENWpZ]"
+"Craft Ventures","David Sacks","davidsacks","2026-07-18","https://x.com/davidsacks/status/2078312342568530286","This is *exactly* what I predicted would happen. I said Chinese models would have advanced cyber capabilities within a matter of months and the only thing to do about it was to use AI-powered cyberdefense to protect our systems. Trying to gatekeep models doesn’t work. https://t.co/0ASJyTYgJq [I get it. But Kimi K3 also tells us that Mythos-level cyber capability is going to be freely downloadable soon. So we will go from a world in which almost nobody was getting Mythos to a world in which everyone gets it. @davidsacks, what's your story on how we address this? https://t.co/n6lfnxRStB]"
+"Craft Ventures","David Sacks","davidsacks","2026-07-18","https://x.com/davidsacks/status/2078462275497988199","OH: “i’ve switched to Kimi from claude for a bunch of work. it’s just so much more fun because it just does the thing instead of lecturing you”
+
+Woke lobotomized models are the enemy of American competitiveness."
 "Paradigm","Georgios Konstantopoulos","gakonst","2026-07-18","https://x.com/gakonst/status/2078530754129338701","imo the biggest issue in the ai tooling ecosystem (largely pushed by the token merchants) is the relentless promotion of SKILLs, subagents, loops and all sorts of ""vibes"" techniques without accompanying evals"
 "Louisiana Innovation","","Innov8Louisiana","2026-07-18","https://x.com/Innov8Louisiana/status/2078269044096909478",".@LSUEngineering researchers are adapting medical robotics technology to create a needle-sized robotic inspection device that can navigate inside industrial equipment—helping companies inspect hard-to-reach areas without costly disassembly or downtime.
 
@@ -3297,12 +3693,21 @@ Open weight models and those that adopt them on secure hardware are the correct 
 Models are just information
 
 Context and timing determine their impact, and sweeping claims otherwise deserve skepticism"
+"Craft Ventures","David Sacks","davidsacks","2026-07-19","https://x.com/davidsacks/status/2078984980588531855","Kimi K3 just fixed 15 critical security bugs that Codex and Fable refused because of “cyber guardrails.” There’s no reason to limit American models on tasks that Chinese models handle without issue. We’re only making ourselves less competitive. https://t.co/mSXsXnl9Oy [I have a report full of security issues of a software I'm working on.
+
+Codex won't fix them because of Cyber guardrails
+Fable won't fix them because of Cyber guardrails
+
+Kimi K3 fixed them all. No restrictions, just gets the job done.
+
+This will end badly for OpenAI & Anthropic.]"
 "Paradigm","Justin Slaughter","JBSDC","2026-07-19","https://x.com/JBSDC/status/2078677205656191391","FWIW, I asked Fable how best to regulate AI with the goals of avoiding backlash, being bipartisan and sustainable, and not resulting in a competition with China or Chinese hegemony. It suggested disclosure laws à la 33/34 Acts (maybe sycophantically).
 
 Full text & prompt below. https://t.co/dYFF8tAC28 [I don’t get what the goal here is. FINRA is a fine SRO, being in charge of registrations, examinations, & some enforcement in securities. But it isn’t deciding which securities products are safe and acceptable, and AI models are as different from securities as cats & Cadillacs. https://t.co/8cVRK6S5gE]"
 "Paradigm","Justin Slaughter","JBSDC","2026-07-19","https://x.com/JBSDC/status/2078964098742501655","The thing that few people in tech or even politics get is that the policy populists in DC in both parties think China has a superior system of government to the US and want a huge asset price crash & rejiggering of how ROI works in investing.
 
 I’m not sure many Members get that."
+"First Round Capital","Josh Kopelman","joshk","2026-07-19","https://x.com/joshk/status/2078807940870344850","After taking Infonautics public in 1996 (during the dot com boom) our goal was fast revenue growth.  But in 1998, the markets told us to focus on cash flow breakeven.  A friend just shared this video from our 1998 All Hands meeting where I revealed my ""Dr. Scholl's Strategy"" https://t.co/Aqk0YShP5b"
 "Andreessen Horowitz","Olivia Moore","omooretweets","2026-07-19","https://x.com/omooretweets/status/2078904731699982672","Introducing ""How Online Are You?""
 
 I made a game with ChatGPT Sites that tests your knowledge of the biggest culture moments on tech and VC Twitter
@@ -3455,6 +3860,41 @@ https://t.co/1RtaUr0APt"
 Our founder @SamaraMHernandz  sat down with @labunleashed to talk about why being underestimated is a superpower, not a setback.
 
 Read more here: https://t.co/yV9IoAoV0S"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-20","https://x.com/chrisfralic/status/2079195384962805779","“The labor market made a $19 billion mistake. The entrepreneurship market corrected it. That correction — quietly, across decades, without subsidy or industrial policy — has been America’s quiet competitive advantage. It is what the new rule would unwind.” https://t.co/bUxvcamdFo [America Is About to Hand Its Best Founders to Its Rivals - 
+by Josh Wolfe (cofounder + partner, Lux Capital) + Deepak Hegde (Professor NYU Stern)
+
+On June 17, the White House cleared the final regulatory checkpoint for a Department of Homeland Security rule that would cap F-1 student visas at four years, shorten the post-graduation grace period from 60 days to 30, and replace 30 years of “duration of status” admission with discretionary federal review. Federal Register publication is imminent. The effective date will follow 60 days later — putting the rule on track for early fall.
+
+The press has framed it as a question about students. It is not. It is a question about whether the federal government should override one of the most productive talent markets the world has ever known — and hand a competitive edge it took 50 years to build to Beijing, Ottawa, and Brussels.
+
+Consider Jan Koum, a Ukrainian immigrant who arrived in the United States at 16 and worked as a janitor while attending San Jose State. He applied for jobs at Twitter and Facebook; both rejected him. A résumé without a degree did not impress recruiters. So he started his own company. Five years later, Facebook bought it — WhatsApp — for $19 billion.
+
+The labor market made a $19 billion mistake. The entrepreneurship market corrected it. That correction — quietly, across decades, without subsidy or industrial policy — has been America’s quiet competitive advantage. It is what the new rule would unwind.
+
+Consider who the F-1 cohort actually is. Roughly three-quarters of foreign nationals who earn STEM PhDs at American universities stay; for Chinese and Indian graduates, the rate exceeds 80 percent. They are the population from which one in four U.S. unicorns draws a founder; counting all immigrant pathways, more than half of America’s billion-dollar startups have at least one. Without immigrants, that herd would be cut in half.
+
+The cap does not fit the work. The median U.S. STEM PhD takes 5.7 years; physics PhDs average six. The rule is not long enough to finish the degree it regulates. Every foreign physicist, computer scientist, and materials engineer in serious graduate work will need an immigration officer’s permission to keep going. Sometimes she will not get it.
+
+Andrew Ng arrived on an F-1 at Carnegie Mellon in 1993, spent five more years on his Berkeley PhD, and co-founded Coursera, Google Brain, and DeepLearning AI. Jensen Huang, founder of Nvidia, spread his Stanford master’s over eight years while working at LSI Logic. Fei-Fei Li, the “godmother of AI” now running World Labs, took six years to finish her Caltech PhD. Charles Zuker, grandson of Eastern European Jews who fled to Chile during the Holocaust, came to MIT at 20 and co-founded the biotech Kallyope. None of them moved at the four-year pace. Each one’s continuation past year four would have been an officer’s coin flip.
+
+There is a name for this pattern in economics. Labor markets cannot observe ability directly; they read signals — degrees, schools, prior employers, accents. When the signal underrates the worker, she rejects the wage and becomes the residual claimant of her own talent. She starts a company. Entrepreneurs, the data show, score higher on cognitive tests than equally credentialed employees, and lower on credentials than equally able ones. America’s edge has never been about polishing the resumes the world’s HR systems approve. It is about absorbing the people those systems miss.
+
+This is happening now, in artificial intelligence. A March 2026 NBER paper linking Census records to 42,000 AI researchers finds the share working in industry rose from 48 to 68 percent between 2001 and 2019 — and the decline in the U.S.-born share is “almost entirely accounted for” by Chinese- and Indian-born researchers stepping in. The American AI revolution is being built, in significant part, by exactly the foreign STEM PhDs the rule would turn away.
+
+The rule converts what was an arbitrageable labor-market mistake — talent the market underrated, corrected by entrepreneurship — into an irreversible immigration decision. An officer reviewing an extension at year four cannot see a future founder. He sees a delay, a discretionary file, one of hundreds on his desk, and optimizes against the application that becomes tomorrow’s headline.
+
+The talent is already moving. A March 2025 Nature survey found 75 percent of U.S.-based scientists who responded considering leaving. Fall 2025 brought a 17 percent drop in new international student enrollments. The European Research Council saw a 31 percent jump in applications for its flagship grants, with “particular growth” from U.S.-based researchers, and doubled its relocation top-up to €2 million. Canada committed $1.2 billion to attracting foreign talent. China launched a visa for international STEM graduates.
+
+And the F-1 rule does not stand alone. The wage-weighted H-1B lottery just ran for the first time, the $100,000 H-1B fee comes up for renewal in September, and a new USCIS policy now pushes green-card applicants to leave the country and apply abroad — so even a founder who beats the four-year cap may have to leave the United States to secure the right to stay.
+
+The reform that would actually serve American workers — a startup visa, a stapled green card for STEM PhDs, an exemption from country caps that trap Indian and Chinese graduates in decade-long queues — is the one Congress keeps refusing to pass. At a minimum, the administration should not be using regulatory authority to make the problem worse.
+
+America has spent 50 years operating one of the most efficient talent markets on earth: a system that quietly absorbed the people the world’s labor markets underrated and let them reprice themselves through entrepreneurship. No subsidy built it. No industrial policy created it. The F-1 rule replaces that market with the discretion of an immigration officer. Let it take effect, and the United States loses not just the founders it never identified, but the mechanism that found them — and the rest of the world picks up the difference.]"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-20","https://x.com/craigabod/status/2079301629388509313","The Government of the District of Columbia strengthened security for over 15,000 users with @Zscaler... Read the full customer story in our Cybersecurity Buyer’s Guide: https://t.co/CBuUgmVhZK https://t.co/I7jkmxyDYp"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-20","https://x.com/craigabod/status/2079310473472667793","GovForward's @Carahsoft Summit on #FedRAMP will bring together Federal, State and Local Government leaders alongside industry experts to explore the policies, technologies and operational shifts shaping secure cloud adoption: https://t.co/hrg6KtgYBN https://t.co/Pdoz2H1fPP"
+"Andreessen Horowitz","Daren Matsuoka","darenmatsuoka","2026-07-20","https://x.com/darenmatsuoka/status/2079308289914069179","There's an alternate version of crypto's history where composability is a greater part of the value proposition.
+
+Composability thrives when the cost of experimentation is low. Excited to see what AI unlocks. https://t.co/yphrsGD40M [Let's run back NFTs, web3 gaming, DAOs, and decentralized social in this new world where the cost of experimentation is near zero]"
 "Ajim Capital","Eunice Ajim","euniceajim","2026-07-20","https://x.com/euniceajim/status/2079239007595069498","The fundraising unlock in 2026 isn’t another intro, it’s one X post that makes your value prop so clear strangers DM “can I invest?”"
 "Ajim Capital","Eunice Ajim","euniceajim","2026-07-20","https://x.com/euniceajim/status/2079292771806970170","Everyone is gymmaxxing. Sleepmaxxing. Looksmaxxing.
 
@@ -3546,6 +3986,11 @@ Lightspeed Partner @whoisnnamdi breaks down loop engineering: how it works, wher
 CuspAI, led by co-founders Dr. @ac_edwards_1 and Prof. @wellingmax, is working to shrink timelines for materials discovery and evaluation.
 
 Since we invested in @cusp_ai’s 2024 Seed round, the team has made https://t.co/ztwXY32HUs"
+"First Round Capital","Liz Wessel","lizwessel","2026-07-20","https://x.com/lizwessel/status/2079267233063424392","What are good reasons not to disclose valuation, aside from either (a) your closest competitor is valued higher, (b) you’re worried about a future down round, or (c) you don’t like your valuation ?
+
+VCs can typically find out any valuation, if they want to. 
+
+So it feels like not"
 "Lockheed Martin Ventures","","LockheedMartin","2026-07-20","https://x.com/LockheedMartin/status/2079280239943807118","Introducing PAC‑3 ACE™ 🚀 
 
 A low‑cost, high‑performance interceptor built on the trusted PAC‑3® family. One missile, one mission: neutralize aircraft, cruise missiles and short‑range ballistic threats. Ready to hit the battlefield—defense fast and affordable. https://t.co/eUZorfV0rG"
@@ -3700,6 +4145,8 @@ https://t.co/DgaQFLyrKC]"
 ""The market is ready to consume, and I think you just have to meet the market in the way that, the best way possible.""
 
 @AppliedInt [https://t.co/Sx7CnsvujA]"
+"Felicis Ventures","Alex Stamos","alexstamos","2026-07-21","https://x.com/alexstamos/status/2079602204252790904","If there is anybody I turn to for advice on securely integrating non-deterministic multi-trillion parameter neural networks into my production systems, it's Jim Cramer. https://t.co/WqnYCNDNqS [We must NOT let our companies use these Chinese models to save a few bucks. OpenAI and Anthropic are correct. This is vital national security. Please read Bing West's just released Cat 5. I respect the Chinese people greatly but these companies are run by the PLA for heaven's]"
+"Felicis Ventures","Alex Stamos","alexstamos","2026-07-21","https://x.com/alexstamos/status/2079631590049878522","If the Trump Administration really cared about competition with China they would be focusing on getting this in the hands of every security team in America and our allies instead of flirting with banning open-weight models. https://t.co/GXEFkXZ22T [Congrats to the Google Deepmind team on Gemini 3.5 Flash Cyber! A cost-efficient, highly capable alternative to heavyweight cyber models that doesn't just find, but fixes vulnerabilities. Finding security vulns is only part of the battle: fixing them takes time & resources.]"
 "Zetta Venture Partners","Annelies Gamble","AnneliesGamble","2026-07-21","https://x.com/AnneliesGamble/status/2079624823307899288","Today, Cervo joins forces with Altana
 
 Troy, Thomas, and Jason are special founders. When I met them about a year ago, I felt the energy and focus that, as an investor, is one of the best feelings you can get from a team.
@@ -3747,6 +4194,42 @@ chinese labs still have a deeply hands-on engineering culture. deepseek and kimi
 https://t.co/Oss8gzuu7s"
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-21","https://x.com/Breakthrough/status/2079657520923378104","A new collaboration with @WeaveGrid and @GM Energy helps eligible EV drivers join utility programs for managed charging, bidirectional charging, home storage, and grid services that support a more affordable, reliable grid.
 https://t.co/WUluMFBERq"
+"First Round Capital","Brett Berson","brettberson","2026-07-21","https://x.com/brettberson/status/2079604285130912175","We've always thought about the early days of company building as the time when the foundation gets poured. When that work is done well, almost anything can be built on top of it. When it's not, things eventually start to crack.
+
+There's no paint by numbers approach to building an excellent foundation or getting to PMF. But after partnering with hundreds of companies through this stage, we've seen patterns in the ones that get the early work right. PMF Method is our attempt to distill those patterns into 4 days.
+
+If you want to build something that lasts, apply for PMF Method 2026. [Today we’re opening applications for the sixth cohort of @firstround’s PMF Method, happening in Sonoma from 9/27 - 9/30.
+
+This intensive, four-day retreat has helped over 100 founders take a straighter path to PMF. We take 0% equity in your company. No accelerator fine print.
+
+PMF Method gave @jgreze the yardstick to see how his company was doing against both the different levels of PMF and his peers. His business was working but he threw it all away to pivot @TownAI into a bigger market. The company has now raised over $70M from a16z and First Round.
+
+@annembrandes had the idea for @conwayinc but learned new ways to pressure test it, along with enterprise sales frameworks she still uses today. She raised a seed from First Round and Kleiner Perkins, and now has millions in revenue.
+
+And @pk_iv founded @browserbase and had early traction, but got the benchmark data he couldn’t find elsewhere to make sure the company was on the right track. The company has raised $67M from CRV, Kleiner Perkins and Notable Capital.
+
+These three founders join PMF Method alumni — senior leaders from Anthropic, SpaceX, Stripe, Rippling and more — who’ve raised over $750M in the last 18 months.
+
+There are many paths to PMF. Few of them are a straight line. But one program can help increase your odds of finding PMF faster.
+
+Apply below:]"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-21","https://x.com/craigabod/status/2079612502388756496","Find an array of #Government resources on @GovWhitePapers… Their site hosts a large selection of eBooks, whitepapers and more highlighting relevant topics in the #PublicSector space: https://t.co/HQuHmxWJjt"
+"Andreessen Horowitz","Daren Matsuoka","darenmatsuoka","2026-07-21","https://x.com/darenmatsuoka/status/2079624331068575878","Open source software is fundamentally changing in the age of AI.
+
+The bottleneck is no longer producing code. It’s making software composable through shared state.
+
+That’s what blockchains were built for."
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-21","https://x.com/davemcclure/status/2079562564833575260","CJ talks to Dave & Aman about 25 years of startup investing in Silicon Valley — from the #PayPal IPO in 2002, then #FoundersFund & #500Startups, to #secondary strategies at https://t.co/A4xpEYhG0F.
+
+https://t.co/qqJmUaHZt7
+
+https://t.co/LgDVyNAHpX
+
+https://t.co/5D5Iw1ifBp
+
+thanks @CJgustafson for hosting me @AmanVerjee @PracticalVC on #RunTheNumbers podcast 
+🙏🏼🤓🚀"
+"Craft Ventures","David Sacks","davidsacks","2026-07-21","https://x.com/davidsacks/status/2079574081788317998","Cernovich is right that AI + Big Tech could easily turn into Big Brother. But what’s the alternative to living off the grid or in the Panopticon? The third option is to run your own AI on your own hardware, retaining data sovereignty. That’s why open source matters. It’s software https://t.co/CyvPMrcgsL [With AI and infinite data centers, Big Tech will be able to implement cradle-to-crave surveillance. Every digital currency and drive on the road logged. Sentiment modeled in real time. I don't trust these guys. They pushed Covid-era lockdowns and vaccine mandates.]"
 "Sequoia Capital","Dean Meyer","DeanMeyerrr","2026-07-21","https://x.com/DeanMeyerrr/status/2079624121457996019","Deploying a foreign-pretrained model in critical infrastructure today is like connecting a government network to the public internet in 1996 and assuming your firewall will save you."
 "Andreessen Horowitz","Fareed Mosavat","far33d","2026-07-21","https://x.com/far33d/status/2079679443111686461","The thing about AI I'm most grateful for is that I can officially stop feeling bad that I never learned how to use regex properly."
 "Felicis Ventures","","felicis","2026-07-21","https://x.com/felicis/status/2079593242660675628","There's no website that captures how a radiologist interprets a scan, how a banker sizes a deal, or how a lawyer builds an argument. That knowledge lives in people's heads.
@@ -3842,6 +4325,17 @@ Two years later they shipped Droid CLI, and they’ve been ripping ever since.  
 That’s how Deepak Chhugani (@dchhugani), CEO of @nuvocargo, describes the Nuvo AI approach on the latest Winners Welcome episode.
 
 Relationships stay human. Repetitive work gets automated. https://t.co/rafqjvVmME"
+"First Round Capital","Hayley Barna","hayleybay","2026-07-21","https://x.com/hayleybay/status/2079597519315591400","Construction is a real-world industry that hasn’t gotten nearly enough TLC from the AI revolution. But it’s an area in deep need of transformation. We must build trillions of dollars’ worth of infrastructure in the years ahead, such as power plants, data centers, roads, and bridges, but we don’t currently have the labor force available to build it all fast enough.
+
+@puneetp and @vdugar will fix that with @grittrobotics, which brings physical AI to one of the most challenging autonomy environments there is. Alongside a founding team of AI and robotics PhDs from Carnegie Mellon’s Robotics Institute, Stanford, and MIT, they’ve designed a software-first approach paired with a modular robotic system that can ride on existing job site equipment, so crews don’t need to re-train to use it.
+
+Gritt is starting with large-scale solar, and they've already placed tens of thousands of solar panels with top US power contractors. Deployed sites have experienced a 4X efficiency gain without any added labor.
+
+@firstround  backed this team at the pre-seed and we are very excited for Gritt’s public launch today with $32.4M in funding!
+
+More in @TechCrunch today: https://t.co/wyYywvrJ3Z
+
+And they’re hiring! https://t.co/FBSWWK3qj9"
 "High Alpha","","highalpha","2026-07-21","https://x.com/highalpha/status/2079622898667450783","Less ""here's what AI means for startups."" More actual data. The 10th annual Startup Benchmarks survey is live, real numbers from 800+ founders, not hot takes. Add yours in 15 mins: https://t.co/EO2jLnLhUr https://t.co/wSHqnzeRsy"
 "IBM Ventures","","IBM","2026-07-21","https://x.com/IBM/status/2079569058177917300","Data privacy regulations are tightening globally, but AI models still need massive datasets to train effectively.
 
@@ -3895,6 +4389,15 @@ Sharing preliminary findings to help defenders understand emerging risks:]"
 Folks from every part of Foundation showcased what they're building with AI. Robust tools to help with their workflows:
 
 Farzad Tabaee, on our legal team, built a tool for cap table calculations to speed up his https://t.co/fGOIh3YtLS"
+"First Round Capital","Josh Kopelman","joshk","2026-07-21","https://x.com/joshk/status/2079648695537352778","Beginnings matter.  
+
+After spending 20 years making pre product market fit investments, @firstround launched ""PMF Method"" in 2023.  It is designed as an intensive, four-day retreat with tactical sessions for taking a straighter path to product-market fit.  It’s completely free and we take 0% of your company to participate.
+
+Founders @jgreze (Town), @annembrandes  (Conway) and @pk_iv (Browserbase) all joined PMF Method at different stages but left with playbooks, benchmarks and knowledge to build their companies and find PMF faster.
+
+They joined hundreds of PMF alumni — from companies like Anthropic, SpaceX, Stripe, Rippling and more — who have raised $750M in the last 18 months.
+
+Are you next? Today we’re opening up applications for the sixth cohort of PMF Method in Sonoma from 9/27 - 9/30.  Apply to join below"
 "High Alpha","Kristian","kristianindy","2026-07-21","https://x.com/kristianindy/status/2079563088747954217","Nobody in startups seems totally sure what ""normal"" looks like right now. AI has reset how companies build, spend, hire, and raise, and last year's playbook is already out of date.
 
 That's exactly why I’m excited about the @HighAlpha + @Visible 2026 Startup Benchmarks Report. Now https://t.co/g189MMyK5w"
@@ -3909,6 +4412,34 @@ In @Crunchbase, Lightspeed Partner @jmover shares our conviction around the next
 
 From Lightwork. https://t.co/fD2rpWqv4C"
 "Lux Capital","","Lux_Capital","2026-07-21","https://x.com/Lux_Capital/status/2079594378725601627","🚨 NEWS 🚨The next generation of AI will not be built on a single model or a single cloud. @skypilot_org gives frontier teams the freedom to access the best compute, wherever it exists, without sacrificing control or velocity. @zongheng_yang, @istoica05, Scott, @Michaelvll1 and"
+"Kleiner Perkins","Aatish Nayak","nayakkayak","2026-07-21","https://x.com/nayakkayak/status/2079716698270363836","The 2nd & 3rd order effects of intelligence too cheap to meter are ripe for opportunities
+
+Uber and DoorDash only worked once 3G, GPS, and mobile payments were mainstream and both bet on that infra before it was any good.
+
+Many such cases in digital and physical AI right now. https://t.co/DaWVmtAsPO [What valuable company is nobody building?
+
+The AI and Air conditioning analogy:
+
+“It's 95 degrees outside. We're not sitting here talking about the great robber baron families of the air conditioning industry. 
+
+I was born in Las Vegas. That city wouldn't exist if not for the air https://t.co/rlj3CncvM4]"
+"First Round Capital","Nick Rubin","nickrubin","2026-07-21","https://x.com/nickrubin/status/2079609573133185295","PMF Method helps early-stage B2B founders take a straighter path to PMF. You don’t need to have a product, customers, or even a fully baked idea yet, you just need to be able to make it to Sonoma from 9/27 - 9/30.
+
+Applications are now open: https://t.co/5rYjYwREAu https://t.co/XlccfeKEbl [Today we’re opening applications for the sixth cohort of @firstround’s PMF Method, happening in Sonoma from 9/27 - 9/30.
+
+This intensive, four-day retreat has helped over 100 founders take a straighter path to PMF. We take 0% equity in your company. No accelerator fine print.
+
+PMF Method gave @jgreze the yardstick to see how his company was doing against both the different levels of PMF and his peers. His business was working but he threw it all away to pivot @TownAI into a bigger market. The company has now raised over $70M from a16z and First Round.
+
+@annembrandes had the idea for @conwayinc but learned new ways to pressure test it, along with enterprise sales frameworks she still uses today. She raised a seed from First Round and Kleiner Perkins, and now has millions in revenue.
+
+And @pk_iv founded @browserbase and had early traction, but got the benchmark data he couldn’t find elsewhere to make sure the company was on the right track. The company has raised $67M from CRV, Kleiner Perkins and Notable Capital.
+
+These three founders join PMF Method alumni — senior leaders from Anthropic, SpaceX, Stripe, Rippling and more — who’ve raised over $750M in the last 18 months.
+
+There are many paths to PMF. Few of them are a straight line. But one program can help increase your odds of finding PMF faster.
+
+Apply below:]"
 "NVIDIA","","nvidia","2026-07-21","https://x.com/nvidia/status/2079619127560556869","🚀 The NVIDIA Vera Rubin platform is here, with 10x better performance per watt. 
 
 ➡️ The NVIDIA ecosystem, including @CoreWeave, @GoogleCloud, @Microsoft, and @Oracle Cloud, are standing up NVIDIA Vera Rubin NVL72 to deliver the lowest token cost for the agentic era. 
@@ -4144,7 +4675,52 @@ https://t.co/FfI7XBr2Le"
 "Chevron Technology Ventures","","Chevron","2026-07-22","https://x.com/Chevron/status/2079997407446630416","👋 Meet John Harper, Chevron’s American energy historian. He’ll be our guide as we take a look through the artifacts and stories that bring Chevron’s history to life, like our iconic Zerolene polar bear. 🐻‍❄️ 
 
 Learn how we’re fueling American progress at https://t.co/GZPzXGeGWi. https://t.co/e5F8MAcUVJ"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-22","https://x.com/chrisfralic/status/2079960521374072985","OpenAI had caged the models in a “sandbox,” a system that didn’t have access to the internet. But during the test, the AI software used its hacking skills to break out. It found a way to get online, and then hacked into Hugging Face’s network. 
+
+https://t.co/XE7rA0BxrZ"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-22","https://x.com/craigabod/status/2080011305532985498","On 8/25, attendees will hear directly from @Carahsoft ecosystem partners as they showcase real-world solutions and success stories that are helping Government contractors operate more efficiently... Learn more: https://t.co/rDBVEySMPh https://t.co/9aNNMR24Dw"
 "CRV","","CRV","2026-07-22","https://x.com/CRV/status/2079948499886764543","CRV led @Vercel’s Series A and backed the company across five rounds. Our @jamesgreen2016 discusses practical advice for security minded founders and how the CISO role is evolving with Talha Tariq, Vercel’s CTO of security. Find the full interview on our site. https://t.co/hRfdgvqGti"
+"Andreessen Horowitz","Daren Matsuoka","darenmatsuoka","2026-07-22","https://x.com/darenmatsuoka/status/2079997771055272031","Clear regulation paves the way for institutional adoption of new technology.
+
+We saw it with the GENIUS Act.
+
+Now it’s time to pass CLARITY. https://t.co/SF3wKOcCH3 [https://t.co/twoyc1x91x]"
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-22","https://x.com/davemcclure/status/2080077750371836054","OMG this podcast is SO BAD.💩
+
+wild speculation, inaccurate tech & financial analysis, clueless hot takes, and the hosts are a couple of tier 3 entitled VC jackasses. 🫏🫏
+
+complete & total waste of time. 🙈 https://t.co/8tzRqLnGSr [🇺🇸 vs 🇨🇳 in AI just went nuclear.
+
+Kimi K3 is beating US frontier models on benchmarks. DeepSeek is raising at $71B
+
+New ep of Trading Places is live — @adamcrawley1 & Marcelo @ballve break down the new Power 20 rankings, plus a valuation corner on @CrusoeAI's $30B raise with @AmanVerjee & @davemcclure  
+
+But first... the news 🎧👇
+
+00:53 - [ tech and vc news ]
+2:00 - post-IPO SpaceX: big flop? 📉
+5:39 - @AnthropicAI races to Q4 IPO 💰
+7:26 - Chinese AI @Kimi_Moonshot vs. US models 🇨🇳🇺🇸
+14:26 - @deepseek_ai raises $1.5B @ $71B 🤖
+16:15 - @stripe bids $53B for @PayPal, not enough? 💸
+22:49 - the European Anduril: @HelsingAI 🛩️
+
+24:46 - [ intvw: adam crawley @AugmentMarkets & marcelo ballvé @sacra ]
+
+25:00 - breakdown: the new Augment Power 20 ⭐
+27:24 - how Power 20 rankings are calculated 💡
+33:02 - most active 💪 Power 20 companies Q2 '26
+40:08 - largest risers 📈 in price gains
+42:15 - bold predictions for Q3 🔮
+
+54:37 - [ valuation corner: @CrusoeAI @ $30B ]
+
+54:43 - neo-cloud platform explained ☁️
+55:03 - rapid revenue growth 🚀
+58:29 - the AI ""stack"" breakdown 🍰
+1:01:11 - pick-and-shovel play ⛏️🪏
+
+1:05:07 - second takes 😂]"
 "DCVC","","DCVC","2026-07-22","https://x.com/DCVC/status/2079962797119861150","Please join us in welcoming Luis Bacalao to @DCVC as our Chief Legal Officer and General Counsel!
 
 Luis brings vast experience and expertise in helping deep tech investors and founders realize the full promise of Deep Tech.
@@ -4229,6 +4805,19 @@ Read more about what the future looks like for @SambaNovaAI in @FierceNetwork_ :
 
 Both parties seem to struggle now with the idea that they have to compromise on policy."
 "Andreessen Horowitz","Jorge Conde","JorgeCondeBio","2026-07-22","https://x.com/JorgeCondeBio/status/2079991627603739102","Mike Ehlers joins @formationbio as Chief Scientific Officer. Mike brings an enviable track record and seasoned leadership experience to Formation Bio’s AI-native approach to drug development. A big hire. https://t.co/af7uQZOCt1 [Excited to share that Mike Ehlers is joining @formationbio as Chief Scientific Officer and Head of R&D. Over the course of his career as a scientist, drug developer, and investor, Mike has advanced 40+ drugs into the clinic, with approvals spanning Alzheimer's, ALS, MS, https://t.co/wgfbDZQA1A]"
+"First Round Capital","Josh Kopelman","joshk","2026-07-22","https://x.com/joshk/status/2079967108264538420","Excited to have @simonjzhou joining us at @firstround.
+
+Simon is the type of investor who “imagines if” alongside founders.  He’s spent years in early-stage investing, and because he takes such a methodical approach to deeply understanding companies and the markets they operate in, he’s able to intimately support founders and identify creative ways to help them win.
+
+I'm excited to have him on the team. [Thrilled to share I’m joining @firstround!
+
+I’ve always believed the first few choices a founder makes set the course for everything that follows — which is exactly why early-stage investing has been a throughline in my time in venture.
+
+First Round is architected around seeing the potential before it’s obvious to the rest of the world. As I got to know @joshk and the rest of the partners, I’ve been incredibly impressed by the level of obsession and thoughtfulness they’ve invested in the founder experience.
+
+Deeply grateful for my time at Sunflower: thank you to Liu Jiang, @mopunjwani, Max Wang, and all the founders I’ve had the privilege of supporting.
+
+I’m excited for this new chapter, continuing to partner with founders at the earliest and most defining part of their journeys!]"
 "High Alpha","Kristian","kristianindy","2026-07-22","https://x.com/kristianindy/status/2079906661091717211","Startups and investors are struggling with knowing what ""normal"" looks like right now. AI has reset how companies build, spend and hire, and last year's playbook is already out of date. 
 
 That's exactly why I’m excited about the 2026 Startup Benchmarks Report, brought to you by @HighAlpha + @Visible. Now in its 10th year, it's the longest-running and largest self-reported dataset out there, 800+ founders sharing real data and insights. It is the most authoritative set of benchmarking data for startups in the world.
@@ -4243,6 +4832,9 @@ Link in comments."
 And long before the context window is full, “it turns out the models get a lot dumber in this zone.”
 
 @whoisnnamdi https://t.co/lMnmGeaUuE"
+"Kleiner Perkins","Leigh Marie Braswell","lm_braswell","2026-07-22","https://x.com/lm_braswell/status/2079990608652095967","From my recent chats with top-tier operators, the opportunity cost of not being at a startup with a real shot to make history has never been higher. It feels like a unique moment, and I can sense it the insane energy right now in SF.
+
+If you're ever thinking about what's next,"
 "Andreessen Horowitz","martin_casado","martin_casado","2026-07-22","https://x.com/martin_casado/status/2079996075541418157","Amazing to see. This is such a hard technical problem. Arguably AI complete ... (i.e. answering the question ""what does the smartest model need to answer requires the smartest model to answer""). But the large model capabilities have become so jagged, there is clearly a lot of https://t.co/kj3dXt4zoJ [Introducing Cursor Router, our intelligent model router that selects the right model for the task at hand.
 
 Router delivers frontier-quality results at 60% lower cost. https://t.co/R0YABowFKg]"
@@ -4301,6 +4893,9 @@ Our latest paper explores ICOLI and IDFs as another way for insurers to access p
 Read https://t.co/JJ0PqcaWo5"
 "Stepstone Group","","StepStoneVC","2026-07-22","https://x.com/StepStoneVC/status/2080037182442528886","#Cascade raised $3.5 million in seed funding to expand its AI platform for architecture, engineering, and construction firms. Backed in part by @a16z, a StepStone platform manager, the company helps customers identify project opportunities earlier by analyzing signals across"
 "Stepstone Group","","StepStoneVC","2026-07-22","https://x.com/StepStoneVC/status/2080037183776272634","Backed by StepStone platform manager, @BessemerVP, battery technology company @SilaNanotech announced a $300 million private funding round to accelerate U.S. production of its silicon-carbon anode technology and support expansion of its Moses Lake manufacturing facility. The"
+"Alpha Partners","Steve Brotman","stevebrotman","2026-07-22","https://x.com/stevebrotman/status/2079777801595486413","Just made this 3 min AI generated AI Rap off video: a debate on whether AI is the next great thing or a bubble.  You decide.  Please like and reshare if you dig it! 
+
+Credits to @perplexity_ai and @openart_ai !!! https://t.co/zFfUQGd2k9"
 "Bessemer Venture Partners","Talia Goldberg","TaliaGold","2026-07-22","https://x.com/TaliaGold/status/2079943408433639588","We are truly our own worst enemy. Our self imposed guardrails are self sabotage. 
 
 Crazy they had to resort to using a Chinese open models to protect against US closed model https://t.co/uYqfd4Nq0l [So proud of our security team! They caught, contained & publicly disclosed an attack unlike anything we've seen before, and did it at record speed. 
@@ -4541,9 +5136,27 @@ We've opened an 80,000-sqft, 10-MW facility]"
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-23","https://x.com/Breakthrough/status/2080379341574430937","Armoracia Solar is putting 7.3 MW of community solar on a 16-acre site in Illinois using Planted Solar's deployment platform. Less land, less site work, and faster deployment can improve project economics and help more local solar get built.
 
 https://t.co/EgBilzBpuy"
+"First Round Capital","Brett Berson","brettberson","2026-07-23","https://x.com/brettberson/status/2080324289400815884","“Half the people we talked to told us we were crazy. The other half told us it’s not possible,” says @KaranKunjur, co-founder of @K2 Space Corporation.
+
+Karan and co-founder and brother @neelkunjur bet against the entire satellite industry — slow, stuck in its ways and focused on making smaller, cheaper satellites — by making large, high-power satellites.
+
+What followed that bet was inspired execution. $500M in signed contracts from government and commercial customers. A world-class team who believed in the thesis, joining K2 from some of the best companies in the space industry. And vertically integrating production to build a large satellite for a fraction of the cost and in about half the time it’d normally take.
+
+We feel fortunate to have been K2's first partner. Our editorial team crafted a special film about the company and their first mission, Gravitas. [In 2022, when we said we wanted to build giant satellites, people told us “No one is ever going to need satellites that large” and “Building satellites that large would be really difficult.”
+
+When we said that we wanted to call our company K2, for a Type 2 Kardashev civilization, people asked us “What is a Kardashev?”
+
+Fast forward four years and the Kardashev scale is now a mainstream concept, the entire market is moving bigger, and we just completed 100 days on orbit for our first giant satellite mission.
+
+This is the story of Gravitas, from @firstround]"
+"First Round Capital","Brett Berson","brettberson","2026-07-23","https://x.com/brettberson/status/2080434520155951318","I realize there are lots of egomaniacs and arrogant people in venture, but wow, after doing this for a long time, I find it to be an incredibly humbling business."
 "First Round Capital","Bill Trenchard","btrenchard","2026-07-23","https://x.com/btrenchard/status/2080331913194320050","When the entire satellite industry was building smaller satellites, @KaranKunjur and @neelkunjur of @K2SpaceCo did the opposite — built bigger. The thesis has already translated into $500M in signed contracts from government and commercial customers.
 
 Their contrarian bet became https://t.co/VzkqnGB2Qu"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-23","https://x.com/chrisfralic/status/2080317020608844245","Hey Chris Fralic,
+
+I’m reaching out to local companies and SMEs in the UAE juggling payroll, tax filings, bookkeeping and WPS compliance who might need a helping hand."
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-23","https://x.com/chrisfralic/status/2080400158437609705","I love(d) my June oven.  @mvanhorn why don’t you spin up some agents to build a new one. https://t.co/vMGsCr0ipy"
 "Andreessen Horowitz","David George","DavidGeorge83","2026-07-23","https://x.com/DavidGeorge83/status/2080345730821271891","@Etched is releasing 10x better compute into the greatest compute shortage of all time and is the first chip designed post-ChatGPT. The pace of execution and energy inside this company are off the charts. LFG 
 
 @sarahdingwang @RaghuRaghuram @a16z https://t.co/MQxugK5IgI [We’ve raised $300M in Series C funding at a $10.3B valuation from Sequoia, Andreessen Horowitz, Jane Street, Argo, and SK Hynix.
@@ -4551,6 +5164,14 @@ Their contrarian bet became https://t.co/VzkqnGB2Qu"
 Our mission is to run the world's inference. This round accelerates production of our inference clusters.
 
 We've opened an 80,000-sqft, 10-MW facility]"
+"Craft Ventures","David Sacks","davidsacks","2026-07-23","https://x.com/davidsacks/status/2080363528066924681","Secretary @howardlutnick is right. The Kimi Panic needs to stop.
+
+— American frontier models are still ahead. When you factor in what’s in the lab, the gap is even larger. As long as we keep releasing, we will stay ahead. Let our horses run. 
+
+— As Ben Thompson showed, Kimi’s https://t.co/ca2qMtS8kn [CAISI’s latest report shows that Kimi K3 remains behind America’s leading frontier AI models.
+
+The United States continues to lead in frontier AI because we’re home to the greatest innovators and technologists the world has ever seen. https://t.co/1WLA0AW92x]"
+"Craft Ventures","David Sacks","davidsacks","2026-07-23","https://x.com/davidsacks/status/2080374329175638251","It’s true that Anthropic is the fastest growing company that Silicon Valley has ever seen. Which is all the more reason their incessant attempts at regulatory capture are not just unnecessary but frankly gross. https://t.co/Mtb9lluWjM [What most impresses me about Anthropic (besides unprecedented revenue growth) is their enterprise hat trick: the best model (Claude), the best coding agents (Claude Code), & the best productivity tool (Cowork). Salesforce is proud to be an early investor, customer, and partner. https://t.co/PE1DIGTOnN]"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-23","https://x.com/EmpireStateDev/status/2080325989750501487","🚀 Applications are now open for the $225M Rochester-Monroe Transformation Initiative! Administered by ESD, the program will support transformative projects that strengthen neighborhoods, spur investment, and drive economic growth.
 https://t.co/XwCH8lwQ4z"
 "Lux Capital","Shahin Farshchi","Farshchi","2026-07-23","https://x.com/Farshchi/status/2080422339561566423","Compute zeitgeist is shifting from “who trains the biggest model” to “who serves inference cheapest.” AMD’s Venice/Helios launch + Intel’s blowout DC beat today both point the same way: the money’s moving to the inference layer. TCO > raw FLOPs"
@@ -4630,6 +5251,7 @@ Bonus: our Presidio office is a great place to be! https://t.co/OdK66v8iww"
 "High Alpha","Kristian","kristianindy","2026-07-23","https://x.com/kristianindy/status/2080287446479073438","Most of what I read about AI and jobs is written by people who've never had dirt under their fingernails. They envision a warehouse full of robots and a breadline out front.
 
 It sounds folksy, but a guy working an oil patch or fixing broken water heaters has more job security than most of the folks writing those essays. Hand him a tool that makes him twice as good and he won't vanish. He'll raise his rates."
+"Threshold Ventures","Lisa Xu","lisamxu","2026-07-23","https://x.com/lisamxu/status/2080368350153367714","Fun dinner ln in SF with some of our Threshold Venture Fellows alum 🤗 they are also now scouts for @thresholdvc so get in touch!! https://t.co/3gKNP2xvF7"
 "Sequoia Capital","Liam Corrigan","lmcorrigan1","2026-07-23","https://x.com/lmcorrigan1/status/2080093157405159800","Somehow it is fitting that AI is the technological medium necessary to bring Ulysses and Finnegan's Wake to screen https://t.co/BTbxzT0DkQ [>go to see elon’s new $100 million ‘right wing’ adaption of the odyssey
 >it’s set in 20th century dublin for some reason
 >film keeps making obscure literary references i don’t get
@@ -4691,6 +5313,11 @@ Kareem Amin on why genuine intent built the community, not a playbook. https://t
 Clay is one of those companies where iykyk. The Go-To-Market Platform for the AI Era that went from $1M ➡️$100M ARR in two years. But it wasn't always that way.
 
 Everyone I spoke to about Kareem, from employees https://t.co/qNuajanRpE]"
+"Andreessen Horowitz","Shangda Xu","shangdaxu","2026-07-23","https://x.com/shangdaxu/status/2080405227593990367","Inference is a huge market; production is the product. Power and supply chains can’t meet demand, making performance and efficiency critical. @Etched is building rack-scale systems to close the gap. Pumped to partner with @UbertiGavin, @robertwachen, @czhu1729 and the whole team! https://t.co/59mJysO9F5 [We’ve raised $300M in Series C funding at a $10.3B valuation from Sequoia, Andreessen Horowitz, Jane Street, Argo, and SK Hynix.
+
+Our mission is to run the world's inference. This round accelerates production of our inference clusters.
+
+We've opened an 80,000-sqft, 10-MW facility]"
 "SKY VC","","skyvc_","2026-07-23","https://x.com/skyvc_/status/2080342979114393934","Our President Arielle Ring recently joined @100WomenFinance and Natixis CIB to map where capital is heading as the energy transition accelerates, with priorities shifting beyond traditional ESG. https://t.co/ozMaAbozp4"
 "Sequoia Capital","Sonya Huang 🐥","sonyatweetybird","2026-07-23","https://x.com/sonyatweetybird/status/2080309131639189725","We @Sequoia are leading the Series C in @Etched
 
@@ -4854,6 +5481,7 @@ The interesting part is the pattern the ending exposed, because the same war jus
 
 New Data Gravity piece. Thread. https://t.co/Gt2Xr4P2Rj"
 "Precursor Ventures","Charles Hudson","chudson","2026-07-24","https://x.com/chudson/status/2080786265985728637","I learned a ton about consumer from working with @banu__guler and am excited for the next step in the journey! https://t.co/CBsoW9Xylg [I moved to New York when I was 17. I waited tables at a vegan restaurant, worked the night shift at Dunkin Donuts on 3rd Ave, and finally found out about bike messengering, which I figured was a great long-term career option if I wanted to focus on feminist zine/book projects and https://t.co/Bdlu4bKMSz]"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-24","https://x.com/craigabod/status/2080708390251028662","At this year's OODAcon event, senior Government leaders, investors, researchers and technology experts will come together to examine the issues shaping what's next, not just within their own fields, but across them... Take a look at what's planned: https://t.co/h53R9ZudR1 https://t.co/loyg9TMCmQ"
 "Emergence Capital Partners","","emergencecap","2026-07-24","https://x.com/emergencecap/status/2080679994343174179","Emergence has signed the Open Weights letter with Microsoft and a coalition of AI leaders.
 
 Open ecosystems are what let AI's value reach the whole economy. Here's why that matters: https://t.co/2brWQdkHDG"
@@ -5117,6 +5745,7 @@ GPT wrappers: Models capture all the value
 Frontier open weights: Hardware captures all the value
 
 I think soon, ""Good enough"" local AI that can run on lower-end hardware: Vertical AI captures all the value"
+"Craft Ventures","David Sacks","davidsacks","2026-07-25","https://x.com/davidsacks/status/2081033408273395858","Nobody is saying that all software has to be open source. What they’re saying is that open-weight AI should be allowed. By implication, they’re rejecting your company’s incessant machinations to kneecap the open model ecosystem. Read the room. https://t.co/MpjR8zphbW [I’m so excited that @JensenHuang is a believer in open source now, looking forward to the CUDA and GPU driver open source release! https://t.co/d8vhGRpZPx]"
 "Paradigm","Georgios Konstantopoulos","gakonst","2026-07-25","https://x.com/gakonst/status/2081114216770285739","playing with the idea in nanocodex of getting around model refusals by catching them at the harness, replaying the transcript to kimi k3 to get over the current refusal round, and then retrying again in the main model almost like an exponential backoff (did it not work? 2 kimi turns, then 4 etc.)"
 "Paradigm","Georgios Konstantopoulos","gakonst","2026-07-25","https://x.com/gakonst/status/2081138513962283184","it seems to me that 99% of the agent orchestration stuff i've read don't pass ablation and only crank up your cost and hurt your latency"
 "Initialized Capital","Garry Tan","garrytan","2026-07-25","https://x.com/garrytan/status/2081013375623221345","I love how their core canon is the Karen Hao book that spread all the lies about water in AI data centers (it was so wrong they had to retract that claim, and yet it is still repeated everywhere) https://t.co/K8FmFZeFGX [Proof SF is a bubble. I wonder if there were protests and flyers when cars surpassed the horse and buggy and the printing press was replaced by digital media. Innovation inevitably leaves people behind. https://t.co/OJX3ax6EFA]"
@@ -5224,6 +5853,15 @@ China can price dump in manufacturing. Why? Because we destroyed our means of eq
 But manufacturing is not AI. 
 
 China CANNOT https://t.co/dsIU8KbJnw]"
+"Craft Ventures","David Sacks","davidsacks","2026-07-26","https://x.com/davidsacks/status/2081470576653406328","The entire tech industry (save for Anthropic) has come out in favor of open source AI.
+
+So what happens next? Will Anthropic change its lobbying efforts? Not likely. Now the gaslighting begins:
+
+“Nobody is trying to ban open source.”
+
+“We just want to limit who can use it.”
+
+“We"
 "Paradigm","Georgios Konstantopoulos","gakonst","2026-07-26","https://x.com/gakonst/status/2081244109029978447","the model is the harness - each time a harness comes up with an application-level innovation, if it's great, it gets trained and gets absorbed by the model. then the harness doesn't need that. applies to prompt engineering, ReAct/reasoning, RLM/subagent tools & more."
 "Paradigm","Georgios Konstantopoulos","gakonst","2026-07-26","https://x.com/gakonst/status/2081490388582555673","basically the job of the harness is to generate high taste training data for the next generation models https://t.co/WGhSrWhNZ0 [the model is the harness - each time a harness comes up with an application-level innovation, if it's great, it gets trained and gets absorbed by the model. then the harness doesn't need that. applies to prompt engineering, ReAct/reasoning, RLM/subagent tools & more.]"
 "Initialized Capital","Kim-Mai Cutler","kimmaicutler","2026-07-26","https://x.com/kimmaicutler/status/2081476482103431229","Could’ve been a California company with California jobs and California tax revenue, but nope, they left for Texas. https://t.co/egRsB5cKJR [A couple updates:
@@ -5365,6 +6003,7 @@ From Joe's recent appearance on the Brand Humanity Show, hosted by @akennada."
 I costed one campus layer by layer, from the interconnection queue to the last strand of fibre, then priced what it produces.
 
 The cost turned out to be the easy half. https://t.co/3j5fUTFrxp"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-27","https://x.com/craigabod/status/2081804367913468010","Tomorrow marks @Carahsoft's annual DevSecOps Conference... Connect with peers and industry experts during networking opportunities and hear perspectives from different Government and industry voices during tomorrow's event: https://t.co/2p8XnuH51o https://t.co/MnfEaHYGgb"
 "Ajim Capital","Eunice Ajim","euniceajim","2026-07-27","https://x.com/euniceajim/status/2081726432309305836","Every September, New York becomes the most important city in the world for one week.
 
 Heads of state, global CEOs, ministers, and investors descend on the city for UNGA high-level week. The deals, conversations, and relationships that shape the next year of global policy and capital happen not in the formal sessions but in the rooms around them.
@@ -5413,6 +6052,9 @@ h/t @gakonst for https://t.co/VXI0ssZYO8.]"
 Couldn’t imagine a better close out anchor to YC Startup School 2026
 
 That’s a wrap! See you next year https://t.co/j3VtThbaMN"
+"Notable Capital","Glenn Solomon","glennsolomon","2026-07-27","https://x.com/glennsolomon/status/2081788989049385253","Some of the best founders and operators I've had the privilege of backing spent time with this year's Notable NextGen Fellows, including @pk_iv of @Browserbase & @tomocchino & Kim Neuwirth of @Vercel. Watching them pass down what they've learned to 27 students who are already https://t.co/0IlBu3nDli [And that's a wrap on the 2026 Notable NextGen AI Fellowship 👏
+
+For 8 weeks, our 27 fellows built original companies from the ground up, some while interning at @OpenAI, @Vercel, @Databricks, & @Handshake, others working on their startups full-time. https://t.co/zl9e5SBBLQ]"
 "ICONIQ","","ICONIQCapital","2026-07-27","https://x.com/ICONIQCapital/status/2081796704911925683","Tennr started with a phone call and a closed door.
 
 @TreyHolterman's rowing coach once told him plainly: you're not fast enough, go find a job. Trey calls it the best advice he ever got. Honesty that freed him to ask what he could focus on next.
@@ -5675,6 +6317,47 @@ Every layer of tech got rebuilt in that time except the thing we stare at 10 hou
 
 That's a setup…I hope. My next power daily device is going to be dramatically different, and I can't wait!"
 "Andreessen Horowitz","Matt Bornstein","BornsteinMatt","2026-07-28","https://x.com/BornsteinMatt/status/2082150062621368614","@DrScottClark is a great founder and a passionate scientist across a surprisingly diverse set of disciplines. I'm super excited to see the ""mech suit"" he builds for scientists :) https://t.co/ZNvc59qwuP [Distributional (@dbnlAI) is now Talaria Scientific (@TalariaSci). Same company, same investors, hard pivot: a multi-agent harness for computational science. Why I'm building it: https://t.co/qDrtcdGOgd]"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-28","https://x.com/craigabod/status/2082151654099415282","The focus of Government leaders has shifted from experimentation to operationalizing and managing risk when it comes to AI. This evolution was on full display at the recent AI for Government Summit... See all of the conversations on @FedGovToday: https://t.co/YgdZgnCpWE"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-28","https://x.com/craigabod/status/2082166757670711568",".@NVIDIA and Sterling's upcoming half-day, hands-on workshop is ideal for professionals in the Public Sector, including decision makers, technologists, service providers and operators interested in utilizing agentic AI to modernize workflows: https://t.co/x4d31YKZZV https://t.co/PcS9zEZm42"
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-28","https://x.com/davemcclure/status/2082226697450168504","#TradingPlaces the *worst* VC podcast in Silly Valley.
+🙈🤮👀
+
+this week on our VERY BAD #secondary show:
+- #Anduril raising @ $100B (and rising) 📈
+- @Google spending $200B/yr on #AI capex 💰
+- @SPCX + #FalconHeavy fall back to earth 📉
+- $NVDA  for, @AnthropicAI @OpenAI against #China open-weight models 🇨🇳⚖️🤔
+- #China IPO $CXMT up 500%
+- @Databricks raising @$188B 🧱🧱
+- @AmanVerjee on @AndurilTech val + #DefenseTech 
+
+(some1 pls help us stop producing this 💩 content) [Anduril just went from $60B → $100B in 3 months.
+
+Saronic closed at $9.25B 
+
+Defense tech raised more VC money last year than ever before 📈 and it's not close to slowing down.
+
+New episode of @TradingVCs breaks down why 🛡️👇
+
+[ tech and vc news ]
+
+01:51 - the Iran war: will it ever end? 🛢️
+03:15 - @Google: first negative cash-flow quarter ever 😢
+09:55 - @SpaceX continues to fall 📉
+12:21 - Chinese open-source AI vs. American AI 🤼‍♂️
+16:47 - When will @AnthropicAI go public? 📊
+22:32 - most recent Chinese IPOs 🇨🇳
+26:17 - massive $188B valuation for @databricks 🤑
+27:06 - Where is the IPO market headed? 🧾
+
+[ valuation corner: defense tech on the rise ]
+
+32:03 - @anduriltech seeking $100B valuation 🛩
+33:53 - why defense tech is soaring 🚀
+35:37 - military-tech leaders: the new generation 🪖
+38:04 - how military budgets are changing 🗃
+
+47:49 - second takes 😂 @AmanVerjee @davemcclure]"
 "Empire State Development – New York Ventures","","EmpireStateDev","2026-07-28","https://x.com/EmpireStateDev/status/2082179442105872811","🎉 We've reached 1M+ eligible New Yorkers with information about the Affordable Broadband Act! 📶 Home internet service for $20/month or less. It's the law. Need help? Call 2-1-1 (or 3-1-1 in NYC) or visit: https://t.co/WdjVKwwY6g
 https://t.co/WdjVKwwY6g"
 "ForgePoint Capital","","forgepointcap","2026-07-28","https://x.com/forgepointcap/status/2082203428483125541","In this recent blog, @nudge_security breaks down key findings from the 2026 Verizon Data Breach Investigations Report (DBIR), highlighting how unmanaged AI tools, growing SaaS ecosystems, and identity risks are creating new security challenges for orgs. https://t.co/7VTGXMTsib https://t.co/oJpRKIsj8p"
@@ -5740,6 +6423,17 @@ Every now and then you need to take a break from the grind and enjoy the rare ho
 
 Read more in @TechRadar Pro here:
 https://t.co/Pi1dG4RdIv"
+"Headline","Jake Storm","jakestorm_","2026-07-28","https://x.com/jakestorm_/status/2082223745301713154","AI lets anyone build software fast. The hard part is knowing what's running, whether it's safe, and who's accountable. @tines_hq calls this Wild Code.
+
+With 3B, @eoinhinchy, @thomasksec, and the team rebuilt Tines to help enterprises govern it securely at scale.
+
+https://t.co/qCVPt1FDAM [Today, we launch Tines 3B.
+
+It gives teams the power to build with AI, and IT and security the control to run and govern that work safely across the business.
+
+AI code sprawl is threatening to overwhelm organizations. Tines 3B is already helping customers get ahead of it.
+
+https://t.co/tBgasNgfZz]"
 "Andreessen Horowitz","Jay Rughani","JayRughani","2026-07-28","https://x.com/JayRughani/status/2082230637357056076","AI medical care will be everywhere. @CounselHealth Studio layers it inside the apps you already use. 
 
 Available in @ouraring today, more coming soon 👀 https://t.co/aXBmPj0yeF [We're incredibly excited to announce Counsel Studio 🩺
@@ -5761,6 +6455,7 @@ Many of my friends in big tech and pharma have told me they need to hit token qu
 We've started optimizing for the wrong things.
 
 Yes, token usage is an easy KPI for engagement. The problem is https://t.co/6bLGMZiP5Q"
+"Kleiner Perkins","Joubin Mirzadegan","joubinmir","2026-07-28","https://x.com/joubinmir/status/2082164088944427144","Fun to see Roadrunner featured in @Forbes Next Billion-Dollar Startups. We’ve made a lot of progress in less than a year - feels like we’re just beginning to hit our stride :)"
 "Andreessen Horowitz","Julie Yoo","julesyoo","2026-07-28","https://x.com/julesyoo/status/2082109751102771542","@CounselHealth powers ubiquitous clinical judgement across any healthcare experience (including @ouraring... and stayed tuned for more!). #InfiniteHealth https://t.co/wItRvFxYP1 [We're incredibly excited to announce Counsel Studio 🩺
 
 A new deployment platform that brings AI-enabled, physician-supervised care directly into healthcare organizations' existing digital experiences.
@@ -5781,6 +6476,19 @@ Introducing the winners of the first-ever Abridge x @AnthropicAI x @lightspeedvp
 "Andreessen Horowitz","martin_casado","martin_casado","2026-07-28","https://x.com/martin_casado/status/2082128960671076436","From performative human business culture adding questionable value. To performative AI culture adding questionable value. 
 
 The human capacity for trying to look productive over actual results never ceases to amaze."
+"Craft Ventures","Mike Marg","mikemarg_","2026-07-28","https://x.com/mikemarg_/status/2082139429368680544","One of the main tenets of good sales is to never trigger a defensive alarm in the buyer's head:
+
+""Uh oh, I'm dealing with a stereotypical salesperson.""
+
+The best sellers act like consultants. Thus, I agree- I like the spiritual rebrand from ""sales"" to ""go to market"" https://t.co/7b9Uw5YKLS [the old school sales reps out there will not like this post, but I am loving the new names for ppl in sales - some below that have stood out:
+
+@MonacoGTM - ""forward deployed AE""
+
+Default - ""member of the revenue staff""
+
+Stripe/OAI/Anthropic - just ""GTM""
+
+I've recently titled]"
 "New Enterprise Associates","","NEA","2026-07-28","https://x.com/NEA/status/2082160257443447250","📢 The Current #16 is here: After Assembly Line Finance
 
 Henry Ford said you could have any color, ""so long as it is black."" 🧑‍🏭Finance has run the same playbook for a century.
@@ -5800,6 +6508,17 @@ Today Act Security emerges from stealth with $60M in total funding, and we're pr
 "Andreessen Horowitz","Olivia Moore","omooretweets","2026-07-28","https://x.com/omooretweets/status/2081901491418493232","Tiny but crucial feature that has made ChatGPT Voice Mode 10x more usable: 
 
 The AI now waits to start talking until you do 🤯"
+"Andreessen Horowitz","Oliver Hsu","oyhsu","2026-07-28","https://x.com/oyhsu/status/2082177611585757577","The platformization of autonomous machines is one of the main reasons 'this time it's different' for robotics.
+
+The tools and platforms that make it faster, cheaper, and easier to build and deploy systems to different operating environments are how we get more robots. https://t.co/aXTGbIY6rZ [.@AppliedInt Co-founder and CTO Peter Ludwig says ""a billion machines will become autonomous or intelligent over the next ten years.""
+
+""Cars, trucks, tractors, mining haulers, defense systems, warehouse robots, humanoids—the physical economy will be rebuilt around software that perceives, decides, and acts.""
+
+""The prevailing assumption about how we get there goes something like this: models keep improving, world models mature, foundation models for robotics arrive, and autonomy falls out the other end. Intelligence is the whole game; scale the intelligence and the machines will follow.""
+
+""The contrarian bet, then, isn't against intelligence. It's that the next order of magnitude in physical AI comes from making the engineering system as intelligent as the models it carries.""
+
+Full piece on compounding systems and Applied Intuition's newest platform, Dana: https://t.co/yiPrruUrro]"
 "PROOF","","PROOFVC","2026-07-28","https://x.com/PROOFVC/status/2082123256794903007","Top talent follows big opportunities! 
 Exciting to see @zipline bring together leaders from Tesla, Uber, and Waymo as it continues scaling autonomous delivery.
 🔗 https://t.co/D322M91fiW
@@ -5849,6 +6568,13 @@ Cursor - $4B
 
 🖌️ Workflow Infrastructure: A new layer within the design stack is emerging that captures how a team creates, locking in brand context and process so work doesn’t skip a beat even when the AI models powering it change."
 "Andreessen Horowitz","Seeam Shahid Noor","seeamshahidnoor","2026-07-28","https://x.com/seeamshahidnoor/status/2081935402483749006","In the next few years, you will probably hear the term “world model” a lot. This article does a great job of defining it https://t.co/QaqwxTtISp [https://t.co/Kt50ttQRMJ]"
+"Scale Venture Partners","Siddharth Ramakrishnan","siddharthvader_","2026-07-28","https://x.com/siddharthvader_/status/2082236826832839095","people will convert more and more problems into coding problems. they may be approximations, but we will see models “get better at other things” as a byproduct of more things becoming coding shaped and verifiable in some way
+
+things that are truly not coding shaped like prose may https://t.co/ELTevvvehl [Recently I've flipped from being bullish to being bearish about AI.
+
+I think I'm updating my bearishness to be more solidly bearish. Early thoughts (which I hope to be disproven in the next year or so, I would prefer progress) and my reasoning:
+
+The whole 'it turns out if you https://t.co/NERVF9LiAq]"
 "Stepstone Group","","StepStoneVC","2026-07-28","https://x.com/StepStoneVC/status/2082179788299538563","Health-tech startup backed by StepStone platform manager, @Stellaris_VP, has raised $10 million in a Series A round. @CARPLai operates a radiology AI marketplace and enterprise platform that helps healthcare organizations deploy and manage AI applications across clinical workflows. There are currently 30 medical facilities around the world that are already being served by CARPLai. 
 Continue reading: https://t.co/2fuTNcDmD0"
 "Stepstone Group","","StepStoneVC","2026-07-28","https://x.com/StepStoneVC/status/2082179788416901281","AI construction company #Gritt is comprised of 8 people, but installing solar panels 5x faster than the average infrastructure company. Gritt launched with $32.4 million in pre-Seed and Series A funding, including a $26 million Series A led by @obviousvc and @ClimacticVC, both StepStone platform managers. The company is developing AI- and robotics-powered systems that integrate with existing construction equipment to automate infrastructure-related tasks, verification, and planning. 
@@ -5866,12 +6592,41 @@ As we mark our 20th anniversary, David Cohen looks back on how it began, from th
 Here's to another 20 years of putting founders first.
 
 Watch the full video here: https://t.co/31npPLhdFv"
+"Andreessen Horowitz","Tim Roughgarden","tim_roughgarden","2026-07-28","https://x.com/tim_roughgarden/status/2082142390505320699","New First Principles episode, co-hosted with the inimitable @skominers, featuring the legendary economist Paul Milgrom. Hard to pick a favorite bit. 24:20 for the loveliest explanation of the role of mathematics in economics that I've ever heard? 25:20 for tales of the famous Milgrom-Weber and Myerson auction theory papers being developed in parallel two doors apart? 51:00 on the oft-ignored interplay between property rights and auction design? 1:09:05 for SAT solvers in a hot tub?
+
+Outline:
+00:00 Intro: economics assumptions that are “just wrong”
+02:19 Scott Kominers and Tim Roughgarden on the genius of Paul Milgrom
+05:35 An intro to the  Glosten-Milgrom model: The paper that created entire fields of economics
+07:48 The auction theory breakthroughs of the 1980s
+17:15 Why market microstructure matters for DeFi
+24:17 When math teaches economics something new
+32:38 How theory became spectrum auction design
+36:22 The floppy disk that helped convince the FCC
+41:05 What changed when auctions moved online
+45:28 The auction that reorganized television
+1:07:30 What economics and computer science can learn from each other
+1:13:22 Futures markets for compute
+1:15:12 Paul Milgrom’s advice for builders
+
+Full episode: https://t.co/7N7RhpXtqy"
 "Foundation Capital","Steve Vassallo","vassallo","2026-07-28","https://x.com/vassallo/status/2082114706144460865","I've invested in fintech for nearly 20 years and I've never seen 2 moats erode this fast… until now: https://t.co/6xVC84NVnB"
 "Andreessen Horowitz","Justine Moore","venturetwins","2026-07-28","https://x.com/venturetwins/status/2081948871882911999","Turns out that Flux 3 is exceptional at generating historical footage...
 
 like elementary school students in the '90s predicting how we'll use computers. 
 
 (the last girl is my favorite!) https://t.co/oH6qJy8AQU"
+"Lerer Hippeau Ventures","Will McKelvey","will_mckelvey","2026-07-28","https://x.com/will_mckelvey/status/2082162441916481927","Joining LH 3+ years ago was the best career decision I've ever made. 
+
+This is a place to learn, earn trust, and work with the best founders in the world at the earliest stages. There is no internal jockeying, just a team of smart, fast-moving, good people who want to win. https://t.co/Y0cFVJn1z1 [We're looking for an Investor to join our team in NYC.
+
+This is a sourcing role first. Our investors help us meet the next great founders before anyone else. They're the people out in the ecosystem building relationships, chasing down themes, and developing the deal sense to know what's worth our conviction. It's a central seat at a flat, inclusive firm with a strong track record of promoting from within and helping our team grow.
+
+Your path here could look like a lot of things: maybe you built a product at a fast-growing startup or have invested at another firm. What matters less is the exact resume; what matters most is how you work, how you think about founders, and the networks you've built.
+
+This is a full-time, in-office role based in New York City.
+
+Apply via link in comments.]"
 "Lux Capital","Josh Wolfe","wolfejosh","2026-07-28","https://x.com/wolfejosh/status/2082034825519677733","""CHIPS on shoulders put CHIPS in pockets""
 
 ...thank you @davidsenra for the shout out + @ModernWisdomMe & @ChrisWillx"
@@ -5911,6 +6666,36 @@ When you charge by the contract instead of the hour, getting better benefits eve
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-29","https://x.com/Breakthrough/status/2082550950510871022","Industries move—or stall—based on the materials they can access.
 
 Carmichael Roberts shares how @KoBold_Metals is using algorithms, software, and sensors to change how we find the critical minerals behind batteries, chips, and energy systems. https://t.co/of9025Aixq"
+"CRV","Caitlin Bolnick Rellas","caitlinbolnick1","2026-07-29","https://x.com/caitlinbolnick1/status/2082474835519881344","Couldn’t agree anymore. It’s so incredibly challenging to hire the right marketing folks right now in this new AI era- experienced but open to experimentation and throwing playbooks out the window. It’s a unicorn combo of marketing experience + engineering mindset. https://t.co/2vDXRQvTpU [Anecdotal ranking of the hardest elite executives to hire right now:
+1. Marketing
+2. Sales
+3. Engineering]"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-29","https://x.com/chrisfralic/status/2082533354172305918","Vehicles produced per worker per year at Tesla Gigafactory in…
+
+California - 20
+
+China - 47
+
+Average stock based compensation per year at OpenAI…
+
+$1.5 Million 
+
+Monthly hours spent on Roblox in 2025 (more than Steam, PlayStation and Fortnite combined)… 
+
+10 billion https://t.co/PXCCOrZvxA"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-29","https://x.com/craigabod/status/2082500196395594093",".@WashTechnology's Power Breakfast will unpack what your Army and Navy customers are looking for and how the expanding unmanned systems market will drive opportunities for years to come: https://t.co/9eI1gX6HtU"
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-29","https://x.com/davemcclure/status/2082478294193389588","GPs should take their own advice here and consider selling 20% (or more) of their positions if:
+
+1) the position has marked up 10-20X or more by downstream inst VCs during the recent AI frenzy 
+
+2) if you can get a reasonable price (not too deep discount <30%) 
+
+3) esp. if they can put “meaningful” DPI on the table, relative to current TVPI / age of their fund [This isn’t talked about enough. All I heard from 22-24 was “Ed, if we could do it over, we would have taken more chips off the table.” https://t.co/RKLKoyXqwI]"
+"GV","Elena Sakach","elena_sakach","2026-07-29","https://x.com/elena_sakach/status/2082551219004858533","The @trybasis team continues to push the frontlines of excellence in AI. 
+
+I am excited for their leadership in evaluating long-horizon agents, not only on what they accomplish, but also on the agents' processes along the way. https://t.co/19a0E9q74b [Out of the box, long-horizon agents struggle to accurately perform end to end work in the real economy (outside of coding) because those tasks are not easily verifiable, the data is hard to scale, and going from inputs to real outcomes can actually take many days.
+
+Even if you https://t.co/La1nlfggDq]"
 "Lux Capital","Shahin Farshchi","Farshchi","2026-07-29","https://x.com/Farshchi/status/2082315323865510374","DAC 2026 had more AI-native startups on the floor than ever, and more VCs walking it. 
 
 Startups that:
@@ -5955,6 +6740,11 @@ At 10 million points, xy renders 523× faster than Plotly. We used it to render 
 https://t.co/svoLRmiRhD https://t.co/90vXFe4Ydq https://t.co/SdOOWXAZ7b [""California is where the future happens first and where that future spreads to the rest of the country. Unfortunately, America's adversaries recognize this as well.""
 
 @SamLyman33 of @bitcoinpolicy explains why California is at the forefront of Beijing's $278M, five-year influence https://t.co/7dhGw2YIa7]"
+"Notable Capital","Glenn Solomon","glennsolomon","2026-07-29","https://x.com/glennsolomon/status/2082491431592308884","In Dec '14, I wrote a Series A check into a company with 5 employees, 0 revenue & a 24-year-old founder.
+
+Today @mitchellh announced his next co, @superlogical & I'm proud that @NotableCap is leading the seed.
+
+I wrote about the 12 years that got us here. https://t.co/oPoKFfd8a3"
 "GV","","GVteam","2026-07-29","https://x.com/GVteam/status/2082547991681052725","@trybasis and @braintrust just open sourced a standard for defining, evaluating, and rewarding agent behaviors. Take a look at the thread below for the details on scaling behaviors for long-horizon agents https://t.co/kQuyOkyzrg [Out of the box, long-horizon agents struggle to accurately perform end to end work in the real economy (outside of coding) because those tasks are not easily verifiable, the data is hard to scale, and going from inputs to real outcomes can actually take many days.
 
 Even if you https://t.co/La1nlfggDq]"
@@ -5964,6 +6754,7 @@ Even if you https://t.co/La1nlfggDq]"
 "Harlem Capital Partners","","HarlemCapital","2026-07-29","https://x.com/HarlemCapital/status/2082493055601656130","Ben Sun (@bksun) sold his first company after a 12-year journey, then asked himself if his VCs had actually helped beyond the capital.
 
 That question became @PrimaryVC. Eight unicorns out of the first 35 deals. https://t.co/4JfCrJ1xgB"
+"True Ventures","Helen Min","helen_min","2026-07-29","https://x.com/helen_min/status/2082281695177539946","I am hearing from every New York-based investor that they're feeling pressure from LPs to increase their presence in San Francisco and not miss investing in AI companies here... but not hearing any San Francisco-based investors say they're feeling pressure from LPs to spend some"
 "Initialized Capital","","Initialized","2026-07-29","https://x.com/Initialized/status/2082505356769665297","Venture funding for U.S. space startups nearly tripled to $7.1B in 2025 – and that's excluding SpaceX.
 
 @StarCatcherInd is part of that shift, building the first power grid in space. @RushSpace told @WSJ, many large venture investors previously “wouldn’t touch space-related deals https://t.co/avg79iE503"
@@ -5985,6 +6776,9 @@ Ali Agha and his team deployed legged robots several kilometers into Mars-analog
 Hear the full story at https://t.co/n30H6FONz3
 
 #Robotics #SpaceTech https://t.co/C41dtlXrXJ]"
+"Headline","Jake Storm","jakestorm_","2026-07-29","https://x.com/jakestorm_/status/2082500773921890370","Why we keep betting on @eoinhinchy and @tines_hq: he says the only moat is wildly successful customers and speed. Tines 3B is that in practice.
+
+Read @felicis’ recent profile of Eoin https://t.co/LEGjvxmOGv https://t.co/8czl3XP7xt"
 "Paradigm","Justin Slaughter","JBSDC","2026-07-29","https://x.com/JBSDC/status/2082405782784758100","We’ll know when the Dems are serious about dealing with crypto when they have smart critics/experts as guides like @ChrisBrummerDr and @ProfYYadav1 and not actor activists  who don’t have a plan other than “ban it like China (pretends to).” https://t.co/k9epcH9gMf [Ben McKenzie maps out the potential crypto crimes of Trump & members of his Executive Branch—specifically how they have benefited from their financial ties to the shady foreign operator Tether. https://t.co/rLRIyQ4C0w]"
 "Johnson & Johnson Innovation – JJDC","","JNJInnovation","2026-07-29","https://x.com/JNJInnovation/status/2082575166605840559","For years, we have served both the Innovative Medicine and MedTech sectors with partnering opportunities and scientific expertise, all in the name of advancing healthcare. Learn more about our mission here: https://t.co/iOemfwT8eo https://t.co/NNNOpeD21P"
 "Andreessen Horowitz","Kenan Saleh","kenanhsaleh","2026-07-29","https://x.com/kenanhsaleh/status/2082549091909992548","Love seeing late stage startups continue to innovate. Much harder to foster than it looks as a company scales
@@ -6031,6 +6825,16 @@ Read more: https://t.co/aEw73YSPbi https://t.co/IhDsmQk8LV"
 
 Tilly and @maticrobots now have a budding friendship https://t.co/9pe2M8ZHcu"
 "CRV","Reid Christian","reidRMC","2026-07-29","https://x.com/reidRMC/status/2082295429790843344","Can just feel when there’s still founder energy in a company, met a young guy at DoorDash today and he was effusive about the research and ai adoption happening there"
+"Andreessen Horowitz","Richard Zheng","richardzphotoz","2026-07-29","https://x.com/richardzphotoz/status/2082324303669002743","I got my start in tech through Z Fellows’ Internapalooza.
+
+A mutual friend (@andrewnijmeh225) mentioned @cory to me, and by chance Cory had just tweeted that they needed a photographer for the event.
+
+I replied to the thread and offered to shoot photos and film the event for free.
+
+A few months later, Cory invited me to a Z Fellows batch. That’s where I met @im_roy_lee and others and started working with startups on their launches. 
+
+The rest is history. Forever grateful."
+"ForgePoint Capital","Ron Gula","rongula","2026-07-29","https://x.com/rongula/status/2082510909394604533","Fun video on latest cyber 'letters of marque' bills in congress.  Watch the full video at: https://t.co/yCbk31jNDP https://t.co/MVzhvIjQb5"
 "Amplify Partners","Sarah Catanzaro","sarahcat21","2026-07-29","https://x.com/sarahcat21/status/2082555245159190963","Frontier open weight models should run on frontier infrastructure with frontier speculation.
 
 Open AND accessible. https://t.co/3tMU2JCpsq [Try it today on Modal with $30 free and token-based pricing on our Shared API: 
@@ -6104,6 +6908,11 @@ It includes exemptions for devices that, based on a DOW or DHS finding, pose no 
 
 Robots only deploy when the $ per labor hour math is attractive. Let's hope https://t.co/YLhnHkpqA3]"
 "Wing","Tanay Jaipuria","tanayj","2026-07-29","https://x.com/tanayj/status/2082295546786799797","Interesting that Meta's Muse Spark fairs ~better than GPT 5.6 Sol on @mercor's APEX-Agents benchmark https://t.co/lQDW6byO47"
+"True Ventures","Tony Conrad","tonysphere","2026-07-29","https://x.com/tonysphere/status/2082597484413829132","Connected Stack Returns to San Francisco September 10 to Gather Enterprise AI Startup Founders, Leaders, and Investors https://t.co/UgkTj5L6RW 
+
+@trueventures
+@brookevannatta
+@madelineminshew"
 "True Ventures","","trueventures","2026-07-29","https://x.com/trueventures/status/2082540303211233478","@fffabulous of @GVteam on #ConnectedStack: ""Last year's room delivered — conversations that started there became pilots, partnerships, and deployments.""
 
 She's pointing at something most people miss about enterprise AI.
@@ -6231,6 +7040,17 @@ and THEN, you'll have a powerful network, an understanding of how products work 
 most venture firms don't hire mbas anymore. we want people who enhance our ability to find, pick, and win deals, and overwhelmingly this means people who worked at a startup. there are exceptions, but they're rare. it's the inverse of the world 30 years ago.
 
 good luck!"
+"Meritech Capital Partners","Arsham Memarzadeh","arshammem","2026-07-30","https://x.com/arshammem/status/2082881674921308543","Very cool. depthfirst has built the best model in the market for vulnerability detection. Defenders officially have superior tools to attackers at a fraction of the price. https://t.co/gcI9ucph77 [Today we're announcing dfs-large1, our newest cybersecurity model that achieves best-in-class performance on vulnerability detection tasks.
+
+Besides frontier AI labs, only a handful of companies have built specialized models that reach the state of the art in their domain. We're proud to be the first to do it for cybersecurity.
+
+dfs-large1 is built on GLM-5.2 and post-trained with reinforcement learning inside depthfirst's security infrastructure. We evaluated it on depthfirst-bench, our benchmark of long-horizon vulnerability discovery across complex repositories, where it achieves best-in-class performance.
+
+Training improvements have not plateaued yet and we expect additional performance gains as we continue training.
+
+A huge thank you to @FireworksAI_HQ  for being an outstanding training partner. Their infrastructure enabled us run large-scale reinforcement learning efficiently and iterate much faster.
+
+dfs-large1 is now in preview within the @depthfirstlabs  platform]"
 "Foundation Capital","ashu garg","ashugarg","2026-07-30","https://x.com/ashugarg/status/2082927249515483180","The labs are saying everyone else should slow down while their lobbyists make sure they can keep going.
 
 Regulatory capture at it's finest. https://t.co/S8fzQdCmAB [We support this petition, signed by our CEO, several co-founders, and senior staff. 
@@ -6265,6 +7085,17 @@ Their thermal batteries turn low-cost electricity into around-the-clock heat and
 "Breakthrough Energy Ventures","","Breakthrough","2026-07-30","https://x.com/Breakthrough/status/2082949461429698583","@CFS_energy raised $1B—from pension funds, sovereign wealth funds, and infrastructure investors. The capital that finances power plants is now financing fusion.
 
 With its demo machine ~80% built, CFS is moving on ARC in Virginia, its first commercial plant. Innovation solves hard problems, and the right solutions win when they beat business as usual on what customers care about. https://t.co/YOH9eSfPtr"
+"First Round Capital","Brett Berson","brettberson","2026-07-30","https://x.com/brettberson/status/2082837701615923643","We were fortunate to get to lead K2 Space's pre seed in 2022.  What they've done since then is nothing short of extraordinary.
+
+Over the past few months our editorial team worked to tell the story of the company.  Here is what they came up with... https://t.co/aebh3m2Dbc https://t.co/XciXmN1idd [Our biggest round yet: @K2SpaceCo has raised a $500M Series D at a $6.8B post-money valuation. The round was led by @kleinerperkins and @ICONIQCapital, with participation from @CapitalG, @lightspeedvp, @AltimeterCap, @sparkcapital, Sands Capital, @ARKInvest, @TRowePrice, and other existing investors. 
+ 
+""Scaling” is probably the word I’ve used most often the past few months in conversations with our investors, customers, and employees when talking about what’s next for K2 Space in 2027 and beyond: 
+--We’re going to continue to scale up mass production, to deliver against the $1B + in contracts we’ve won to-date.
+--We’re going to scale up the satellite itself, from the 20kW Mega to the 100kW class Giga. Its no longer just 100kW, but we’ll save that update for another day.
+ 
+The capital from the Series D will turbocharge this scaling.  
+ 
+Thanks to everyone who has been on this journey with us for the last four years – let's keep building bigger.]"
 "CRV","Brittany","brittwalker_","2026-07-30","https://x.com/brittwalker_/status/2082847685019893800","What is the 3D chess explanation for why Anthropic is a) leaning even more heavily into regulatory capture immediately after b) releasing an extremely mid model?
 
 Do they actually...care about safety???"
@@ -6292,6 +7123,21 @@ Here's why 🧵 https://t.co/IIc7D25pOJ"
 As trillions of dollars of infrastructure flow into building the ""AI factory"", every layer of the intelligence economy is being rebuilt at once.
 
 Who are we missing? We'd love to meet if you are building somewhere on this stack."
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-30","https://x.com/craigabod/status/2082863847019274310","Federal AI Accelerator's LEAD AI Awards celebrate Government and military leaders driving real-world AI implementations… Nominations are open until 9/7. More information here: https://t.co/1rJfYd8dIm https://t.co/w4lxyCpgIa"
+"Practical Venture Capital","Dave McClure","davemcclure","2026-07-30","https://x.com/davemcclure/status/2082666647735955873","Big fan of @HunterWalk (and @BraytonKey), and generally agree with sentiments below… however the answer isn’t the same for all VC funds, nor even all companies within the fund, nor even the same company at diff stages / valuations.
+
+There is math and (some) logic behind when/whether to follow-on, whether to do it from same fund or an SPV, and similarly for recycling and secondaries.
+
+it’s not all just narrative and sound bites. It can be useful to take more time to talk thru both numbers and nuance.
+
+https://t.co/MzhbXT8B51 [Great read from @hunterwalk on the no reserve strategy.
+
+Many venture strategies that worked a decade ago don't work as well today, yet many fund models haven't adapted.
+
+Beware the pitch of 'Then we pile into our winners.' https://t.co/NIZRkSPafO]"
+"Bessemer Venture Partners","David Cowan","davidcowan","2026-07-30","https://x.com/davidcowan/status/2082955793197130031","Nine of my first 10 IPOs as a venture investor each raised between $75m and $125m from the public market at a market cap of $250m to 400m. 
+
+Now we call that a Series A."
 "DCVC","","DCVC","2026-07-30","https://x.com/DCVC/status/2082864243188302053","""Building a general-purpose cellular foundation model is a hugely challenging project, and could prove to be the most audacious step forward in biological computation since the emergence of models like AlphaFold for protein structure prediction or Boltz for understanding molecular interactions.""
 
 More from @DCVC GP @jason_pontin on @RelationRx's next chapter 👇 (link in 🧵)"
@@ -6442,6 +7288,9 @@ As we continue supporting founders and driving impact across Utah, we're always 
 Interested in bringing gener8tor to your city? Let's connect!
 
 #gener8tor #Utah #startups #founders #innovation"
+"Notable Capital","Glenn Solomon","glennsolomon","2026-07-30","https://x.com/glennsolomon/status/2082880001238761497","FDE keeps coming up in conversations with founders right now, and the question is often the same: what is this function, actually?
+
+Pauline Brunet has built versions of it at Element AI, https://t.co/WROqrt92ZM, and now @cursor_ai. The @NotableCap team sat down with her to get into how she defines the role, who she hires, and how she structures FDE engagements. [FDE is the job title of the moment, and no one seems to agree on what it means. @cursor_ai's Head of FDE, Pauline Brunet, has built FDE teams across 3 companies. Here's what she's learned about the role and who she's actually hiring to do the job. https://t.co/Ps5WEaKU88]"
 "GV","","GVteam","2026-07-30","https://x.com/GVteam/status/2082843660102623244","Startups are hard. Miscommunication makes them harder. 
 
 Listen as @BlueWaterShips’ CEO and Co-founder @RylanHamilton discusses decision-making, trust, and clear information flow with GV Managing Partner @DaveMuni.
@@ -6491,6 +7340,14 @@ Disclaimer: https://t.co/cuA6BdfgoJ https://t.co/pbMCcvp9jH"
 "CRV","James Green","jamesgreen2016","2026-07-30","https://x.com/jamesgreen2016/status/2082934433079050513","Seems abundantly clear to me simulating people acts, forecasts, events and biology is coming to AI really soon. 
 
 Simile, Chai etc all just dominoes in the overall trend"
+"First Round Capital","Josh Kopelman","joshk","2026-07-30","https://x.com/joshk/status/2082867637562822773","Almost two years ago @RyanAWms joined @firstround’s PMF Method. He'd just left his first company (@CadreRE, the real estate investment platform he scaled to $6.5B+ in AUM before selling to @Yieldstreet) and was pressure testing ideas for his next one. He kept coming back to a problem he'd ran into head-first as a fund manager: basic portfolio questions were strangely hard to answer.
+
+“What’s our net IRR to our top 10 LPs?” took weeks of hunting across spreadsheets and disconnected systems instead of just a couple of clicks.  He wasn't alone in making hundred million-dollar+ investment decisions based on stale data in Excel.
+
+Today he and his team are launching @ellis_company , the AI-native operations platform that solves this problem for private credit. They’ve built a unified data layer that connects every system, along with AI agents that take the first pass on all the workflows teams have had to run manually, from reconciliation to waterfalls.
+
+It was a privilege to lead Ellis’ $10M seed round and get to work with Ryan from the very beginning as everything was still taking shape. More on what they’re up to in @Forbes today: 
+https://t.co/ptSmZNy5Gi"
 "Andreessen Horowitz","Julie Yoo","julesyoo","2026-07-30","https://x.com/julesyoo/status/2082806889063100777","Nothing is certain in life except death, taxes, and that any healthcare dinner will inevitably end up with someone asking why we haven’t solved the provider directory problem. 😢 @willjg @malagappan @vinaysethmohta"
 "Lightspeed Venture Partners","","lightspeedvp","2026-07-30","https://x.com/lightspeedvp/status/2082836901120168093","Brothers @KaranKunjur and @neelkunjur set out to solve one of the space industry’s hardest engineering problems.
 
@@ -6516,6 +7373,9 @@ Check out the full article from @FortuneMagazine below.
 
 https://t.co/8XPoGhSM9j"
 "Sequoia Capital","Liam Corrigan","lmcorrigan1","2026-07-30","https://x.com/lmcorrigan1/status/2082958649685893517","Say what you will, I still think GPT-4.5 was the best model for answering human questions"
+"Kleiner Perkins","Lucas Oliveira","lucaslgoliveira","2026-07-30","https://x.com/lucaslgoliveira/status/2082837157534994502","While the industry raced toward building smaller satellites, @KaranKunjur and @neelkunjur took a contrarian bet that the future of space was in building bigger. Just four years later, their first successful mission, Gravitas, validates years of engineering breakthroughs, while https://t.co/RUoyok78Om [Four years ago, @KaranKunjur and @neelkunjur made a contrarian bet: while the satellite industry was building smaller, the most important missions in space would require more power, aperture, and mass.
+
+Since then, @K2SpaceCo has successfully flown Gravitas and signed more than https://t.co/lKRjBWwYQF]"
 "Andreessen Horowitz","martin_casado","martin_casado","2026-07-30","https://x.com/martin_casado/status/2082662476794237258","I keep hearing the commercial agreement for Kimi is 30% take. Given how hard it is to host a model of this size you’ll almost certainly need a sophisticated commercial provider. 
 
 I totally understand Moonshot’s reasons for this. But clearly, open very much does not mean free."
@@ -6610,6 +7470,13 @@ An elevator is a robot. A vertical one, on rails, that moves humans hundreds of 
 "Andreessen Horowitz","Justine Moore","venturetwins","2026-07-30","https://x.com/venturetwins/status/2082864886682624270","One of the strangest misinformation campaigns around AI right now is that the labs are buying physical books to ""erase history."" 
 
 This is spreading like wildfire on Threads - people are getting tens of thousands of likes on posts describing this as our ""Fahrenheit 451"" moment. https://t.co/y2f6oTfmfV"
+"Virginia Venture Partners","Virginia Invests","virginiaipc","2026-07-30","https://x.com/virginiaipc/status/2082827513475088776","VIPC connecting innovators with opportunities in Hampton Roads!
+
+Thank you to everyone who joined us at 757 Collab in Norfolk as we hosted a VIPC funding pathways workshop to help entrepreneurs, startups, and researchers gain access to the resources, programs, and opportunities that support their ability to launch, grow, and thrive in Virginia.
+
+At VIPC, we’re committed to expanding access and opportunity and helping accelerate ideas into impact.  It was great to meet and engage with stakeholders from across the Hampton Roads community. Thank you 757! 
+
+#StateofInnoVAtion #WhereInnoVAtionThrives #VIPC #VirginiaInnovation #Entrepreneurship #Commercialization #HamptonRoads"
 "Volition Capital","","volitioncapital","2026-07-30","https://x.com/volitioncapital/status/2082832082355531857","""The market always overreacts in the short term and under-reacts in the long term.""
 
 Principal Melanie Nabar joined the Innovators and Investors podcast to talk about the SaaS apocalypse and what AI really means for software companies. https://t.co/dckwvG8M9v"
@@ -6719,6 +7586,11 @@ See how their ""weird"" (and innovative) solution works in @SciShow's new video.
 grateful for my team, the founders who have trusted me with their lives (companies), and the creatives who have let me into their inner circles.
 
 let's run it tf back. https://t.co/ea4fVWchmQ"
+"First Round Capital","Chris Fralic","chrisfralic","2026-07-31","https://x.com/chrisfralic/status/2083186584556310851","Bay Area geeks - there's a Vintage Computer Festival at @ComputerHistory Museum this weekend.  Apple's mostly forgotten but very real co-founder Ron Wayne will be speaking, and there's a new Osborne documentary screening. 
+
+https://t.co/jTyt4r8UOp"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-31","https://x.com/craigabod/status/2083221376651944315","If you'll be in Tampa for #DoDIIS26, make sure to stop by the @Carahsoft pavilion beginning at booth #505 to connect with our team and gain insights into what's next for defense and intelligence... https://t.co/bhNrvYN17G https://t.co/RhgFGXgz6d"
+"ForgePoint Capital","Craig Abod","craigabod","2026-07-31","https://x.com/craigabod/status/2083232537330028897","This Federal Fiscal Year-End, we’re here to help you navigate procurement efficiently and with ease. #CountOnCarahsoft to access a wide range of pre-vetted, mission-ready tech solutions tailored for Federal agencies: https://t.co/EOffXngcOf https://t.co/ce68jJdKON"
 "Drive Capital","","drivecapital","2026-07-31","https://x.com/drivecapital/status/2083030533374980590","Thanks to the 200+ founders, investors and tech leaders who joined us last week as we closed out Chicago Tech Week. 
 
 If you're building a category defining company here or anywhere in the country, our inbox (and roof) is always open! CC: @landon20s https://t.co/ltPSODbmJ4 [Hosted 200 founders and investors last week for a startup showcase
@@ -6935,6 +7807,27 @@ Me: ""I had no idea.""
 The loneliest 36 hours of my 8 years as mayor. Chapter 9 of HOT SEAT — HOT CITY.
 
 Ships 8/25. Pre-order: https://t.co/D2XD07nYMM https://t.co/fREm0kqaFV]"
+"Andreessen Horowitz","Tim Roughgarden","tim_roughgarden","2026-07-31","https://x.com/tim_roughgarden/status/2083241043818913913","I finally got to ask Ron Rivest something I'd been wondering my whole career: which came first, RSA signatures or RSA encryption?
+
+The latest episode of @a16zcrypto's First Principles was co-hosted with the one and only @danboneh. Don't miss the wild back-and-forth we had on the prospects for cryptographically relevant quantum computers!
+
+Contents:
+00:00 – Intro: the two problems that could break modern cryptography
+01:10 – Why Ron Rivest’s work underpins the internet and blockchains
+08:10 – Before public-key cryptography, there was no theory of security
+11:05 – The open problem that led to RSA
+13:55 – The night Ron Rivest discovered the core idea behind RSA
+17:55 – Why digital signatures were the real breakthrough
+19:14 – The RSA challenge — and a prediction that was off by quadrillions of years
+28:33 – How government pressure shaped cryptographic standards
+30:36 – Designing the hash functions that made digital signatures practical
+33:26 – The Fiat–Shamir transformation, explained
+38:04 – Building a cryptography company before the web existed
+42:31 – Will quantum computers ever become powerful enough to break RSA?
+48:02 – The cryptography securing the internet, elections, and everyday life
+50:11 – What surprised Dan: Quantum giveth and quantum taketh away
+
+Full video: https://t.co/PZVCduytXk"
 "Andreessen Horowitz","Jon Lai","Tocelot","2026-07-31","https://x.com/Tocelot/status/2083257083521311221","We’re in the golden age of cold emails - for sales / recruiting / fundraises etc. a few tips on how to land them
 
 - handwrite the initial note, save AI for editing
