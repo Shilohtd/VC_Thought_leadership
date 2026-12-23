@@ -1,4 +1,1 @@
-Boom! More resources for ClickHouse to continue to the scale their leading platform and team to tackle the biggest problems in tech today!
-
-[Reposted from bessemer-venture-partners]
-In March 2025, we published our Data 3.0 roadmap. One of our theses: as lakehouse architectures unlock interoperability, the query and compute layer gets reshaped, and ClickHouse was one of the engines we called out for real-time analytics. Just two months later, we backed the company’s Series C. Today, we’re thrilled to be backing them once again in the $500M Series E. What’s driving ClickHouse’s momentum is agents. Every product they have runs on the same real-time engine, ingesting billions of rows per second and returning queries in milliseconds at a fraction of the cost of legacy systems. Customers are consolidating more workloads on the platform because this efficiency lets enterprises handle the explosion of agent queries without paying the cost. Congratulations to Aaron Katz , Yury Izrailevsky , Alexey Milovidov , and the entire ClickHouse team! We believe they’re playing an integral role as the core infrastructure for the agentic era.
+Boom!
